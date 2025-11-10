@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "CIBARUSAHJAYA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "CIBARUSAHKOTA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SINDANGMULYA",
+        "lat": -6.194463498402323,
+        "lng": 107.3427747712308,
+        "postal": 41358
+    },
+    "004": {
+        "name": "WIBAWAMULYA",
+        "lat": -6.414076166356314,
+        "lng": 107.10807947113499,
+        "postal": 17340
+    },
+    "005": {
+        "name": "SIRNAJATI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "RIDOGALIH",
+        "lat": -6.9266440880738545,
+        "lng": 106.50963974881527,
+        "postal": 43365
+    },
+    "007": {
+        "name": "RIDOMANAH",
+        "lat": -6.435830760933195,
+        "lng": 107.13775428420043,
+        "postal": 17340
+    }
+}

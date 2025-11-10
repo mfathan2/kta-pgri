@@ -1,0 +1,31 @@
+{
+    "001": {
+        "name": "ALAM PAUH DUO",
+        "lat": -1.4912062751240414,
+        "lng": 101.17724546293067,
+        "postal": 27776
+    },
+    "002": {
+        "name": "KAPAU ALAM PAUH DUO",
+        "lat": -1.5654528391139868,
+        "lng": 101.04684541530712,
+        "postal": 27776
+    },
+    "003": {
+        "name": "LUAK KAPAU ALAM PAUH DUO",
+        "lat": -1.59675192323762,
+        "lng": 101.10260237317718,
+        "postal": 27776
+    },
+    "004": {
+        "name": "PAUH DUO NAN BATIGO",
+        "lat": -1.5534195470291927,
+        "lng": 101.10346515712865,
+        "postal": 27776
+    },
+    "005": {
+        "name": "PEKONINA ALAM PAUH DUO",
+        "lat": null,
+        "lng": null
+    }
+}

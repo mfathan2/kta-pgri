@@ -1,0 +1,109 @@
+{
+    "001": {
+        "name": "BORIK",
+        "lat": -8.820674139878568,
+        "lng": 120.248817500233,
+        "postal": 86560
+    },
+    "002": {
+        "name": "SATAR RUWUK",
+        "lat": -8.818707549758887,
+        "lng": 120.27346001243315,
+        "postal": 86560
+    },
+    "003": {
+        "name": "NUCA MOLAS",
+        "lat": -8.89189383148328,
+        "lng": 120.28386353379999,
+        "postal": 86560
+    },
+    "004": {
+        "name": "SATAR LENDA",
+        "lat": -8.799206561060945,
+        "lng": 120.29967048475255,
+        "postal": 86560
+    },
+    "005": {
+        "name": "SATAR LUJU",
+        "lat": -8.806325696291436,
+        "lng": 120.32221120121227,
+        "postal": 86560
+    },
+    "006": {
+        "name": "CEKA LUJU",
+        "lat": -8.799619503320669,
+        "lng": 120.33735274069926,
+        "postal": 86560
+    },
+    "007": {
+        "name": "TERONG",
+        "lat": -2.637172037482119,
+        "lng": 107.65236644084878,
+        "postal": 33414
+    },
+    "008": {
+        "name": "HILIHINTIR",
+        "lat": -8.791370624464086,
+        "lng": 120.38339392561191,
+        "postal": 86560
+    },
+    "009": {
+        "name": "BEA KONDO",
+        "lat": -8.753903399543116,
+        "lng": 120.38510343047123,
+        "postal": 86560
+    },
+    "010": {
+        "name": "GOLO ROPONG",
+        "lat": -8.761170774441721,
+        "lng": 120.3604698413134,
+        "postal": 86560
+    },
+    "021": {
+        "name": "WONGKA",
+        "lat": -8.82111608009591,
+        "lng": 120.29603268954803,
+        "postal": 86560
+    },
+    "022": {
+        "name": "CAMBIR LECA",
+        "lat": -8.776635209363862,
+        "lng": 120.35855989026629,
+        "postal": 86560
+    },
+    "023": {
+        "name": "DESA PERSIAPAN LUJU MAS",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "DESA PERSIAPAN BEA TERONG",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "DESA PERSIAPAN LERENG",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "DESA PERSIAPAN PASIR PUTIH",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "DESA PERSIAPAN DENGE",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "DESA PERSIAPAN MUKU TE E",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "DESA PERSIAPAN HILIHINTIR SELATAN",
+        "lat": null,
+        "lng": null
+    }
+}

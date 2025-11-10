@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "TELUK PULAI RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TUNGKAL V",
+        "lat": -0.8146166212999549,
+        "lng": 103.34589713984009,
+        "postal": 36514
+    },
+    "003": {
+        "name": "TUNGKAL IV DESA",
+        "lat": -0.8073891428332823,
+        "lng": 103.41710405719054,
+        "postal": 36514
+    },
+    "004": {
+        "name": "KUALA BARU",
+        "lat": 2.5888963343402955,
+        "lng": 96.22527175978519,
+        "postal": 23890
+    },
+    "005": {
+        "name": "KUALA KAHAR",
+        "lat": -0.7904750268799512,
+        "lng": 103.30463467268008,
+        "postal": 36511
+    },
+    "006": {
+        "name": "HARAPAN JAYA",
+        "lat": 3.926760880053383,
+        "lng": 98.23513965356679,
+        "postal": 20776
+    },
+    "007": {
+        "name": "MEKAR ALAM",
+        "lat": -0.8132875397746032,
+        "lng": 103.38280600747895,
+        "postal": 36511
+    },
+    "008": {
+        "name": "MUARA SEBERANG",
+        "lat": null,
+        "lng": null
+    }
+}

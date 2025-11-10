@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "BIRINGNGALLA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MONCOBALANG",
+        "lat": -5.267044078538411,
+        "lng": 119.40456245100019,
+        "postal": 90225
+    },
+    "003": {
+        "name": "TINGGIMAE",
+        "lat": -5.247676676474529,
+        "lng": 119.42135288656613,
+        "postal": 90225
+    },
+    "004": {
+        "name": "LEMBANGPARANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KANJILO",
+        "lat": -5.223000593590318,
+        "lng": 119.41628996618802,
+        "postal": 90225
+    },
+    "006": {
+        "name": "TAMANYELENG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BENTENG SOMBA OPU",
+        "lat": -5.194359429767078,
+        "lng": 119.40336296689506,
+        "postal": 90225
+    }
+}

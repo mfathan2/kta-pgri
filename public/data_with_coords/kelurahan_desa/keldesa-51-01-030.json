@@ -1,0 +1,63 @@
+{
+    "001": {
+        "name": "MENDOYO DAUH TUKAD",
+        "lat": -8.336400141907447,
+        "lng": 114.67379523825751,
+        "postal": 82261
+    },
+    "002": {
+        "name": "MENDOYO DANGIN TUKAD",
+        "lat": -8.379639649829619,
+        "lng": 114.66500145574184,
+        "postal": 82261
+    },
+    "003": {
+        "name": "POHSANTEN",
+        "lat": -8.3239280701979,
+        "lng": 114.6860276042804,
+        "postal": 82261
+    },
+    "004": {
+        "name": "PERGUNG",
+        "lat": -8.319761808675015,
+        "lng": 114.69460570698543,
+        "postal": 82261
+    },
+    "005": {
+        "name": "DELOD BERAWAH",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TEGAL CANGKRING",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PENYARINGAN",
+        "lat": -8.319896678887183,
+        "lng": 114.72211539140879,
+        "postal": 82261
+    },
+    "008": {
+        "name": "YEH EMBANG KAUH",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "YEH EMBANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "YEH EMBANG KANGIN",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "YEH SUMBUL",
+        "lat": -8.373565611543059,
+        "lng": 114.8054681046422,
+        "postal": 82261
+    }
+}

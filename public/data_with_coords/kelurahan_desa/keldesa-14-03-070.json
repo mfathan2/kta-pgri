@@ -1,0 +1,51 @@
+{
+    "009": {
+        "name": "TEMPULING",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUNGAI SALAK",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TELUK JIRA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MUMPA",
+        "lat": -0.45951647974485016,
+        "lng": 102.89253308578577,
+        "postal": 29262
+    },
+    "013": {
+        "name": "TELUK KIAMBANG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KARYA TUNAS JAYA",
+        "lat": -0.4616557871076443,
+        "lng": 102.87710313927697,
+        "postal": 29262
+    },
+    "015": {
+        "name": "HARAPAN JAYA",
+        "lat": 3.926760880053383,
+        "lng": 98.23513965356679,
+        "postal": 20776
+    },
+    "016": {
+        "name": "TANJUNG PIDADA",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "PANGKALAN TUJUH",
+        "lat": -0.4173937354261813,
+        "lng": 102.95128156031151,
+        "postal": 29262
+    }
+}

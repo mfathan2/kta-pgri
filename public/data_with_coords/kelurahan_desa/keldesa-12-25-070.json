@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "ONOLIMBU RAYA",
+        "lat": 0.9815147632264626,
+        "lng": 97.41303742341516,
+        "postal": 22812
+    },
+    "002": {
+        "name": "ONONAMOLO III",
+        "lat": 0.9994975158381978,
+        "lng": 97.43253975208094,
+        "postal": 22812
+    },
+    "003": {
+        "name": "SISOBAOHO",
+        "lat": 0.9691497688710159,
+        "lng": 97.5258855145162,
+        "postal": 22864
+    },
+    "004": {
+        "name": "IRAONOGEBA",
+        "lat": 1.001571793721357,
+        "lng": 97.46805124585255,
+        "postal": 22812
+    },
+    "005": {
+        "name": "LOLOHIA",
+        "lat": 1.0101904971190916,
+        "lng": 97.47388552000005,
+        "postal": 22812
+    },
+    "006": {
+        "name": "ONOLIMBU YOU",
+        "lat": 1.0321736291864887,
+        "lng": 97.45501338308482,
+        "postal": 22812
+    },
+    "007": {
+        "name": "FADORO SIFULUBANUA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "HILIDAURA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SISARAHILI II",
+        "lat": 1.002915082710132,
+        "lng": 97.4054344311303,
+        "postal": 22812
+    },
+    "010": {
+        "name": "LASARABAGAWU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SISOBANDRAO",
+        "lat": 0.9548685775933491,
+        "lng": 97.46873161580389,
+        "postal": 22863
+    },
+    "012": {
+        "name": "MAZINGO",
+        "lat": 1.25967932551287,
+        "lng": 97.42051691684622,
+        "postal": 22814
+    },
+    "013": {
+        "name": "LASARAFAGA",
+        "lat": 1.0332577558407554,
+        "lng": 97.4031153976064,
+        "postal": 22812
+    },
+    "014": {
+        "name": "ORAHILIBADALU",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "RENDUTENOE",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "LANGEDHAWE",
+        "lat": -8.606116265173132,
+        "lng": 121.21468501106105,
+        "postal": 86470
+    },
+    "003": {
+        "name": "TENGATIBA",
+        "lat": -8.658016579013601,
+        "lng": 121.22859683866886,
+        "postal": 86470
+    },
+    "004": {
+        "name": "RENDUWAWO",
+        "lat": -8.676052290547354,
+        "lng": 121.25258695220627,
+        "postal": 86470
+    },
+    "005": {
+        "name": "RENDU BUTOWE",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "WAJOMARA",
+        "lat": -8.641450251138414,
+        "lng": 121.21410910456932,
+        "postal": 86470
+    },
+    "007": {
+        "name": "RENDUTUTUBADHA",
+        "lat": null,
+        "lng": null
+    }
+}

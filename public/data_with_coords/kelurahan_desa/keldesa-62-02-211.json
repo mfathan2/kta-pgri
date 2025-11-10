@@ -1,0 +1,83 @@
+{
+    "001": {
+        "name": "TUMBANG TILAP",
+        "lat": -1.9550223417482628,
+        "lng": 112.4200534474341,
+        "postal": 74356
+    },
+    "002": {
+        "name": "TUMBANG KAMINTING",
+        "lat": -1.894685614841651,
+        "lng": 112.47092911511977,
+        "postal": 74356
+    },
+    "003": {
+        "name": "TANAH HALUAN",
+        "lat": -1.8780600109777323,
+        "lng": 112.39872063266672,
+        "postal": 74356
+    },
+    "004": {
+        "name": "TUMBANG PENYAHUAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TUMBANG SAPIA",
+        "lat": -1.7494236418430915,
+        "lng": 112.39146451031381,
+        "postal": 74356
+    },
+    "006": {
+        "name": "TUMBANG GETAS",
+        "lat": -1.777946338352893,
+        "lng": 112.36740833258827,
+        "postal": 74356
+    },
+    "007": {
+        "name": "TUMBANG TURUNG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TUMBANG BATU",
+        "lat": -1.6621173418711181,
+        "lng": 112.4305525018466,
+        "postal": 74356
+    },
+    "009": {
+        "name": "LUNUK BAGANTUNG",
+        "lat": -1.620962855097515,
+        "lng": 112.34468956604883,
+        "postal": 74356
+    },
+    "010": {
+        "name": "TUMBANG TAWAN",
+        "lat": -1.5998463890512347,
+        "lng": 112.27386741941034,
+        "postal": 74356
+    },
+    "011": {
+        "name": "TUMBANG SALUANG",
+        "lat": -1.5296358091405748,
+        "lng": 112.19398428321877,
+        "postal": 74356
+    },
+    "012": {
+        "name": "TEWEI HARA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "TUMBANG PAYANG",
+        "lat": -1.8156553989544975,
+        "lng": 112.24454822372228,
+        "postal": 74356
+    },
+    "014": {
+        "name": "TUMBANG KANIA",
+        "lat": -1.7357963561818894,
+        "lng": 112.18064333310474,
+        "postal": 74356
+    }
+}

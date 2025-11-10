@@ -1,0 +1,37 @@
+{
+    "01": {
+        "name": "KAB. KARIMUN",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. BINTAN",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. NATUNA",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. LINGGA",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. KEPULAUAN ANAMBAS",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA BATAM",
+        "lat": 1.096573404962469,
+        "lng": 103.80031565355017
+    },
+    "72": {
+        "name": "KOTA TANJUNG PINANG",
+        "lat": 0.9143766465519467,
+        "lng": 104.43996616658997
+    }
+}

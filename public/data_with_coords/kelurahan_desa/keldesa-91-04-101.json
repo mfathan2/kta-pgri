@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "IGOMU",
+        "lat": -1.3075830183550872,
+        "lng": 133.22681906603418,
+        "postal": 98164
+    },
+    "002": {
+        "name": "MESNA",
+        "lat": -1.3193312365508623,
+        "lng": 133.14894027967287,
+        "postal": 98164
+    },
+    "003": {
+        "name": "SUMUI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MESUA \/ MEYERA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "INJISNI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MESIMER \/ MESOIMEN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "INJEIF",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "ISURKOHMEY",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MEYEJ",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MESREY",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MERENEFA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KAIBUR",
+        "lat": null,
+        "lng": null
+    }
+}

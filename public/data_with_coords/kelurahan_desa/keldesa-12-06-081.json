@@ -1,0 +1,103 @@
+{
+    "001": {
+        "name": "SIREGAR AEK NALAS",
+        "lat": 2.4170676638366944,
+        "lng": 99.05206562009448,
+        "postal": 22385
+    },
+    "002": {
+        "name": "SIGAOL BARAT",
+        "lat": 2.414061263004292,
+        "lng": 99.05637623350424,
+        "postal": 22385
+    },
+    "003": {
+        "name": "SIGAOL TIMUR",
+        "lat": 2.410714972258271,
+        "lng": 99.06331449581799,
+        "postal": 22385
+    },
+    "004": {
+        "name": "MAROM",
+        "lat": 2.4236085938810543,
+        "lng": 99.07709944825235,
+        "postal": 22385
+    },
+    "005": {
+        "name": "SIBUNTUON",
+        "lat": 2.8508234183226313,
+        "lng": 98.83115600887102,
+        "postal": 21163
+    },
+    "006": {
+        "name": "DOLOK SARIBU JANJI MATOGU",
+        "lat": 2.4576637961348173,
+        "lng": 99.08341858037988,
+        "postal": 22385
+    },
+    "007": {
+        "name": "PARTOR JANJI MATOGU",
+        "lat": 2.4241670174195122,
+        "lng": 99.10821302330211,
+        "postal": 22385
+    },
+    "008": {
+        "name": "PARBAGASAN JANJI MATOGU",
+        "lat": 2.439814904800156,
+        "lng": 99.10875207858022,
+        "postal": 22385
+    },
+    "009": {
+        "name": "PARTORUAN JANJI MATOGU",
+        "lat": 2.4283946941823786,
+        "lng": 99.11678109251703,
+        "postal": 22385
+    },
+    "010": {
+        "name": "PARHABINSARAN JANJI MATOGU",
+        "lat": 2.4393355008489697,
+        "lng": 99.1191218404485,
+        "postal": 22385
+    },
+    "011": {
+        "name": "LUMBAN BINANGA",
+        "lat": 2.3734986006890257,
+        "lng": 99.11664078098563,
+        "postal": 22381
+    },
+    "012": {
+        "name": "LUMBAN HOLBUNG LUMBAN NABOLON",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "LUMBAN NABOLON",
+        "lat": 2.459080681319455,
+        "lng": 99.12246766385037,
+        "postal": 22385
+    },
+    "015": {
+        "name": "DOLOK NAGODANG",
+        "lat": 2.465336280352588,
+        "lng": 99.09837041037602,
+        "postal": 22385
+    },
+    "016": {
+        "name": "PARIK",
+        "lat": 2.4716094359316942,
+        "lng": 99.06468862586817,
+        "postal": 22385
+    },
+    "017": {
+        "name": "DOLOK SARIBU LUMBAN NABOLON",
+        "lat": 2.468070633859206,
+        "lng": 99.12021780599093,
+        "postal": 22385
+    },
+    "018": {
+        "name": "SAMPUARA",
+        "lat": 2.484220265611098,
+        "lng": 99.05770087550444,
+        "postal": 22385
+    }
+}

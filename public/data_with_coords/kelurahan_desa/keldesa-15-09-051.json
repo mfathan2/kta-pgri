@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "RANTAU TIPU",
+        "lat": -1.6481428572182328,
+        "lng": 101.56332199032049,
+        "postal": 37213
+    },
+    "002": {
+        "name": "RENAH SUNGAI IPUH",
+        "lat": -1.676237216626287,
+        "lng": 101.57239293582923,
+        "postal": 37213
+    },
+    "003": {
+        "name": "PEMUNYIAN",
+        "lat": -1.628800979995027,
+        "lng": 101.70856621924635,
+        "postal": 37213
+    },
+    "004": {
+        "name": "LUBUK TANAH TERBAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "RENAH SUNGAI BESAR",
+        "lat": -1.5826038563800413,
+        "lng": 101.6291491685974,
+        "postal": 37213
+    },
+    "006": {
+        "name": "TANJUNG BUNGO",
+        "lat": -1.5651212091357583,
+        "lng": 101.67688268711119,
+        "postal": 37213
+    },
+    "007": {
+        "name": "TUO LIMBUR",
+        "lat": -1.5381216984465569,
+        "lng": 101.68296478646612,
+        "postal": 37213
+    },
+    "008": {
+        "name": "MUARA TEBO PANDAK",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TEBO JAYA",
+        "lat": -1.5007416103102953,
+        "lng": 101.68886143206903,
+        "postal": 37213
+    },
+    "010": {
+        "name": "SEKAR MENGKUANG",
+        "lat": -1.4766361268405315,
+        "lng": 101.71366112437688,
+        "postal": 37213
+    },
+    "011": {
+        "name": "PAUH AGUNG",
+        "lat": -1.5900807285869072,
+        "lng": 101.78002377642034,
+        "postal": 37213
+    },
+    "012": {
+        "name": "BARU LUBUK MENGKUANG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "TUO LUBUK MENGKUANG",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "LIMBUR BARU",
+        "lat": -1.5413327418867486,
+        "lng": 101.64426678049067,
+        "postal": 37213
+    }
+}

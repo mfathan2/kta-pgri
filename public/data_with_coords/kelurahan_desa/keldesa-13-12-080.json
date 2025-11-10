@@ -1,0 +1,85 @@
+{
+    "001": {
+        "name": "LINGKUANG AUA",
+        "lat": 0.08094835328230607,
+        "lng": 99.82197259801896,
+        "postal": 26566
+    },
+    "002": {
+        "name": "AUA KUNIANG",
+        "lat": 0.14338519978239972,
+        "lng": 99.88423022938086,
+        "postal": 26566
+    },
+    "003": {
+        "name": "AIA GADANG",
+        "lat": 0.17697655880774021,
+        "lng": 99.83614551772446,
+        "postal": 26566
+    },
+    "004": {
+        "name": "LINGKUANG AUA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LINGKUANG AUA BARU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LINGKUANG AUA BANDARAJO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LINGKUANG AUA JAMBAK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LINGKUANG AUA KOTO DALAM",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LINGKUANG AUA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LINGKUANG AUA HILIA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PINAGA AUA KUNIANG",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SUKOMANANTI AUA KUNIANG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "LUBUAK LANDUA AUA KUNIANG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "LEMBAH BINUANG AUA KUNIANG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "AIA GADANG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "AIA GADANG BARAT",
+        "lat": null,
+        "lng": null
+    }
+}

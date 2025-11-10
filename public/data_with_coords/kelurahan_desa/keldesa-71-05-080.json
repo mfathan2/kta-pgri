@@ -1,0 +1,42 @@
+{
+    "008": {
+        "name": "LALUMPE",
+        "lat": 1.197194853051995,
+        "lng": 125.02098924679875,
+        "postal": 95684
+    },
+    "009": {
+        "name": "RAANAN LAMA",
+        "lat": 1.0256703353598138,
+        "lng": 124.45583698640236,
+        "postal": 95941
+    },
+    "010": {
+        "name": "MOTOLING DUA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MOTOLING SATU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MOTOLING MAWALE",
+        "lat": 1.0351520994109003,
+        "lng": 124.4803585213567,
+        "postal": 95941
+    },
+    "013": {
+        "name": "MOTOLING",
+        "lat": 1.042587525367233,
+        "lng": 124.48313247110946,
+        "postal": 95941
+    },
+    "014": {
+        "name": "PICUAN BARU",
+        "lat": 1.0468771550732185,
+        "lng": 124.48594090243913,
+        "postal": 95941
+    }
+}

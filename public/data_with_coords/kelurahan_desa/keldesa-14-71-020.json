@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "SIMPANG TIGA",
+        "lat": 3.410667061125976,
+        "lng": 97.10185930757784,
+        "postal": 23753
+    },
+    "004": {
+        "name": "TENGKERANG SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TENGKERANG UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TENGKERANG LABUAI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "AIR DINGIN",
+        "lat": 2.458499198090407,
+        "lng": 96.38394123842754,
+        "postal": 23891
+    }
+}

@@ -1,0 +1,97 @@
+{
+    "001": {
+        "name": "SAPO BONTO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BONTO BULAENG",
+        "lat": -5.4838209186997116,
+        "lng": 119.94913801122944,
+        "postal": 92450
+    },
+    "003": {
+        "name": "BULO-BULO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SALASSAE",
+        "lat": -5.376221365784207,
+        "lng": 120.21192818770264,
+        "postal": 92552
+    },
+    "005": {
+        "name": "BONTOMANGIRING",
+        "lat": -5.390925169733596,
+        "lng": 120.25870098229133,
+        "postal": 92552
+    },
+    "006": {
+        "name": "JOJJOLO",
+        "lat": -5.354253760652044,
+        "lng": 120.20899573798107,
+        "postal": 92552
+    },
+    "007": {
+        "name": "BALLASARAJA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TANETE",
+        "lat": -5.857017369111066,
+        "lng": 120.51664246039512,
+        "postal": 92854
+    },
+    "009": {
+        "name": "BALANG TAROANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KAMBUNO",
+        "lat": -5.329753978897835,
+        "lng": 120.10494800531602,
+        "postal": 92552
+    },
+    "011": {
+        "name": "BARUGAE",
+        "lat": -5.3209589692431045,
+        "lng": 120.11231540515635,
+        "postal": 92552
+    },
+    "012": {
+        "name": "BALANG PESOANG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "JAWI - JAWI",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "TIBONA",
+        "lat": -5.315824751799409,
+        "lng": 120.20169059887812,
+        "postal": 92552
+    },
+    "015": {
+        "name": "BONTO MINASA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "BATULOHE",
+        "lat": -5.328871331912018,
+        "lng": 120.24797376970353,
+        "postal": 92552
+    },
+    "017": {
+        "name": "BARUGA RIATTANG",
+        "lat": -5.33615109482075,
+        "lng": 120.10131055258519,
+        "postal": 92552
+    }
+}

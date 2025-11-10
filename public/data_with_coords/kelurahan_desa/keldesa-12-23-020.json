@@ -1,0 +1,107 @@
+{
+    "001": {
+        "name": "PERKEBUNAN PERNANTIAN",
+        "lat": 2.1982665249844224,
+        "lng": 99.80036404528913,
+        "postal": 21452
+    },
+    "002": {
+        "name": "PERKEBUNAN MARBAU SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PERKEBUNAN MILANO",
+        "lat": 2.195187328545501,
+        "lng": 99.87567478681827,
+        "postal": 21452
+    },
+    "004": {
+        "name": "PULO BARGOT",
+        "lat": 2.2389218771571913,
+        "lng": 99.88341467105717,
+        "postal": 21452
+    },
+    "005": {
+        "name": "SUMBER MULYO",
+        "lat": 3.788591123972012,
+        "lng": 98.37719012700005,
+        "postal": 20851
+    },
+    "006": {
+        "name": "SIPARE-PARE HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SIPARE-PARE TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TUBIRAN",
+        "lat": 2.272848664500049,
+        "lng": 99.89844978456983,
+        "postal": 21452
+    },
+    "009": {
+        "name": "BELONGKUT",
+        "lat": 2.265231353280049,
+        "lng": 99.87893779574009,
+        "postal": 21452
+    },
+    "010": {
+        "name": "SIMPANG EMPAT",
+        "lat": 3.085637090762546,
+        "lng": 97.32954849956253,
+        "postal": 23771
+    },
+    "011": {
+        "name": "MARBAU",
+        "lat": 2.258237160320223,
+        "lng": 99.85101949871496,
+        "postal": 21452
+    },
+    "012": {
+        "name": "BABUSSALAM",
+        "lat": 5.020704271893994,
+        "lng": 97.44268219102133,
+        "postal": 24392
+    },
+    "013": {
+        "name": "MARBAU SELATAN",
+        "lat": 2.1996971274444923,
+        "lng": 99.83277931137043,
+        "postal": 21452
+    },
+    "014": {
+        "name": "AEK TAPA",
+        "lat": 2.2660981722000475,
+        "lng": 99.81432240174622,
+        "postal": 21452
+    },
+    "015": {
+        "name": "LOBU RAMPAH",
+        "lat": 2.2712076832750494,
+        "lng": 99.8158813638584,
+        "postal": 21452
+    },
+    "016": {
+        "name": "PERKEBUNAN BRUSSEL",
+        "lat": 2.2894221249012814,
+        "lng": 99.82545466918519,
+        "postal": 21452
+    },
+    "017": {
+        "name": "BULUNGIHIT",
+        "lat": 2.2817339288750436,
+        "lng": 99.88049115600008,
+        "postal": 21452
+    },
+    "018": {
+        "name": "AEK HITETORAS",
+        "lat": 2.3046879043333774,
+        "lng": 99.89846840260006,
+        "postal": 21452
+    }
+}

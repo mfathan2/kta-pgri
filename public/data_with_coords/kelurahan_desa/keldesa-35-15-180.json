@@ -1,0 +1,115 @@
+{
+    "001": {
+        "name": "SINGKALAN",
+        "lat": -7.424206204064471,
+        "lng": 112.48101770492482,
+        "postal": 61263
+    },
+    "002": {
+        "name": "KEDUNG SUKODANI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BAKUNG TEMENGGUNGAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUMOKEMBANGSRI",
+        "lat": -7.429157425089063,
+        "lng": 112.50142510284164,
+        "postal": 61263
+    },
+    "005": {
+        "name": "SEDURI",
+        "lat": -7.419954407942816,
+        "lng": 112.51567061100957,
+        "postal": 61263
+    },
+    "006": {
+        "name": "WONOKUPANG",
+        "lat": -7.415761930875988,
+        "lng": 112.52245550067772,
+        "postal": 61263
+    },
+    "007": {
+        "name": "WARUBERON",
+        "lat": -7.423475566151853,
+        "lng": 112.53126489915202,
+        "postal": 61263
+    },
+    "008": {
+        "name": "BAKALAN WRINGINPITU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "GAGANG KEPUHSARI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUWALUH",
+        "lat": -8.14141157978567,
+        "lng": 111.81344914514293,
+        "postal": 66273
+    },
+    "011": {
+        "name": "WATESARI",
+        "lat": -7.4248523184016575,
+        "lng": 112.55432883902567,
+        "postal": 61263
+    },
+    "012": {
+        "name": "SEKETI",
+        "lat": -7.916286594613945,
+        "lng": 111.97039978322803,
+        "postal": 64171
+    },
+    "013": {
+        "name": "KEMANGSEN",
+        "lat": -7.414496447866617,
+        "lng": 112.56899886390921,
+        "postal": 61263
+    },
+    "014": {
+        "name": "JABARAN",
+        "lat": -7.414310675211332,
+        "lng": 112.5515905958943,
+        "postal": 61263
+    },
+    "015": {
+        "name": "BALONGBENDO",
+        "lat": -7.4110837525432505,
+        "lng": 112.55004119722832,
+        "postal": 61263
+    },
+    "016": {
+        "name": "JERUK LEGI",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "PENAMBANGAN",
+        "lat": -6.855140873519953,
+        "lng": 108.5554682756258,
+        "postal": 45189
+    },
+    "018": {
+        "name": "WONOKARANG",
+        "lat": -7.411762693823486,
+        "lng": 112.51686109536287,
+        "postal": 61263
+    },
+    "019": {
+        "name": "BAKUNG PRINGGODANI",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "BOGEM PINGGIR",
+        "lat": null,
+        "lng": null
+    }
+}

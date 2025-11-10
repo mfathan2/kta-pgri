@@ -1,0 +1,68 @@
+{
+    "001": {
+        "name": "PASIR PUTIH",
+        "lat": 4.829190438665548,
+        "lng": 97.90390565013949,
+        "postal": 24453
+    },
+    "002": {
+        "name": "BALAI JAYA",
+        "lat": 1.7064709,
+        "lng": 100.5604266,
+        "postal": 28992
+    },
+    "003": {
+        "name": "BALAM SEMPURNA",
+        "lat": 1.7064709,
+        "lng": 100.5604266,
+        "postal": 28992
+    },
+    "004": {
+        "name": "BALAM SEMPURNA KOTA",
+        "lat": 1.7064709,
+        "lng": 100.5604266,
+        "postal": 28992
+    },
+    "005": {
+        "name": "BALAM JAYA",
+        "lat": 0.37409638865388983,
+        "lng": 101.24299723288466,
+        "postal": 28468
+    },
+    "006": {
+        "name": "BALAI JAYA KOTA",
+        "lat": 1.7064709,
+        "lng": 100.5604266,
+        "postal": 28992
+    },
+    "007": {
+        "name": "PASIR PUTIH UTARA",
+        "lat": 1.7064709,
+        "lng": 100.5604266,
+        "postal": 28992
+    },
+    "008": {
+        "name": "KENCANA",
+        "lat": 1.7064709,
+        "lng": 100.5604266,
+        "postal": 28992
+    },
+    "009": {
+        "name": "BAGAN BHAKTI",
+        "lat": 1.7233315,
+        "lng": 100.4665295,
+        "postal": 28992
+    },
+    "010": {
+        "name": "PASIR PUTIH BARAT",
+        "lat": 1.7064709,
+        "lng": 100.5604266,
+        "postal": 28992
+    },
+    "011": {
+        "name": "LUBUK JAWI",
+        "lat": 1.7740761,
+        "lng": 100.5206725,
+        "postal": 28992
+    }
+}

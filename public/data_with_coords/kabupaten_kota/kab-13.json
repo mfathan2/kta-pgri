@@ -1,0 +1,97 @@
+{
+    "01": {
+        "name": "KAB. KEPULAUAN MENTAWAI",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. PESISIR SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. SOLOK",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. SIJUNJUNG",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. TANAH DATAR",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. PADANG PARIAMAN",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. AGAM",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. LIMA PULUH KOTA",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. PASAMAN",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. SOLOK SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. DHARMASRAYA",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. PASAMAN BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA PADANG",
+        "lat": -0.9564851575570962,
+        "lng": 100.36275434738577
+    },
+    "72": {
+        "name": "KOTA SOLOK",
+        "lat": -0.793264984065644,
+        "lng": 100.60700730380297
+    },
+    "73": {
+        "name": "KOTA SAWAHLUNTO",
+        "lat": -0.6834129953076457,
+        "lng": 100.78868967807696
+    },
+    "74": {
+        "name": "KOTA PADANG PANJANG",
+        "lat": -0.4614399488456672,
+        "lng": 100.41610030707504
+    },
+    "75": {
+        "name": "KOTA BUKITTINGGI",
+        "lat": -0.31166337675309,
+        "lng": 100.3804322968495
+    },
+    "76": {
+        "name": "KOTA PAYAKUMBUH",
+        "lat": -0.255300127556302,
+        "lng": 100.6147070502219
+    },
+    "77": {
+        "name": "KOTA PARIAMAN",
+        "lat": -0.6385223971985816,
+        "lng": 100.12761119923294
+    }
+}

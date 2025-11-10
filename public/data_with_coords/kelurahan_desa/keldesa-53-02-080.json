@@ -1,0 +1,53 @@
+{
+    "007": {
+        "name": "RAMBANGARU",
+        "lat": -9.468963901587882,
+        "lng": 120.0497817710011,
+        "postal": 87153
+    },
+    "008": {
+        "name": "PRAI BAKUL",
+        "lat": -10.01311975559834,
+        "lng": 120.30352785758232,
+        "postal": 87174
+    },
+    "009": {
+        "name": "MBATAPUHU",
+        "lat": -9.502008352594085,
+        "lng": 119.95661407419335,
+        "postal": 87153
+    },
+    "010": {
+        "name": "WUNGA",
+        "lat": -9.356108435922668,
+        "lng": 119.96580337023885,
+        "postal": 87153
+    },
+    "011": {
+        "name": "N A P U",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KADAHANG",
+        "lat": -9.417548344877883,
+        "lng": 119.99286282224604,
+        "postal": 87153
+    },
+    "013": {
+        "name": "KALAMBA",
+        "lat": -9.57890532361549,
+        "lng": 120.05652412010555,
+        "postal": 87153
+    },
+    "014": {
+        "name": "DESA PERSIAPAN MATAWAI PADANGU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "DESA PERSIAPAN PRAILANGIWA",
+        "lat": null,
+        "lng": null
+    }
+}

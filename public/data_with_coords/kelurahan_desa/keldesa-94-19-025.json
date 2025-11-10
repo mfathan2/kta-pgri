@@ -1,0 +1,39 @@
+{
+    "001": {
+        "name": "MAFEN TOR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "NIKA TIDI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ARARE",
+        "lat": -2.0098729426133466,
+        "lng": 138.94436855913858,
+        "postal": 99371
+    },
+    "004": {
+        "name": "AMPERA",
+        "lat": 3.4496646469310828,
+        "lng": 97.8533046643449,
+        "postal": 24672
+    },
+    "005": {
+        "name": "TABRAWAR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TIMRON",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KEDER II",
+        "lat": null,
+        "lng": null
+    }
+}

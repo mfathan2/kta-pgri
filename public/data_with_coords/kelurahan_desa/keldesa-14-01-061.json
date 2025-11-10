@@ -1,0 +1,80 @@
+{
+    "001": {
+        "name": "PULAU PANJANG HULU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PULAU  PANJANG HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BEDENG SIKURAN",
+        "lat": -0.4940111599917541,
+        "lng": 101.8266298408853,
+        "postal": 29569
+    },
+    "004": {
+        "name": "BANJAR NANTIGO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PASAR INUMAN",
+        "lat": -0.46010082279482334,
+        "lng": 101.80297831056419,
+        "postal": 29569
+    },
+    "006": {
+        "name": "PULAU SIPAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PULAU BUSUK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KOTO INUMAN",
+        "lat": -0.4409849717045001,
+        "lng": 101.78845648351142,
+        "postal": 29569
+    },
+    "009": {
+        "name": "SIGARUNTANG",
+        "lat": -0.42089762549995413,
+        "lng": 101.78603083572226,
+        "postal": 29569
+    },
+    "010": {
+        "name": "PULAU BUSUK JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SEBERANG PULAU BUSUK",
+        "lat": -0.49903764154069413,
+        "lng": 101.78072289475563,
+        "postal": 29569
+    },
+    "012": {
+        "name": "KETAPING JAYA",
+        "lat": -0.512834563811985,
+        "lng": 101.8101681491053,
+        "postal": 29569
+    },
+    "013": {
+        "name": "LEBUH LURUS",
+        "lat": -0.46039949511315836,
+        "lng": 101.81964978659438,
+        "postal": 29569
+    },
+    "014": {
+        "name": "KAMPUNG BARU KOTO",
+        "lat": -0.4386137920702673,
+        "lng": 101.80818865012506,
+        "postal": 29569
+    }
+}

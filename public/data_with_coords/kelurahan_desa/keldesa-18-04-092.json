@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "GUNUNG TIGA",
+        "lat": -4.2114841810741535,
+        "lng": 103.64974338877971,
+        "postal": 32157
+    },
+    "002": {
+        "name": "SUKACARI",
+        "lat": -5.070586672675379,
+        "lng": 105.45557402544371,
+        "postal": 34372
+    },
+    "003": {
+        "name": "NEGARA RATU",
+        "lat": -5.3209889296260595,
+        "lng": 105.17634467568328,
+        "postal": 35362
+    },
+    "004": {
+        "name": "BUMI JAWA",
+        "lat": -5.023524888667428,
+        "lng": 105.4395830987126,
+        "postal": 34372
+    },
+    "005": {
+        "name": "GEDUNG DALEM",
+        "lat": -5.03015002163515,
+        "lng": 105.3811262508533,
+        "postal": 34372
+    },
+    "006": {
+        "name": "SUKARAJA NUBAN",
+        "lat": -5.02686660426052,
+        "lng": 105.41698599535292,
+        "postal": 34372
+    },
+    "007": {
+        "name": "TRISNO MULYO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "CEMPAKA NUBAN",
+        "lat": -5.013429952592769,
+        "lng": 105.39539496027552,
+        "postal": 34372
+    },
+    "009": {
+        "name": "KEDATON II (DUA)",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KEDATON INDUK",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KEDATON I (SATU)",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TULUNG BALAK",
+        "lat": -4.91934710530095,
+        "lng": 104.64943564377933,
+        "postal": 34557
+    },
+    "013": {
+        "name": "PURWOSARI",
+        "lat": 4.074194316400051,
+        "lng": 96.27172594791433,
+        "postal": 23660
+    }
+}

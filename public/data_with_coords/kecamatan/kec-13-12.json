@@ -1,0 +1,57 @@
+{
+    "010": {
+        "name": "SUNGAI BEREMAS",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "RANAH BATAHAN",
+        "lat": 0.39863953790078266,
+        "lng": 99.48110448697433
+    },
+    "030": {
+        "name": "KOTO BALINGKA",
+        "lat": 0.2925005370028662,
+        "lng": 99.5187328889037
+    },
+    "040": {
+        "name": "SUNGAI AUR",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "LEMBAH MELINTANG",
+        "lat": 0.27301067305701043,
+        "lng": 99.55938375155068
+    },
+    "060": {
+        "name": "GUNUNG TULEH",
+        "lat": null,
+        "lng": null
+    },
+    "070": {
+        "name": "TALAMAU",
+        "lat": 0.16908933176673924,
+        "lng": 99.93126641279896
+    },
+    "080": {
+        "name": "PASAMAN",
+        "lat": 0.08094835328230607,
+        "lng": 99.82197259801896
+    },
+    "090": {
+        "name": "LUHAK NAN DUO",
+        "lat": 0.009083458382878364,
+        "lng": 99.81256081485157
+    },
+    "100": {
+        "name": "SASAK RANAH PASISIE",
+        "lat": null,
+        "lng": null
+    },
+    "110": {
+        "name": "KINALI",
+        "lat": -0.10483304044079413,
+        "lng": 99.87626564383916
+    }
+}

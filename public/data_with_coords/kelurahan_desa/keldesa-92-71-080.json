@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "DOOM BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "DOOM TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SOOP",
+        "lat": -0.891490620793845,
+        "lng": 131.19929785612982,
+        "postal": 98413
+    },
+    "004": {
+        "name": "RAAM",
+        "lat": -0.8386440998246278,
+        "lng": 131.21362199474027,
+        "postal": 98413
+    }
+}

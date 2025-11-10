@@ -1,0 +1,92 @@
+{
+    "001": {
+        "name": "BERE",
+        "lat": -8.522514310105437,
+        "lng": 120.4395342763523,
+        "postal": 86590
+    },
+    "002": {
+        "name": "LENDA",
+        "lat": -8.50111645256277,
+        "lng": 120.44440567391459,
+        "postal": 86590
+    },
+    "003": {
+        "name": "COMPANG CIBAL",
+        "lat": -8.494109558528304,
+        "lng": 120.46910036193572,
+        "postal": 86590
+    },
+    "004": {
+        "name": "BANGKA ARA",
+        "lat": -8.476903427129663,
+        "lng": 120.4636011917407,
+        "postal": 86590
+    },
+    "005": {
+        "name": "WAE CODI",
+        "lat": -8.481887751687772,
+        "lng": 120.42385633451748,
+        "postal": 86590
+    },
+    "006": {
+        "name": "TIMBU",
+        "lat": -8.456176004749056,
+        "lng": 120.46281235166558,
+        "postal": 86590
+    },
+    "007": {
+        "name": "GOLO WOI",
+        "lat": -8.458395071048791,
+        "lng": 120.40777715639459,
+        "postal": 86590
+    },
+    "008": {
+        "name": "WAE RENCA",
+        "lat": -8.422826156934972,
+        "lng": 120.46343921961628,
+        "postal": 86590
+    },
+    "009": {
+        "name": "LATUNG",
+        "lat": -8.425623678866925,
+        "lng": 120.9999320080781,
+        "postal": 86419
+    },
+    "010": {
+        "name": "GOLO LANAK",
+        "lat": -8.427834769220114,
+        "lng": 120.40887552070069,
+        "postal": 86590
+    },
+    "011": {
+        "name": "DESA PERSIAPAN COMPANG BERE",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "DESA PERSIAPAN GOLO TA AS",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "DESA PERSIAPAN GOLO LADA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "DESA PERSIAPAN MADONA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "DESA PERSIAPAN PASAT",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "DESA PERSIAPAN BEA DENGER",
+        "lat": null,
+        "lng": null
+    }
+}

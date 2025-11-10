@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "SULENGWASENG",
+        "lat": -8.504144975877349,
+        "lng": 122.97225343362072,
+        "postal": 86273
+    },
+    "002": {
+        "name": "KENERE",
+        "lat": -8.493799255691867,
+        "lng": 122.98934287326779,
+        "postal": 86273
+    },
+    "003": {
+        "name": "LEMANU",
+        "lat": -8.48345644957622,
+        "lng": 122.99558099103965,
+        "postal": 86273
+    },
+    "004": {
+        "name": "KALIKE",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KALIKE AIMATAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LEWOGRARAN",
+        "lat": -8.469960121491281,
+        "lng": 123.03220880489029,
+        "postal": 86273
+    },
+    "007": {
+        "name": "BUBU ATAGAMU",
+        "lat": null,
+        "lng": null
+    }
+}

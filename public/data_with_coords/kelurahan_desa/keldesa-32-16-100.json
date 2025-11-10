@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "PUSAKARAKYAT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SETIA ASIH",
+        "lat": -6.159014219719116,
+        "lng": 107.00002403861957,
+        "postal": 17215
+    },
+    "003": {
+        "name": "PAHLAWAN SETIA",
+        "lat": -6.136369803007849,
+        "lng": 107.00446982240007,
+        "postal": 17216
+    },
+    "004": {
+        "name": "SETIAMULYA",
+        "lat": -7.388715130336819,
+        "lng": 108.22749748143562,
+        "postal": 46191
+    },
+    "005": {
+        "name": "SEGARAMAKMUR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PANTAIMAKMUR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SEGARAJAYA",
+        "lat": -6.095733033931962,
+        "lng": 107.00870908898925,
+        "postal": 17218
+    },
+    "008": {
+        "name": "SAMUDRAJAYA",
+        "lat": null,
+        "lng": null
+    }
+}

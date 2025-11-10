@@ -1,0 +1,72 @@
+{
+    "01": {
+        "name": "KAB. SAMBAS",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. BENGKAYANG",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. LANDAK",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. MEMPAWAH",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. SANGGAU",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. KETAPANG",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. SINTANG",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. KAPUAS HULU",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. SEKADAU",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. MELAWI",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. KAYONG UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. KUBU RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA PONTIANAK",
+        "lat": -0.03512877934524506,
+        "lng": 109.35007441070414
+    },
+    "72": {
+        "name": "KOTA SINGKAWANG",
+        "lat": 0.9069215189147148,
+        "lng": 109.00369092958147
+    }
+}

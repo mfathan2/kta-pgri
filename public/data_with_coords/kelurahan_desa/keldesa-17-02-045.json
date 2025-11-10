@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "BANDUNG MARGA",
+        "lat": -3.3937018913814736,
+        "lng": 102.50760047359542,
+        "postal": 39151
+    },
+    "002": {
+        "name": "PAL VII",
+        "lat": -3.3675130268553803,
+        "lng": 102.52863801705135,
+        "postal": 39151
+    },
+    "003": {
+        "name": "SUMBER REJO TRANSAD",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PAL 100",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KARANG ANYAR PAL VIII",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TEBAT TENONG LUAR",
+        "lat": -3.334222558242041,
+        "lng": 102.49609417078956,
+        "postal": 39151
+    },
+    "007": {
+        "name": "BANGUN JAYA",
+        "lat": 1.21225045300005,
+        "lng": 100.27830598872734,
+        "postal": 28562
+    },
+    "008": {
+        "name": "AIR BENING",
+        "lat": -2.566388111747725,
+        "lng": 103.27632250801497,
+        "postal": 31655
+    },
+    "009": {
+        "name": "BABAKAN BARU",
+        "lat": -3.3351569877499516,
+        "lng": 102.45396405041583,
+        "postal": 39151
+    },
+    "010": {
+        "name": "DATARAN TAPUS",
+        "lat": -3.4265442994991404,
+        "lng": 102.50256856374712,
+        "postal": 39151
+    }
+}

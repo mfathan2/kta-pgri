@@ -1,0 +1,100 @@
+{
+    "003": {
+        "name": "JANJI LOBI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SAYUR MATUA",
+        "lat": 0.9325041298319049,
+        "lng": 99.48591153839824,
+        "postal": 22975
+    },
+    "005": {
+        "name": "HUTARIMBARU",
+        "lat": 0.7485236,
+        "lng": 99.5324305,
+        "postal": 22952
+    },
+    "016": {
+        "name": "TANO BATO",
+        "lat": 0.7163558655051322,
+        "lng": 99.54224264022378,
+        "postal": 22952
+    },
+    "017": {
+        "name": "TANJUNG BOTUNG",
+        "lat": 1.5521690126154302,
+        "lng": 99.97213287768538,
+        "postal": 22747
+    },
+    "018": {
+        "name": "TANJUNG DURIAN",
+        "lat": 1.0426188965746976,
+        "lng": 99.7246844491156,
+        "postal": 22763
+    },
+    "039": {
+        "name": "PASAR SIBUHUAN",
+        "lat": 1.052613741870104,
+        "lng": 99.7340500629153,
+        "postal": 22763
+    },
+    "041": {
+        "name": "PANCAUKAN",
+        "lat": 1.0361993874857651,
+        "lng": 99.77164008231432,
+        "postal": 22763
+    },
+    "042": {
+        "name": "BULU SONIK",
+        "lat": null,
+        "lng": null
+    },
+    "043": {
+        "name": "PAGARAN BARINGIN",
+        "lat": 1.0527135409677881,
+        "lng": 99.78984789854843,
+        "postal": 22763
+    },
+    "044": {
+        "name": "ARSE SIMATORKIS",
+        "lat": null,
+        "lng": null
+    },
+    "046": {
+        "name": "SIBUHUAN JULU",
+        "lat": 1.0554997114156341,
+        "lng": 99.7376980788572,
+        "postal": 22763
+    },
+    "047": {
+        "name": "BANGUN RAYA",
+        "lat": 3.1165813490895204,
+        "lng": 98.94285448637382,
+        "postal": 21156
+    },
+    "048": {
+        "name": "PURBATUA",
+        "lat": 2.0598700745930714,
+        "lng": 99.20196786208149,
+        "postal": 22472
+    },
+    "049": {
+        "name": "SIALAM BUE",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "SIBUHUAN JAE",
+        "lat": 1.062454789942908,
+        "lng": 99.73655034648577,
+        "postal": 22763
+    },
+    "052": {
+        "name": "HANDIS JULU",
+        "lat": 1.0785651936748955,
+        "lng": 99.7329451262117,
+        "postal": 22763
+    }
+}

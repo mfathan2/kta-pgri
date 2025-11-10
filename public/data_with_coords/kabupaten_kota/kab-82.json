@@ -1,0 +1,52 @@
+{
+    "01": {
+        "name": "KAB. HALMAHERA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. HALMAHERA TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. KEPULAUAN SULA",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. HALMAHERA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. HALMAHERA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. HALMAHERA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. PULAU MOROTAI",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. PULAU TALIABU",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA TERNATE",
+        "lat": 0.7607769447262387,
+        "lng": 127.31991713596723
+    },
+    "72": {
+        "name": "KOTA TIDORE KEPULAUAN",
+        "lat": 0.653722648712167,
+        "lng": 127.44260787253039
+    }
+}

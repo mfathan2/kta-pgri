@@ -1,0 +1,70 @@
+{
+    "001": {
+        "name": "KEMON JAYA SP V",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MAMBUI",
+        "lat": -2.2119325612352374,
+        "lng": 136.43219609547063,
+        "postal": 98663
+    },
+    "003": {
+        "name": "UREI FAISEI TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "UREI FAISEI DUA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NUBUAI",
+        "lat": -2.2166032235889914,
+        "lng": 136.4557847692261,
+        "postal": 98663
+    },
+    "006": {
+        "name": "APAINABO",
+        "lat": -2.2087750840862697,
+        "lng": 136.53778008737686,
+        "postal": 98663
+    },
+    "007": {
+        "name": "UREI FAISEI SATU\/SANGGEI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "USAIWA",
+        "lat": -2.208177716243732,
+        "lng": 136.41821075511444,
+        "postal": 98663
+    },
+    "009": {
+        "name": "RONGGAIWA",
+        "lat": -2.2055791955901176,
+        "lng": 136.4322106150656,
+        "postal": 98663
+    },
+    "010": {
+        "name": "PARADOI",
+        "lat": -2.2078175985384143,
+        "lng": 136.4488300597693,
+        "postal": 98663
+    },
+    "011": {
+        "name": "GHOYUI",
+        "lat": -2.217565535399952,
+        "lng": 136.44499871000005,
+        "postal": 98663
+    },
+    "012": {
+        "name": "RORISI",
+        "lat": -2.213273223142813,
+        "lng": 136.4381740840001,
+        "postal": 98663
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "01": {
+        "name": "KAB. BOGOR",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. SUKABUMI",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. CIANJUR",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. BANDUNG",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. GARUT",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. TASIKMALAYA",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. CIAMIS",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. KUNINGAN",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. CIREBON",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. MAJALENGKA",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. SUMEDANG",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. INDRAMAYU",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. SUBANG",
+        "lat": null,
+        "lng": null
+    },
+    "14": {
+        "name": "KAB. PURWAKARTA",
+        "lat": null,
+        "lng": null
+    },
+    "15": {
+        "name": "KAB. KARAWANG",
+        "lat": null,
+        "lng": null
+    },
+    "16": {
+        "name": "KAB. BEKASI",
+        "lat": null,
+        "lng": null
+    },
+    "17": {
+        "name": "KAB. BANDUNG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "18": {
+        "name": "KAB. PANGANDARAN",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA BOGOR",
+        "lat": -6.622242423093023,
+        "lng": 106.80817550307137
+    },
+    "72": {
+        "name": "KOTA SUKABUMI",
+        "lat": -6.913293256832276,
+        "lng": 106.9161227313019
+    },
+    "73": {
+        "name": "KOTA BANDUNG",
+        "lat": -6.87506211544113,
+        "lng": 107.58554426223903
+    },
+    "74": {
+        "name": "KOTA CIREBON",
+        "lat": -6.7128427757418905,
+        "lng": 108.55850336892482
+    },
+    "75": {
+        "name": "KOTA BEKASI",
+        "lat": -6.230647000352892,
+        "lng": 107.01642143139317
+    },
+    "76": {
+        "name": "KOTA DEPOK",
+        "lat": -6.399667903157437,
+        "lng": 106.82217349504074
+    },
+    "77": {
+        "name": "KOTA CIMAHI",
+        "lat": -6.921924692060852,
+        "lng": 107.55713638422596
+    },
+    "78": {
+        "name": "KOTA TASIKMALAYA",
+        "lat": -7.329478585835663,
+        "lng": 108.21910431495004
+    },
+    "79": {
+        "name": "KOTA BANJAR",
+        "lat": -7.372205134627936,
+        "lng": 108.52461167766829
+    }
+}

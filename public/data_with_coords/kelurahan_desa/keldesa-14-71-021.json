@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "TENGKERANG TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TENGKERANG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MAHARATU",
+        "lat": 0.45891034174449097,
+        "lng": 101.44058818201114,
+        "postal": 28125
+    },
+    "004": {
+        "name": "SIDOMULYO TIMUR",
+        "lat": 0.4746920953590228,
+        "lng": 101.43737617705135,
+        "postal": 28125
+    },
+    "005": {
+        "name": "WONOREJO",
+        "lat": 0.5030100604265212,
+        "lng": 101.444905819353,
+        "postal": 28125
+    },
+    "006": {
+        "name": "PERHENTIAN MARPOYAN",
+        "lat": null,
+        "lng": null
+    }
+}

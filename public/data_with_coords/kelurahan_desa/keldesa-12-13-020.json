@@ -1,0 +1,100 @@
+{
+    "005": {
+        "name": "UJUNG BANDAR",
+        "lat": 3.415141362364366,
+        "lng": 98.18365293965077,
+        "postal": 20774
+    },
+    "006": {
+        "name": "PARANGGUAM",
+        "lat": 3.387975516978227,
+        "lng": 98.35913069890911,
+        "postal": 20777
+    },
+    "007": {
+        "name": "PERKEBUNAN TAMBUNAN",
+        "lat": 3.4241318396406166,
+        "lng": 98.3129720670036,
+        "postal": 20777
+    },
+    "008": {
+        "name": "LAU TEPU",
+        "lat": 3.4489458624878555,
+        "lng": 98.31237399886588,
+        "postal": 20777
+    },
+    "009": {
+        "name": "PAMA TAMBUNAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PERKEBUNAN GLUGUR LANGKAT",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "BANDAR TELU",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "TURANGI",
+        "lat": 3.452580750935409,
+        "lng": 98.29806514104952,
+        "postal": 20777
+    },
+    "017": {
+        "name": "UJUNG TERAN",
+        "lat": 3.472283146617071,
+        "lng": 98.31379020347721,
+        "postal": 20777
+    },
+    "018": {
+        "name": "MINTA KASIH",
+        "lat": 3.5128083342812997,
+        "lng": 98.3292624478611,
+        "postal": 20777
+    },
+    "019": {
+        "name": "TANJUNG LANGKAT",
+        "lat": 3.4769940694675445,
+        "lng": 98.28556289834367,
+        "postal": 20777
+    },
+    "020": {
+        "name": "NAMAN JAHE",
+        "lat": 3.5056037054516618,
+        "lng": 98.29451711100008,
+        "postal": 20777
+    },
+    "021": {
+        "name": "PERKEBUNAN TANJUNG KELILING",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "PONCO WARNO",
+        "lat": 3.4361404226783807,
+        "lng": 98.34102375013323,
+        "postal": 20777
+    },
+    "026": {
+        "name": "ADIN TENGAH",
+        "lat": 3.3471655466319277,
+        "lng": 98.37942681307032,
+        "postal": 20777
+    },
+    "027": {
+        "name": "LAU LUGUR",
+        "lat": 3.4383471492094215,
+        "lng": 98.25124145200627,
+        "postal": 20777
+    },
+    "028": {
+        "name": "PANCUR IDO",
+        "lat": 3.468853447985989,
+        "lng": 98.25757699146733,
+        "postal": 20777
+    }
+}

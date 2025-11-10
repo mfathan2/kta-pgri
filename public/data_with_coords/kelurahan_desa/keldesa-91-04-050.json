@@ -1,0 +1,136 @@
+{
+    "001": {
+        "name": "BINTUNI BARAT",
+        "lat": -2.1298579119442977,
+        "lng": 133.43147906250914,
+        "postal": 98141
+    },
+    "002": {
+        "name": "WESIRI",
+        "lat": -2.0535648141687255,
+        "lng": 133.44970727310866,
+        "postal": 98141
+    },
+    "003": {
+        "name": "BINTUNI TIMUR",
+        "lat": -2.1690524995703298,
+        "lng": 133.5660859521468,
+        "postal": 98141
+    },
+    "004": {
+        "name": "MASINA",
+        "lat": -2.7028711054687014,
+        "lng": 132.43196968787066,
+        "postal": 98016
+    },
+    "005": {
+        "name": "SP V MANIMERY\/ ARGO SIGEMERAY",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TUASAI",
+        "lat": -2.0855013923410186,
+        "lng": 133.63271482796824,
+        "postal": 98141
+    },
+    "007": {
+        "name": "IGURIJI",
+        "lat": -1.982809088353259,
+        "lng": 133.60196194035657,
+        "postal": 98141
+    },
+    "008": {
+        "name": "BEIMES",
+        "lat": -2.131460266011918,
+        "lng": 133.62255726106497,
+        "postal": 98141
+    },
+    "009": {
+        "name": "DIDGUIJ",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "CUTIBO",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TRIMOROI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "ASOUW",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "KOLAK \/ TOLAK",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KOHOIN",
+        "lat": -1.43703458662036,
+        "lng": 132.00919565235523,
+        "postal": 98216
+    },
+    "015": {
+        "name": "TUBI",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "KAMPUNG LAMA",
+        "lat": 4.01659664361282,
+        "lng": 98.18608812937029,
+        "postal": 20859
+    },
+    "017": {
+        "name": "DIREB",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "MISSIN",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "TELUHWER",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "IGURIJI II",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "HOKUT",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "ROSIB",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "AUABA",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "IMBRIJ",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "DACNA",
+        "lat": null,
+        "lng": null
+    }
+}

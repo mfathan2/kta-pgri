@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "TANJUNG PISANG",
+        "lat": 1.1581135934796223,
+        "lng": 102.41567106834462,
+        "postal": 28751
+    },
+    "002": {
+        "name": "PENGALIAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KASANG LIMAU SUNDAI",
+        "lat": -0.519435388822869,
+        "lng": 101.73741968665634,
+        "postal": 29562
+    },
+    "004": {
+        "name": "TERATAK JERING",
+        "lat": -0.4864806460975171,
+        "lng": 101.73412281436592,
+        "postal": 29562
+    },
+    "005": {
+        "name": "KOTO RAJO",
+        "lat": 0.668984986291822,
+        "lng": 100.00521568771205,
+        "postal": 26357
+    },
+    "006": {
+        "name": "DANAU",
+        "lat": -0.4672132664838234,
+        "lng": 101.72901707663448,
+        "postal": 29562
+    },
+    "007": {
+        "name": "LUMBOK",
+        "lat": -0.459484358730725,
+        "lng": 101.72439111428854,
+        "postal": 29562
+    },
+    "008": {
+        "name": "PELUKAHAN",
+        "lat": -0.4462287020391689,
+        "lng": 101.7296217725687,
+        "postal": 29562
+    },
+    "009": {
+        "name": "PULAU BARU",
+        "lat": -0.6039356037957271,
+        "lng": 101.64771979478166,
+        "postal": 29511
+    },
+    "010": {
+        "name": "TANJUNG",
+        "lat": 4.706258147616682,
+        "lng": 96.45521814007508,
+        "postal": 24567
+    },
+    "011": {
+        "name": "SUNGAI SERIK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "RAWANG OGUANG",
+        "lat": -0.559763390673422,
+        "lng": 101.7899740102722,
+        "postal": 29562
+    },
+    "013": {
+        "name": "PULAU KULUR",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "PULAU BERALO",
+        "lat": null,
+        "lng": null
+    }
+}

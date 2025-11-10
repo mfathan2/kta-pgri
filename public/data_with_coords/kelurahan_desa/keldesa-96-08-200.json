@@ -1,0 +1,109 @@
+{
+    "001": {
+        "name": "AMBITMBIT",
+        "lat": -3.7013967873076394,
+        "lng": 138.14124144371164,
+        "postal": 98936
+    },
+    "002": {
+        "name": "AGOBAGA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "AULAKME",
+        "lat": -3.7162317495768744,
+        "lng": 138.1151936917693,
+        "postal": 98936
+    },
+    "004": {
+        "name": "ANGGITARI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "JIBINGGAME",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "NAKOGWE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "GINILOME",
+        "lat": -3.749125405716487,
+        "lng": 138.10921788573233,
+        "postal": 98936
+    },
+    "008": {
+        "name": "YALIBATE",
+        "lat": -3.759110517701098,
+        "lng": 138.13848270089662,
+        "postal": 98936
+    },
+    "009": {
+        "name": "WURUNIKME",
+        "lat": -3.7018104064772244,
+        "lng": 138.1331526575455,
+        "postal": 98936
+    },
+    "010": {
+        "name": "LERA WERA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "ANDIRON",
+        "lat": -3.8296650128196257,
+        "lng": 138.07532644296728,
+        "postal": 98936
+    },
+    "012": {
+        "name": "TONOMANGGEN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "TIRIGOI",
+        "lat": -3.7794687533076443,
+        "lng": 138.13457845780778,
+        "postal": 98936
+    },
+    "014": {
+        "name": "MONDOGONERI",
+        "lat": -3.792742565681772,
+        "lng": 138.12176998652282,
+        "postal": 98936
+    },
+    "015": {
+        "name": "TOWOLOK",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "TENOLOK",
+        "lat": -3.7893455,
+        "lng": 137.9335184,
+        "postal": 98917
+    },
+    "017": {
+        "name": "ORILUK",
+        "lat": -3.7145225172956056,
+        "lng": 138.1511000745131,
+        "postal": 98936
+    },
+    "018": {
+        "name": "PAGARGOM",
+        "lat": -3.7369458592809437,
+        "lng": 138.14427102921493,
+        "postal": 98936
+    },
+    "019": {
+        "name": "JIOGOBAK",
+        "lat": -3.695336233045401,
+        "lng": 138.14753919822735,
+        "postal": 98936
+    }
+}

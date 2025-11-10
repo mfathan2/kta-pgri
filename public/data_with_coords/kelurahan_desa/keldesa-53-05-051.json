@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "T EBA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "OERINBESI",
+        "lat": -9.352716489772495,
+        "lng": 124.79094645358809,
+        "postal": 85684
+    },
+    "003": {
+        "name": "OEKOPA",
+        "lat": -9.330652836145255,
+        "lng": 124.79513101995937,
+        "postal": 85684
+    },
+    "004": {
+        "name": "T EBA TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

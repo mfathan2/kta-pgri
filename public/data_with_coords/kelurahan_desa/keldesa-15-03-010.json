@@ -1,0 +1,135 @@
+{
+    "001": {
+        "name": "SIMPANG NARSO",
+        "lat": -2.614679510424196,
+        "lng": 102.14565824807083,
+        "postal": 37485
+    },
+    "002": {
+        "name": "BATU EMPANG",
+        "lat": -2.7223985861474174,
+        "lng": 102.12694334306002,
+        "postal": 37485
+    },
+    "003": {
+        "name": "BATHIN PENGAMBANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MUARA AIR DUA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUNGAI KERADAK",
+        "lat": -2.5571334658314946,
+        "lng": 102.13531944838007,
+        "postal": 37485
+    },
+    "006": {
+        "name": "TAMBAK RATU",
+        "lat": -2.5430955507190522,
+        "lng": 102.19812516138211,
+        "postal": 37485
+    },
+    "007": {
+        "name": "RANTAU PANJANG",
+        "lat": 4.617811518216269,
+        "lng": 97.9370482882771,
+        "postal": 24451
+    },
+    "008": {
+        "name": "PEKAN GEDANG",
+        "lat": -2.5055762876562024,
+        "lng": 102.2742038575938,
+        "postal": 37485
+    },
+    "009": {
+        "name": "PULAU SALAK BARU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BUKIT KALIMAU ULU",
+        "lat": -2.4805866322954078,
+        "lng": 102.2802853012046,
+        "postal": 37485
+    },
+    "011": {
+        "name": "RADEN ANOM",
+        "lat": -2.532833339481433,
+        "lng": 102.34371797960749,
+        "postal": 37485
+    },
+    "012": {
+        "name": "DATUK NAN DUO",
+        "lat": -2.4961709154435026,
+        "lng": 102.35007653258064,
+        "postal": 37485
+    },
+    "013": {
+        "name": "PADANG JERING",
+        "lat": -2.479948803577728,
+        "lng": 102.31269787246674,
+        "postal": 37485
+    },
+    "014": {
+        "name": "KASIRO",
+        "lat": -2.45879033017539,
+        "lng": 102.32157450419304,
+        "postal": 37485
+    },
+    "015": {
+        "name": "KASIRO ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SUNGAI BEMBAN",
+        "lat": -2.436136865307646,
+        "lng": 102.28174033401547,
+        "postal": 37485
+    },
+    "017": {
+        "name": "SUNGAI BAUNG",
+        "lat": -0.41014816782427793,
+        "lng": 102.40257939514873,
+        "postal": 29351
+    },
+    "018": {
+        "name": "MUARA CUBAN",
+        "lat": -2.360891832058905,
+        "lng": 102.27053717524899,
+        "postal": 37485
+    },
+    "019": {
+        "name": "LUBUK BANGKAR",
+        "lat": -2.4455419958717517,
+        "lng": 102.2303992858206,
+        "postal": 37485
+    },
+    "020": {
+        "name": "MUARA PEMUAT",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "BUKIT SULAH",
+        "lat": -2.465213840102986,
+        "lng": 102.37575509146673,
+        "postal": 37485
+    },
+    "022": {
+        "name": "PANIBAN BARU",
+        "lat": -2.5620337793904278,
+        "lng": 102.28312902802861,
+        "postal": 37485
+    },
+    "023": {
+        "name": "BUKIT BERANTAI",
+        "lat": -2.6461962414753626,
+        "lng": 102.05375790903287,
+        "postal": 37485
+    }
+}

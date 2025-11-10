@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "SUSUKAN REJO",
+        "lat": -7.676038714305966,
+        "lng": 112.87254870363392,
+        "postal": 67171
+    },
+    "002": {
+        "name": "WARUNG DOWO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PLERET",
+        "lat": -7.9341228202670955,
+        "lng": 110.14402005877541,
+        "postal": 55655
+    },
+    "004": {
+        "name": "PARAS REJO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LOGOWOK",
+        "lat": -7.661785010863049,
+        "lng": 112.87004937742863,
+        "postal": 67171
+    },
+    "006": {
+        "name": "TIDU",
+        "lat": -7.446415221131099,
+        "lng": 109.40720495208207,
+        "postal": 53382
+    },
+    "007": {
+        "name": "SUNGI WETAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SUNGI KULON",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SUKOREJO",
+        "lat": -4.021840609274676,
+        "lng": 103.24734833383523,
+        "postal": 31551
+    }
+}

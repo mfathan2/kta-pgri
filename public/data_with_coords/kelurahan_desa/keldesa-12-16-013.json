@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "SILIMAKUTA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "ULU MERAH",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PARDOMUAN",
+        "lat": 2.108841426785763,
+        "lng": 98.34322300624294,
+        "postal": 22566
+    },
+    "004": {
+        "name": "LAE LANGGE NAMUSENG",
+        "lat": 2.5281281951644803,
+        "lng": 98.39200533264442,
+        "postal": 22276
+    },
+    "005": {
+        "name": "CIKAOK",
+        "lat": 2.522750262127786,
+        "lng": 98.35285632120805,
+        "postal": 22276
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "001": {
+        "name": "INDERAPURA TIMUR",
+        "lat": -2.045911832896506,
+        "lng": 100.95493895074142,
+        "postal": 25673
+    },
+    "002": {
+        "name": "INDERAPURA UTARA",
+        "lat": -1.8665223070650878,
+        "lng": 101.08375537139082,
+        "postal": 25673
+    },
+    "003": {
+        "name": "PULAU RAJO INDERAPURA",
+        "lat": -2.0512330423318312,
+        "lng": 100.88093501177306,
+        "postal": 25673
+    },
+    "004": {
+        "name": "TLUK KUALO INDERAPURA",
+        "lat": -2.032870363111068,
+        "lng": 100.90287742161908,
+        "postal": 25673
+    },
+    "005": {
+        "name": "PALOKAN INDERAPURA",
+        "lat": -2.030248934857101,
+        "lng": 100.93306805257146,
+        "postal": 25673
+    },
+    "006": {
+        "name": "TANAH BAKALI INDERAPURA",
+        "lat": -2.0465865752080448,
+        "lng": 100.94897372782081,
+        "postal": 25673
+    },
+    "007": {
+        "name": "LUBUK BETUNG INDERAPURA",
+        "lat": -2.0017977203524135,
+        "lng": 101.0402096382296,
+        "postal": 25673
+    },
+    "008": {
+        "name": "DAMAR LAPAN BATANG INDERAPURA",
+        "lat": -1.9828446198489467,
+        "lng": 100.92994395161757,
+        "postal": 25673
+    },
+    "009": {
+        "name": "MUARA INDERAPURA",
+        "lat": -1.9768456070903155,
+        "lng": 100.9343432085844,
+        "postal": 25673
+    },
+    "010": {
+        "name": "LALANG PANJANG INDERAPURA",
+        "lat": -2.005681387888841,
+        "lng": 100.96411392031952,
+        "postal": 25673
+    }
+}

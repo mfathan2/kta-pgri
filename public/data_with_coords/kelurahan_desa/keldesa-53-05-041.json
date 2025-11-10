@@ -1,0 +1,29 @@
+{
+    "006": {
+        "name": "HUMUSU A",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "FATUMTASA",
+        "lat": -9.285514797289393,
+        "lng": 124.5385146249775,
+        "postal": 85674
+    },
+    "008": {
+        "name": "HUMUSU B",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "OESOKO",
+        "lat": -9.189988392301627,
+        "lng": 124.5689693807486,
+        "postal": 85674
+    },
+    "010": {
+        "name": "HUMUSU WINI",
+        "lat": null,
+        "lng": null
+    }
+}

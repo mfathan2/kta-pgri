@@ -1,0 +1,80 @@
+{
+    "001": {
+        "name": "SANGLAR",
+        "lat": -0.6942181321904296,
+        "lng": 103.0717633057749,
+        "postal": 29273
+    },
+    "002": {
+        "name": "PULAU KECIL",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PULAU KIJANG",
+        "lat": -0.4398231018823048,
+        "lng": 101.74413241710927,
+        "postal": 29561
+    },
+    "004": {
+        "name": "SUNGAI UNDAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUNGAI TERAB",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SEBERANG SANGLAR",
+        "lat": -0.6809636786605865,
+        "lng": 103.07767552383257,
+        "postal": 29273
+    },
+    "011": {
+        "name": "MEKAR SARI",
+        "lat": 3.502718508309138,
+        "lng": 98.67923664777584,
+        "postal": 20355
+    },
+    "012": {
+        "name": "SEBERANG PULAU KIJANG",
+        "lat": -0.6638608682517776,
+        "lng": 103.34990611268255,
+        "postal": 29273
+    },
+    "013": {
+        "name": "SUNGAI ASAM",
+        "lat": -0.5944132438313697,
+        "lng": 100.26823205819548,
+        "postal": 25584
+    },
+    "014": {
+        "name": "PULAU RUKU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "METRO",
+        "lat": -0.7204049267832838,
+        "lng": 103.21905084151672,
+        "postal": 29273
+    },
+    "016": {
+        "name": "MADANI",
+        "lat": 1.9296307732179991,
+        "lng": 98.53697311018273,
+        "postal": 22561
+    },
+    "017": {
+        "name": "TANJUNG LABUH",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "SUNGAI MAHANG",
+        "lat": null,
+        "lng": null
+    }
+}

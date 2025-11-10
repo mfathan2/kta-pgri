@@ -1,0 +1,71 @@
+{
+    "001": {
+        "name": "PASIR PUTIH",
+        "lat": 4.829190438665548,
+        "lng": 97.90390565013949,
+        "postal": 24453
+    },
+    "002": {
+        "name": "BOBANEIGO",
+        "lat": 0.8456045,
+        "lng": 127.676874,
+        "postal": 97765
+    },
+    "003": {
+        "name": "TETEWANG",
+        "lat": 0.888144,
+        "lng": 127.649569,
+        "postal": 97765
+    },
+    "004": {
+        "name": "AKELAMO KAO",
+        "lat": 0.9430764,
+        "lng": 127.6223716,
+        "postal": 97765
+    },
+    "005": {
+        "name": "GAMSUNGI",
+        "lat": 1.4108265155200483,
+        "lng": 127.52750492170104,
+        "postal": 97756
+    },
+    "006": {
+        "name": "DUM DUM",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TIOWOR",
+        "lat": 1.0541085,
+        "lng": 127.7127665,
+        "postal": 97765
+    },
+    "008": {
+        "name": "TABANOMA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KUNTUM MEKAR",
+        "lat": 1.0811815,
+        "lng": 127.653905,
+        "postal": 97765
+    },
+    "010": {
+        "name": "BARUMADEHE",
+        "lat": 1.0973455,
+        "lng": 127.680655,
+        "postal": 97765
+    },
+    "011": {
+        "name": "MAKAELING",
+        "lat": 1.0660354,
+        "lng": 127.6572505,
+        "postal": 97765
+    },
+    "013": {
+        "name": "AKELAMO KAO CIBOK",
+        "lat": null,
+        "lng": null
+    }
+}

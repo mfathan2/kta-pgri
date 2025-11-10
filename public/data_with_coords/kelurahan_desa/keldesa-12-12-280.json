@@ -1,0 +1,112 @@
+{
+    "001": {
+        "name": "SEI TUAN",
+        "lat": 3.688481691570744,
+        "lng": 98.8066538546248,
+        "postal": 20553
+    },
+    "002": {
+        "name": "TENGAH",
+        "lat": 3.3280499421071945,
+        "lng": 97.1564401267715,
+        "postal": 23752
+    },
+    "003": {
+        "name": "KELAMBIR",
+        "lat": 3.677334710080048,
+        "lng": 98.84439417343006,
+        "postal": 20553
+    },
+    "004": {
+        "name": "DURIAN",
+        "lat": 4.29533552997998,
+        "lng": 98.0954753252375,
+        "postal": 24474
+    },
+    "005": {
+        "name": "KUBAH SENTANG",
+        "lat": 3.659153051022518,
+        "lng": 98.86887156975287,
+        "postal": 20553
+    },
+    "006": {
+        "name": "PERKBUNAN RAMUNIA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "RAMUNIA DUA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "RAMUNIA SATU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DENAI SARANG BURUNG",
+        "lat": 3.655755187419802,
+        "lng": 98.91833300800005,
+        "postal": 20553
+    },
+    "010": {
+        "name": "DENAI LAMA",
+        "lat": 3.635639649973728,
+        "lng": 98.92672830223691,
+        "postal": 20553
+    },
+    "011": {
+        "name": "BINJAI BAKUNG",
+        "lat": 3.642873024344311,
+        "lng": 98.93719062619678,
+        "postal": 20553
+    },
+    "012": {
+        "name": "DENAI KUALA",
+        "lat": 3.6742561241741756,
+        "lng": 98.93863854373886,
+        "postal": 20553
+    },
+    "013": {
+        "name": "PALUH SIBAJI",
+        "lat": 3.6652014710053376,
+        "lng": 98.90596248750266,
+        "postal": 20553
+    },
+    "014": {
+        "name": "PANTAI LABU BARU",
+        "lat": 3.652721321837545,
+        "lng": 98.9067441054626,
+        "postal": 20553
+    },
+    "015": {
+        "name": "PANTAI LABU PEKAN",
+        "lat": 3.6674409766294893,
+        "lng": 98.901508758863,
+        "postal": 20553
+    },
+    "016": {
+        "name": "RUGEMUK",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "PEMATANG BIARA",
+        "lat": 3.675370965680048,
+        "lng": 98.86646414481339,
+        "postal": 20553
+    },
+    "018": {
+        "name": "RANTAU PANJANG",
+        "lat": 4.617811518216269,
+        "lng": 97.9370482882771,
+        "postal": 24451
+    },
+    "019": {
+        "name": "BAGAN SERDANG",
+        "lat": 3.698195330831628,
+        "lng": 98.84876167101059,
+        "postal": 20553
+    }
+}

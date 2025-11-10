@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "BATU BELUBANG",
+        "lat": -2.1780051526512567,
+        "lng": 106.18331599460673,
+        "postal": 33684
+    },
+    "002": {
+        "name": "CEMPA",
+        "lat": 3.976350254241123,
+        "lng": 97.35708935582151,
+        "postal": 24655
+    },
+    "003": {
+        "name": "TANJUNG KELIT",
+        "lat": 0.0403566,
+        "lng": 104.4911459,
+        "postal": 29873
+    },
+    "004": {
+        "name": "PASIR PANJANG",
+        "lat": -1.5706085110484949,
+        "lng": 103.58555366012146,
+        "postal": 36265
+    },
+    "005": {
+        "name": "TANJUNG LIPAT",
+        "lat": 0.1365278,
+        "lng": 104.4720981,
+        "postal": 29873
+    },
+    "006": {
+        "name": "REJAI",
+        "lat": 0.1744335,
+        "lng": 104.4677325,
+        "postal": 29873
+    },
+    "007": {
+        "name": "DESA PERSIAPAN BERJUNG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "DESA PERSIAPAN BUYU",
+        "lat": null,
+        "lng": null
+    }
+}

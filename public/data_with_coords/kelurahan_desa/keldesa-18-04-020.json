@@ -1,0 +1,97 @@
+{
+    "001": {
+        "name": "BUANA SAKTI",
+        "lat": -5.181238985703678,
+        "lng": 105.37400167814404,
+        "postal": 34381
+    },
+    "002": {
+        "name": "BALEKENCONO",
+        "lat": -5.162179829120579,
+        "lng": 105.39675757499262,
+        "postal": 34381
+    },
+    "003": {
+        "name": "REJO AGUNG",
+        "lat": -5.168028331609186,
+        "lng": 105.37989490172649,
+        "postal": 34381
+    },
+    "004": {
+        "name": "ADI WARNO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NAMPI REJO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BANAR JOYO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TELOGO REJO",
+        "lat": -4.124836499499954,
+        "lng": 105.66517625650006,
+        "postal": 34696
+    },
+    "008": {
+        "name": "SUMBER REJO",
+        "lat": 3.1953914,
+        "lng": 99.4747513,
+        "postal": 21255
+    },
+    "009": {
+        "name": "BANJAR REJO",
+        "lat": -4.236552827325532,
+        "lng": 104.62796180170938,
+        "postal": 32380
+    },
+    "010": {
+        "name": "BUMI HARJO",
+        "lat": -3.309596384803876,
+        "lng": 101.84715924749345,
+        "postal": 38362
+    },
+    "011": {
+        "name": "BALE REJO",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BATANG HARJO",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BUMIEMAS",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SELO REJO",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SRI BASUKI",
+        "lat": -5.216988282789616,
+        "lng": 104.99327684349454,
+        "postal": 34174
+    },
+    "016": {
+        "name": "SUMBER AGUNG",
+        "lat": -1.8627172602902344,
+        "lng": 102.355147966218,
+        "postal": 37359
+    },
+    "017": {
+        "name": "PURWODADI MEKAR",
+        "lat": -5.2032378053019075,
+        "lng": 105.38845763970012,
+        "postal": 34381
+    }
+}

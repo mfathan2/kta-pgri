@@ -1,0 +1,95 @@
+{
+    "020": {
+        "name": "ONOZITOLI DULU",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "SINARIKHI",
+        "lat": 1.2406341246275017,
+        "lng": 97.54235413515696,
+        "postal": 22854
+    },
+    "022": {
+        "name": "OMBOLATA SALOO",
+        "lat": 1.2361419890000498,
+        "lng": 97.53771404537149,
+        "postal": 22854
+    },
+    "023": {
+        "name": "SISOBALAURU",
+        "lat": 1.2159241400588765,
+        "lng": 97.49274018376475,
+        "postal": 22854
+    },
+    "024": {
+        "name": "TUHEGAFOA II",
+        "lat": 1.2072670952833826,
+        "lng": 97.50282757780006,
+        "postal": 22854
+    },
+    "025": {
+        "name": "ONONAMOLO I BOTOMUZOI",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "FADORO LAURU",
+        "lat": 1.2435995642286206,
+        "lng": 97.5328289888572,
+        "postal": 22854
+    },
+    "027": {
+        "name": "D I M A",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "MAZINGO TANOSEO",
+        "lat": 1.267272186831626,
+        "lng": 97.56184038584213,
+        "postal": 22854
+    },
+    "029": {
+        "name": "SISOBAHILI I TANOSEO",
+        "lat": 1.2730537657368892,
+        "lng": 97.54475642742112,
+        "postal": 22854
+    },
+    "030": {
+        "name": "HILIGODU TANOSEO",
+        "lat": 1.2556129427500509,
+        "lng": 97.54447235897507,
+        "postal": 22854
+    },
+    "031": {
+        "name": "HILIDUHO",
+        "lat": 1.2582879732778198,
+        "lng": 97.53209159844448,
+        "postal": 22854
+    },
+    "032": {
+        "name": "LASARA TANOSEO",
+        "lat": 1.2558350354595067,
+        "lng": 97.51539713632438,
+        "postal": 22854
+    },
+    "033": {
+        "name": "ONOWAEMBO HILIGARA",
+        "lat": 1.254550685510253,
+        "lng": 97.5550168036327,
+        "postal": 22854
+    },
+    "034": {
+        "name": "SILIMABANUA",
+        "lat": 1.2150591108485322,
+        "lng": 97.51715312524249,
+        "postal": 22854
+    },
+    "035": {
+        "name": "OMBOLATA SISARAHILI",
+        "lat": 1.2274998420000502,
+        "lng": 97.50118330890483,
+        "postal": 22854
+    }
+}

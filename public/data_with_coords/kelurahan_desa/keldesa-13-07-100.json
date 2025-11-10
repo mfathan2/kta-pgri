@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "BARINGIN",
+        "lat": 2.068480656234498,
+        "lng": 98.58559172867707,
+        "postal": 22568
+    },
+    "002": {
+        "name": "SUNGAI PUAR",
+        "lat": -0.18363383805995567,
+        "lng": 100.24835563742003,
+        "postal": 26164
+    },
+    "003": {
+        "name": "SIPINANG",
+        "lat": -0.2004039426528449,
+        "lng": 100.29788662697528,
+        "postal": 26164
+    },
+    "004": {
+        "name": "AMPEK KOTO PALEMBAYAN",
+        "lat": -0.12238507282348275,
+        "lng": 100.20161808979769,
+        "postal": 26164
+    },
+    "005": {
+        "name": "TIGO KOTO SILUNGKANG",
+        "lat": -0.12972616244902588,
+        "lng": 100.14498073976168,
+        "postal": 26164
+    },
+    "006": {
+        "name": "SALAREH AIA",
+        "lat": -0.09727945511623085,
+        "lng": 100.0888422587117,
+        "postal": 26164
+    },
+    "007": {
+        "name": "NAGARI PERSIAPAN SALAREH AIA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NAGARI PERSIAPAN SALAREH AIA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "NAGARI PERSIAPAN SALAREH AIA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "NAGARI PERSIAPAN TIGO KOTO SILUNGKANG TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

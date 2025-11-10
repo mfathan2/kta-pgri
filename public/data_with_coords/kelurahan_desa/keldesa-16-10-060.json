@@ -1,0 +1,117 @@
+{
+    "005": {
+        "name": "LUBUK SAKTI",
+        "lat": -3.2802429693912556,
+        "lng": 104.6584097293479,
+        "postal": 30862
+    },
+    "006": {
+        "name": "TANJUNG GELAM",
+        "lat": -3.2736338989056155,
+        "lng": 104.67943942826423,
+        "postal": 30862
+    },
+    "007": {
+        "name": "TANJUNG AGUNG",
+        "lat": -1.5217430019360152,
+        "lng": 102.03321920425837,
+        "postal": 37216
+    },
+    "008": {
+        "name": "ULAK BEDIL",
+        "lat": -3.249884343666621,
+        "lng": 104.72440527811669,
+        "postal": 30862
+    },
+    "010": {
+        "name": "SUDI MAMPIR",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PENYANDINGAN",
+        "lat": -4.2190497355346235,
+        "lng": 104.10641370764053,
+        "postal": 32151
+    },
+    "012": {
+        "name": "TALANG AUR",
+        "lat": -3.2229146124920143,
+        "lng": 104.70147290412707,
+        "postal": 30862
+    },
+    "013": {
+        "name": "ULAK BANDING",
+        "lat": -3.2443233247428047,
+        "lng": 104.71035912482866,
+        "postal": 30862
+    },
+    "014": {
+        "name": "MUARA PENIMBUNG ULU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SAKATIGA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "TANJUNG SEJARO",
+        "lat": -3.26734839426781,
+        "lng": 104.6759147176965,
+        "postal": 30815
+    },
+    "017": {
+        "name": "SAKATIGA SEBERANG",
+        "lat": -3.2566339280925463,
+        "lng": 104.67768116009265,
+        "postal": 30814
+    },
+    "019": {
+        "name": "TANJUNG SETEKO",
+        "lat": -3.2402654846414607,
+        "lng": 104.67763532052211,
+        "postal": 30817
+    },
+    "027": {
+        "name": "ULAK SEGELUNG",
+        "lat": -3.250215225772677,
+        "lng": 104.70655681806063,
+        "postal": 30862
+    },
+    "028": {
+        "name": "INDRALAYA MULYA",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "INDRALAYA RAYA",
+        "lat": -3.2387519769999504,
+        "lng": 104.65696489325589,
+        "postal": 30862
+    },
+    "030": {
+        "name": "INDRALAYA INDAH",
+        "lat": -3.2244898725624527,
+        "lng": 104.66029418118761,
+        "postal": 30862
+    },
+    "031": {
+        "name": "MUARA PENIMBUNG ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "TUNAS AUR",
+        "lat": -3.229032097989198,
+        "lng": 104.71527644975271,
+        "postal": 30862
+    },
+    "033": {
+        "name": "SEJARO SAKTI",
+        "lat": -3.2670456060850595,
+        "lng": 104.65114888258518,
+        "postal": 30862
+    }
+}

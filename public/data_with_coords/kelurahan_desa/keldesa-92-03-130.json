@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "WENDI",
+        "lat": -1.247161020723404,
+        "lng": 131.88857457209377,
+        "postal": 98232
+    },
+    "002": {
+        "name": "SFAGYO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUDROFOYO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SASNEK",
+        "lat": -1.2528384471595009,
+        "lng": 131.9444128348923,
+        "postal": 98232
+    },
+    "005": {
+        "name": "ELES",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SAWIAT",
+        "lat": -1.274158868338537,
+        "lng": 131.9797411646831,
+        "postal": 98232
+    },
+    "007": {
+        "name": "WENSOUG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "WEN",
+        "lat": -1.0510869713895608,
+        "lng": 131.2856817828053,
+        "postal": 98421
+    }
+}

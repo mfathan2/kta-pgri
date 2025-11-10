@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KTA Digital PGRI - Budi Santoso</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #fda085 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .card-container {
+            perspective: 1000px;
+            position: relative;
+        }
+
+        .card-wrapper {
+            position: relative;
+            width: 350px;
+            height: 220px;
+            transform-style: preserve-3d;
+            transition: transform 0.6s;
+        }
+
+        .card-wrapper.flipped {
+            transform: rotateY(180deg);
+        }
+
+        .card-wrapper.rotating {
+            animation: rotate3d 10s infinite linear;
+        }
+
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-front {
+            background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 50%, #f43f5e 100%);
+            position: relative;
+        }
+
+        .card-front::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 50%, rgba(255,255,255,0.05) 100%);
+            pointer-events: none;
+        }
+
+        .card-back {
+            background: white;
+            transform: rotateY(180deg);
+            border: 1px solid #f3f4f6;
+        }
+
+        .geometric-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            opacity: 0.1;
+            background-image:
+                radial-gradient(circle at 20% 20%, rgba(255,255,255,0.1) 2px, transparent 2px),
+                radial-gradient(circle at 80% 80%, rgba(255,255,255,0.1) 2px, transparent 2px),
+                radial-gradient(circle at 40% 40%, rgba(255,255,255,0.05) 1px, transparent 1px),
+                radial-gradient(circle at 60% 60%, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 40px 40px, 40px 40px, 20px 20px, 20px 20px;
+            pointer-events: none;
+        }
+
+        .shimmer-line {
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            animation: shimmer 3s infinite;
+            pointer-events: none;
+        }
+
+        .shimmer-line:nth-child(2) {
+            top: 50%;
+            animation-delay: 1s;
+        }
+
+        .shimmer-line:nth-child(3) {
+            top: 100%;
+            animation-delay: 2s;
+        }
+
+        .corner-accent {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .corner-accent.top-left {
+            top: -30px;
+            left: -30px;
+            border-radius: 0 0 60px 0;
+        }
+
+        .corner-accent.bottom-right {
+            bottom: -30px;
+            right: -30px;
+            border-radius: 60px 0 0 0;
+        }
+
+        .controls {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 16px 24px;
+            border-radius: 100px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+        }
+
+        .control-btn {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            border: none;
+            background: white;
+            color: #8b5cf6;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .control-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .control-btn.active {
+            background: linear-gradient(135deg, #8b5cf6, #ec4899);
+            color: white;
+        }
+
+        .floating-info {
+            position: fixed;
+            top: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 12px 24px;
+            border-radius: 100px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            font-size: 14px;
+            font-weight: 500;
+            color: #1f2937;
+            z-index: 1000;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: 10px;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+        }
+
+        .status-badge.verified {
+            background: rgba(34, 197, 94, 0.2);
+            color: #16a34a;
+            border: 1px solid rgba(34, 197, 94, 0.3);
+        }
+
+        .status-badge.premium {
+            background: rgba(251, 191, 36, 0.2);
+            color: #d97706;
+            border: 1px solid rgba(251, 191, 36, 0.3);
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        @keyframes rotate3d {
+            0% { transform: rotateY(0deg); }
+            100% { transform: rotateY(360deg); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(139, 92, 246, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(139, 92, 246, 0.6); }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .controls,
+            .floating-info {
+                display: none !important;
+            }
+
+            .card-container {
+                margin: 0;
+                transform: none;
+            }
+
+            .card-wrapper {
+                transform: none !important;
+                animation: none !important;
+            }
+        }
+
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: white;
+            padding: 16px 24px;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transform: translateX(400px);
+            transition: transform 0.3s ease;
+            z-index: 2000;
+        }
+
+        .notification.show {
+            transform: translateX(0);
+        }
+
+        .notification-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #8b5cf6, #ec4899);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Info -->
+    <div class="floating-info">
+        <i class="mr-2 fas fa-id-card"></i>
+        KTA Digital PGRI - Budi Santoso, S.Pd
+    </div>
+
+    <!-- Card Container -->
+    <div class="card-container">
+        <div class="card-wrapper" id="cardWrapper">
+            <!-- Front of Card -->
+            <div class="card-face card-front">
+                <!-- Decorative Elements -->
+                <div class="geometric-pattern"></div>
+                <div class="shimmer-line"></div>
+                <div class="shimmer-line"></div>
+                <div class="shimmer-line"></div>
+                <div class="corner-accent top-left"></div>
+                <div class="corner-accent bottom-right"></div>
+
+                <!-- Card Content -->
+                <div class="relative z-10 flex flex-col h-full p-5">
+                    <!-- Top Section -->
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="flex items-center justify-center w-12 h-12 glass-card rounded-xl">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="white" opacity="0.9"/>
+                                    <path d="M2 17L12 22L22 17" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M2 12L12 17L22 12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-white">PGRI</p>
+                                <p class="text-xs text-white/80">Digital ID</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="mb-1 status-badge verified">
+                                <i class="mr-1 fas fa-check-circle"></i>
+                                Verified
+                            </div>
+                            <p class="font-mono text-xs text-white/90">ID: 1234567890</p>
+                        </div>
+                    </div>
+
+                    <!-- Main Content -->
+                    <div class="flex flex-1 space-x-4">
+                        <!-- Photo -->
+                        <div class="relative">
+                            <img src="https://placehold.co/90x110/ffffff/8b5cf6?text=PHOTO" alt="Member Photo" class="object-cover border-2 shadow-xl w-22 h-28 rounded-2xl border-white/30">
+                            <div class="absolute flex items-center justify-center bg-green-500 border-2 border-white rounded-full -bottom-1 -right-1 w-7 h-7">
+                                <i class="text-xs text-white fas fa-check"></i>
+                            </div>
+                        </div>
+
+                        <!-- Info -->
+                        <div class="flex-1">
+                            <h4 class="mb-2 text-xl font-bold text-white">Budi Santoso</h4>
+                            <p class="mb-3 text-sm font-medium text-white/90">S.Pd</p>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center text-xs text-white/90">
+                                    <i class="w-4 mr-2 fas fa-briefcase"></i>
+                                    <span>Guru Matematika</span>
+                                </div>
+                                <div class="flex items-center text-xs text-white/90">
+                                    <i class="w-4 mr-2 fas fa-school"></i>
+                                    <span>SMAN 5 Jakarta</span>
+                                </div>
+                                <div class="flex items-center text-xs text-white/90">
+                                    <i class="w-4 mr-2 fas fa-map-marker-alt"></i>
+                                    <span>Jakarta Pusat</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Section -->
+                    <div class="flex items-end justify-between mt-auto">
+                        <div>
+                            <div class="mb-2 status-badge premium">
+                                <i class="mr-1 fas fa-star"></i>
+                                Premium Member
+                            </div>
+                            <p class="text-xs text-white/80">Valid: 01/2023 - 12/2024</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="p-2 w-14 h-14 glass-card rounded-xl">
+                                <div id="qrCodeFront"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Back of Card -->
+            <div class="card-face card-back">
+                <!-- Header -->
+                <div class="p-4 bg-gradient-to-r from-purple-600 to-pink-600">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-3">
+                            <div class="flex items-center justify-center w-10 h-10 bg-white/20 backdrop-blur rounded-xl">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="white" opacity="0.9"/>
+                                    <path d="M2 17L12 22L22 17" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M2 12L12 17L22 12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <span class="text-sm font-bold text-white">PGRI</span>
+                        </div>
+                        <div class="p-2 bg-white w-14 h-14 rounded-xl">
+                            <div id="qrCodeBack"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="p-5">
+                    <div class="mb-4">
+                        <h5 class="flex items-center mb-3 text-sm font-bold text-gray-900">
+                            <i class="mr-2 text-purple-600 fas fa-user-circle"></i>
+                            Informasi Keanggotaan
+                        </h5>
+                        <div class="space-y-2 text-xs text-gray-600">
+                            <div class="flex justify-between py-1">
+                                <span class="font-medium">Nama Lengkap:</span>
+                                <span>Budi Santoso, S.Pd</span>
+                            </div>
+                            <div class="flex justify-between py-1">
+                                <span class="font-medium">NPA:</span>
+                                <span>1234567890</span>
+                            </div>
+                            <div class="flex justify-between py-1">
+                                <span class="font-medium">Status:</span>
+                                <span class="font-medium text-green-600">Aktif</span>
+                            </div>
+                            <div class="flex justify-between py-1">
+                                <span class="font-medium">Berlaku:</span>
+                                <span>31 Des 2024</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5 class="flex items-center mb-3 text-sm font-bold text-gray-900">
+                            <i class="mr-2 text-purple-600 fas fa-phone-alt"></i>
+                            Kontak Darurat
+                        </h5>
+                        <div class="space-y-2 text-xs text-gray-600">
+                            <div class="flex justify-between py-1">
+                                <span class="font-medium">Telepon:</span>
+                                <span>0812-3456-7890</span>
+                            </div>
+                            <div class="flex justify-between py-1">
+                                <span class="font-medium">Email:</span>
+                                <span>budi.santoso@example.com</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Signature & Verification -->
+                    <div class="pt-3 border-t">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="mb-2 text-xs text-gray-500">Digital Signature</p>
+                                <div class="h-12 border-b border-gray-300 w-28">
+                                    <svg width="112" height="48" viewBox="0 0 112 48" fill="none">
+                                        <path d="M10 30 Q20 20, 30 25 T50 20 Q60 15, 70 20 T90 25" stroke="#8b5cf6" stroke-width="2" fill="none"/>
+                                        <path d="M15 35 Q25 30, 35 32 T55 30 Q65 28, 75 30" stroke="#ec4899" stroke-width="1.5" fill="none"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <p class="mb-1 text-xs text-gray-500">Verification Code</p>
+                                <p class="px-2 py-1 font-mono text-sm font-bold text-gray-900 rounded bg-purple-50">A1B2-C3D4</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Magnetic Strip -->
+                <div class="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-r from-gray-800 to-gray-900"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button class="control-btn" onclick="flipCard()" title="Putar Kartu">
+            <i class="fas fa-sync-alt"></i>
+        </button>
+        <button class="control-btn" onclick="toggle3D()" id="btn3D" title="Mode 3D">
+            <i class="fas fa-cube"></i>
+        </button>
+        <button class="control-btn" onclick="downloadPNG()" title="Unduh PNG">
+            <i class="fas fa-download"></i>
+        </button>
+        <button class="control-btn" onclick="downloadPDF()" title="Unduh PDF">
+            <i class="fas fa-file-pdf"></i>
+        </button>
+        <button class="control-btn" onclick="printCard()" title="Cetak">
+            <i class="fas fa-print"></i>
+        </button>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <div class="notification-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <div>
+            <p class="font-semibold text-gray-900">Berhasil!</p>
+            <p class="text-sm text-gray-600" id="notificationText">Operasi berhasil dilakukan</p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize QR codes
+        let qrCodeFront, qrCodeBack;
+        let is3DMode = false;
+
+        function initializeQRCodes() {
+            // Front QR Code
+            qrCodeFront = new QRCode(document.getElementById("qrCodeFront"), {
+                text: "https://pgri.org/verify/1234567890",
+                width: 48,
+                height: 48,
+                colorDark: "#8b5cf6",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+
+            // Back QR Code
+            qrCodeBack = new QRCode(document.getElementById("qrCodeBack"), {
+                text: "https://pgri.org/verify/1234567890",
+                width: 48,
+                height: 48,
+                colorDark: "#8b5cf6",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        }
+
+        // Flip card
+        function flipCard() {
+            const wrapper = document.getElementById('cardWrapper');
+            wrapper.classList.toggle('flipped');
+
+            // Stop 3D mode if active
+            if (is3DMode) {
+                toggle3D();
+            }
+        }
+
+        // Toggle 3D mode
+        function toggle3D() {
+            const wrapper = document.getElementById('cardWrapper');
+            const btn = document.getElementById('btn3D');
+
+            is3DMode = !is3DMode;
+
+            if (is3DMode) {
+                wrapper.classList.add('rotating');
+                wrapper.classList.remove('flipped');
+                btn.classList.add('active');
+            } else {
+                wrapper.classList.remove('rotating');
+                btn.classList.remove('active');
+            }
+        }
+
+        // Download as PNG
+        function downloadPNG() {
+            const card = document.querySelector('.card-face.card-front');
+
+            html2canvas(card, {
+                scale: 2,
+                backgroundColor: null,
+                logging: false
+            }).then(canvas => {
+                const link = document.createElement('a');
+                link.download = 'KTA_BudiSantoso_Premium.png';
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+
+                showNotification('KTA Premium berhasil diunduh format PNG!');
+            });
+        }
+
+        // Download as PDF
+        function downloadPDF() {
+            const { jsPDF } = window.jspdf;
+            const pdf = new jsPDF({
+                orientation: 'landscape',
+                unit: 'mm',
+                format: [85.6, 53.98]
+            });
+
+            const card = document.querySelector('.card-face.card-front');
+
+            html2canvas(card, {
+                scale: 2,
+                backgroundColor: null,
+                logging: false
+            }).then(canvas => {
+                const imgData = canvas.toDataURL('image/png');
+                pdf.addImage(imgData, 'PNG', 0, 0, 85.6, 53.98);
+                pdf.save('KTA_BudiSantoso_Premium.pdf');
+
+                showNotification('KTA Premium berhasil diunduh format PDF!');
+            });
+        }
+
+        // Print card
+        function printCard() {
+            // Create print content
+            const printContent = document.createElement('div');
+            printContent.innerHTML = `
+                <div style="display: flex; justify-content: center; align-items: center; min-height: 100vh; gap: 40px;">
+                    ${document.querySelector('.card-face.card-front').outerHTML}
+                    ${document.querySelector('.card-face.card-back').outerHTML}
+                </div>
+            `;
+
+            document.body.appendChild(printContent);
+
+            window.print();
+
+            // Remove print content
+            setTimeout(() => {
+                document.body.removeChild(printContent);
+            }, 100);
+
+            showNotification('KTA Premium siap dicetak!');
+        }
+
+        // Show notification
+        function showNotification(message) {
+            const notification = document.getElementById('notification');
+            const textElement = document.getElementById('notificationText');
+
+            textElement.textContent = message;
+            notification.classList.add('show');
+
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+
+        // Keyboard shortcuts
+        document.addEventListener('keydown', (e) => {
+            switch(e.key) {
+                case ' ':
+                    e.preventDefault();
+                    flipCard();
+                    break;
+                case '3':
+                    toggle3D();
+                    break;
+                case 'p':
+                    if (e.ctrlKey || e.metaKey) {
+                        e.preventDefault();
+                        printCard();
+                    }
+                    break;
+                case 's':
+                    if (e.ctrlKey || e.metaKey) {
+                        e.preventDefault();
+                        downloadPNG();
+                    }
+                    break;
+            }
+        });
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeQRCodes();
+
+            // Add entrance animation
+            setTimeout(() => {
+                document.querySelector('.card-container').style.animation = 'float 3s ease-in-out infinite';
+            }, 500);
+        });
+
+        // Prevent context menu on card
+        document.querySelector('.card-container').addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+        });
+    </script>
+</body>
+</html>

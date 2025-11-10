@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "HOLMAFEM",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "EBRAM",
+        "lat": -1.9864769229443204,
+        "lng": 138.87957720127395,
+        "postal": 99377
+    },
+    "003": {
+        "name": "TANJUNG BATU",
+        "lat": -3.283857894949319,
+        "lng": 105.21638096408866,
+        "postal": 30655
+    },
+    "005": {
+        "name": "OMTE\/KWEPKE",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "WEYEN",
+        "lat": null,
+        "lng": null
+    }
+}

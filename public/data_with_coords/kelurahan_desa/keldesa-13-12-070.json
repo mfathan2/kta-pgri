@@ -1,0 +1,45 @@
+{
+    "001": {
+        "name": "KAJAI",
+        "lat": 0.16908933176673924,
+        "lng": 99.93126641279896,
+        "postal": 26561
+    },
+    "002": {
+        "name": "TALU",
+        "lat": 0.20061169384229746,
+        "lng": 99.98769791995335,
+        "postal": 26561
+    },
+    "003": {
+        "name": "SINURUIK",
+        "lat": 0.26863338069536025,
+        "lng": 99.9916607619513,
+        "postal": 26561
+    },
+    "004": {
+        "name": "SIMPANG TIMBO ABU KAJAI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KAJAI SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SUNGAI JANIAH TALU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TABEK SIRAH TALU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NAGARI PERSIAPAN TINGGAM HARAPAN",
+        "lat": null,
+        "lng": null
+    }
+}

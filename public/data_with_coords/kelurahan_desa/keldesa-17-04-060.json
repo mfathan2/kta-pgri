@@ -1,0 +1,118 @@
+{
+    "001": {
+        "name": "BERIANG TINGGI",
+        "lat": -4.555966078797531,
+        "lng": 103.11202812952419,
+        "postal": 38955
+    },
+    "002": {
+        "name": "TANJUNG BULAN",
+        "lat": -3.960656736274759,
+        "lng": 103.77502981314882,
+        "postal": 31354
+    },
+    "003": {
+        "name": "PADANG LEBAN",
+        "lat": -4.584847784512555,
+        "lng": 103.1544640062774,
+        "postal": 38955
+    },
+    "004": {
+        "name": "TINGGI ARI",
+        "lat": -4.585049188285667,
+        "lng": 103.1704906864021,
+        "postal": 38955
+    },
+    "005": {
+        "name": "TANJUNG AUR I",
+        "lat": -4.399751628333285,
+        "lng": 102.95057125128797,
+        "postal": 38570
+    },
+    "006": {
+        "name": "AUR RINGIT",
+        "lat": -4.609284543505675,
+        "lng": 103.17028744748065,
+        "postal": 38955
+    },
+    "007": {
+        "name": "TANJUNG KEMUNING I",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SELIKA I",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TANJUNG IMAN I",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PELAJARAN I",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SULAUWANGI",
+        "lat": -4.540415759999954,
+        "lng": 103.0896028529673,
+        "postal": 38955
+    },
+    "012": {
+        "name": "PADANG KEDONDONG",
+        "lat": -4.573945581357096,
+        "lng": 103.1395765342858,
+        "postal": 38955
+    },
+    "013": {
+        "name": "SELIKA II",
+        "lat": -4.618369544149884,
+        "lng": 103.18646244724603,
+        "postal": 38955
+    },
+    "014": {
+        "name": "PELAJARAN II",
+        "lat": -4.60476818144971,
+        "lng": 103.21591230836837,
+        "postal": 38955
+    },
+    "015": {
+        "name": "PADANG TINGGI",
+        "lat": -4.573050083542638,
+        "lng": 103.1357107237287,
+        "postal": 38955
+    },
+    "017": {
+        "name": "TANJUNG KEMUNING II",
+        "lat": -4.616820210937935,
+        "lng": 103.18434583762009,
+        "postal": 38955
+    },
+    "018": {
+        "name": "TANJUNG KEMUNING III",
+        "lat": -4.6033966934811525,
+        "lng": 103.18441709966172,
+        "postal": 38955
+    },
+    "020": {
+        "name": "TANJUNG AUR II",
+        "lat": -4.205640022027359,
+        "lng": 102.94779500710905,
+        "postal": 38572
+    },
+    "022": {
+        "name": "TANJUNG IMAN II",
+        "lat": -4.6336709703781365,
+        "lng": 103.20420001576002,
+        "postal": 38955
+    },
+    "023": {
+        "name": "SELIKA III",
+        "lat": -4.621684711739082,
+        "lng": 103.19603833896574,
+        "postal": 38955
+    }
+}

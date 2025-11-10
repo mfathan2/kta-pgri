@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "TELAGA SAM SAM",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SAM SAM",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KANDIS KOTA",
+        "lat": 0.947173555439299,
+        "lng": 101.22263635415894,
+        "postal": 28686
+    },
+    "004": {
+        "name": "KANDIS",
+        "lat": 1.029310649978449,
+        "lng": 101.25641311795935,
+        "postal": 28686
+    },
+    "005": {
+        "name": "SIMPANG BELUTU",
+        "lat": 0.8782045678525057,
+        "lng": 101.27469152304693,
+        "postal": 28686
+    },
+    "006": {
+        "name": "BELUTU",
+        "lat": 0.9399629,
+        "lng": 101.3780546,
+        "postal": 28686
+    },
+    "007": {
+        "name": "BEKALAR",
+        "lat": 0.8642939709673091,
+        "lng": 101.31474000766669,
+        "postal": 28686
+    },
+    "008": {
+        "name": "JAMBAI MAKMUR",
+        "lat": 1.035605557571031,
+        "lng": 101.33120952695175,
+        "postal": 28686
+    },
+    "009": {
+        "name": "PENCING BEKULO",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUNGAI GONDANG",
+        "lat": 0.908019226429231,
+        "lng": 101.39396489528342,
+        "postal": 28686
+    },
+    "011": {
+        "name": "LIBO JAYA",
+        "lat": 1.0076819904098269,
+        "lng": 101.14574920983131,
+        "postal": 28686
+    }
+}

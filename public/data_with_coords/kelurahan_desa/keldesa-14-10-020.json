@@ -1,0 +1,52 @@
+{
+    "008": {
+        "name": "SESAP",
+        "lat": 0.965115884046921,
+        "lng": 102.6849454028438,
+        "postal": 28753
+    },
+    "009": {
+        "name": "BANGLAS BARAT",
+        "lat": 0.9756059802632077,
+        "lng": 102.73508921357902,
+        "postal": 28753
+    },
+    "010": {
+        "name": "BANGLAS",
+        "lat": 0.9913338415805821,
+        "lng": 102.78357267152273,
+        "postal": 28753
+    },
+    "011": {
+        "name": "SELAT PANJANG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SELAT PANJANG SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "ALAH AIR",
+        "lat": 1.0029387057093122,
+        "lng": 102.68243293435147,
+        "postal": 28753
+    },
+    "014": {
+        "name": "ALAH AIR TIMUR",
+        "lat": 0.9916024276449079,
+        "lng": 102.70135085949536,
+        "postal": 28753
+    },
+    "015": {
+        "name": "SELAT PANJANG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SELAT PANJANG KOTA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "001": {
+        "name": "KATIAGAN",
+        "lat": -0.0606860498174129,
+        "lng": 99.76243024884293,
+        "postal": 26567
+    },
+    "002": {
+        "name": "KINALI",
+        "lat": 2.0141931389722734,
+        "lng": 98.38971645976397,
+        "postal": 22564
+    },
+    "003": {
+        "name": "AMPEK KOTO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "AMPEK KOTO BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BANCAH KARIANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MUDIAK LABUAH",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TANDIKEK",
+        "lat": 0.47514978764696525,
+        "lng": 99.36491349684597,
+        "postal": 22984
+    },
+    "008": {
+        "name": "LANGGAM SEPAKAT",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LANGGAM SAIYO",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "ANAM KOTO UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "ANAM KOTO SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SIGUNANTI",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BANDUA BALAI",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BUNUIK",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PADANG CANDUAH",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "LIMAU PURUIK",
+        "lat": -0.5694447004518031,
+        "lng": 100.13378312457036,
+        "postal": 25575
+    },
+    "017": {
+        "name": "KOTO GADANG JAYA",
+        "lat": null,
+        "lng": null
+    }
+}

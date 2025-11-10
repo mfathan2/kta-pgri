@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "PULO TINGGI",
+        "lat": 4.464346328088936,
+        "lng": 95.84236850588897,
+        "postal": 23653
+    },
+    "002": {
+        "name": "ALUE KRUENG",
+        "lat": 4.465501560789523,
+        "lng": 95.8528888522527,
+        "postal": 23653
+    },
+    "003": {
+        "name": "PASI TEUBEE",
+        "lat": 4.488766351539519,
+        "lng": 95.8496660318422,
+        "postal": 23653
+    },
+    "004": {
+        "name": "TIM PLEUNG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KRUENG BEUKAH",
+        "lat": 5.165531237433379,
+        "lng": 96.79529047753331,
+        "postal": 24268
+    },
+    "006": {
+        "name": "TUWI KAREUNG I",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LHOK GUCI",
+        "lat": 4.369083613857192,
+        "lng": 96.21916023262587,
+        "postal": 23680
+    },
+    "008": {
+        "name": "BINTAH",
+        "lat": 5.134044910428617,
+        "lng": 97.48097868077316,
+        "postal": 24462
+    },
+    "009": {
+        "name": "TUWI PERYA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "ALUE PUNTI",
+        "lat": 4.6068019438017656,
+        "lng": 97.8302474730838,
+        "postal": 24451
+    },
+    "011": {
+        "name": "CEURACEU",
+        "lat": 4.5776515909333835,
+        "lng": 95.9128398896334,
+        "postal": 23653
+    },
+    "012": {
+        "name": "ALUE JANG",
+        "lat": 4.662486304368879,
+        "lng": 95.9645055732645,
+        "postal": 23653
+    },
+    "013": {
+        "name": "SARAH RAYA",
+        "lat": 4.641486863586145,
+        "lng": 95.99949002886586,
+        "postal": 23653
+    },
+    "014": {
+        "name": "BUKET KEMUNENG",
+        "lat": null,
+        "lng": null
+    }
+}

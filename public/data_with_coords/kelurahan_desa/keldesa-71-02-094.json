@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "WALANTAKAN",
+        "lat": 1.1588859128493607,
+        "lng": 124.83291077502747,
+        "postal": 95697
+    },
+    "002": {
+        "name": "TARAITAK",
+        "lat": 1.1586174795357647,
+        "lng": 124.82550735544645,
+        "postal": 95697
+    },
+    "003": {
+        "name": "TORAGET",
+        "lat": 1.1679408709535357,
+        "lng": 124.82756316048848,
+        "postal": 95697
+    },
+    "004": {
+        "name": "KARUMENGA",
+        "lat": 1.1679532688571892,
+        "lng": 124.83654210176636,
+        "postal": 95697
+    },
+    "005": {
+        "name": "TEMPANG",
+        "lat": 1.1835232319254185,
+        "lng": 124.82933616316419,
+        "postal": 95697
+    },
+    "006": {
+        "name": "TEMPANG DUA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TEMPANG TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TARAITAK I",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "001": {
+        "name": "WANA KERTA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUKA HARJA",
+        "lat": -1.805012575592186,
+        "lng": 109.98467814285117,
+        "postal": 78813
+    },
+    "003": {
+        "name": "SINDANG PANON",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SINDANG JAYA",
+        "lat": -3.4978075518423144,
+        "lng": 102.67432459015274,
+        "postal": 39155
+    },
+    "005": {
+        "name": "SINDANG ASIH",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SINDANG SONO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BADAK ANOM",
+        "lat": -6.146599210859842,
+        "lng": 106.47138388175833,
+        "postal": 15561
+    }
+}

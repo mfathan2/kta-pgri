@@ -1,0 +1,70 @@
+{
+    "010": {
+        "name": "SUKAMAJU",
+        "lat": 3.016928893387501,
+        "lng": 98.4498435455794,
+        "postal": 22170
+    },
+    "011": {
+        "name": "WAYKEPAYANG",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KEDONDONG",
+        "lat": -3.993590208736064,
+        "lng": 104.28840712333535,
+        "postal": 32191
+    },
+    "013": {
+        "name": "SINAR HARAPAN",
+        "lat": -2.2453786681151215,
+        "lng": 103.57110251840743,
+        "postal": 30756
+    },
+    "014": {
+        "name": "TEMPEL REJO",
+        "lat": -3.4933678387341884,
+        "lng": 102.53118887859918,
+        "postal": 39124
+    },
+    "015": {
+        "name": "PASAR BARU",
+        "lat": 1.706825307500049,
+        "lng": 98.84670516284616,
+        "postal": 22616
+    },
+    "016": {
+        "name": "KERTA SANA",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "GUNUNG SUGIH",
+        "lat": -4.025634991137521,
+        "lng": 104.68128405568258,
+        "postal": 32386
+    },
+    "032": {
+        "name": "BABAKAN LOA",
+        "lat": -5.547635564374284,
+        "lng": 105.02708100414097,
+        "postal": 35368
+    },
+    "033": {
+        "name": "PESAWARAN",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "TEBAJAWA",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "HARAPAN JAYA",
+        "lat": 3.926760880053383,
+        "lng": 98.23513965356679,
+        "postal": 20776
+    }
+}

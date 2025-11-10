@@ -1,0 +1,38 @@
+{
+    "001": {
+        "name": "YAMBEN \/ BENERAF",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BETAF",
+        "lat": -2.4394493271429667,
+        "lng": 139.20332796006468,
+        "postal": 99370
+    },
+    "005": {
+        "name": "SUNUM \/ YAMNA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BETAF II \/ TAMNIR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BENERAF II \/ SIMAPDE",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SUNUM II",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BETAF III",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "RANCABOLANG",
+        "lat": -6.959779697436406,
+        "lng": 107.69319286453722,
+        "postal": 40294
+    },
+    "002": {
+        "name": "RANCANUMPANG",
+        "lat": -6.959806572110453,
+        "lng": 107.71204621128739,
+        "postal": 40294
+    },
+    "003": {
+        "name": "CISARANTEN KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "CIMINCRANG",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "001": {
+        "name": "SUNGAI DURIAN",
+        "lat": 1.5458428684589844,
+        "lng": 99.60622900951452,
+        "postal": 22754
+    },
+    "002": {
+        "name": "TANDIKEK",
+        "lat": 0.47514978764696525,
+        "lng": 99.36491349684597,
+        "postal": 22984
+    },
+    "003": {
+        "name": "TANDIKEK UTARA",
+        "lat": -0.4707442831249533,
+        "lng": 100.27554249218099,
+        "postal": 25574
+    },
+    "004": {
+        "name": "KAMPUANG TANJUANG KOTO MAMBANG SUNGAI DURIAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TANDIKEK SELATAN",
+        "lat": -0.5291414670749195,
+        "lng": 100.27023553638965,
+        "postal": 25574
+    },
+    "006": {
+        "name": "TANDIKEK BARAT",
+        "lat": -0.5062854096465697,
+        "lng": 100.23243693109781,
+        "postal": 25574
+    }
+}

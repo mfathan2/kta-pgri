@@ -1,0 +1,75 @@
+{
+    "001": {
+        "name": "RIMBA JAYA \/ GAYU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KAIME",
+        "lat": -6.556025802161091,
+        "lng": 139.72955563907536,
+        "postal": 99871
+    },
+    "003": {
+        "name": "T A I M\/PASUE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KOTIAK",
+        "lat": -6.4634173020080725,
+        "lng": 139.59037450744128,
+        "postal": 99871
+    },
+    "005": {
+        "name": "N O H O N",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KOTUP \/ XOTUP",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TOKOMPATU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MENYA",
+        "lat": -6.251449869753711,
+        "lng": 139.58286390874932,
+        "postal": 99871
+    },
+    "009": {
+        "name": "BAGARAM",
+        "lat": -6.2637139561184005,
+        "lng": 139.6492530501495,
+        "postal": 99871
+    },
+    "010": {
+        "name": "SEPOH",
+        "lat": -6.220108103857093,
+        "lng": 139.65260473068574,
+        "postal": 99871
+    },
+    "011": {
+        "name": "BAITATE",
+        "lat": -6.620521826667984,
+        "lng": 139.64689404240704,
+        "postal": 99871
+    },
+    "012": {
+        "name": "AFOGOMA",
+        "lat": -6.20755082009472,
+        "lng": 139.5820975925494,
+        "postal": 99871
+    },
+    "013": {
+        "name": "URUFU",
+        "lat": -6.441256,
+        "lng": 139.649445,
+        "postal": 99871
+    }
+}

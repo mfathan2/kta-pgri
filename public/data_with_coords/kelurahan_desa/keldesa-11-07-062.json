@@ -1,0 +1,158 @@
+{
+    "001": {
+        "name": "PANTE MEUTIA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUAK BIDOK",
+        "lat": 4.345979579818231,
+        "lng": 95.90547825254556,
+        "postal": 23652
+    },
+    "003": {
+        "name": "SUAK IE BEUSOU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUAK KEUMUDEE",
+        "lat": 4.300533901041141,
+        "lng": 95.94310625876717,
+        "postal": 23652
+    },
+    "005": {
+        "name": "ARONGAN",
+        "lat": 4.294095849347874,
+        "lng": 95.95765678006528,
+        "postal": 23652
+    },
+    "006": {
+        "name": "COT KUMBANG",
+        "lat": 4.2814810169624575,
+        "lng": 95.96043450284219,
+        "postal": 23652
+    },
+    "007": {
+        "name": "KEUB",
+        "lat": 4.293729344221608,
+        "lng": 96.00312827030542,
+        "postal": 23652
+    },
+    "008": {
+        "name": "PEURIBU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TEUPIN PEURAHO",
+        "lat": 5.244831412120927,
+        "lng": 96.23415123156781,
+        "postal": 24186
+    },
+    "010": {
+        "name": "UJONG BEUSA",
+        "lat": 4.301924893478681,
+        "lng": 95.96452672301712,
+        "postal": 23652
+    },
+    "011": {
+        "name": "KUBU",
+        "lat": 3.4289216853200513,
+        "lng": 97.81996471598008,
+        "postal": 24661
+    },
+    "012": {
+        "name": "SEUNEUBOK LHOONG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "DRIEN RAMPAK",
+        "lat": 4.1583534794737345,
+        "lng": 96.13158805600008,
+        "postal": 23617
+    },
+    "014": {
+        "name": "COT BULOH",
+        "lat": 4.322735186137663,
+        "lng": 95.9625105118074,
+        "postal": 23652
+    },
+    "015": {
+        "name": "SIMPANG PEUT",
+        "lat": 4.6226549259711485,
+        "lng": 97.89826357179774,
+        "postal": 24451
+    },
+    "016": {
+        "name": "RIMBA LANGGEH",
+        "lat": 4.351394299322626,
+        "lng": 95.93764073490328,
+        "postal": 23652
+    },
+    "017": {
+        "name": "SEUNEUBOK TEUNGOH",
+        "lat": 4.967835345729463,
+        "lng": 97.71390350575301,
+        "postal": 24455
+    },
+    "018": {
+        "name": "GUNONG PULO",
+        "lat": 4.388345272514235,
+        "lng": 95.93288943683339,
+        "postal": 23652
+    },
+    "019": {
+        "name": "KARANG HAMPA",
+        "lat": 4.4050249591262585,
+        "lng": 95.94010138371023,
+        "postal": 23652
+    },
+    "020": {
+        "name": "PEULANTEU LB",
+        "lat": 4.385254673732902,
+        "lng": 95.92577814253433,
+        "postal": 23652
+    },
+    "021": {
+        "name": "UJONG SIMPANG",
+        "lat": 4.350982352884491,
+        "lng": 95.95888711447112,
+        "postal": 23652
+    },
+    "022": {
+        "name": "PANTON MAKMUE",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "PANTON BAHAGIA",
+        "lat": 4.3299556135462005,
+        "lng": 95.96889937802308,
+        "postal": 23652
+    },
+    "024": {
+        "name": "COT JURUMUDI",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "ALUE SUNDAK",
+        "lat": 4.454579880241981,
+        "lng": 96.02616520608069,
+        "postal": 23654
+    },
+    "026": {
+        "name": "ALUE BAGOK",
+        "lat": 4.33092924015533,
+        "lng": 95.97618955718019,
+        "postal": 23652
+    },
+    "027": {
+        "name": "ALUE BATEE",
+        "lat": 4.792012103439075,
+        "lng": 97.8033633180245,
+        "postal": 24441
+    }
+}

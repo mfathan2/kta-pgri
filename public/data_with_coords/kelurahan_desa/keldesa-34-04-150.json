@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "BANGUN KERTO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "DONOKERTO",
+        "lat": -7.6595859127583115,
+        "lng": 110.37426279584753,
+        "postal": 55551
+    },
+    "003": {
+        "name": "GIRI KERTO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "WONO KERTO",
+        "lat": -4.592247409895351,
+        "lng": 105.18234806029294,
+        "postal": 34793
+    }
+}

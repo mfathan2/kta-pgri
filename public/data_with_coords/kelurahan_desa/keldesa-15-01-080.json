@@ -1,0 +1,91 @@
+{
+    "018": {
+        "name": "SUNGAI GELAMPEH",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "TANJUNG GENTING",
+        "lat": -3.537594651051238,
+        "lng": 102.12908857330773,
+        "postal": 38575
+    },
+    "024": {
+        "name": "SIMPANG TUTUP",
+        "lat": -1.9367374860605582,
+        "lng": 101.22496578996972,
+        "postal": 37162
+    },
+    "025": {
+        "name": "SIULAK TENANG",
+        "lat": -1.9111439981790534,
+        "lng": 101.29167272402991,
+        "postal": 37162
+    },
+    "026": {
+        "name": "KEL. SIULAK DERAS",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "DANAU TINGGI",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "SIULAK DERAS MUDIK",
+        "lat": -1.8854243478683723,
+        "lng": 101.30091199604144,
+        "postal": 37162
+    },
+    "029": {
+        "name": "SUNGAI BATU GANTIH",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "SUKO PANGKAT",
+        "lat": -1.9103147600850603,
+        "lng": 101.18525942397879,
+        "postal": 37162
+    },
+    "031": {
+        "name": "SUNGAI BETUNG HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "SUNGAI BETUNG MUDIK",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "SUNGAI BATU GANTIH HILIR",
+        "lat": -1.8810907658339948,
+        "lng": 101.27012896514057,
+        "postal": 37162
+    },
+    "034": {
+        "name": "BARU SUNGAI BETUNG MUDIK",
+        "lat": -1.8647585763332832,
+        "lng": 101.20649201280006,
+        "postal": 37162
+    },
+    "035": {
+        "name": "TANJUNG GENTING MUDIK",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "UJUNG LADANG",
+        "lat": -1.8565521182753773,
+        "lng": 101.27817793072889,
+        "postal": 37162
+    },
+    "037": {
+        "name": "AIR BETUNG",
+        "lat": -1.8764940841070978,
+        "lng": 101.20691977367862,
+        "postal": 37162
+    }
+}

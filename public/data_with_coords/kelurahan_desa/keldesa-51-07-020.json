@@ -1,0 +1,57 @@
+{
+    "001": {
+        "name": "TANGKUP",
+        "lat": -8.498957841260587,
+        "lng": 115.41507512212969,
+        "postal": 80864
+    },
+    "002": {
+        "name": "TALIBENG",
+        "lat": -8.498742180770416,
+        "lng": 115.43062274918613,
+        "postal": 80864
+    },
+    "003": {
+        "name": "TELAGATAWANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SIDEMEN",
+        "lat": -8.47090565220132,
+        "lng": 115.44857430061508,
+        "postal": 80864
+    },
+    "005": {
+        "name": "SINDU WATI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SANGKAN GUNUNG",
+        "lat": -8.46375813768441,
+        "lng": 115.43271187241209,
+        "postal": 80864
+    },
+    "007": {
+        "name": "LOKA SARI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KERTHA BUANA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TRI EKA BUANA",
+        "lat": -8.49108876787455,
+        "lng": 115.45394514712875,
+        "postal": 80864
+    },
+    "010": {
+        "name": "WISMA KERTA",
+        "lat": null,
+        "lng": null
+    }
+}

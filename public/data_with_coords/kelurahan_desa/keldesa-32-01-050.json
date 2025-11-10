@@ -1,0 +1,75 @@
+{
+    "004": {
+        "name": "CIAMPEA UDIK",
+        "lat": -6.613484605881565,
+        "lng": 106.68372478654415,
+        "postal": 16620
+    },
+    "008": {
+        "name": "CINANGKA",
+        "lat": -6.592839858165773,
+        "lng": 106.69835910734479,
+        "postal": 16620
+    },
+    "009": {
+        "name": "CIBUNTU",
+        "lat": -6.595069303912072,
+        "lng": 106.68548870661529,
+        "postal": 16620
+    },
+    "010": {
+        "name": "CICADAS",
+        "lat": -6.430879121876533,
+        "lng": 106.9275685277849,
+        "postal": 16964
+    },
+    "011": {
+        "name": "TEGAL WARU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BOJONG JENGKOL",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "CIHIDEUNG UDIK",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "CIHIDEUNG ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "CIBANTENG",
+        "lat": -6.556707414593582,
+        "lng": 106.71110063176904,
+        "postal": 16620
+    },
+    "016": {
+        "name": "BOJONG RANGKAS",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "CIBADAK",
+        "lat": -6.585823067146402,
+        "lng": 106.95629903955748,
+        "postal": 16831
+    },
+    "018": {
+        "name": "BENTENG",
+        "lat": 4.404301171000049,
+        "lng": 97.99001605525456,
+        "postal": 24452
+    },
+    "019": {
+        "name": "CIAMPEA",
+        "lat": -6.537914022270262,
+        "lng": 106.6893304540026,
+        "postal": 16620
+    }
+}

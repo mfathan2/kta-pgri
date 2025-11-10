@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "KEDATUAN",
+        "lat": -5.15299301156466,
+        "lng": 105.10455519390601,
+        "postal": 34162
+    },
+    "002": {
+        "name": "BINJAI AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "RENGAS",
+        "lat": -5.127341555328983,
+        "lng": 105.15756453526244,
+        "postal": 34162
+    },
+    "004": {
+        "name": "KESUMADADI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "GORAS JAYA",
+        "lat": -5.098588068581767,
+        "lng": 105.12889617903642,
+        "postal": 34162
+    },
+    "006": {
+        "name": "SINAR BANTEN\/BEKRI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KESUMA JAYA",
+        "lat": -5.078077207579622,
+        "lng": 105.16832827740936,
+        "postal": 34162
+    },
+    "008": {
+        "name": "BANGUNSARI",
+        "lat": -7.430287284680191,
+        "lng": 108.55385669921202,
+        "postal": 46382
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "TITI AKAR",
+        "lat": 2.0424325679471624,
+        "lng": 101.50218400900353,
+        "postal": 28782
+    },
+    "002": {
+        "name": "TANJUNG MEDANG",
+        "lat": 0.9124116040863326,
+        "lng": 103.135081919769,
+        "postal": 28755
+    },
+    "003": {
+        "name": "TELUK RHU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TANJUNG PUNAK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KADUR",
+        "lat": 2.0391245800143345,
+        "lng": 101.70601687736666,
+        "postal": 28782
+    },
+    "006": {
+        "name": "HUTAN AYU",
+        "lat": 1.9765640064588712,
+        "lng": 101.60111217617653,
+        "postal": 28782
+    },
+    "007": {
+        "name": "SUKADAMAI",
+        "lat": 3.653060463866913,
+        "lng": 96.98227276924942,
+        "postal": 23762
+    },
+    "008": {
+        "name": "PUTRI SEMBILAN",
+        "lat": null,
+        "lng": null
+    }
+}

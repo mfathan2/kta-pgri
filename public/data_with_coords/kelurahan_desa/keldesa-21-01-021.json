@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "SUNGAI UNGAR UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TANJUNG BERLIAN KOTA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TELUK RADANG",
+        "lat": 0.8315451264629058,
+        "lng": 103.41711618818671,
+        "postal": 29662
+    },
+    "007": {
+        "name": "TANJUNG BERLIAN BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PERAYUN",
+        "lat": 0.8690246388021592,
+        "lng": 103.4024734003854,
+        "postal": 29662
+    }
+}

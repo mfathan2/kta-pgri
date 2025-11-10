@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "PEBATUAN",
+        "lat": 0.4504995434000466,
+        "lng": 101.50740558883209,
+        "postal": 28286
+    },
+    "002": {
+        "name": "SIALANG RAMPAI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MENTANGOR",
+        "lat": 0.4444211168270394,
+        "lng": 101.54559153825953,
+        "postal": 28286
+    },
+    "004": {
+        "name": "PEMATANG KAPAU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KULIM",
+        "lat": 0.49061841787981747,
+        "lng": 101.57787034798966,
+        "postal": 28286
+    }
+}

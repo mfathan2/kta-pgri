@@ -1,0 +1,73 @@
+{
+    "001": {
+        "name": "SEI MERANTI DARUSSALAM",
+        "lat": 1.4575575,
+        "lng": 100.4630025,
+        "postal": 28983
+    },
+    "002": {
+        "name": "AKAR BELINGKAR",
+        "lat": 1.4575575,
+        "lng": 100.4630025,
+        "postal": 28983
+    },
+    "003": {
+        "name": "SEI MERANTI",
+        "lat": 1.5764776854698994,
+        "lng": 100.39368463951254,
+        "postal": 21466
+    },
+    "004": {
+        "name": "SEI TAPAH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TANJUNG MEDAN",
+        "lat": 1.0886540861979375,
+        "lng": 99.3557629945066,
+        "postal": 22775
+    },
+    "006": {
+        "name": "TANGGA BATU",
+        "lat": 2.765179659322629,
+        "lng": 99.09083759289113,
+        "postal": 21178
+    },
+    "007": {
+        "name": "TANJUNG MEDAN BARAT",
+        "lat": 1.4575575,
+        "lng": 100.4630025,
+        "postal": 28983
+    },
+    "008": {
+        "name": "TANJUNG SARI",
+        "lat": 3.2253969925077417,
+        "lng": 97.91092580700004,
+        "postal": 24677
+    },
+    "009": {
+        "name": "PONDOK KRESEK",
+        "lat": 1.5509715,
+        "lng": 100.4864094,
+        "postal": 28983
+    },
+    "010": {
+        "name": "PERKEBUNAN TANJUNG MEDAN",
+        "lat": 1.4575575,
+        "lng": 100.4630025,
+        "postal": 28983
+    },
+    "011": {
+        "name": "SRI KAYANGAN",
+        "lat": 1.5132985,
+        "lng": 100.5351704,
+        "postal": 28983
+    },
+    "012": {
+        "name": "TANJUNG MEDAN UTARA",
+        "lat": 1.4575575,
+        "lng": 100.4630025,
+        "postal": 28983
+    }
+}

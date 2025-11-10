@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "BUYUNGON",
+        "lat": 1.1537478602472588,
+        "lng": 124.58280525764312,
+        "postal": 95957
+    },
+    "002": {
+        "name": "RANOYAPO",
+        "lat": 0.961283538839918,
+        "lng": 124.48739459217654,
+        "postal": 95944
+    },
+    "003": {
+        "name": "UWURAN SATU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "UWURAN DUA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LEWET",
+        "lat": 1.1843883032115878,
+        "lng": 124.58005843425006,
+        "postal": 95957
+    },
+    "006": {
+        "name": "RANOKETANG TUA",
+        "lat": 1.1257162548226889,
+        "lng": 124.61073901373217,
+        "postal": 95957
+    },
+    "007": {
+        "name": "BITUNG",
+        "lat": 1.1564814348236707,
+        "lng": 124.62370958956849,
+        "postal": 95957
+    },
+    "008": {
+        "name": "KILOMETER TIGA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "LABUAJA",
+        "lat": -4.9996664265957,
+        "lng": 120.1217100104114,
+        "postal": 92767
+    },
+    "002": {
+        "name": "LEBBOTENGNGAE",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LAIYA",
+        "lat": -5.06054463718266,
+        "lng": 119.83117528934181,
+        "postal": 90524
+    },
+    "004": {
+        "name": "CENRANA BARU",
+        "lat": -4.978925347128329,
+        "lng": 119.8275402336149,
+        "postal": 90524
+    },
+    "005": {
+        "name": "LIMAM POCCOE",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "ROMPE GADING",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BAJI PAMAI",
+        "lat": -4.990732351750667,
+        "lng": 119.5532866643345,
+        "postal": 90516
+    }
+}

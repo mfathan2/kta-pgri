@@ -1,0 +1,32 @@
+{
+    "01": {
+        "name": "KAB. ADM. KEP. SERIBU",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA ADM. JAKARTA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "72": {
+        "name": "KOTA ADM. JAKARTA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "73": {
+        "name": "KOTA ADM. JAKARTA PUSAT",
+        "lat": null,
+        "lng": null
+    },
+    "74": {
+        "name": "KOTA ADM. JAKARTA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "75": {
+        "name": "KOTA ADM. JAKARTA UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

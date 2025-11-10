@@ -1,0 +1,114 @@
+{
+    "001": {
+        "name": "DAMAK TOLONG BUHO",
+        "lat": 3.28516904766195,
+        "lng": 98.8988554234881,
+        "postal": 20984
+    },
+    "002": {
+        "name": "GUDANG GARAM",
+        "lat": 3.2662438827373355,
+        "lng": 98.89973294799162,
+        "postal": 20984
+    },
+    "003": {
+        "name": "DOLOK MASANGO",
+        "lat": 3.2692624894361373,
+        "lng": 98.92679473937592,
+        "postal": 20984
+    },
+    "004": {
+        "name": "SARANG GITING HULU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PEGAJAHAN HULU",
+        "lat": 3.291621550655787,
+        "lng": 98.92223469098369,
+        "postal": 20984
+    },
+    "006": {
+        "name": "BINTANG BAYU",
+        "lat": 3.2992890406923547,
+        "lng": 98.92978655361546,
+        "postal": 20984
+    },
+    "007": {
+        "name": "PEGAJAHAN KAHAN",
+        "lat": 3.2956026379881433,
+        "lng": 98.93160322138097,
+        "postal": 20984
+    },
+    "008": {
+        "name": "SIAHAP",
+        "lat": 3.296152508362116,
+        "lng": 98.93617082615523,
+        "postal": 20984
+    },
+    "009": {
+        "name": "BANDAR MAGODANG",
+        "lat": 3.297151308250058,
+        "lng": 98.94374820287506,
+        "postal": 20984
+    },
+    "010": {
+        "name": "SARANG GITING KAHAN",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KAMPUNG KRISTEN",
+        "lat": 3.285171726300385,
+        "lng": 98.95806929190101,
+        "postal": 20984
+    },
+    "012": {
+        "name": "UJUNG NEGERI HULU",
+        "lat": 3.2928800608000643,
+        "lng": 98.95778292420006,
+        "postal": 20984
+    },
+    "013": {
+        "name": "UJUNG NEGERI KAHAN",
+        "lat": 3.2963565774675785,
+        "lng": 98.97862161809097,
+        "postal": 20984
+    },
+    "014": {
+        "name": "BANDAR NEGERI",
+        "lat": 3.2836849684369063,
+        "lng": 98.93748526358871,
+        "postal": 20984
+    },
+    "015": {
+        "name": "MARIHAT DOLOK",
+        "lat": 2.8244653925211725,
+        "lng": 99.10156093409867,
+        "postal": 21173
+    },
+    "016": {
+        "name": "HUTA DURIAN",
+        "lat": 3.307169916181868,
+        "lng": 98.93536971445461,
+        "postal": 20984
+    },
+    "017": {
+        "name": "BANDAR PINANG KEBUN",
+        "lat": 3.291543602325293,
+        "lng": 98.90846625467479,
+        "postal": 20984
+    },
+    "018": {
+        "name": "BANDAR PINANG RAMBE",
+        "lat": 3.324625295242472,
+        "lng": 98.90532130715913,
+        "postal": 20984
+    },
+    "019": {
+        "name": "PANOMBEAN",
+        "lat": 3.320087453473739,
+        "lng": 98.96656382373692,
+        "postal": 20984
+    }
+}

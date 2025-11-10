@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "MAMPUN BARU",
+        "lat": -2.1302410572724244,
+        "lng": 102.35628767832868,
+        "postal": 37318
+    },
+    "002": {
+        "name": "PINANG MERAH",
+        "lat": -2.1176599764936683,
+        "lng": 102.40371420064996,
+        "postal": 37318
+    },
+    "003": {
+        "name": "KARANG ANYAR",
+        "lat": 3.984604765735588,
+        "lng": 96.54967338890084,
+        "postal": 23662
+    },
+    "004": {
+        "name": "SIMPANG LIMBUR MERANGIN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LIMBUR MERANGIN",
+        "lat": -2.0202181069739655,
+        "lng": 102.41443809581135,
+        "postal": 37318
+    },
+    "006": {
+        "name": "TANJUNG LAMIN",
+        "lat": -2.065523870885972,
+        "lng": 102.36034965187002,
+        "postal": 37318
+    },
+    "007": {
+        "name": "PAPIT",
+        "lat": -2.0413580386955186,
+        "lng": 102.46103095937906,
+        "postal": 37318
+    },
+    "008": {
+        "name": "PULAU TUJUH",
+        "lat": null,
+        "lng": null
+    }
+}

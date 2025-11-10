@@ -1,0 +1,94 @@
+{
+    "001": {
+        "name": "TANJUNG KAPAL",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BATU PANJANG",
+        "lat": 1.7123389785637857,
+        "lng": 101.50387486050532,
+        "postal": 28781
+    },
+    "003": {
+        "name": "TERKUL",
+        "lat": 1.6961482563713153,
+        "lng": 101.56713087923463,
+        "postal": 28781
+    },
+    "004": {
+        "name": "PERGAM",
+        "lat": 1.7169088657248557,
+        "lng": 101.65397895604666,
+        "postal": 28781
+    },
+    "005": {
+        "name": "TELUK LECAH",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SEI CINGAM",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PANGKALAN NYIRIH",
+        "lat": 1.9507122478873704,
+        "lng": 101.71973003550707,
+        "postal": 28781
+    },
+    "008": {
+        "name": "HUTAN PANJANG",
+        "lat": 1.9827664815512511,
+        "lng": 101.67877205622597,
+        "postal": 28781
+    },
+    "014": {
+        "name": "MAKERUH",
+        "lat": 2.01864776486471,
+        "lng": 101.74382479523442,
+        "postal": 28781
+    },
+    "015": {
+        "name": "SUKARJO MESIM",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PARIT KEBUMEN",
+        "lat": 1.8966408646026116,
+        "lng": 101.69452555687188,
+        "postal": 28781
+    },
+    "017": {
+        "name": "DARUL AMAN",
+        "lat": 3.3865622733333773,
+        "lng": 97.9056433258334,
+        "postal": 24676
+    },
+    "018": {
+        "name": "SRI TANJUNG",
+        "lat": 1.7992969275000474,
+        "lng": 101.73794001318156,
+        "postal": 28781
+    },
+    "019": {
+        "name": "PANCUR JAYA",
+        "lat": 1.9187292220931744,
+        "lng": 101.70099855581374,
+        "postal": 28781
+    },
+    "020": {
+        "name": "PANGKALAN PINANG",
+        "lat": 1.94982551856127,
+        "lng": 101.7006765421226,
+        "postal": 28781
+    },
+    "021": {
+        "name": "DUNGUN BARU",
+        "lat": 1.9181457900408643,
+        "lng": 101.67603612887086,
+        "postal": 28781
+    }
+}

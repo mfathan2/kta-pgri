@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "UJUNGPANDAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KARANGANYAR",
+        "lat": -7.193902633862698,
+        "lng": 106.65561136375186,
+        "postal": 43170
+    },
+    "003": {
+        "name": "GUWOSOBOKERTO",
+        "lat": -6.7637428501121635,
+        "lng": 110.70126982119446,
+        "postal": 59464
+    },
+    "004": {
+        "name": "KEDUNGSARIMULYO",
+        "lat": -6.784376844304827,
+        "lng": 110.70642575792083,
+        "postal": 59464
+    },
+    "005": {
+        "name": "BUGO",
+        "lat": -6.77592870860788,
+        "lng": 110.71159588867843,
+        "postal": 59464
+    },
+    "006": {
+        "name": "WELAHAN",
+        "lat": -6.782085949719381,
+        "lng": 110.72369000669997,
+        "postal": 59464
+    },
+    "007": {
+        "name": "GEDANGAN",
+        "lat": 2.943213480547534,
+        "lng": 99.57095443542839,
+        "postal": 21265
+    },
+    "008": {
+        "name": "KETILENGSINGOLELO",
+        "lat": -6.775020405635126,
+        "lng": 110.73046299782098,
+        "postal": 59464
+    },
+    "009": {
+        "name": "KALIPUCANG WETAN",
+        "lat": -6.760941990882618,
+        "lng": 110.72621480737071,
+        "postal": 59464
+    },
+    "010": {
+        "name": "KALIPUCANG KULON",
+        "lat": -6.759869005342415,
+        "lng": 110.71761352460285,
+        "postal": 59464
+    },
+    "011": {
+        "name": "GIDANGELO",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KENDENGSIDIALIT",
+        "lat": -6.767312490086279,
+        "lng": 110.70752603843529,
+        "postal": 59464
+    },
+    "013": {
+        "name": "SIDIGEDE",
+        "lat": -6.757366445751747,
+        "lng": 110.7010921321647,
+        "postal": 59464
+    },
+    "014": {
+        "name": "TELUKWETAN",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "BRANTAKSEKARJATI",
+        "lat": null,
+        "lng": null
+    }
+}

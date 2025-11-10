@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "MASSALIMA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUKAJERUK",
+        "lat": -5.5646410847372545,
+        "lng": 114.43873913512273,
+        "postal": 69492
+    },
+    "003": {
+        "name": "KARAMIAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MASAKAMBING",
+        "lat": -5.443564872160872,
+        "lng": 114.4231620642989,
+        "postal": 69492
+    }
+}

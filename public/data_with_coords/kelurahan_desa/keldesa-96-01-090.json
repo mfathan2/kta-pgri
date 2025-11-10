@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "KARANG SENANG",
+        "lat": -4.462849734532419,
+        "lng": 136.8825877612468,
+        "postal": 99969
+    },
+    "002": {
+        "name": "KUALA KENCANA",
+        "lat": -4.42212200973751,
+        "lng": 136.8513204580046,
+        "postal": 99969
+    },
+    "003": {
+        "name": "UTIKINI BARU",
+        "lat": -4.466214189224093,
+        "lng": 136.8175690057414,
+        "postal": 99969
+    },
+    "004": {
+        "name": "BHINTUKA",
+        "lat": -4.448069167837102,
+        "lng": 136.8255013945676,
+        "postal": 99969
+    },
+    "005": {
+        "name": "PIOKA KENCANA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MIMIKA GUNUNG",
+        "lat": -4.414484792005804,
+        "lng": 136.95186067888173,
+        "postal": 99969
+    },
+    "007": {
+        "name": "KARYA KENCANA",
+        "lat": -4.470092164120786,
+        "lng": 136.8741489872335,
+        "postal": 99969
+    },
+    "008": {
+        "name": "JIMBI",
+        "lat": -4.482009515926781,
+        "lng": 136.8567822564391,
+        "postal": 99969
+    },
+    "009": {
+        "name": "UTIKINI II",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "UTIKINI III",
+        "lat": null,
+        "lng": null
+    }
+}

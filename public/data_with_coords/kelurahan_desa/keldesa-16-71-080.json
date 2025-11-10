@@ -1,0 +1,40 @@
+{
+    "002": {
+        "name": "SUKABANGUN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUKAJAYA",
+        "lat": -3.0476754144090394,
+        "lng": 102.96591944159096,
+        "postal": 30772
+    },
+    "004": {
+        "name": "SUKARAMI",
+        "lat": -4.059806758047565,
+        "lng": 103.91367079771436,
+        "postal": 32156
+    },
+    "008": {
+        "name": "KEBUNBUNGA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TALANGBETUTU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUKODADI",
+        "lat": -4.255076100377727,
+        "lng": 104.54497311282228,
+        "postal": 32360
+    },
+    "011": {
+        "name": "TALANGJAMBE",
+        "lat": null,
+        "lng": null
+    }
+}

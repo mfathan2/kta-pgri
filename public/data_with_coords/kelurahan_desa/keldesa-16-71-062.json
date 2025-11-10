@@ -1,0 +1,33 @@
+{
+    "001": {
+        "name": "SEPULUH ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SEBELAS ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KUTOBATU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "DUKU",
+        "lat": -1.2159064947359615,
+        "lng": 100.49951519716315,
+        "postal": 25654
+    },
+    "005": {
+        "name": "SEMBILAN ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "DELAPAN ILIR",
+        "lat": null,
+        "lng": null
+    }
+}

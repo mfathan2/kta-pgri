@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "CIBUNIAN",
+        "lat": -6.697279068497079,
+        "lng": 106.62621682853745,
+        "postal": 16812
+    },
+    "002": {
+        "name": "PURWABAKTI",
+        "lat": -6.716302568923884,
+        "lng": 106.63208191068757,
+        "postal": 16812
+    },
+    "003": {
+        "name": "CIASMARA",
+        "lat": -6.6961241460022345,
+        "lng": 106.65479210496295,
+        "postal": 16812
+    },
+    "004": {
+        "name": "CIASIHAN",
+        "lat": -6.703383695061745,
+        "lng": 106.67284883491654,
+        "postal": 16812
+    },
+    "005": {
+        "name": "GUNUNG SARI",
+        "lat": -0.012861058272677766,
+        "lng": 101.34983569031823,
+        "postal": 28471
+    },
+    "006": {
+        "name": "GUNUNG BUNDER II",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "GUNUNG BUNDER 1",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "CIBENING",
+        "lat": -6.631528960415426,
+        "lng": 106.67576663157593,
+        "postal": 16812
+    },
+    "009": {
+        "name": "GUNUNG PICUNG",
+        "lat": -6.679826291573758,
+        "lng": 106.68096870400312,
+        "postal": 16812
+    },
+    "010": {
+        "name": "CIBITUNG KULON",
+        "lat": -6.661325073142072,
+        "lng": 106.64083122709044,
+        "postal": 16812
+    },
+    "011": {
+        "name": "CIBITUNG WETAN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PAMIJAHAN",
+        "lat": -6.644324126227046,
+        "lng": 106.65088148596617,
+        "postal": 16812
+    },
+    "013": {
+        "name": "PASAREAN",
+        "lat": -6.6381818361793625,
+        "lng": 106.65870141119126,
+        "postal": 16812
+    },
+    "014": {
+        "name": "GUNUNG MENYAN",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "CIMAYANG",
+        "lat": -6.6101504545265755,
+        "lng": 106.66605653302663,
+        "postal": 16812
+    }
+}

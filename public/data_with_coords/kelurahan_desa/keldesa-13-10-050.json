@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "PAKAN RABAA",
+        "lat": -1.4370280572036407,
+        "lng": 101.01003029228137,
+        "postal": 27775
+    },
+    "002": {
+        "name": "PAKAN RABAA TIMUR",
+        "lat": -1.2006180973323715,
+        "lng": 101.0907784473039,
+        "postal": 27775
+    },
+    "003": {
+        "name": "PAKAN RABAA UTARA",
+        "lat": -1.35428258204109,
+        "lng": 100.952239876546,
+        "postal": 27775
+    },
+    "004": {
+        "name": "PAKAN RABAA TENGAH",
+        "lat": -1.4133313440638742,
+        "lng": 101.001405265163,
+        "postal": 27775
+    },
+    "005": {
+        "name": "PAKAN RABAA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PAKAN RABAA UTARA DUO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BALUN PAKAN RABAA TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BATANG LOLO",
+        "lat": null,
+        "lng": null
+    }
+}

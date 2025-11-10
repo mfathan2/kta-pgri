@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "SEPASO",
+        "lat": 0.7730138406107344,
+        "lng": 117.56976431760769,
+        "postal": 75618
+    },
+    "002": {
+        "name": "TEPIAN LANGSAT",
+        "lat": 0.8451650072380386,
+        "lng": 117.35539813929766,
+        "postal": 75618
+    },
+    "003": {
+        "name": "TEBANGAN LEMBAK",
+        "lat": 0.9088428969827688,
+        "lng": 117.46167086733055,
+        "postal": 75618
+    },
+    "004": {
+        "name": "KERAITAN",
+        "lat": 0.8159535373333809,
+        "lng": 117.56962744254395,
+        "postal": 75618
+    },
+    "005": {
+        "name": "SEKERAT",
+        "lat": 0.7609320003492844,
+        "lng": 117.74889549117934,
+        "postal": 75618
+    },
+    "006": {
+        "name": "MUARA BENGALON",
+        "lat": 0.6089569990403993,
+        "lng": 117.65054521866092,
+        "postal": 75618
+    },
+    "007": {
+        "name": "SEPASO TIMUR",
+        "lat": 0.7406392838381881,
+        "lng": 117.60171618275156,
+        "postal": 75618
+    },
+    "008": {
+        "name": "SEPASO SELATAN",
+        "lat": 0.6414870813538064,
+        "lng": 117.58686540914428,
+        "postal": 75618
+    },
+    "009": {
+        "name": "TEPIAN BARU",
+        "lat": 0.7356560955066506,
+        "lng": 117.26505610856312,
+        "postal": 75618
+    },
+    "010": {
+        "name": "TEPIAN INDAH",
+        "lat": 0.6734106749660855,
+        "lng": 117.30184195689056,
+        "postal": 75618
+    },
+    "011": {
+        "name": "SEPASO BARAT",
+        "lat": 0.7629013034816614,
+        "lng": 117.53897049865256,
+        "postal": 75618
+    },
+    "012": {
+        "name": "DESA PERSIAPAN TEPIAN BUDAYA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "DESA PERSIAPAN SEKURAU ATAS",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "DESA PERSIAPAN TEPIAN MADANI",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "DESA PERSIAPAN TEPIAN RAYA",
+        "lat": null,
+        "lng": null
+    }
+}

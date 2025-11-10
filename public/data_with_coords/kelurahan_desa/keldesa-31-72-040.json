@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "PINANG RANTI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MAKASAR",
+        "lat": -6.277415455097199,
+        "lng": 106.87928907933566,
+        "postal": 13570
+    },
+    "003": {
+        "name": "KEBON PALA",
+        "lat": -6.253584011419434,
+        "lng": 106.8797718931498,
+        "postal": 13650
+    },
+    "004": {
+        "name": "HALIM PERDANA KUSUMAH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "CIPINANG MELAYU",
+        "lat": -6.250555003602033,
+        "lng": 106.90544130051822,
+        "postal": 13620
+    }
+}

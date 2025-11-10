@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "SIMPANG TIGA",
+        "lat": 3.410667061125976,
+        "lng": 97.10185930757784,
+        "postal": 23753
+    },
+    "002": {
+        "name": "SEJAHTERA",
+        "lat": 3.2908085786765175,
+        "lng": 97.95844784679419,
+        "postal": 24673
+    },
+    "003": {
+        "name": "PANGKALAN BUTON",
+        "lat": -1.237410013657911,
+        "lng": 109.97250557682662,
+        "postal": 78852
+    },
+    "004": {
+        "name": "SUTRA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BENAWAI AGUNG",
+        "lat": -1.1755255704426666,
+        "lng": 109.98560053476238,
+        "postal": 78852
+    },
+    "006": {
+        "name": "HARAPAN MULIA",
+        "lat": -3.0533036869766974,
+        "lng": 104.57554720513963,
+        "postal": 31178
+    },
+    "007": {
+        "name": "SEDAHAN JAYA",
+        "lat": -1.191326979590001,
+        "lng": 110.0744902226577,
+        "postal": 78852
+    },
+    "008": {
+        "name": "GUNUNG SEMBILAN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PAMPANG HARAPAN",
+        "lat": -1.269285563148404,
+        "lng": 109.98729300785523,
+        "postal": 78852
+    },
+    "010": {
+        "name": "RIAM BERASAPJAYA",
+        "lat": null,
+        "lng": null
+    }
+}

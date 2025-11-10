@@ -1,0 +1,111 @@
+{
+    "001": {
+        "name": "SEUNEUBOK BARO",
+        "lat": 4.9975070712500465,
+        "lng": 97.59539671359462,
+        "postal": 24459
+    },
+    "002": {
+        "name": "PANTON BILI",
+        "lat": 3.2066455110000542,
+        "lng": 97.29085644550005,
+        "postal": 23755
+    },
+    "003": {
+        "name": "BLANG SAMA GADENG",
+        "lat": 5.1611977847299295,
+        "lng": 96.45885752468396,
+        "postal": 24265
+    },
+    "004": {
+        "name": "COT LEUBENG",
+        "lat": 5.171829896603821,
+        "lng": 96.45367424052833,
+        "postal": 24265
+    },
+    "005": {
+        "name": "BANTAYAN",
+        "lat": 5.022245834081298,
+        "lng": 97.6565920530626,
+        "postal": 24467
+    },
+    "006": {
+        "name": "KUTA RUSEP",
+        "lat": 5.165954047067618,
+        "lng": 96.46679919798653,
+        "postal": 24265
+    },
+    "007": {
+        "name": "G A R O T",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "GAMPONG BLANG",
+        "lat": 5.110642832575436,
+        "lng": 97.53009762908313,
+        "postal": 24465
+    },
+    "009": {
+        "name": "MNS TEUNGOH",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PANDRAH JANENG",
+        "lat": 5.176851210695414,
+        "lng": 96.47131244527826,
+        "postal": 24265
+    },
+    "011": {
+        "name": "PANDRAH KANDEH",
+        "lat": 5.183987056483193,
+        "lng": 96.47333811311242,
+        "postal": 24265
+    },
+    "012": {
+        "name": "MNS. REUDEUP",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "ALUE IGEUH",
+        "lat": 5.191190277384665,
+        "lng": 96.46006098078024,
+        "postal": 24265
+    },
+    "014": {
+        "name": "LHOK DAGANG",
+        "lat": 5.187378676152825,
+        "lng": 96.46961743743067,
+        "postal": 24265
+    },
+    "015": {
+        "name": "LANCOK ULIM",
+        "lat": 5.191903481937548,
+        "lng": 96.47876251858338,
+        "postal": 24265
+    },
+    "016": {
+        "name": "NASE ME",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "PANTON",
+        "lat": 4.444019104335813,
+        "lng": 96.02951931905119,
+        "postal": 23654
+    },
+    "018": {
+        "name": "UTEUN KRUET",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "NASE BARAT",
+        "lat": 5.191001546853709,
+        "lng": 96.47244538685368,
+        "postal": 24265
+    }
+}

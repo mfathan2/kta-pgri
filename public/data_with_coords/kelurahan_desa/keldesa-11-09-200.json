@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "TANJONG KRUENG",
+        "lat": 5.3192384226565395,
+        "lng": 96.0414533791832,
+        "postal": 24182
+    },
+    "002": {
+        "name": "MNS PEUKAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "GAMPONG ASAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BLANG ASAN",
+        "lat": 5.380201785083383,
+        "lng": 95.95505387256254,
+        "postal": 24111
+    },
+    "005": {
+        "name": "BLOK SAWAH",
+        "lat": 5.376639343566715,
+        "lng": 95.9590396039334,
+        "postal": 24114
+    },
+    "006": {
+        "name": "PANTE TEUNGOH",
+        "lat": 5.38090575800005,
+        "lng": 95.96404727103926,
+        "postal": 24114
+    },
+    "007": {
+        "name": "KRAMAT DALAM",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KRAMAT LUAR",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LAMPOH KRUENG",
+        "lat": 5.385192892278621,
+        "lng": 95.95191170772864,
+        "postal": 24119
+    },
+    "010": {
+        "name": "PASI PEUKAN BARO",
+        "lat": 5.404158065375051,
+        "lng": 95.9381843723056,
+        "postal": 24113
+    },
+    "011": {
+        "name": "PASI RAWA",
+        "lat": 5.394105924088046,
+        "lng": 95.95135369454403,
+        "postal": 24116
+    },
+    "012": {
+        "name": "KUALA PIDIE",
+        "lat": 5.389171355238143,
+        "lng": 95.96184225957147,
+        "postal": 24112
+    },
+    "013": {
+        "name": "BLOK BENGKEL",
+        "lat": 5.385308175914335,
+        "lng": 95.96342969362865,
+        "postal": 24118
+    },
+    "014": {
+        "name": "BENTENG",
+        "lat": 4.404301171000049,
+        "lng": 97.99001605525456,
+        "postal": 24452
+    },
+    "015": {
+        "name": "BLANG PASEH",
+        "lat": 5.374465767596008,
+        "lng": 95.96845775153038,
+        "postal": 24119
+    }
+}

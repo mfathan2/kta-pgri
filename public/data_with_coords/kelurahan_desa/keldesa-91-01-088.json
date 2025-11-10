@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "OTOWERI",
+        "lat": -2.7116463834801006,
+        "lng": 132.9298097259575,
+        "postal": 98033
+    },
+    "002": {
+        "name": "MBIMA JAYA",
+        "lat": -2.7904422651464826,
+        "lng": 132.91147468933866,
+        "postal": 98033
+    },
+    "003": {
+        "name": "WARISA MULIA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BOMBERAY VII (UPT) \/ WONODADI MULYA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TOMAGE",
+        "lat": -2.7175865607798984,
+        "lng": 133.01704170804197,
+        "postal": 98033
+    },
+    "006": {
+        "name": "WAMOSAN",
+        "lat": -2.6126905,
+        "lng": 133.061599,
+        "postal": 98033
+    },
+    "007": {
+        "name": "WAMMAR",
+        "lat": -2.8401758584793844,
+        "lng": 133.00981793778982,
+        "postal": 98033
+    },
+    "008": {
+        "name": "WASA MULYA",
+        "lat": -2.8646542418637004,
+        "lng": 133.12307056347356,
+        "postal": 98033
+    },
+    "009": {
+        "name": "SYENA SALAWIR",
+        "lat": null,
+        "lng": null
+    }
+}

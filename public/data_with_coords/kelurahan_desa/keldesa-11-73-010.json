@@ -1,0 +1,95 @@
+{
+    "007": {
+        "name": "BUKET MEUDANG ARA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MATANG SEUTUI",
+        "lat": 4.4393642975789955,
+        "lng": 98.00815721249127,
+        "postal": 24411
+    },
+    "010": {
+        "name": "BUKET PULO",
+        "lat": 4.43948805919449,
+        "lng": 97.99837110094452,
+        "postal": 24411
+    },
+    "011": {
+        "name": "MATANG PANYANG",
+        "lat": 5.0241414668092075,
+        "lng": 97.66273426483974,
+        "postal": 24467
+    },
+    "012": {
+        "name": "SIMPANG WIE",
+        "lat": 4.447606409724687,
+        "lng": 97.99776643834792,
+        "postal": 24411
+    },
+    "013": {
+        "name": "BUKET RATA",
+        "lat": 4.423946996990079,
+        "lng": 97.99847836378082,
+        "postal": 24411
+    },
+    "014": {
+        "name": "BUKET MEUTUAH",
+        "lat": 4.418876134778812,
+        "lng": 98.0294684557788,
+        "postal": 24411
+    },
+    "015": {
+        "name": "ALUE MERBAU",
+        "lat": 4.4264391837333825,
+        "lng": 98.02120198276675,
+        "postal": 24411
+    },
+    "016": {
+        "name": "MATANG CEUNGAI",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "SEUNEUBOK ANTARA",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "ALUE PINEUNG",
+        "lat": 4.442866055381406,
+        "lng": 98.01249409408481,
+        "postal": 24411
+    },
+    "019": {
+        "name": "SUKAREJO",
+        "lat": 2.4347915328841045,
+        "lng": 98.00929402153626,
+        "postal": 24794
+    },
+    "020": {
+        "name": "CINTA RAJA",
+        "lat": 4.413520801650185,
+        "lng": 98.20507406960336,
+        "postal": 24470
+    },
+    "021": {
+        "name": "SUNGAI LUENG",
+        "lat": 4.50550308272922,
+        "lng": 98.04444046832259,
+        "postal": 24411
+    },
+    "022": {
+        "name": "ALUE PINEUNG TIMUE",
+        "lat": 4.4364226979189665,
+        "lng": 98.01624076919826,
+        "postal": 24411
+    },
+    "023": {
+        "name": "KAPA",
+        "lat": 5.19885031270243,
+        "lng": 96.81624487495245,
+        "postal": 24267
+    }
+}

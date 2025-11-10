@@ -1,0 +1,42 @@
+{
+    "010": {
+        "name": "PULAU TERNATE",
+        "lat": 0.7607769447262387,
+        "lng": 127.31991713596723
+    },
+    "011": {
+        "name": "MOTI",
+        "lat": 0.4347650457572944,
+        "lng": 127.41003734073556
+    },
+    "012": {
+        "name": "PULAU BATANG DUA",
+        "lat": 1.337550575256855,
+        "lng": 126.37428254241249
+    },
+    "013": {
+        "name": "PULAU HIRI",
+        "lat": 0.9090252949971154,
+        "lng": 127.31593937865117
+    },
+    "014": {
+        "name": "TERNATE BARAT",
+        "lat": 0.813992,
+        "lng": 127.303341
+    },
+    "020": {
+        "name": "TERNATE SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "TERNATE TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "TERNATE UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

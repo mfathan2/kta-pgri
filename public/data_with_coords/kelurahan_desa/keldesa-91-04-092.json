@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "MASYETA",
+        "lat": -1.527561748372869,
+        "lng": 133.19737534788803,
+        "postal": 98162
+    },
+    "002": {
+        "name": "MESTOFU",
+        "lat": -1.4889556067264142,
+        "lng": 133.1711456142862,
+        "postal": 98162
+    },
+    "003": {
+        "name": "KALIBIRU",
+        "lat": -1.4356547796739185,
+        "lng": 133.12108892999038,
+        "postal": 98162
+    },
+    "004": {
+        "name": "MESOMDA",
+        "lat": -1.518354747913875,
+        "lng": 133.23852648793186,
+        "postal": 98162
+    },
+    "005": {
+        "name": "MESUSUGA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MEYGERA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MEYOSA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MERMEY",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MEYAR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "ONOM",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MAYEFEB",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "ESNAM",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MAKWAFEB",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "MAKIRA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "IMUJ",
+        "lat": null,
+        "lng": null
+    }
+}

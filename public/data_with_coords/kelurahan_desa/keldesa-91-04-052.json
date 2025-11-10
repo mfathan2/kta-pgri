@@ -1,0 +1,77 @@
+{
+    "001": {
+        "name": "TUHIBA",
+        "lat": -1.9671249307701821,
+        "lng": 133.38100160835907,
+        "postal": 98145
+    },
+    "002": {
+        "name": "TISAIDA",
+        "lat": -1.8603812136480027,
+        "lng": 133.46090899416723,
+        "postal": 98145
+    },
+    "003": {
+        "name": "KUCIR",
+        "lat": -1.8661909226321534,
+        "lng": 133.37919741004168,
+        "postal": 98145
+    },
+    "004": {
+        "name": "SIBENA RAYA",
+        "lat": -1.9568417339615911,
+        "lng": 133.43665439378978,
+        "postal": 98145
+    },
+    "005": {
+        "name": "SIBENA PERMAI",
+        "lat": -2.0323022358336242,
+        "lng": 133.395403043296,
+        "postal": 98145
+    },
+    "006": {
+        "name": "MINCIMA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "AGOMEDA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "INYESTA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DUHUMENAU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "CUNDU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "WASSOWI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "USEMEBIJ \/ KUCIR 2",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "KALI BIRU",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "TITKAI",
+        "lat": null,
+        "lng": null
+    }
+}

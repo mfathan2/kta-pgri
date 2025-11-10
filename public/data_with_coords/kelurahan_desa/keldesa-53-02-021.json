@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "WAHANG",
+        "lat": -10.090551627012173,
+        "lng": 120.03415741276508,
+        "postal": 87161
+    },
+    "002": {
+        "name": "TAWUI",
+        "lat": -10.13119665856694,
+        "lng": 120.07233574085835,
+        "postal": 87161
+    },
+    "003": {
+        "name": "LAILUNGGI",
+        "lat": -10.140325532583823,
+        "lng": 120.09780447783035,
+        "postal": 87161
+    },
+    "004": {
+        "name": "WANGGA BEWA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "RAMUK",
+        "lat": -10.093742221071384,
+        "lng": 120.15722706252727,
+        "postal": 87161
+    },
+    "006": {
+        "name": "MAHA NIWA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DESA PERSIAPAN LAINYANYAR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "DESA PERSIAPAN LAI WANGGI",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "001": {
+        "name": "MOYEBA",
+        "lat": -1.4326556975802287,
+        "lng": 132.98768633871396,
+        "postal": 98165
+    },
+    "002": {
+        "name": "MERESTIM",
+        "lat": -1.4601779362418124,
+        "lng": 133.08112047852262,
+        "postal": 98165
+    },
+    "003": {
+        "name": "MOSUM",
+        "lat": -1.4978052353752789,
+        "lng": 133.03631989873926,
+        "postal": 98165
+    },
+    "004": {
+        "name": "INOFINA",
+        "lat": -1.3540860640592314,
+        "lng": 132.95895039214943,
+        "postal": 98165
+    },
+    "005": {
+        "name": "MOYEBA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MOYEBA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MOYEBA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MEVEN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MESYEM TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MOSROR",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,118 @@
+{
+    "001": {
+        "name": "PURWOREJO",
+        "lat": 4.079772870867515,
+        "lng": 96.26943446854223,
+        "postal": 23661
+    },
+    "002": {
+        "name": "KAGUNGANRATU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PUJORAHAYU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KALIREJO",
+        "lat": -4.0614735,
+        "lng": 104.509747,
+        "postal": 32366
+    },
+    "005": {
+        "name": "TANJUNG REJO",
+        "lat": 3.747773089697362,
+        "lng": 98.72734549825903,
+        "postal": 20371
+    },
+    "006": {
+        "name": "NEGERIKATUN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "NEGARASAKA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PEJAMBON",
+        "lat": -5.250429079995272,
+        "lng": 105.13759186588534,
+        "postal": 35353
+    },
+    "009": {
+        "name": "HALANGAN RATU",
+        "lat": -5.27420837405604,
+        "lng": 105.11838665935115,
+        "postal": 35353
+    },
+    "010": {
+        "name": "TRISNO MAJU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "LUMBI REJO",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "ROWOREJO",
+        "lat": -5.297062237807128,
+        "lng": 104.39701265104719,
+        "postal": 34880
+    },
+    "013": {
+        "name": "SIDOMULYO",
+        "lat": 3.676814801186715,
+        "lng": 98.49351254370673,
+        "postal": 20761
+    },
+    "014": {
+        "name": "PONCOKRESNO",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "TRI RAHAYU",
+        "lat": -5.213492378939082,
+        "lng": 105.10572027572617,
+        "postal": 35353
+    },
+    "016": {
+        "name": "SINARBANDUNG",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "BANGUN SARI",
+        "lat": 2.6251173529231218,
+        "lng": 97.904157191995,
+        "postal": 24782
+    },
+    "018": {
+        "name": "KARANGREJO",
+        "lat": -5.075463427743094,
+        "lng": 105.33814150967292,
+        "postal": 34119
+    },
+    "019": {
+        "name": "NEGERI ULANGAN JAYA",
+        "lat": -5.2433961847514095,
+        "lng": 105.16104679147969,
+        "postal": 35353
+    },
+    "020": {
+        "name": "DESA PERSIAPAN PUJODADI",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "DESA PERSIAPAN GRUJUGAN BARU",
+        "lat": null,
+        "lng": null
+    }
+}

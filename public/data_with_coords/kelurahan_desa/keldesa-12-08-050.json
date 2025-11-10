@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "KAPIAS BATU VIII",
+        "lat": 3.019232070311974,
+        "lng": 99.78229006090832,
+        "postal": 21352
+    },
+    "002": {
+        "name": "PEMATANG SUNGAI BARU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SEI APUNG JAYA",
+        "lat": 3.0061649994757764,
+        "lng": 99.82289699339809,
+        "postal": 21352
+    },
+    "004": {
+        "name": "SUNGAI APUNG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "ASAHAN MATI",
+        "lat": 3.0221011155500483,
+        "lng": 99.84656367731671,
+        "postal": 21352
+    },
+    "006": {
+        "name": "BAGAN ASAHAN BARU",
+        "lat": 3.0073725658056056,
+        "lng": 99.85971720447228,
+        "postal": 21352
+    },
+    "007": {
+        "name": "BAGAN ASAHAN PEKAN",
+        "lat": 3.013349325212816,
+        "lng": 99.85819871468094,
+        "postal": 21352
+    },
+    "008": {
+        "name": "BAGAN ASAHAN",
+        "lat": 3.0331661549675273,
+        "lng": 99.85542700943904,
+        "postal": 21352
+    }
+}

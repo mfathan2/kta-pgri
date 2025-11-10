@@ -1,0 +1,100 @@
+{
+    "001": {
+        "name": "TUGUMULYO",
+        "lat": -3.856934267654822,
+        "lng": 104.87665781147044,
+        "postal": 30657
+    },
+    "002": {
+        "name": "BANGSA NEGARA",
+        "lat": -4.082485974399947,
+        "lng": 104.62194578960006,
+        "postal": 32363
+    },
+    "003": {
+        "name": "TUGU HARUM",
+        "lat": -4.0882966384736354,
+        "lng": 104.6383906794343,
+        "postal": 32363
+    },
+    "004": {
+        "name": "TULUS AYU",
+        "lat": -4.080291326561857,
+        "lng": 104.65427429175244,
+        "postal": 32363
+    },
+    "005": {
+        "name": "KARANG BINANGUN",
+        "lat": -4.058927893030819,
+        "lng": 104.67479325883957,
+        "postal": 32363
+    },
+    "006": {
+        "name": "JATI MULYO 1",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PANDAN SARI 1",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PELITA JAYA",
+        "lat": -2.777270231413747,
+        "lng": 103.21474742639658,
+        "postal": 31666
+    },
+    "009": {
+        "name": "MEKAR JAYA",
+        "lat": 3.4635589561930855,
+        "lng": 98.47051250709025,
+        "postal": 20771
+    },
+    "010": {
+        "name": "LUBUK HARJO",
+        "lat": -2.043146444263844,
+        "lng": 103.65640315106258,
+        "postal": 30756
+    },
+    "011": {
+        "name": "TANAH MERAH",
+        "lat": 3.5216150308519016,
+        "lng": 97.80022231466674,
+        "postal": 24666
+    },
+    "012": {
+        "name": "JOSO WINANGUN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "RANTAU JAYA",
+        "lat": -1.1351795168147705,
+        "lng": 104.13255828781487,
+        "postal": 36772
+    },
+    "014": {
+        "name": "TEBING SARI MULYA",
+        "lat": -4.024208666513842,
+        "lng": 104.58912836327319,
+        "postal": 32363
+    },
+    "015": {
+        "name": "MARGA CINTA",
+        "lat": -4.082030950199953,
+        "lng": 104.66931201760008,
+        "postal": 32363
+    },
+    "016": {
+        "name": "KARANG BINANGUN II",
+        "lat": -4.071564752399956,
+        "lng": 104.68027330960008,
+        "postal": 32363
+    },
+    "017": {
+        "name": "BURNAI SARI MULYA",
+        "lat": null,
+        "lng": null
+    }
+}

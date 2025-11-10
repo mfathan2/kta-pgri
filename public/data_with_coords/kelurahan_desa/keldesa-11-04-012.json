@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "ALUR LANGSAT",
+        "lat": 3.383453674455934,
+        "lng": 97.83898387733828,
+        "postal": 24674
+    },
+    "002": {
+        "name": "LAWE TUNGKAL",
+        "lat": 3.3890162539375526,
+        "lng": 97.83936890889066,
+        "postal": 24674
+    },
+    "003": {
+        "name": "RUMAH LUAR",
+        "lat": 3.39380725142312,
+        "lng": 97.83959386340393,
+        "postal": 24674
+    },
+    "005": {
+        "name": "RAMBAH SAYANG",
+        "lat": 3.3760756256250475,
+        "lng": 97.84411053775007,
+        "postal": 24674
+    },
+    "006": {
+        "name": "JAMBUR DAMAR",
+        "lat": 3.369831152476235,
+        "lng": 97.85972492523817,
+        "postal": 24674
+    },
+    "007": {
+        "name": "TENEMBAK ALAS",
+        "lat": 3.371160704395395,
+        "lng": 97.85488529958148,
+        "postal": 24674
+    },
+    "008": {
+        "name": "SALIM PINIM",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "RUTUNG MBELANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SETAMBUL JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "ALUR NANGKA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TIMANG RASA",
+        "lat": 3.3803782352708787,
+        "lng": 97.84574300447925,
+        "postal": 24674
+    },
+    "013": {
+        "name": "JAMBUR PERMATA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KUTE MEJILE",
+        "lat": 3.3719263434727718,
+        "lng": 97.85171021885458,
+        "postal": 24674
+    },
+    "015": {
+        "name": "SALIM PINIM II",
+        "lat": 3.373745882611159,
+        "lng": 97.84565277802783,
+        "postal": 24674
+    }
+}

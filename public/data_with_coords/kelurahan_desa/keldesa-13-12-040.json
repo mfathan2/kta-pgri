@@ -1,0 +1,38 @@
+{
+    "001": {
+        "name": "SUNGAI AUA",
+        "lat": 0.3017175979971994,
+        "lng": 99.65100592073762,
+        "postal": 26574
+    },
+    "002": {
+        "name": "SELINGKA MUARO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "RANAH MALINTANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "RANAH AIR HAJI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KASIK PUTIH SUNGAI TANANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "AUA SARUMPUN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SIKILANG SUNGAI AUR SELATAN",
+        "lat": null,
+        "lng": null
+    }
+}

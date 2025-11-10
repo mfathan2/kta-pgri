@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "BEREKAH",
+        "lat": -6.848846523580784,
+        "lng": 106.70441618637413,
+        "postal": 43353
+    },
+    "002": {
+        "name": "BOJONG GENTENG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BOJONG GALING",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "CIBODAS",
+        "lat": -6.508608200917161,
+        "lng": 107.01331819812926,
+        "postal": 16830
+    },
+    "005": {
+        "name": "CIPANENGAH",
+        "lat": -6.807790850721053,
+        "lng": 106.73983824063453,
+        "postal": 43353
+    }
+}

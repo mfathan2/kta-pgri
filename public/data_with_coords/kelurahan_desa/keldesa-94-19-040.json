@@ -1,0 +1,24 @@
+{
+    "003": {
+        "name": "SAMANENTE",
+        "lat": -2.2166777915499503,
+        "lng": 138.8405938153351,
+        "postal": 99372
+    },
+    "004": {
+        "name": "KONDERJAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "DENANDER",
+        "lat": -2.1736418267027897,
+        "lng": 138.99524743737962,
+        "postal": 99372
+    },
+    "008": {
+        "name": "SAKRON TANE",
+        "lat": null,
+        "lng": null
+    }
+}

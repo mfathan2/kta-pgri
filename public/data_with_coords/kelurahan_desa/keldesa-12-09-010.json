@@ -1,0 +1,41 @@
+{
+    "002": {
+        "name": "SIBANGUN MERIAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SARIBU DOLOK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PURBA SINOMBAH",
+        "lat": 2.9028170642311806,
+        "lng": 98.59821330575015,
+        "postal": 21169
+    },
+    "006": {
+        "name": "PURBA TUA",
+        "lat": 2.0498277412061086,
+        "lng": 98.44009882999703,
+        "postal": 22567
+    },
+    "011": {
+        "name": "PURBA TUA BARU",
+        "lat": 2.9695110316267916,
+        "lng": 98.63320433176335,
+        "postal": 21169
+    },
+    "014": {
+        "name": "SINAR BARU",
+        "lat": 3.0061917925912165,
+        "lng": 98.67277947199004,
+        "postal": 21169
+    },
+    "015": {
+        "name": "PURBA TUA ETEK",
+        "lat": null,
+        "lng": null
+    }
+}

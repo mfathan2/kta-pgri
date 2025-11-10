@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "KUMPANG ILONG",
+        "lat": 0.3613942215725866,
+        "lng": 111.19572696647418,
+        "postal": 79587
+    },
+    "002": {
+        "name": "IJOK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BALAI SEPUAK",
+        "lat": 0.4449793216825878,
+        "lng": 111.2202841358334,
+        "postal": 79587
+    },
+    "004": {
+        "name": "TABUK HULU",
+        "lat": 0.5215568011119854,
+        "lng": 111.26791594358218,
+        "postal": 79587
+    },
+    "005": {
+        "name": "BATUK MULAU",
+        "lat": 0.5239948626111581,
+        "lng": 111.11428244544449,
+        "postal": 79587
+    },
+    "006": {
+        "name": "SEI TAPAH",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SEBURUK SATU",
+        "lat": 0.5755635410854154,
+        "lng": 111.02274671785376,
+        "postal": 79587
+    },
+    "008": {
+        "name": "SEBETUNG",
+        "lat": 0.6402223369337503,
+        "lng": 111.0770858560498,
+        "postal": 0
+    },
+    "009": {
+        "name": "PAKET MULAU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MENGARET",
+        "lat": 0.5698292623833778,
+        "lng": 111.26922421590002,
+        "postal": 79587
+    },
+    "011": {
+        "name": "TERDUK DAMPAK",
+        "lat": 0.6237342415395051,
+        "lng": 111.19191118727808,
+        "postal": 79587
+    },
+    "012": {
+        "name": "SEI ANTU HULU",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BUKIT RAMBAT",
+        "lat": 0.5953320801517696,
+        "lng": 111.21254213972419,
+        "postal": 79587
+    }
+}

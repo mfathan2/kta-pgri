@@ -1,0 +1,41 @@
+{
+    "004": {
+        "name": "ONIM SARI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MEKAR SARI",
+        "lat": 3.502718508309138,
+        "lng": 98.67923664777584,
+        "postal": 20355
+    },
+    "006": {
+        "name": "BOMBERAY V (UPT) \/ PINANG AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BOMBERAY  VI (UPT) \/ BUMI MUROH INDAH",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TESHA",
+        "lat": -2.8391807213653406,
+        "lng": 132.78970029059076,
+        "postal": 98026
+    },
+    "012": {
+        "name": "ONIM JAYA",
+        "lat": -2.9388567839702,
+        "lng": 133.10971516396398,
+        "postal": 98026
+    },
+    "013": {
+        "name": "WONO REJO",
+        "lat": -1.890477477311064,
+        "lng": 103.84296648203339,
+        "postal": 30756
+    }
+}

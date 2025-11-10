@@ -1,0 +1,61 @@
+{
+    "001": {
+        "name": "LABUHAN RATU EMPAT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "LABUHAN RATU LIMA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LABUHAN RATU TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LABUHAN RATU VII",
+        "lat": -5.145321811074023,
+        "lng": 105.6973800103704,
+        "postal": 34375
+    },
+    "005": {
+        "name": "LABUHAN RATU",
+        "lat": -5.592757814812331,
+        "lng": 105.79869125865036,
+        "postal": 34387
+    },
+    "006": {
+        "name": "LABUHAN RATU ENAM",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "RAJA BASA LAMA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "RAJA BASA LAMA SATU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "RAJA BASA LAMA DUA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LABUHAN RATU VIII",
+        "lat": -5.140477441295871,
+        "lng": 105.64797450009193,
+        "postal": 34375
+    },
+    "011": {
+        "name": "LABUHAN RATU IX",
+        "lat": -5.088937789416612,
+        "lng": 105.6897588459584,
+        "postal": 34375
+    }
+}

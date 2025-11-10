@@ -1,0 +1,69 @@
+{
+    "001": {
+        "name": "PULAU HARAPAN",
+        "lat": -5.501600038410666,
+        "lng": 106.55047720545545,
+        "postal": 14540
+    },
+    "002": {
+        "name": "LALANG SEMBAWA",
+        "lat": -2.917035786141605,
+        "lng": 104.53726501887701,
+        "postal": 30953
+    },
+    "003": {
+        "name": "REJODADI",
+        "lat": -2.9194037140576468,
+        "lng": 104.56603272410779,
+        "postal": 30953
+    },
+    "004": {
+        "name": "MAINAN",
+        "lat": -2.922481132694745,
+        "lng": 104.58048275484369,
+        "postal": 30953
+    },
+    "005": {
+        "name": "LIMAU",
+        "lat": -2.8794514193294383,
+        "lng": 104.5284283490398,
+        "postal": 30953
+    },
+    "006": {
+        "name": "PURWOSARI",
+        "lat": 4.074194316400051,
+        "lng": 96.27172594791433,
+        "postal": 23660
+    },
+    "007": {
+        "name": "LIMBANG MULYA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SAKO MAKMUR",
+        "lat": -1.0584346322966036,
+        "lng": 102.24117480483736,
+        "postal": 37554
+    },
+    "009": {
+        "name": "PULAU MUNING",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MUARA DAMAI",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SANTAN SARI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "DESA PERSIAPAN PULAU PUNJUNG",
+        "lat": null,
+        "lng": null
+    }
+}

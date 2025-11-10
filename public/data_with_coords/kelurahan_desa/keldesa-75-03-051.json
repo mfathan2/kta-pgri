@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "POPAYA",
+        "lat": 0.53936062602167,
+        "lng": 122.0583902553691,
+        "postal": 96361
+    },
+    "002": {
+        "name": "PADENGO",
+        "lat": 0.6468505094554373,
+        "lng": 122.90559583320264,
+        "postal": 96216
+    },
+    "003": {
+        "name": "KARANGETANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KARYA BARU",
+        "lat": -2.938987340362916,
+        "lng": 104.71489562601491,
+        "postal": 30151
+    },
+    "005": {
+        "name": "HUTA MOPUTI",
+        "lat": null,
+        "lng": null
+    }
+}

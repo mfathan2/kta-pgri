@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "KEL. KOTARAJA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KEL. KOTARATU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KEL. ROWORENA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "GHEOGHOMA",
+        "lat": -8.821729555337217,
+        "lng": 121.62122472785892,
+        "postal": 86310
+    },
+    "005": {
+        "name": "BOROKANDA",
+        "lat": -8.817043976333276,
+        "lng": 121.60958683790646,
+        "postal": 86310
+    },
+    "006": {
+        "name": "WATUSIPI",
+        "lat": -8.811555994209044,
+        "lng": 121.622697752691,
+        "postal": 86310
+    },
+    "007": {
+        "name": "KEL. ROWORENA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MBOMBA",
+        "lat": -8.81425971299995,
+        "lng": 121.62914494229273,
+        "postal": 86310
+    },
+    "009": {
+        "name": "EMBUNDOA",
+        "lat": -8.802605330014877,
+        "lng": 121.59377571479111,
+        "postal": 86310
+    },
+    "010": {
+        "name": "RATERUA",
+        "lat": -8.80804719088655,
+        "lng": 121.5978884237733,
+        "postal": 86310
+    }
+}

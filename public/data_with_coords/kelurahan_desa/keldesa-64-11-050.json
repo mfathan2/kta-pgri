@@ -1,0 +1,56 @@
+{
+    "001": {
+        "name": "NAHA TIFAB",
+        "lat": 0.972548420167102,
+        "lng": 113.98610522732253,
+        "postal": 75769
+    },
+    "002": {
+        "name": "NOHA SILAT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LONG PENANEH DUA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TIONG OHANG",
+        "lat": 0.8410907365958682,
+        "lng": 114.30577770937465,
+        "postal": 75769
+    },
+    "005": {
+        "name": "NAHA BUAN",
+        "lat": 0.8433130521810818,
+        "lng": 114.04195615694492,
+        "postal": 75769
+    },
+    "006": {
+        "name": "TIONG BU U",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LONG PENANEH SATU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LONG PENANEH TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LONG KERIOK",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LONG APARI",
+        "lat": 1.125965229556246,
+        "lng": 114.1770871904716,
+        "postal": 75769
+    }
+}

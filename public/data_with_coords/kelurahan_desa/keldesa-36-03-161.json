@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "LEGOK SUKAMAJU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "RANCA LABUH",
+        "lat": -6.120796811087905,
+        "lng": 106.45733387721988,
+        "postal": 15530
+    },
+    "003": {
+        "name": "KEMIRI",
+        "lat": -6.125485521485665,
+        "lng": 107.31090747040002,
+        "postal": 41351
+    },
+    "004": {
+        "name": "KELEBET",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PATRA MANGGALA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KARANG ANYAR",
+        "lat": 3.984604765735588,
+        "lng": 96.54967338890084,
+        "postal": 23662
+    },
+    "007": {
+        "name": "LONTAR",
+        "lat": -4.068319404046465,
+        "lng": 103.83652161909308,
+        "postal": 32155
+    }
+}

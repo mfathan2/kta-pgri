@@ -1,0 +1,51 @@
+{
+    "001": {
+        "name": "BESESMUS",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "UABAU",
+        "lat": -9.4368578159795,
+        "lng": 124.83395146164371,
+        "postal": 85718
+    },
+    "003": {
+        "name": "BONIBAIS",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NAEKEKUSA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "OENAEK",
+        "lat": -10.292532100835379,
+        "lng": 123.50694647648764,
+        "postal": 85351
+    },
+    "006": {
+        "name": "KAPITANMEO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TNIUMANU",
+        "lat": -9.426789370977804,
+        "lng": 124.80391317552709,
+        "postal": 85718
+    },
+    "008": {
+        "name": "TESA",
+        "lat": -9.37769607792553,
+        "lng": 124.8243975517526,
+        "postal": 85718
+    },
+    "009": {
+        "name": "MEOTROY",
+        "lat": null,
+        "lng": null
+    }
+}

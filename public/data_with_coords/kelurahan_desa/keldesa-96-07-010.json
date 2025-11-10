@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "AGADUGUME",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "GUTYENGGENAK",
+        "lat": -3.9615667978990374,
+        "lng": 137.8754859802753,
+        "postal": 98970
+    },
+    "003": {
+        "name": "DUGUNALE",
+        "lat": -3.9964373781934985,
+        "lng": 137.8688986566452,
+        "postal": 98970
+    },
+    "004": {
+        "name": "OGOBAK PELENAK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "DOLINGGU",
+        "lat": -3.9210925,
+        "lng": 137.8471305,
+        "postal": 98970
+    },
+    "006": {
+        "name": "AYUME",
+        "lat": -3.9210925,
+        "lng": 137.8471305,
+        "postal": 98970
+    },
+    "007": {
+        "name": "TEROWI",
+        "lat": -3.9210925,
+        "lng": 137.8471305,
+        "postal": 98970
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "003": {
+        "name": "SIMPANG III SIPIN",
+        "lat": -1.6282814728224118,
+        "lng": 103.59214177860258,
+        "postal": 36126
+    },
+    "004": {
+        "name": "SUKA KARYA",
+        "lat": 2.476971431799547,
+        "lng": 96.36727730314776,
+        "postal": 23891
+    },
+    "005": {
+        "name": "KENALI ASAM BAWAH",
+        "lat": -1.6502570576497873,
+        "lng": 103.59040637374929,
+        "postal": 36128
+    },
+    "006": {
+        "name": "KENALI ASAM ATAS",
+        "lat": -1.651188109289051,
+        "lng": 103.61516906182466,
+        "postal": 36128
+    },
+    "007": {
+        "name": "PAAL LIMA",
+        "lat": -1.6365040285271975,
+        "lng": 103.61757585642128,
+        "postal": 36128
+    },
+    "008": {
+        "name": "Talang Gulo",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "Kenali Asam",
+        "lat": null,
+        "lng": null
+    }
+}

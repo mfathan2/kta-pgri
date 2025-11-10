@@ -1,0 +1,464 @@
+<?php
+
+namespace App\Livewire;
+
+use App\Actions\Profile\UpdateDocumentsAction;
+use App\Actions\Profile\UpdatePersonalDataAction;
+use App\Actions\Profile\UpdateWorkDataAction;
+use App\Livewire\Concerns\ManagesWilayahDropdowns;
+use App\Models\KtaCard;
+use App\Models\MemberProfile;
+use App\Models\ProfileSubmission;
+use App\Models\WorkData;
+use Illuminate\Support\Facades\Auth;
+use Livewire\Attributes\Layout;
+use Livewire\Component;
+use Livewire\WithFileUploads;
+
+class DashboardNew extends Component
+{
+    use ManagesWilayahDropdowns, WithFileUploads;
+
+    public $user;
+
+    public $member;
+
+    public $ktaCard;
+
+    public $workData;
+
+    // Modal State
+    public $activeModal = null;
+
+    public $showSuccessNotification = false;
+
+    public $successMessage = '';
+
+    public $showQRCode = false;
+
+    // Form Data
+    public $personalData = [];
+
+    public $workDataForm = [];
+
+    public $documents = [];
+
+    // Location Data
+    public $provinces = [];
+
+    public $kabupatens = [];
+
+    public $kecamatans = [];
+
+    public $desas = [];
+
+    public $kabupatensTugas = [];
+
+    public $kecamatansTugas = [];
+
+    public $desasTugas = [];
+
+    // File Uploads
+    public $foto;
+
+    public $ktp_file;
+
+    public $ijazah_file;
+
+    // Submission Status
+    public $pendingUpdateSubmission = null;
+
+    public function mount(): void
+    {
+        $this->user = Auth::user();
+        $this->member = MemberProfile::where('user_id', Auth::id())->first();
+        $this->ktaCard = KtaCard::where('user_id', Auth::id())->first();
+        $this->workData = WorkData::where('user_id', Auth::id())->first();
+
+        // Check for pending profile_update submission
+        $this->pendingUpdateSubmission = ProfileSubmission::where('user_id', Auth::id())
+            ->where('type', 'profile_update')
+            ->where('status', 'pending')
+            ->first();
+
+        // Load provinces for dropdowns
+        $this->provinces = Province::all();
+
+        // Initialize form data if member exists
+        if ($this->member) {
+            $this->personalData = [
+                'nama_lengkap' => $this->member->nama_lengkap,
+                'nik' => $this->member->nik,
+                'gelar_depan' => $this->member->gelar_depan,
+                'gelar_belakang' => $this->member->gelar_belakang,
+                'tmp_lhr' => $this->member->tmp_lhr,
+                'tgl_lhr' => $this->member->tgl_lhr ? date('Y-m-d', strtotime($this->member->tgl_lhr)) : null,
+                'jenis_kelamin' => $this->member->jenis_kelamin,
+                'agama' => $this->member->agama,
+                'gol_darah' => $this->member->gol_darah,
+                'no_hp' => $this->member->no_hp,
+                'alamat_ktp' => $this->member->alamat_ktp,
+                'alamat_tinggal' => $this->member->alamat_tinggal,
+                'residence_province_id' => $this->member->residence_province_id,
+                'residence_regency_id' => $this->member->residence_regency_id,
+                'residence_district_id' => $this->member->residence_district_id,
+                'residence_village_id' => $this->member->residence_village_id,
+                'kode_pos' => $this->member->kode_pos,
+            ];
+
+            if ($this->member->residence_province_id) {
+                $this->kabupatens = Regency::where('province_id', $this->member->residence_province_id)->get();
+            }
+
+            if ($this->member->residence_regency_id) {
+                $this->kecamatans = District::where('regency_id', $this->member->residence_regency_id)->get();
+            }
+
+            if ($this->member->residence_district_id) {
+                $this->desas = Village::where('district_id', $this->member->residence_district_id)->get();
+            }
+        }
+
+        if ($this->workData) {
+            $this->workDataForm = [
+                'nip' => $this->workData->nip,
+                'nuptk' => $this->workData->nuptk,
+                'nama_instansi' => $this->workData->nama_instansi,
+                'status_pegawai' => $this->workData->status_pegawai,
+                'status_kepegawaian' => $this->workData->status_kepegawaian,
+                'jenjang_mengajar' => $this->workData->jenjang_mengajar,
+                'mata_pelajaran' => $this->workData->mata_pelajaran,
+                'pangkat_gol' => $this->workData->pangkat_gol,
+                'jabatan' => $this->workData->jabatan,
+                'unit_kerja' => $this->workData->unit_kerja,
+                'tmt_cpns' => $this->workData->tmt_cpns ? date('Y-m-d', strtotime($this->workData->tmt_cpns)) : null,
+                'sertifikat_pendidik' => $this->workData->sertifikat_pendidik,
+                'pendidikan' => $this->workData->pendidikan,
+                'work_province_id' => $this->workData->work_province_id,
+                'work_regency_id' => $this->workData->work_regency_id,
+                'work_district_id' => $this->workData->work_district_id,
+                'work_village_id' => $this->workData->work_village_id,
+                'work_address' => $this->workData->work_address,
+            ];
+
+            if ($this->workData->work_province_id) {
+                $this->kabupatensTugas = Regency::where('province_id', $this->workData->work_province_id)->get();
+            }
+
+            if ($this->workData->work_regency_id) {
+                $this->kecamatansTugas = District::where('regency_id', $this->workData->work_regency_id)->get();
+            }
+
+            if ($this->workData->work_district_id) {
+                $this->desasTugas = Village::where('district_id', $this->workData->work_district_id)->get();
+            }
+        }
+    }
+
+    public function loadKabupaten(): void
+    {
+        if ($this->personalData['residence_province_id']) {
+            $this->kabupatens = Regency::where('province_id', $this->personalData['residence_province_id'])->get();
+            $this->personalData['residence_regency_id'] = null;
+            $this->kecamatans = [];
+            $this->desas = [];
+        }
+    }
+
+    public function loadKecamatan(): void
+    {
+        if ($this->personalData['residence_regency_id']) {
+            $this->kecamatans = District::where('regency_id', $this->personalData['residence_regency_id'])->get();
+            $this->personalData['residence_district_id'] = null;
+            $this->desas = [];
+        }
+    }
+
+    public function loadDesa(): void
+    {
+        if ($this->personalData['residence_district_id']) {
+            $this->desas = Village::where('district_id', $this->personalData['residence_district_id'])->get();
+            $this->personalData['residence_village_id'] = null;
+        }
+    }
+
+    public function loadKabupatenTugas(): void
+    {
+        if ($this->workDataForm['work_province_id']) {
+            $this->kabupatensTugas = Regency::where('province_id', $this->workDataForm['work_province_id'])->get();
+            $this->workDataForm['work_regency_id'] = null;
+            $this->kecamatansTugas = [];
+            $this->desasTugas = [];
+        }
+    }
+
+    public function loadKecamatanTugas(): void
+    {
+        if ($this->workDataForm['work_regency_id']) {
+            $this->kecamatansTugas = District::where('regency_id', $this->workDataForm['work_regency_id'])->get();
+            $this->workDataForm['work_district_id'] = null;
+            $this->desasTugas = [];
+        }
+    }
+
+    public function loadDesaTugas(): void
+    {
+        if ($this->workDataForm['work_district_id']) {
+            $this->desasTugas = Village::where('district_id', $this->workDataForm['work_district_id'])->get();
+            $this->workDataForm['work_village_id'] = null;
+        }
+    }
+
+    public function updatePersonalData(): void
+    {
+        $this->validate([
+            'personalData.nama_lengkap' => 'required|string|max:255',
+            'personalData.nik' => 'required|numeric|digits:16',
+            'personalData.tmp_lhr' => 'required|string|max:255',
+            'personalData.tgl_lhr' => 'required|date',
+            'personalData.jenis_kelamin' => 'required',
+            'personalData.agama' => 'required',
+            'personalData.gol_darah' => 'nullable',
+            'personalData.no_hp' => 'required|string|max:20',
+            'personalData.alamat_ktp' => 'nullable|string',
+            'personalData.alamat_tinggal' => 'nullable|string',
+            'personalData.kode_pos' => 'nullable|string|max:10',
+            'personalData.residence_province_id' => 'nullable|exists:ref_wilayah_provinces,id',
+            'personalData.residence_regency_id' => 'nullable|exists:ref_wilayah_regencies,id',
+            'personalData.residence_district_id' => 'nullable|exists:ref_wilayah_districts,id',
+            'personalData.residence_village_id' => 'nullable|exists:ref_wilayah_villages,id',
+        ]);
+
+        DB::beginTransaction();
+        try {
+            // Get old values before update
+            $oldValues = $this->member->only(array_keys($this->personalData));
+            $changedFields = [];
+
+            foreach ($this->personalData as $key => $value) {
+                if ($oldValues[$key] != $value) {
+                    $changedFields[] = $key;
+                }
+            }
+
+            // Update member profile
+            $this->member->update($this->personalData);
+            $this->member->refresh();
+
+            // Create submission for approval if there are changes
+            if (! empty($changedFields)) {
+                // Delete old pending update submissions
+                ProfileSubmission::where('user_id', Auth::id())
+                    ->where('type', 'profile_update')
+                    ->where('status', 'pending')
+                    ->delete();
+
+                ProfileSubmission::create([
+                    'member_profile_id' => $this->member->id,
+                    'user_id' => Auth::id(),
+                    'type' => 'profile_update',
+                    'data' => [
+                        'update_type' => 'personal_data',
+                        'changed_fields' => $changedFields,
+                        'old_values' => $oldValues,
+                        'new_values' => $this->personalData,
+                    ],
+                    'payload' => [
+                        'member_profile' => $this->member->toArray(),
+                        'work_data' => $this->workData?->toArray(),
+                    ],
+                    'status' => 'pending',
+                    'submitted_at' => now(),
+                ]);
+
+                $this->successMessage = 'Data pribadi berhasil diperbarui dan dikirim untuk verifikasi';
+            } else {
+                $this->successMessage = 'Tidak ada perubahan data';
+            }
+
+            DB::commit();
+            $this->showSuccessNotification = true;
+            $this->activeModal = null;
+            $this->dispatch('refresh');
+        } catch (\Exception $e) {
+            DB::rollBack();
+            $this->successMessage = 'Terjadi kesalahan: '.$e->getMessage();
+            $this->showSuccessNotification = true;
+        }
+    }
+
+    public function updateWorkData(): void
+    {
+        $this->validate([
+            'workDataForm.nama_instansi' => 'required|string|max:255',
+            'workDataForm.nip' => 'nullable|string|max:50',
+            'workDataForm.nuptk' => 'nullable|string|max:50',
+            'workDataForm.status_pegawai' => 'required',
+            'workDataForm.pangkat_gol' => 'nullable',
+            'workDataForm.jenjang_mengajar' => 'required',
+            'workDataForm.mata_pelajaran' => 'nullable|string|max:255',
+            'workDataForm.sertifikat_pendidik' => 'nullable',
+            'workDataForm.pendidikan' => 'nullable',
+            'workDataForm.tmt_cpns' => 'nullable|date',
+            'workDataForm.work_province_id' => 'nullable|exists:ref_wilayah_provinces,id',
+            'workDataForm.work_regency_id' => 'nullable|exists:ref_wilayah_regencies,id',
+            'workDataForm.work_district_id' => 'nullable|exists:ref_wilayah_districts,id',
+            'workDataForm.work_village_id' => 'nullable|exists:ref_wilayah_villages,id',
+            'workDataForm.work_address' => 'nullable|string',
+        ]);
+
+        DB::beginTransaction();
+        try {
+            $oldValues = $this->workData ? $this->workData->only(array_keys($this->workDataForm)) : [];
+            $changedFields = [];
+
+            foreach ($this->workDataForm as $key => $value) {
+                if (($oldValues[$key] ?? null) != $value) {
+                    $changedFields[] = $key;
+                }
+            }
+
+            // Update or create work data
+            if ($this->workData) {
+                $this->workData->update($this->workDataForm);
+                $this->workData->refresh();
+            } else {
+                $this->workData = WorkData::create(array_merge($this->workDataForm, [
+                    'user_id' => Auth::id(),
+                ]));
+            }
+
+            // Create submission for approval if there are changes
+            if (! empty($changedFields)) {
+                // Delete old pending update submissions
+                ProfileSubmission::where('user_id', Auth::id())
+                    ->where('type', 'profile_update')
+                    ->where('status', 'pending')
+                    ->delete();
+
+                ProfileSubmission::create([
+                    'member_profile_id' => $this->member->id,
+                    'user_id' => Auth::id(),
+                    'type' => 'profile_update',
+                    'data' => [
+                        'update_type' => 'work_data',
+                        'changed_fields' => $changedFields,
+                        'old_values' => $oldValues,
+                        'new_values' => $this->workDataForm,
+                    ],
+                    'payload' => [
+                        'member_profile' => $this->member->toArray(),
+                        'work_data' => $this->workData->toArray(),
+                    ],
+                    'status' => 'pending',
+                    'submitted_at' => now(),
+                ]);
+
+                $this->successMessage = 'Data pekerjaan berhasil diperbarui dan dikirim untuk verifikasi';
+            } else {
+                $this->successMessage = 'Tidak ada perubahan data';
+            }
+
+            DB::commit();
+            $this->showSuccessNotification = true;
+            $this->activeModal = null;
+            $this->dispatch('refresh');
+        } catch (\Exception $e) {
+            DB::rollBack();
+            $this->successMessage = 'Terjadi kesalahan: '.$e->getMessage();
+            $this->showSuccessNotification = true;
+        }
+    }
+
+    public function updateDocuments(): void
+    {
+        $this->validate([
+            'foto' => 'nullable|image|max:2048',
+            'ktp_file' => 'nullable|file|max:5120',
+            'ijazah_file' => 'nullable|file|max:5120',
+        ]);
+
+        DB::beginTransaction();
+        try {
+            $changedFields = [];
+            $oldValues = [];
+            $newValues = [];
+
+            if ($this->foto) {
+                $path = $this->foto->store('documents/photos', 'public');
+                $oldValues['foto'] = $this->member->foto;
+                $newValues['foto'] = $path;
+                $changedFields[] = 'foto';
+                $this->member->update(['foto' => $path]);
+            }
+
+            if ($this->ktp_file) {
+                $path = $this->ktp_file->store('documents/ktp', 'public');
+                $oldValues['ktp_file'] = $this->member->ktp_file;
+                $newValues['ktp_file'] = $path;
+                $changedFields[] = 'ktp_file';
+                $this->member->update(['ktp_file' => $path]);
+            }
+
+            if ($this->ijazah_file) {
+                $path = $this->ijazah_file->store('documents/ijazah', 'public');
+                $oldValues['ijazah_file'] = $this->member->ijazah_file;
+                $newValues['ijazah_file'] = $path;
+                $changedFields[] = 'ijazah_file';
+                $this->member->update(['ijazah_file' => $path]);
+            }
+
+            // Create submission for approval if there are changes
+            if (! empty($changedFields)) {
+                $this->member->refresh();
+
+                // Delete old pending update submissions
+                ProfileSubmission::where('user_id', Auth::id())
+                    ->where('type', 'profile_update')
+                    ->where('status', 'pending')
+                    ->delete();
+
+                ProfileSubmission::create([
+                    'member_profile_id' => $this->member->id,
+                    'user_id' => Auth::id(),
+                    'type' => 'profile_update',
+                    'data' => [
+                        'update_type' => 'documents',
+                        'changed_fields' => $changedFields,
+                        'old_values' => $oldValues,
+                        'new_values' => $newValues,
+                    ],
+                    'payload' => [
+                        'member_profile' => $this->member->toArray(),
+                        'work_data' => $this->workData?->toArray(),
+                    ],
+                    'status' => 'pending',
+                    'submitted_at' => now(),
+                ]);
+
+                $this->successMessage = 'Dokumen berhasil diperbarui dan dikirim untuk verifikasi';
+            } else {
+                $this->successMessage = 'Tidak ada dokumen yang diupload';
+            }
+
+            DB::commit();
+            $this->showSuccessNotification = true;
+            $this->activeModal = null;
+
+            // Reset file inputs
+            $this->reset(['foto', 'ktp_file', 'ijazah_file']);
+
+            $this->dispatch('refresh');
+        } catch (\Exception $e) {
+            DB::rollBack();
+            $this->successMessage = 'Terjadi kesalahan: '.$e->getMessage();
+            $this->showSuccessNotification = true;
+        }
+    }
+
+    #[Layout('components.layouts.dashboard')]
+    public function render()
+    {
+        return view('livewire.dashboard-new');
+    }
+}

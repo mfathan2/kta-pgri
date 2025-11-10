@@ -1,0 +1,72 @@
+{
+    "001": {
+        "name": "AMPING PARAK",
+        "lat": -1.6315159627194087,
+        "lng": 100.67210427345255,
+        "postal": 25662
+    },
+    "002": {
+        "name": "SURANTIH",
+        "lat": -1.5989281737384853,
+        "lng": 100.64114694548172,
+        "postal": 25662
+    },
+    "003": {
+        "name": "TARATAK",
+        "lat": -1.545241321563059,
+        "lng": 100.63437629950486,
+        "postal": 25662
+    },
+    "004": {
+        "name": "AMPING PARAK TIMUR",
+        "lat": -1.58431823932881,
+        "lng": 100.71859593197331,
+        "postal": 25662
+    },
+    "005": {
+        "name": "AUR DURI SURANTIH",
+        "lat": -1.5850999207796101,
+        "lng": 100.65697567071196,
+        "postal": 25662
+    },
+    "006": {
+        "name": "RAWANG GUNUNG MALELO SURANTIH",
+        "lat": -1.5695947537560455,
+        "lng": 100.66016635313419,
+        "postal": 25662
+    },
+    "007": {
+        "name": "KOTO NAN TIGO SELATAN SURANTIH",
+        "lat": -1.5792157569845628,
+        "lng": 100.67382031280003,
+        "postal": 25662
+    },
+    "008": {
+        "name": "KOTO NAN TIGO UTARA SURANTIH",
+        "lat": -1.5466472894893104,
+        "lng": 100.68349808423409,
+        "postal": 25662
+    },
+    "009": {
+        "name": "GANTIANG MUDIAK SELATAN SURANTIH",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "GANTIANG MUDIAK UTARA SURANTIH",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "LANSANO TARATAK",
+        "lat": -1.569713359590114,
+        "lng": 100.63804411896731,
+        "postal": 25662
+    },
+    "012": {
+        "name": "KOTO TARATAK",
+        "lat": -1.525989655319479,
+        "lng": 100.62400045769837,
+        "postal": 25662
+    }
+}

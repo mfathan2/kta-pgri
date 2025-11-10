@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "BINJAI",
+        "lat": 4.347618933605455,
+        "lng": 98.16714864817304,
+        "postal": 24473
+    },
+    "002": {
+        "name": "LADANG PANJANG",
+        "lat": -0.017998745323796066,
+        "lng": 100.07656308015662,
+        "postal": 26358
+    },
+    "003": {
+        "name": "MALAMPAH",
+        "lat": 0.057381478873660505,
+        "lng": 100.08764557608659,
+        "postal": 26358
+    },
+    "004": {
+        "name": "NAGARI LADANG PANJANG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NAGARI MALAMPAH BARAT",
+        "lat": null,
+        "lng": null
+    }
+}

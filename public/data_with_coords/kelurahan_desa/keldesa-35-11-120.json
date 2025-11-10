@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "ANDUNGSARI",
+        "lat": -7.927923937376803,
+        "lng": 113.6953945960832,
+        "postal": 68253
+    },
+    "002": {
+        "name": "K U P A N G",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ARDISAENG",
+        "lat": -7.894646467132117,
+        "lng": 113.7259485389207,
+        "postal": 68253
+    },
+    "004": {
+        "name": "SUMBERDUMPYONG",
+        "lat": -7.881707506406282,
+        "lng": 113.74977740043332,
+        "postal": 68253
+    },
+    "005": {
+        "name": "GADINGSARI",
+        "lat": -7.991936448000672,
+        "lng": 110.25141131811989,
+        "postal": 55763
+    },
+    "006": {
+        "name": "P A K E M",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PATEMON",
+        "lat": -7.352411140240389,
+        "lng": 109.36541173934971,
+        "postal": 53362
+    },
+    "008": {
+        "name": "P E T U N G",
+        "lat": null,
+        "lng": null
+    }
+}

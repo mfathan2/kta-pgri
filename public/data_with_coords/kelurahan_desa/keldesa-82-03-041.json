@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "FALABISAHAYA",
+        "lat": -1.80298143180725,
+        "lng": 125.48603823568311,
+        "postal": 97793
+    },
+    "002": {
+        "name": "MADAPUHI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PASTABULU",
+        "lat": -1.7710268577884427,
+        "lng": 125.53033029644175,
+        "postal": 97793
+    },
+    "004": {
+        "name": "MODAPIA",
+        "lat": -1.8194890258247158,
+        "lng": 125.71390112531878,
+        "postal": 97793
+    },
+    "005": {
+        "name": "MINALULI",
+        "lat": -1.8044231418771615,
+        "lng": 125.53989770121038,
+        "postal": 97793
+    },
+    "006": {
+        "name": "SANIAHAYA",
+        "lat": -1.8294324504045398,
+        "lng": 125.60175538372106,
+        "postal": 97793
+    },
+    "007": {
+        "name": "MADAPUHI TRANS",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "RAWA MANGOLE",
+        "lat": null,
+        "lng": null
+    }
+}

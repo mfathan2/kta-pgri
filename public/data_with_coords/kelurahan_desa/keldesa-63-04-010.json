@@ -1,0 +1,83 @@
+{
+    "001": {
+        "name": "KUALA LUPAK",
+        "lat": -3.4761292110611435,
+        "lng": 114.39229774633586,
+        "postal": 70567
+    },
+    "002": {
+        "name": "SUNGAI TELAN BESAR",
+        "lat": -3.4916397918479505,
+        "lng": 114.48229533094408,
+        "postal": 70567
+    },
+    "003": {
+        "name": "SUNGAI TELAN KECIL",
+        "lat": -3.4397331325365403,
+        "lng": 114.48352471851226,
+        "postal": 70567
+    },
+    "004": {
+        "name": "SUNGAI TELAN MUARA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TABUNGANEN MUARA",
+        "lat": -3.4145567188815313,
+        "lng": 114.4979176126053,
+        "postal": 70567
+    },
+    "006": {
+        "name": "TABUNGANEN KECIL",
+        "lat": -3.4132621240499477,
+        "lng": 114.49054864440009,
+        "postal": 70567
+    },
+    "007": {
+        "name": "TABUNGANEN TENGAH",
+        "lat": -3.406487106310301,
+        "lng": 114.46941303239663,
+        "postal": 70567
+    },
+    "008": {
+        "name": "KARYA BARU",
+        "lat": -2.938987340362916,
+        "lng": 104.71489562601491,
+        "postal": 30151
+    },
+    "009": {
+        "name": "TABUNGANEN PEMURUS",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TANGGUL REJO",
+        "lat": -3.4190366866768787,
+        "lng": 114.37077161507703,
+        "postal": 70567
+    },
+    "011": {
+        "name": "BERINGIN KENCANA",
+        "lat": -5.505454975262815,
+        "lng": 105.59771390405719,
+        "postal": 35356
+    },
+    "012": {
+        "name": "SUNGAI TERAS DALAM",
+        "lat": -3.389797469249954,
+        "lng": 114.48016348609379,
+        "postal": 70567
+    },
+    "013": {
+        "name": "SUNGAI TERAS LUAR",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SUNGAI JINGAH BESAR",
+        "lat": -3.3845781219791227,
+        "lng": 114.49153761922923,
+        "postal": 70567
+    }
+}

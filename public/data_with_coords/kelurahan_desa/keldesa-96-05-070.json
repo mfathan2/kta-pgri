@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "MUYETADI",
+        "lat": -3.9208473539736417,
+        "lng": 136.2734999763422,
+        "postal": 98721
+    },
+    "002": {
+        "name": "TINOU",
+        "lat": -3.942389828795408,
+        "lng": 136.2627766460455,
+        "postal": 98721
+    },
+    "003": {
+        "name": "TIGA DAMUTO",
+        "lat": -3.9341242759999546,
+        "lng": 136.2643844739556,
+        "postal": 98721
+    },
+    "004": {
+        "name": "EPOU \/ EPOBUTU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "OBAIMAPA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "ODEBUTU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BEBIYAI",
+        "lat": -3.9369358692856737,
+        "lng": 136.2622838809429,
+        "postal": 98721
+    }
+}

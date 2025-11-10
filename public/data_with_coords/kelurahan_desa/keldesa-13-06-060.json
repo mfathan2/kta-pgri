@@ -1,0 +1,74 @@
+{
+    "001": {
+        "name": "BALAH AIE",
+        "lat": -0.6023561609813766,
+        "lng": 100.185608651709,
+        "postal": 25576
+    },
+    "002": {
+        "name": "LAREH NAN PANJANG",
+        "lat": -0.5733114470622084,
+        "lng": 100.18833363416742,
+        "postal": 25576
+    },
+    "003": {
+        "name": "LURAH AMPALU",
+        "lat": -0.5672124496762463,
+        "lng": 100.16148535655834,
+        "postal": 25576
+    },
+    "004": {
+        "name": "SUNGAI SARIAK",
+        "lat": -0.5808732259011161,
+        "lng": 100.23047340866286,
+        "postal": 25576
+    },
+    "005": {
+        "name": "BALAH AIE TIMUR",
+        "lat": -0.6193524884578467,
+        "lng": 100.19007079913165,
+        "postal": 25576
+    },
+    "006": {
+        "name": "BALAH AIE UTARA",
+        "lat": -0.599994017316132,
+        "lng": 100.20243463766917,
+        "postal": 25576
+    },
+    "007": {
+        "name": "LAREH NAN PANJANG SELATAN",
+        "lat": -0.5991278231621152,
+        "lng": 100.18103149354057,
+        "postal": 25576
+    },
+    "008": {
+        "name": "LAREH NAN PANJANG BARAT",
+        "lat": -0.5707286797499527,
+        "lng": 100.17578503134514,
+        "postal": 25576
+    },
+    "009": {
+        "name": "LIMPATO SUNGAI SARIAK",
+        "lat": -0.6160028475395564,
+        "lng": 100.22178697399019,
+        "postal": 25576
+    },
+    "010": {
+        "name": "BISATI SUNGAI SARIAK",
+        "lat": -0.5929602974717861,
+        "lng": 100.20523847844369,
+        "postal": 25576
+    },
+    "011": {
+        "name": "LAREH NAN PANJANG SUNGAI SARIAK",
+        "lat": -0.5784148534313222,
+        "lng": 100.20547836964717,
+        "postal": 25576
+    },
+    "012": {
+        "name": "AMBUANG KAPUA SUNGAI SARIAK",
+        "lat": -0.5638559249927575,
+        "lng": 100.20314961317271,
+        "postal": 25576
+    }
+}

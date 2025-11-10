@@ -1,0 +1,279 @@
+{
+    "038": {
+        "name": "BLANG SEUPENG",
+        "lat": 5.322776163379358,
+        "lng": 95.96073796044836,
+        "postal": 24172
+    },
+    "039": {
+        "name": "BLANG KUTA",
+        "lat": 4.865483945843983,
+        "lng": 97.81812064406375,
+        "postal": 24469
+    },
+    "047": {
+        "name": "LEUBOK PIRAK",
+        "lat": 5.000768380950716,
+        "lng": 97.26532594274441,
+        "postal": 24386
+    },
+    "048": {
+        "name": "BEURACAN PIRAK",
+        "lat": null,
+        "lng": null
+    },
+    "049": {
+        "name": "MATANG PEUSANGAN",
+        "lat": 5.006048028127033,
+        "lng": 97.25824372258738,
+        "postal": 24386
+    },
+    "057": {
+        "name": "KUNYET MULE",
+        "lat": null,
+        "lng": null
+    },
+    "058": {
+        "name": "ARON PIRAK",
+        "lat": 5.007940163299112,
+        "lng": 97.25395823243929,
+        "postal": 24386
+    },
+    "059": {
+        "name": "MESJID PIRAK",
+        "lat": 5.0121799129388185,
+        "lng": 97.2679538176327,
+        "postal": 24386
+    },
+    "060": {
+        "name": "PANTE PIRAK",
+        "lat": 5.0101861730516335,
+        "lng": 97.27690795248816,
+        "postal": 24386
+    },
+    "066": {
+        "name": "BEURINGEN",
+        "lat": 5.035675019146716,
+        "lng": 97.20104982490669,
+        "postal": 24372
+    },
+    "067": {
+        "name": "TEUNGOH PIRAK",
+        "lat": 5.015728360808872,
+        "lng": 97.27085372363237,
+        "postal": 24386
+    },
+    "068": {
+        "name": "RAYEUK PIRAK",
+        "lat": 5.016980880260915,
+        "lng": 97.25989596242033,
+        "postal": 24386
+    },
+    "069": {
+        "name": "TUTONG",
+        "lat": 3.573145923235341,
+        "lng": 96.98026317055887,
+        "postal": 23757
+    },
+    "071": {
+        "name": "TEUNGOH SEULEUMAK",
+        "lat": 5.025051530137552,
+        "lng": 97.24339458780007,
+        "postal": 24386
+    },
+    "072": {
+        "name": "TANJONG TGK KARI",
+        "lat": null,
+        "lng": null
+    },
+    "073": {
+        "name": "SEURIWEUK",
+        "lat": 5.023236534600048,
+        "lng": 97.25243932145003,
+        "postal": 24386
+    },
+    "074": {
+        "name": "DAYAH BARO",
+        "lat": 5.3231104152115,
+        "lng": 95.91524610504855,
+        "postal": 24162
+    },
+    "075": {
+        "name": "ALUE THO",
+        "lat": 4.7209270010909545,
+        "lng": 97.89677523615916,
+        "postal": 24440
+    },
+    "076": {
+        "name": "CEUBREK PIRAK",
+        "lat": 5.021643716558185,
+        "lng": 97.2697811229303,
+        "postal": 24386
+    },
+    "077": {
+        "name": "MEUNYE PIRAK",
+        "lat": 5.0212655199000436,
+        "lng": 97.27495174420005,
+        "postal": 24386
+    },
+    "078": {
+        "name": "SIREN",
+        "lat": 5.024624917681863,
+        "lng": 97.27753457004552,
+        "postal": 24386
+    },
+    "079": {
+        "name": "TANJONG HAJI MUDA",
+        "lat": 5.024257039211472,
+        "lng": 97.28230643201151,
+        "postal": 24386
+    },
+    "085": {
+        "name": "TRIENG TEUPIN KEUBEU",
+        "lat": null,
+        "lng": null
+    },
+    "086": {
+        "name": "TEUPIN KEUBEU",
+        "lat": 4.99096897179475,
+        "lng": 97.37056258311931,
+        "postal": 24382
+    },
+    "087": {
+        "name": "TANJONG BABAH KRUENG",
+        "lat": 5.026196919358539,
+        "lng": 97.28626339733968,
+        "postal": 24386
+    },
+    "088": {
+        "name": "LAWANG",
+        "lat": 5.027038525741121,
+        "lng": 97.27566997921436,
+        "postal": 24386
+    },
+    "089": {
+        "name": "TANJONG TGK ALI",
+        "lat": null,
+        "lng": null
+    },
+    "090": {
+        "name": "HAGU",
+        "lat": 5.027323575577826,
+        "lng": 97.26792744357785,
+        "postal": 24386
+    },
+    "091": {
+        "name": "MEURIA MATANG KULI",
+        "lat": null,
+        "lng": null
+    },
+    "092": {
+        "name": "ALUE ENTOK",
+        "lat": 5.032344475256457,
+        "lng": 97.25103710298296,
+        "postal": 24386
+    },
+    "093": {
+        "name": "TUMPOK BARAT",
+        "lat": 5.037714759252733,
+        "lng": 97.26121414470975,
+        "postal": 24386
+    },
+    "094": {
+        "name": "PARANG IX",
+        "lat": null,
+        "lng": null
+    },
+    "095": {
+        "name": "BARO",
+        "lat": 5.036852257611161,
+        "lng": 97.27000271372233,
+        "postal": 24386
+    },
+    "096": {
+        "name": "MEE",
+        "lat": 5.424286299623425,
+        "lng": 95.87759866835502,
+        "postal": 24152
+    },
+    "097": {
+        "name": "BLANG",
+        "lat": 5.307617842267845,
+        "lng": 95.9113087881797,
+        "postal": 24163
+    },
+    "098": {
+        "name": "KEUDE MATANG KULI",
+        "lat": null,
+        "lng": null
+    },
+    "099": {
+        "name": "PUNTI MATANG KULI",
+        "lat": null,
+        "lng": null
+    },
+    "100": {
+        "name": "MATANG MEE",
+        "lat": 5.035308495100046,
+        "lng": 97.30099343059172,
+        "postal": 24386
+    },
+    "101": {
+        "name": "RAYEUK GLANGGLONG",
+        "lat": null,
+        "lng": null
+    },
+    "102": {
+        "name": "TUMPOK PEUREULAK",
+        "lat": null,
+        "lng": null
+    },
+    "103": {
+        "name": "RAYEUK MATANG KULI",
+        "lat": null,
+        "lng": null
+    },
+    "104": {
+        "name": "UDE",
+        "lat": 5.03818675576928,
+        "lng": 97.27981541450004,
+        "postal": 24386
+    },
+    "105": {
+        "name": "UJONG KULAM",
+        "lat": 5.042975521671099,
+        "lng": 97.28990797897377,
+        "postal": 24386
+    },
+    "106": {
+        "name": "JEUMPA GLUMPANG VII",
+        "lat": null,
+        "lng": null
+    },
+    "107": {
+        "name": "PUNTI GLUMPANG VII",
+        "lat": null,
+        "lng": null
+    },
+    "108": {
+        "name": "GLUMPANG VII",
+        "lat": null,
+        "lng": null
+    },
+    "109": {
+        "name": "TEUNGOH GLP VII",
+        "lat": null,
+        "lng": null
+    },
+    "110": {
+        "name": "ARON GLP VII",
+        "lat": null,
+        "lng": null
+    },
+    "111": {
+        "name": "MATANG MUNYE",
+        "lat": 5.065279380894783,
+        "lng": 97.29614092357903,
+        "postal": 24386
+    }
+}

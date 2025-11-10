@@ -1,0 +1,44 @@
+{
+    "001": {
+        "name": "ANJIR SERAPAT TIMUR",
+        "lat": -3.1062963222594946,
+        "lng": 114.49279675777868,
+        "postal": 73581
+    },
+    "002": {
+        "name": "ANJIR SERAPAT TENGAH",
+        "lat": -3.1062429029999543,
+        "lng": 114.45901777391083,
+        "postal": 73581
+    },
+    "003": {
+        "name": "ANJIR SERAPAT BARAT",
+        "lat": -3.0852532041800083,
+        "lng": 114.4561688042687,
+        "postal": 73581
+    },
+    "004": {
+        "name": "ANJIR SERAPAT BARU",
+        "lat": -3.066169968542811,
+        "lng": 114.46298861040287,
+        "postal": 73581
+    },
+    "005": {
+        "name": "ANJIR MAMBULAU TIMUR",
+        "lat": -3.052326226003106,
+        "lng": 114.45908729191817,
+        "postal": 73581
+    },
+    "006": {
+        "name": "ANJIR MAMBULAU TENGAH",
+        "lat": -3.057726701673219,
+        "lng": 114.42715653869314,
+        "postal": 73581
+    },
+    "007": {
+        "name": "ANJIR MAMBULAU BARAT",
+        "lat": -3.0418614327560505,
+        "lng": 114.41727691728461,
+        "postal": 73581
+    }
+}

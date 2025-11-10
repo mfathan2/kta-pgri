@@ -1,0 +1,62 @@
+{
+    "001": {
+        "name": "KUBU TAPAN",
+        "lat": -2.2006363294530766,
+        "lng": 101.0125820814011,
+        "postal": 25670
+    },
+    "002": {
+        "name": "TALANG KOTO PULAI TAPAN",
+        "lat": -2.1523648993547897,
+        "lng": 101.08630314458068,
+        "postal": 25670
+    },
+    "003": {
+        "name": "BINJAI TAPAN",
+        "lat": -2.1449279392380496,
+        "lng": 101.1145716228215,
+        "postal": 25670
+    },
+    "004": {
+        "name": "SUNGAI GAMBIR SAKO TAPAN",
+        "lat": -2.106408295107647,
+        "lng": 101.1888528132462,
+        "postal": 25670
+    },
+    "005": {
+        "name": "SIMPANG GUNUNG TAPAN",
+        "lat": -2.231031999419464,
+        "lng": 100.98420052724396,
+        "postal": 25670
+    },
+    "006": {
+        "name": "KAMPUNG TENGAH TAPAN",
+        "lat": -2.161018004353399,
+        "lng": 101.09516064253451,
+        "postal": 25670
+    },
+    "007": {
+        "name": "SUNGAI PINANG TAPAN",
+        "lat": -2.1416403451950767,
+        "lng": 101.08784540917081,
+        "postal": 25670
+    },
+    "008": {
+        "name": "TEBING TINGGI TAPAN",
+        "lat": -2.1258886370876713,
+        "lng": 101.09975957506144,
+        "postal": 25670
+    },
+    "009": {
+        "name": "TALANG BALARIK TAPAN",
+        "lat": -2.117386713060192,
+        "lng": 101.12040424366266,
+        "postal": 25670
+    },
+    "010": {
+        "name": "LIMAU PURUT TAPAN",
+        "lat": -2.1237342924927067,
+        "lng": 101.12586033844931,
+        "postal": 25670
+    }
+}

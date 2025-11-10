@@ -1,0 +1,27 @@
+{
+    "01": {
+        "name": "KAB. MALINAU",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. BULUNGAN",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. TANA TIDUNG",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. NUNUKAN",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA TARAKAN",
+        "lat": 3.3276675191159093,
+        "lng": 117.58884918962417
+    }
+}

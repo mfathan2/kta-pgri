@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "B I R A",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "DARUBIAH",
+        "lat": -5.566291143256262,
+        "lng": 120.440593541031,
+        "postal": 92571
+    },
+    "003": {
+        "name": "TANAH LEMO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "A R A",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LEMBANNA",
+        "lat": -5.514445309148641,
+        "lng": 120.44188179132372,
+        "postal": 92571
+    },
+    "006": {
+        "name": "TANAH BERU",
+        "lat": -5.514077914319844,
+        "lng": 120.37073650637765,
+        "postal": 92571
+    },
+    "007": {
+        "name": "SAPOLOHE",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BENJALA",
+        "lat": -5.496212181715331,
+        "lng": 120.35648550083472,
+        "postal": 92571
+    }
+}

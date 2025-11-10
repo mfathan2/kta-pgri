@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "RAMBAI",
+        "lat": 3.2763767170835925,
+        "lng": 98.67243181324156,
+        "postal": 20363
+    },
+    "002": {
+        "name": "KUTA JURUNG",
+        "lat": 3.302523087249679,
+        "lng": 98.70634623645525,
+        "postal": 20363
+    },
+    "003": {
+        "name": "PENUNGKIREN",
+        "lat": 3.2992575389922374,
+        "lng": 98.64944754537504,
+        "postal": 20363
+    },
+    "004": {
+        "name": "LAU RAKIT",
+        "lat": 3.3134210458270803,
+        "lng": 98.68226988455955,
+        "postal": 20363
+    },
+    "005": {
+        "name": "TALA PETA",
+        "lat": 3.321125455293053,
+        "lng": 98.70618901046915,
+        "postal": 20363
+    },
+    "006": {
+        "name": "SIGUCI",
+        "lat": 3.349695985744595,
+        "lng": 98.71549678389731,
+        "postal": 20363
+    },
+    "007": {
+        "name": "GUNUNG RINTIS",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LAU REMPAH",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "JUMA TOMBAK",
+        "lat": 3.371740429089019,
+        "lng": 98.77091456241642,
+        "postal": 20363
+    },
+    "010": {
+        "name": "NEGARA\/BERINGIN",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TALUN KENAS",
+        "lat": 3.3929602085987365,
+        "lng": 98.7238554061886,
+        "postal": 20363
+    },
+    "012": {
+        "name": "SUMBUL",
+        "lat": 3.4022323984556335,
+        "lng": 98.71894128008883,
+        "postal": 20363
+    },
+    "013": {
+        "name": "LIMAU MUNGKUR",
+        "lat": 4.245913218539733,
+        "lng": 98.17686422717466,
+        "postal": 20858
+    },
+    "014": {
+        "name": "TADUKAN RAGA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "LAU BARUS BARU",
+        "lat": 3.4302480038242793,
+        "lng": 98.7822204988107,
+        "postal": 20363
+    }
+}

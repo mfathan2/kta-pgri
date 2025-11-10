@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "TAWA BACAN BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MARITOSU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LOLEO JAYA",
+        "lat": -0.417602275741167,
+        "lng": 127.26396331523536,
+        "postal": 97790
+    },
+    "004": {
+        "name": "KOUBALABALA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LOLEO MEKAR",
+        "lat": -0.31861991392188493,
+        "lng": 127.25416687953351,
+        "postal": 97790
+    },
+    "006": {
+        "name": "KASIRUTA DALAM",
+        "lat": -0.4881584855751285,
+        "lng": 127.2419220039739,
+        "postal": 97790
+    },
+    "007": {
+        "name": "JERET",
+        "lat": -0.5135344651821935,
+        "lng": 127.21394440450464,
+        "postal": 97790
+    },
+    "008": {
+        "name": "TUTUHU",
+        "lat": -0.26516452416269337,
+        "lng": 127.1529604004926,
+        "postal": 97790
+    }
+}

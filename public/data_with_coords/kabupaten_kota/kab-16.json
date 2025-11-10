@@ -1,0 +1,87 @@
+{
+    "01": {
+        "name": "KAB. OGAN KOMERING ULU",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. OGAN KOMERING ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. MUARA ENIM",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. LAHAT",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. MUSI RAWAS",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. MUSI BANYUASIN",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. BANYUASIN",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. OGAN KOMERING ULU\nSELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. OGAN KOMERING ULU TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. OGAN ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. EMPAT LAWANG",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. PENUKAL ABAB LEMATANG\nILIR",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. MUSI RAWAS UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA PALEMBANG",
+        "lat": -3.0077969925251096,
+        "lng": 104.74335150381455
+    },
+    "72": {
+        "name": "KOTA PRABUMULIH",
+        "lat": -3.4457614698245775,
+        "lng": 104.23114917585838
+    },
+    "73": {
+        "name": "KOTA PAGAR ALAM",
+        "lat": -4.021840609274676,
+        "lng": 103.24734833383523
+    },
+    "74": {
+        "name": "KOTA LUBUK LINGGAU",
+        "lat": -3.2812649567443497,
+        "lng": 102.91317701591478
+    }
+}

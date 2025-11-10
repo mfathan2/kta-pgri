@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "BINANGA DUA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MANDALA SENA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ULU MAHUAM",
+        "lat": 1.8873528177413093,
+        "lng": 99.96071187243365,
+        "postal": 21461
+    },
+    "004": {
+        "name": "AEK GOTI",
+        "lat": 1.291171,
+        "lng": 99.676968,
+        "postal": 22755
+    },
+    "005": {
+        "name": "RINTIS",
+        "lat": 1.933720471958383,
+        "lng": 99.92046680907512,
+        "postal": 21461
+    },
+    "006": {
+        "name": "SUKADAME",
+        "lat": 3.0639335293776,
+        "lng": 98.53684899061233,
+        "postal": 22170
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "001": {
+        "name": "PRAI WITU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KAKAHA",
+        "lat": -10.20612321741764,
+        "lng": 120.37066732292594,
+        "postal": 87172
+    },
+    "003": {
+        "name": "HAMBA WUTANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KABANDA",
+        "lat": -10.158916512547995,
+        "lng": 120.46034503258765,
+        "postal": 87172
+    },
+    "005": {
+        "name": "PRAU RAMING",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "DESA PERSIAPAN PRAI KALUMBANG",
+        "lat": null,
+        "lng": null
+    }
+}

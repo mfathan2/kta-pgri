@@ -1,0 +1,69 @@
+{
+    "001": {
+        "name": "KUTA PADANG",
+        "lat": 2.5826974941026353,
+        "lng": 97.69160083808777,
+        "postal": 23774
+    },
+    "002": {
+        "name": "RAKET",
+        "lat": 2.4959427610854803,
+        "lng": 97.66793369787204,
+        "postal": 23774
+    },
+    "003": {
+        "name": "GAMPONG TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TEPIN TINGGI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "IE MEUDAMA",
+        "lat": 2.7482701729833106,
+        "lng": 97.65834168974062,
+        "postal": 23774
+    },
+    "009": {
+        "name": "UJONG TANOH",
+        "lat": 2.8381767765041133,
+        "lng": 97.63506694015449,
+        "postal": 23774
+    },
+    "010": {
+        "name": "KEUDE TRUMON",
+        "lat": 2.805352759213864,
+        "lng": 97.62810575970076,
+        "postal": 23774
+    },
+    "011": {
+        "name": "KUTA BARU",
+        "lat": 3.3261364881887303,
+        "lng": 97.15841728521701,
+        "postal": 23752
+    },
+    "012": {
+        "name": "SINGLENG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PANTON BILI",
+        "lat": 3.2066455110000542,
+        "lng": 97.29085644550005,
+        "postal": 23755
+    },
+    "027": {
+        "name": "UPT II PD HARAPAN",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "SEUNABOK JAYA (EX UPT V)",
+        "lat": null,
+        "lng": null
+    }
+}

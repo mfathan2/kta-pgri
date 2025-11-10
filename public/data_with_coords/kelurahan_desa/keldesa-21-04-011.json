@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "POSEK",
+        "lat": -0.37695905778746336,
+        "lng": 104.1994355955212,
+        "postal": 29876
+    },
+    "002": {
+        "name": "SUAK BUAYA",
+        "lat": -0.353724237156978,
+        "lng": 104.16239323131474,
+        "postal": 29876
+    },
+    "003": {
+        "name": "BUSUNG PANJANG",
+        "lat": -0.3397547177789508,
+        "lng": 104.23251081642186,
+        "postal": 29876
+    },
+    "004": {
+        "name": "DESA PERSIAPAN BENDAHARA",
+        "lat": null,
+        "lng": null
+    }
+}

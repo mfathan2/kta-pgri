@@ -1,0 +1,192 @@
+{
+    "01": {
+        "name": "KAB. PACITAN",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. PONOROGO",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. TRENGGALEK",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. TULUNGAGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. BLITAR",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. KEDIRI",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. MALANG",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. LUMAJANG",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. JEMBER",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. BANYUWANGI",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. BONDOWOSO",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. SITUBONDO",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. PROBOLINGGO",
+        "lat": null,
+        "lng": null
+    },
+    "14": {
+        "name": "KAB. PASURUAN",
+        "lat": null,
+        "lng": null
+    },
+    "15": {
+        "name": "KAB. SIDOARJO",
+        "lat": null,
+        "lng": null
+    },
+    "16": {
+        "name": "KAB. MOJOKERTO",
+        "lat": null,
+        "lng": null
+    },
+    "17": {
+        "name": "KAB. JOMBANG",
+        "lat": null,
+        "lng": null
+    },
+    "18": {
+        "name": "KAB. NGANJUK",
+        "lat": null,
+        "lng": null
+    },
+    "19": {
+        "name": "KAB. MADIUN",
+        "lat": null,
+        "lng": null
+    },
+    "20": {
+        "name": "KAB. MAGETAN",
+        "lat": null,
+        "lng": null
+    },
+    "21": {
+        "name": "KAB. NGAWI",
+        "lat": null,
+        "lng": null
+    },
+    "22": {
+        "name": "KAB. BOJONEGORO",
+        "lat": null,
+        "lng": null
+    },
+    "23": {
+        "name": "KAB. TUBAN",
+        "lat": null,
+        "lng": null
+    },
+    "24": {
+        "name": "KAB. LAMONGAN",
+        "lat": null,
+        "lng": null
+    },
+    "25": {
+        "name": "KAB. GRESIK",
+        "lat": null,
+        "lng": null
+    },
+    "26": {
+        "name": "KAB. BANGKALAN",
+        "lat": null,
+        "lng": null
+    },
+    "27": {
+        "name": "KAB. SAMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "28": {
+        "name": "KAB. PAMEKASAN",
+        "lat": null,
+        "lng": null
+    },
+    "29": {
+        "name": "KAB. SUMENEP",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA KEDIRI",
+        "lat": -7.818537864989953,
+        "lng": 112.00368873696007
+    },
+    "72": {
+        "name": "KOTA BLITAR",
+        "lat": -8.10361766482604,
+        "lng": 112.1673159043218
+    },
+    "73": {
+        "name": "KOTA MALANG",
+        "lat": -7.923868753930989,
+        "lng": 112.64946042153798
+    },
+    "74": {
+        "name": "KOTA PROBOLINGGO",
+        "lat": -7.752829505172562,
+        "lng": 113.18010821810417
+    },
+    "75": {
+        "name": "KOTA PASURUAN",
+        "lat": -7.631951012594473,
+        "lng": 112.88111457471646
+    },
+    "76": {
+        "name": "KOTA MOJOKERTO",
+        "lat": -7.4677860910234894,
+        "lng": 112.42885254375295
+    },
+    "77": {
+        "name": "KOTA MADIUN",
+        "lat": -7.621523364485932,
+        "lng": 111.53109261682248
+    },
+    "78": {
+        "name": "KOTA SURABAYA",
+        "lat": -7.341166917373934,
+        "lng": 112.68727715889436
+    },
+    "79": {
+        "name": "KOTA BATU",
+        "lat": -7.8808361256692665,
+        "lng": 112.54092635026352
+    }
+}

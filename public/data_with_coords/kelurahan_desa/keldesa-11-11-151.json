@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "KEUREUTOAU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "LUENG BARO",
+        "lat": 4.517022081468298,
+        "lng": 96.00890859768252,
+        "postal": 23685
+    },
+    "003": {
+        "name": "MERBO LAMA",
+        "lat": 5.127696649984666,
+        "lng": 97.28971724700007,
+        "postal": 24391
+    },
+    "004": {
+        "name": "MERBO JURONG",
+        "lat": 5.134610136689367,
+        "lng": 97.28605104913595,
+        "postal": 24391
+    },
+    "005": {
+        "name": "TANJUNG DAMA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "GEULANGGANG BARO",
+        "lat": 5.141323524223988,
+        "lng": 97.297079768834,
+        "postal": 24391
+    },
+    "007": {
+        "name": "MATANG TUNONG",
+        "lat": 5.1248808015556095,
+        "lng": 97.2322320723223,
+        "postal": 24374
+    },
+    "008": {
+        "name": "MATANG BAROH",
+        "lat": 5.160996112324557,
+        "lng": 97.28171375694049,
+        "postal": 24391
+    },
+    "009": {
+        "name": "KEUDE LAPANG",
+        "lat": 5.169839883368468,
+        "lng": 97.29621919394744,
+        "postal": 24391
+    },
+    "010": {
+        "name": "KUALA CANGKOI",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KUALA KEREUTOU",
+        "lat": null,
+        "lng": null
+    }
+}

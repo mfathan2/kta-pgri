@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "KUMANIS",
+        "lat": -0.5580604741014,
+        "lng": 100.82173739236237,
+        "postal": 27563
+    },
+    "002": {
+        "name": "TANJUNG BONAI AUR",
+        "lat": -0.5185247588286807,
+        "lng": 100.83331185555805,
+        "postal": 27563
+    },
+    "003": {
+        "name": "SISAWAH",
+        "lat": -0.5628567274766655,
+        "lng": 100.94621853025487,
+        "postal": 27563
+    },
+    "004": {
+        "name": "TAMPARUNGO",
+        "lat": -0.5092303806142374,
+        "lng": 100.89559058423576,
+        "postal": 27563
+    },
+    "005": {
+        "name": "SUMPUR KUDUS",
+        "lat": -0.457404188026384,
+        "lng": 100.85123212889211,
+        "postal": 27563
+    },
+    "006": {
+        "name": "MENGGANTI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SEPAKAT SILANTAI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "UNGGAN",
+        "lat": -0.3518596824574536,
+        "lng": 100.9084241404551,
+        "postal": 27563
+    },
+    "009": {
+        "name": "TANJUNG BONAI AUR SELATAN",
+        "lat": -0.5245992870114035,
+        "lng": 100.84999989703056,
+        "postal": 27563
+    },
+    "010": {
+        "name": "TANJUANG LABUAH",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SUMPUR KUDUS SELATAN",
+        "lat": -0.4843273947985611,
+        "lng": 100.91987694015282,
+        "postal": 27563
+    }
+}

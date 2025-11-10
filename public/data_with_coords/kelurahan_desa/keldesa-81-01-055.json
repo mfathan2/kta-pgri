@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "NURKAT",
+        "lat": -6.888713963694943,
+        "lng": 131.49100755937553,
+        "postal": 97462
+    },
+    "002": {
+        "name": "TUTUNAMETAL",
+        "lat": -6.783587573926789,
+        "lng": 131.53334409520608,
+        "postal": 97462
+    },
+    "003": {
+        "name": "WULMASA",
+        "lat": -6.734761650544378,
+        "lng": 131.54075768418102,
+        "postal": 97462
+    },
+    "004": {
+        "name": "WADANKAU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "ADODOMOLO",
+        "lat": null,
+        "lng": null
+    }
+}

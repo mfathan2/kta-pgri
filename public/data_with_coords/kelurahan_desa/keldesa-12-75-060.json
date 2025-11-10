@@ -1,0 +1,69 @@
+{
+    "001": {
+        "name": "SITI REJO I",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUDI REJO II",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUDI REJO I",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TELADAN TIMUR",
+        "lat": 3.5654404295842577,
+        "lng": 98.70159675532113,
+        "postal": 20217
+    },
+    "005": {
+        "name": "TELADAN BARAT",
+        "lat": 3.56503881749694,
+        "lng": 98.69404615198759,
+        "postal": 20217
+    },
+    "006": {
+        "name": "PASAR MERAH BARAT",
+        "lat": 3.570381588701195,
+        "lng": 98.69328618358628,
+        "postal": 20217
+    },
+    "007": {
+        "name": "M E S J I D",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KOTA MATSUM III",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SEI RENGAS I",
+        "lat": 3.5846158023279835,
+        "lng": 98.68996862579351,
+        "postal": 20214
+    },
+    "010": {
+        "name": "PASAR BARU",
+        "lat": 1.706825307500049,
+        "lng": 98.84670516284616,
+        "postal": 22616
+    },
+    "011": {
+        "name": "PUSAT PASAR",
+        "lat": 3.588406440724664,
+        "lng": 98.68826796581935,
+        "postal": 20212
+    },
+    "012": {
+        "name": "PANDAU HULU I",
+        "lat": 3.5902936323874988,
+        "lng": 98.69156834503325,
+        "postal": 20211
+    }
+}

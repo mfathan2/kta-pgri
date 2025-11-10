@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "RUNGKUT KIDUL",
+        "lat": -7.329215801589699,
+        "lng": 112.77105837915394,
+        "postal": 60293
+    },
+    "002": {
+        "name": "MEDOKAN AYU",
+        "lat": -7.322163275473639,
+        "lng": 112.82205243236383,
+        "postal": 60295
+    },
+    "003": {
+        "name": "WONOREJO",
+        "lat": 0.5030100604265212,
+        "lng": 101.444905819353,
+        "postal": 28125
+    },
+    "004": {
+        "name": "PENJARINGAN SARI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEDUNG BARUK",
+        "lat": -7.317246139051736,
+        "lng": 112.77974860146604,
+        "postal": 60298
+    },
+    "006": {
+        "name": "KALI RUNGKUT",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "001": {
+        "name": "KATAPIANG",
+        "lat": -0.7742525181095418,
+        "lng": 100.27485014983917,
+        "postal": 25586
+    },
+    "002": {
+        "name": "KASANG",
+        "lat": -0.7960378655540928,
+        "lng": 100.33413350239917,
+        "postal": 25586
+    },
+    "003": {
+        "name": "SUNGAI BULUAH",
+        "lat": -0.7452634267307227,
+        "lng": 100.3385641515898,
+        "postal": 25586
+    },
+    "004": {
+        "name": "BUAYAN LUBUAK ALUANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUNGAI BULUAH SELATAN",
+        "lat": -0.7674204061785284,
+        "lng": 100.33267905397622,
+        "postal": 25586
+    },
+    "006": {
+        "name": "SUNGAI BULUAH BARAT",
+        "lat": -0.7473330106446914,
+        "lng": 100.30440746313161,
+        "postal": 25586
+    },
+    "007": {
+        "name": "SUNGAI BULUAH TIMUR",
+        "lat": -0.7307693295142396,
+        "lng": 100.34561480645716,
+        "postal": 25586
+    },
+    "008": {
+        "name": "SUNGAI BULUAH UTARA",
+        "lat": -0.7195280691797261,
+        "lng": 100.31870052755062,
+        "postal": 25586
+    }
+}

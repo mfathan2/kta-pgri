@@ -1,0 +1,284 @@
+{
+    "001": {
+        "name": "TUHA SUWIEK",
+        "lat": 5.275541608111161,
+        "lng": 95.92743100861117,
+        "postal": 24171
+    },
+    "002": {
+        "name": "MESJID SUWIEK",
+        "lat": 5.278187295241985,
+        "lng": 95.92652736950005,
+        "postal": 24171
+    },
+    "003": {
+        "name": "TEUNGOH SUWIEK",
+        "lat": 5.281191652761952,
+        "lng": 95.9243608987619,
+        "postal": 24171
+    },
+    "004": {
+        "name": "BEUREUDEUP",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUKON ULGA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PEUTOE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "GLEE GAPUI",
+        "lat": 5.298877497140049,
+        "lng": 95.92060301974504,
+        "postal": 24171
+    },
+    "008": {
+        "name": "MESJID ULGA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BLANG RAPAI",
+        "lat": 5.294768802035139,
+        "lng": 95.94027691610532,
+        "postal": 24171
+    },
+    "010": {
+        "name": "BALEE BAROH GAPUI",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "NEULOP II",
+        "lat": 5.301678471020045,
+        "lng": 95.93450918588002,
+        "postal": 24171
+    },
+    "012": {
+        "name": "BARO GAPUI",
+        "lat": 5.303351705574515,
+        "lng": 95.92714381391492,
+        "postal": 24171
+    },
+    "013": {
+        "name": "MESJID DIJIEM",
+        "lat": 5.307628295968802,
+        "lng": 95.9321314200157,
+        "postal": 24171
+    },
+    "014": {
+        "name": "GUCI",
+        "lat": 5.307322773224539,
+        "lng": 95.93811991655112,
+        "postal": 24171
+    },
+    "015": {
+        "name": "WAKEUEH",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "DAYAH BIE",
+        "lat": 5.304062533080047,
+        "lng": 95.94486955433338,
+        "postal": 24171
+    },
+    "017": {
+        "name": "JURONG",
+        "lat": 5.309563710650843,
+        "lng": 95.96077125599211,
+        "postal": 24171
+    },
+    "018": {
+        "name": "BARO BLUEK",
+        "lat": 5.306432933423774,
+        "lng": 95.94507521244073,
+        "postal": 24171
+    },
+    "019": {
+        "name": "RUMIA",
+        "lat": 5.309107077011542,
+        "lng": 95.94657349209201,
+        "postal": 24171
+    },
+    "020": {
+        "name": "KEUTAPANG",
+        "lat": 5.223507127172888,
+        "lng": 95.27564834066672,
+        "postal": 23354
+    },
+    "021": {
+        "name": "COT SEUKEE",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DRIEN",
+        "lat": 5.31064608660957,
+        "lng": 95.94769791960957,
+        "postal": 24171
+    },
+    "023": {
+        "name": "BALE BAROH BLUEK",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "TEUNGOH BLANG",
+        "lat": 5.309890320352991,
+        "lng": 95.93219870662745,
+        "postal": 24171
+    },
+    "025": {
+        "name": "MEULAYU",
+        "lat": 5.318929636671921,
+        "lng": 95.92032602546881,
+        "postal": 24171
+    },
+    "026": {
+        "name": "SUKON TUNGKOP",
+        "lat": 5.319445684666711,
+        "lng": 95.92695470175646,
+        "postal": 24171
+    },
+    "027": {
+        "name": "KEUBANG",
+        "lat": 5.327415792851534,
+        "lng": 95.92211604126736,
+        "postal": 24171
+    },
+    "028": {
+        "name": "GAROT CUT",
+        "lat": 5.32888130452505,
+        "lng": 95.92650201710006,
+        "postal": 24171
+    },
+    "029": {
+        "name": "RAWA TUNGKOP",
+        "lat": 5.32424544248653,
+        "lng": 95.93182763272979,
+        "postal": 24171
+    },
+    "030": {
+        "name": "MESJID TUNGKOP",
+        "lat": 5.322496746549063,
+        "lng": 95.9315085445687,
+        "postal": 24171
+    },
+    "031": {
+        "name": "LAMREUNEUNG",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "LAMKABU",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "MESJID BARO",
+        "lat": 4.247532798932145,
+        "lng": 96.08238628388274,
+        "postal": 23650
+    },
+    "034": {
+        "name": "TAMPIENG BAROH",
+        "lat": 5.316336517468302,
+        "lng": 95.95634666888104,
+        "postal": 24171
+    },
+    "035": {
+        "name": "DAYAH CALEUE",
+        "lat": 5.3156147639762406,
+        "lng": 95.96012959101593,
+        "postal": 24171
+    },
+    "036": {
+        "name": "TAMPIENG TUNONG",
+        "lat": 5.31698381122227,
+        "lng": 95.95321625786119,
+        "postal": 24171
+    },
+    "037": {
+        "name": "ULEE BIRAH",
+        "lat": 5.31865069798082,
+        "lng": 95.9445683801731,
+        "postal": 24171
+    },
+    "038": {
+        "name": "BLANG LHOK KAJU",
+        "lat": 5.324720411058869,
+        "lng": 95.94056339635299,
+        "postal": 24171
+    },
+    "039": {
+        "name": "BARO JRUEK",
+        "lat": 5.327346437745662,
+        "lng": 95.94667537571934,
+        "postal": 24171
+    },
+    "040": {
+        "name": "MESJID LAM UJONG",
+        "lat": 5.334080380211313,
+        "lng": 95.9456665111409,
+        "postal": 24171
+    },
+    "041": {
+        "name": "TUNGKOP CUT",
+        "lat": 5.327374403944491,
+        "lng": 95.93577166177782,
+        "postal": 24171
+    },
+    "042": {
+        "name": "DAYAH MUARA GAROT",
+        "lat": null,
+        "lng": null
+    },
+    "043": {
+        "name": "BLANG GAROT",
+        "lat": 5.33902401478054,
+        "lng": 95.92629821939028,
+        "postal": 24171
+    },
+    "044": {
+        "name": "PULO GAMPONG U",
+        "lat": 5.340156194500049,
+        "lng": 95.9339920341667,
+        "postal": 24171
+    },
+    "045": {
+        "name": "DAYAH KEURAKO",
+        "lat": 5.336409784717998,
+        "lng": 95.94009096794878,
+        "postal": 24171
+    },
+    "046": {
+        "name": "YUB MEE",
+        "lat": 5.342319540990704,
+        "lng": 95.94545597747671,
+        "postal": 24171
+    },
+    "047": {
+        "name": "RAYA LHOK KAJU",
+        "lat": null,
+        "lng": null
+    },
+    "048": {
+        "name": "PANTE GAROT",
+        "lat": 5.343958180584118,
+        "lng": 95.92689662124785,
+        "postal": 24171
+    },
+    "049": {
+        "name": "PANTE LHOK KAJU",
+        "lat": 5.346651473687552,
+        "lng": 95.93172484779173,
+        "postal": 24171
+    }
+}

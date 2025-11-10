@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "PIANGGU",
+        "lat": -0.7314415026086465,
+        "lng": 100.74677340515221,
+        "postal": 27388
+    },
+    "002": {
+        "name": "TARUANG-TARUANG",
+        "lat": -0.7925895186153361,
+        "lng": 100.75897960171798,
+        "postal": 27388
+    },
+    "003": {
+        "name": "SIARO-ARO",
+        "lat": -0.792857279928522,
+        "lng": 100.80332376865879,
+        "postal": 27388
+    },
+    "004": {
+        "name": "INDUDUA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "GUGUAK SARAI",
+        "lat": -0.7617743834589689,
+        "lng": 100.69603849536074,
+        "postal": 27388
+    },
+    "006": {
+        "name": "SUNGAI DURIAN",
+        "lat": 1.5458428684589844,
+        "lng": 99.60622900951452,
+        "postal": 22754
+    },
+    "007": {
+        "name": "BUKIT BAIS",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KOTO LAWEH",
+        "lat": -0.9312946879258835,
+        "lng": 100.71672873011119,
+        "postal": 27384
+    },
+    "009": {
+        "name": "SUNGAI JAMBUA",
+        "lat": null,
+        "lng": null
+    }
+}

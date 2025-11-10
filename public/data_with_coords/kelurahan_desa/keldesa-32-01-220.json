@@ -1,0 +1,53 @@
+{
+    "002": {
+        "name": "CIMANGGIS",
+        "lat": -6.505333356219918,
+        "lng": 106.77478035772458,
+        "postal": 16920
+    },
+    "003": {
+        "name": "WARINGIN JAYA",
+        "lat": -5.326001827555506,
+        "lng": 105.72593775055569,
+        "postal": 34389
+    },
+    "004": {
+        "name": "KEDUNG WARINGIN",
+        "lat": -6.566033979366925,
+        "lng": 106.78080156878441,
+        "postal": 16164
+    },
+    "005": {
+        "name": "BOJONG GEDE",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SUSUKAN",
+        "lat": -6.312120051416942,
+        "lng": 106.86982819550984,
+        "postal": 13750
+    },
+    "012": {
+        "name": "BOJONG BARU",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "RAWA PANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "PABUARAN",
+        "lat": -6.463849188813684,
+        "lng": 106.84754128238734,
+        "postal": 16916
+    },
+    "015": {
+        "name": "RAGAJAYA",
+        "lat": -6.443339681806996,
+        "lng": 106.78140896120469,
+        "postal": 16920
+    }
+}

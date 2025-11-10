@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "NDAPAYAMI",
+        "lat": -9.618366819801938,
+        "lng": 120.13108020404512,
+        "postal": 87154
+    },
+    "002": {
+        "name": "TEMU",
+        "lat": -7.446331410962524,
+        "lng": 112.57336151388782,
+        "postal": 61264
+    },
+    "003": {
+        "name": "KUTA",
+        "lat": -6.6952250760578,
+        "lng": 106.92064290406559,
+        "postal": 16770
+    },
+    "004": {
+        "name": "HAMBA PRAING",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MONDU",
+        "lat": -9.538474168164864,
+        "lng": 120.10541999812477,
+        "postal": 87154
+    },
+    "006": {
+        "name": "DESA PERSIAPAN PALINDI TANABARA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DESA PERSIAPAN TANGGEDU",
+        "lat": null,
+        "lng": null
+    }
+}

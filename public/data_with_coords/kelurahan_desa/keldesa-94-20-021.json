@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "LIKET",
+        "lat": -2.8462607,
+        "lng": 140.7109031,
+        "postal": 99465
+    },
+    "002": {
+        "name": "WONAM",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KIAMBRA",
+        "lat": -3.683373762391593,
+        "lng": 140.4877157440309,
+        "postal": 99465
+    },
+    "004": {
+        "name": "KAISENAR",
+        "lat": -2.8462618,
+        "lng": 140.7109031,
+        "postal": 99465
+    },
+    "005": {
+        "name": "TEFANMA I",
+        "lat": null,
+        "lng": null
+    }
+}

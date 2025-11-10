@@ -1,0 +1,62 @@
+{
+    "001": {
+        "name": "GEDONG",
+        "lat": -6.300669804892239,
+        "lng": 106.85856003485745,
+        "postal": 13760
+    },
+    "002": {
+        "name": "GEMAWANG",
+        "lat": -3.642713743602228,
+        "lng": 103.98562641404934,
+        "postal": 31172
+    },
+    "003": {
+        "name": "KERJOKIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KERJOLOR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PONDOK",
+        "lat": -2.1957906376373804,
+        "lng": 101.56958123101761,
+        "postal": 37176
+    },
+    "006": {
+        "name": "NGADIROJOKIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MLOKOMANISWETAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NGADIROJOLOR",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MLOKOMANISKULON",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "JATIMARTO",
+        "lat": -7.779654139855512,
+        "lng": 111.02904089964085,
+        "postal": 57681
+    },
+    "011": {
+        "name": "KASIHAN",
+        "lat": -7.7748913063621075,
+        "lng": 111.00766799701081,
+        "postal": 57681
+    }
+}

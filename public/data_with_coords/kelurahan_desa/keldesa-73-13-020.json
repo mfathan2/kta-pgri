@@ -1,0 +1,90 @@
+{
+    "001": {
+        "name": "WIRINGPALENNAE",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SITAMPAE",
+        "lat": -4.156214243999953,
+        "lng": 120.05108880965388,
+        "postal": 90916
+    },
+    "003": {
+        "name": "ATAKKAE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MADDUKKELLENG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SIENGKANG",
+        "lat": -4.140074624557649,
+        "lng": 120.03468090825011,
+        "postal": 90914
+    },
+    "006": {
+        "name": "PADDUPPA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PATTIROSOMPE",
+        "lat": -4.131737039820177,
+        "lng": 120.05674764873042,
+        "postal": 90913
+    },
+    "008": {
+        "name": "CEMPALAGI",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BULUPABBULU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LAPONGKODA",
+        "lat": -4.130679140160666,
+        "lng": 120.03324813758931,
+        "postal": 90913
+    },
+    "011": {
+        "name": "TEDDAOPU",
+        "lat": -4.128859628436316,
+        "lng": 120.02762388541828,
+        "postal": 90912
+    },
+    "012": {
+        "name": "SALOMENRALENG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "LAELO",
+        "lat": -4.127237731538418,
+        "lng": 120.01769307558982,
+        "postal": 90917
+    },
+    "014": {
+        "name": "WATALLIPUE",
+        "lat": -4.127191446949104,
+        "lng": 120.0236197961187,
+        "postal": 90911
+    },
+    "015": {
+        "name": "TEMPE",
+        "lat": -4.33283919376037,
+        "lng": 120.20756709893244,
+        "postal": 92753
+    },
+    "016": {
+        "name": "MATTIROTAPPARENG",
+        "lat": null,
+        "lng": null
+    }
+}

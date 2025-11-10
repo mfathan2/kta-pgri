@@ -1,0 +1,125 @@
+{
+    "001": {
+        "name": "MULYA ASRI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "CANDRA KENCANA",
+        "lat": -4.6061692343894265,
+        "lng": 105.13369748293692,
+        "postal": 34793
+    },
+    "003": {
+        "name": "MULYA KENCANA",
+        "lat": -4.536317741785666,
+        "lng": 105.15925382042862,
+        "postal": 34793
+    },
+    "004": {
+        "name": "PULUNG KENCANA",
+        "lat": -4.589620598403177,
+        "lng": 105.10694842894365,
+        "postal": 34793
+    },
+    "005": {
+        "name": "TIRTA KENCANA",
+        "lat": -1.3573956808725471,
+        "lng": 102.12635643682928,
+        "postal": 37551
+    },
+    "006": {
+        "name": "PANARAGAN JAYA",
+        "lat": -4.529452588879954,
+        "lng": 105.09284948636007,
+        "postal": 34793
+    },
+    "007": {
+        "name": "PENUMANGAN",
+        "lat": -4.463976324478289,
+        "lng": 105.13935366971843,
+        "postal": 34793
+    },
+    "008": {
+        "name": "PENUMANGAN BARU",
+        "lat": -4.496360461266622,
+        "lng": 105.1447641450223,
+        "postal": 34793
+    },
+    "009": {
+        "name": "PANARAGAN",
+        "lat": -4.52437652330765,
+        "lng": 105.13424309369239,
+        "postal": 34793
+    },
+    "010": {
+        "name": "BANDAR DEWA",
+        "lat": -4.623520535864817,
+        "lng": 105.12540466835145,
+        "postal": 34793
+    },
+    "011": {
+        "name": "MENGGALA MAS",
+        "lat": -4.461784669404714,
+        "lng": 105.08623200205562,
+        "postal": 34793
+    },
+    "013": {
+        "name": "TUNAS ASRI",
+        "lat": -4.659148138489749,
+        "lng": 105.15657971395926,
+        "postal": 34793
+    },
+    "014": {
+        "name": "WONOKERTO",
+        "lat": -3.1682632172521292,
+        "lng": 102.92849356666677,
+        "postal": 31662
+    },
+    "015": {
+        "name": "PANARAGAN JAYA UTAMA",
+        "lat": -4.528500284789429,
+        "lng": 105.07160533836847,
+        "postal": 34793
+    },
+    "016": {
+        "name": "PANARAGAN JAYA INDAH",
+        "lat": -4.524794132168966,
+        "lng": 105.12559680146484,
+        "postal": 34793
+    },
+    "017": {
+        "name": "MULYA JAYA",
+        "lat": -1.8889299078687043,
+        "lng": 103.33503995220005,
+        "postal": 36367
+    },
+    "018": {
+        "name": "TIRTA MAKMUR",
+        "lat": -2.8040821450788997,
+        "lng": 105.07545235268427,
+        "postal": 30962
+    },
+    "019": {
+        "name": "CANDRA MUKTI",
+        "lat": -4.609606234402733,
+        "lng": 105.11578697586116,
+        "postal": 34793
+    },
+    "020": {
+        "name": "CANDRA JAYA",
+        "lat": -4.606616453236512,
+        "lng": 105.15463495936567,
+        "postal": 34793
+    },
+    "021": {
+        "name": "DESA PERSIAPAN MEKAR ASRI",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DESA PERSIAPAN MARGA ASRI",
+        "lat": null,
+        "lng": null
+    }
+}

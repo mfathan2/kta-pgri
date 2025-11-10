@@ -1,0 +1,143 @@
+{
+    "001": {
+        "name": "ONAN RUNGGU I",
+        "lat": 2.0788734481807207,
+        "lng": 99.02400923527577,
+        "postal": 22471
+    },
+    "002": {
+        "name": "SIPAHUTAR III",
+        "lat": 2.100505598687706,
+        "lng": 99.07930840184886,
+        "postal": 22471
+    },
+    "003": {
+        "name": "SIABAL ABAL I",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SIABAL ABAL II",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "AEK NAULI II",
+        "lat": 2.0471031277941645,
+        "lng": 99.12321039658832,
+        "postal": 22471
+    },
+    "006": {
+        "name": "AEK NAULI III",
+        "lat": 2.0428307548876217,
+        "lng": 99.13298012754441,
+        "postal": 22471
+    },
+    "007": {
+        "name": "AEK NAULI I",
+        "lat": 2.0554735539086195,
+        "lng": 99.14082769133722,
+        "postal": 22471
+    },
+    "008": {
+        "name": "SABUNGAN NIHUTA V",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SIABAL ABAL III",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SIPAHUTAR II",
+        "lat": 2.111717835508978,
+        "lng": 99.09803187308486,
+        "postal": 22471
+    },
+    "011": {
+        "name": "SIPAHUTAR I",
+        "lat": 2.115038296831373,
+        "lng": 99.08542044922902,
+        "postal": 22471
+    },
+    "012": {
+        "name": "ONAN RUNGGU III",
+        "lat": 2.11121613521497,
+        "lng": 99.04018579095283,
+        "postal": 22471
+    },
+    "013": {
+        "name": "ONAN RUNGGU II",
+        "lat": 2.1473580739430416,
+        "lng": 99.03707876914977,
+        "postal": 22471
+    },
+    "014": {
+        "name": "ONAN RUNGGU IV",
+        "lat": 2.154614536925854,
+        "lng": 99.06683392488712,
+        "postal": 22471
+    },
+    "015": {
+        "name": "SABUNGAN NIHUTA I",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SABUNGAN NIHUTA II",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "SABUNGAN NIHUTA III",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "SABUNGAN NIHUTA IV",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "TAPIAN NAULI II",
+        "lat": 1.7823024625110275,
+        "lng": 98.71231255433752,
+        "postal": 22618
+    },
+    "020": {
+        "name": "TAPIAN NAULI III",
+        "lat": 1.8042176846482902,
+        "lng": 98.75574578866845,
+        "postal": 22618
+    },
+    "021": {
+        "name": "TAPIAN NAULI I",
+        "lat": 1.6512185317054089,
+        "lng": 98.53136939687965,
+        "postal": 22618
+    },
+    "022": {
+        "name": "SIABAL ABAL IV",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "AEK NAULI IV",
+        "lat": 2.0310670234018895,
+        "lng": 99.11713490687126,
+        "postal": 22471
+    },
+    "024": {
+        "name": "SIABAL-ABAL VI",
+        "lat": 2.0792272016044926,
+        "lng": 99.07394692332896,
+        "postal": 22471
+    },
+    "025": {
+        "name": "SIABAL-ABAL V",
+        "lat": 2.0618906282780403,
+        "lng": 99.08505016182245,
+        "postal": 22471
+    }
+}

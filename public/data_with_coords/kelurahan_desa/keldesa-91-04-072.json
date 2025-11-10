@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "SEBYAR REJOSARI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TOMU",
+        "lat": -2.2504216623124536,
+        "lng": 133.00430123081762,
+        "postal": 98156
+    },
+    "003": {
+        "name": "TAROI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "EKAM",
+        "lat": -1.9823569580563951,
+        "lng": 132.9047406625309,
+        "postal": 98156
+    },
+    "005": {
+        "name": "WANAGIR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "AYUT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "ADUR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SORONDAUN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PERA-PERA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TAMBANUA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TOTITRA",
+        "lat": null,
+        "lng": null
+    }
+}

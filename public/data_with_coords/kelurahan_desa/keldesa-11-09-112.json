@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "ALUE",
+        "lat": 5.401222156275049,
+        "lng": 95.90265792360006,
+        "postal": 24151
+    },
+    "002": {
+        "name": "BLANG THO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ASAN TONGPEUDENG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MESJID TONGPEUDENG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PULO LOIH",
+        "lat": 4.8155922265828135,
+        "lng": 96.31561897893447,
+        "postal": 24167
+    },
+    "006": {
+        "name": "PULO RAYA",
+        "lat": 5.342450336600045,
+        "lng": 96.00126005287505,
+        "postal": 24181
+    },
+    "007": {
+        "name": "PALOH NALEUNG",
+        "lat": 5.237642899692355,
+        "lng": 95.91036825456413,
+        "postal": 24168
+    },
+    "008": {
+        "name": "DAYAH MENARA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PANTE SIREN",
+        "lat": 5.2371492514868905,
+        "lng": 95.92054997323689,
+        "postal": 24168
+    },
+    "010": {
+        "name": "UKE",
+        "lat": 5.236999502625046,
+        "lng": 95.92841557243754,
+        "postal": 24168
+    },
+    "011": {
+        "name": "PANTE KULU",
+        "lat": 5.240537052530658,
+        "lng": 95.9295184937756,
+        "postal": 24168
+    },
+    "012": {
+        "name": "CUT",
+        "lat": 5.338270773254593,
+        "lng": 95.8929209506546,
+        "postal": 24162
+    },
+    "013": {
+        "name": "LINGKOK",
+        "lat": 5.24752825143483,
+        "lng": 95.93916139257976,
+        "postal": 24164
+    }
+}

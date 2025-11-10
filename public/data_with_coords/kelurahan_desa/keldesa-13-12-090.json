@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "KOTO BARU",
+        "lat": -0.8435143763044394,
+        "lng": 100.64556442457376,
+        "postal": 27361
+    },
+    "002": {
+        "name": "KAPA",
+        "lat": 5.19885031270243,
+        "lng": 96.81624487495245,
+        "postal": 24267
+    },
+    "003": {
+        "name": "GIRI MAJU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "OPHIR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MAHA KARYA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SARIAK",
+        "lat": -0.36368928405053436,
+        "lng": 100.40657528791832,
+        "postal": 26182
+    },
+    "007": {
+        "name": "SUNGAI TALANG",
+        "lat": -0.1743509469108051,
+        "lng": 100.54746959835273,
+        "postal": 26253
+    },
+    "008": {
+        "name": "JAMBAK SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PUJO RAHAYU",
+        "lat": -4.139061946797707,
+        "lng": 104.64041101635965,
+        "postal": 32382
+    }
+}

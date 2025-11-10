@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "KOTO TINGGI",
+        "lat": -0.6324239202190733,
+        "lng": 100.23731325967336,
+        "postal": 25583
+    },
+    "002": {
+        "name": "GADUA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TOBOH KETEK",
+        "lat": -0.6143267962386758,
+        "lng": 100.25680895207147,
+        "postal": 25583
+    },
+    "004": {
+        "name": "PAKANDANGAN",
+        "lat": -0.621420231858892,
+        "lng": 100.26046270131592,
+        "postal": 25583
+    },
+    "005": {
+        "name": "PARIK MALINTANG",
+        "lat": null,
+        "lng": null
+    }
+}

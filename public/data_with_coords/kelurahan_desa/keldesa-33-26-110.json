@@ -1,0 +1,126 @@
+{
+    "001": {
+        "name": "BUKUR",
+        "lat": -7.000075067469569,
+        "lng": 109.54854869971275,
+        "postal": 51156
+    },
+    "002": {
+        "name": "KALIPANCUR",
+        "lat": -7.042268466485029,
+        "lng": 109.8425275423956,
+        "postal": 51255
+    },
+    "003": {
+        "name": "SUMUR JOMBLANGBOGO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PANTIANOM",
+        "lat": -6.979729268665418,
+        "lng": 109.54342791982381,
+        "postal": 51156
+    },
+    "005": {
+        "name": "RANDU MUKTIWAREN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LEGOK CLILE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BOJONG WETAN",
+        "lat": -6.669025250504942,
+        "lng": 108.46921112805661,
+        "postal": 45156
+    },
+    "008": {
+        "name": "WANGANDOWO",
+        "lat": -6.985658117658244,
+        "lng": 109.60105892483931,
+        "postal": 51156
+    },
+    "009": {
+        "name": "DUWET",
+        "lat": -7.607511615828411,
+        "lng": 110.73788470056282,
+        "postal": 57473
+    },
+    "010": {
+        "name": "KETITANG KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MENJANGAN",
+        "lat": -6.998665151113052,
+        "lng": 109.8832974615417,
+        "postal": 51263
+    },
+    "012": {
+        "name": "KETITANGLOR",
+        "lat": -6.964436743185666,
+        "lng": 109.61017509667145,
+        "postal": 51156
+    },
+    "013": {
+        "name": "REJOSARI",
+        "lat": -0.3088285807082845,
+        "lng": 102.31263464941672,
+        "postal": 29353
+    },
+    "014": {
+        "name": "BOJONGLOR",
+        "lat": -6.958481446503061,
+        "lng": 109.59736127442856,
+        "postal": 51156
+    },
+    "015": {
+        "name": "BOJONG MINGGIR",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "WIRODITAN",
+        "lat": -6.954355146242376,
+        "lng": 109.61145723406067,
+        "postal": 51156
+    },
+    "017": {
+        "name": "KEMASAN",
+        "lat": -7.5754151240754934,
+        "lng": 110.68258215300371,
+        "postal": 57374
+    },
+    "018": {
+        "name": "JAJAR WAYANG",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "BABALANLOR",
+        "lat": -6.937396625104428,
+        "lng": 109.6111860584851,
+        "postal": 51156
+    },
+    "020": {
+        "name": "BABALAN KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "KARANGSARI",
+        "lat": -5.385300426984496,
+        "lng": 104.92028661767101,
+        "postal": 35375
+    },
+    "022": {
+        "name": "SEMBUNG JAMBU",
+        "lat": null,
+        "lng": null
+    }
+}

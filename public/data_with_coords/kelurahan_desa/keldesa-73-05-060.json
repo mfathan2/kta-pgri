@@ -1,0 +1,81 @@
+{
+    "003": {
+        "name": "BONTO SUNGGU",
+        "lat": -5.53364411954734,
+        "lng": 119.92629830496618,
+        "postal": 92451
+    },
+    "004": {
+        "name": "TAMASAJU",
+        "lat": -5.273238656895405,
+        "lng": 119.37712656021621,
+        "postal": 92255
+    },
+    "005": {
+        "name": "BONTOLEBANG",
+        "lat": -6.118215273978528,
+        "lng": 120.41949224401438,
+        "postal": 92811
+    },
+    "006": {
+        "name": "TAMALATE",
+        "lat": -5.25535757039043,
+        "lng": 119.3809146185968,
+        "postal": 92255
+    },
+    "007": {
+        "name": "AENG BATU-BATU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BONTO LANRA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PAKKABBA",
+        "lat": -5.237997418073422,
+        "lng": 119.40594632773477,
+        "postal": 92255
+    },
+    "010": {
+        "name": "AENG TOWA",
+        "lat": -5.221027019829101,
+        "lng": 119.39268701969348,
+        "postal": 92255
+    },
+    "011": {
+        "name": "SAMPULUNGAN",
+        "lat": -5.248544570016433,
+        "lng": 119.38304335877481,
+        "postal": 92255
+    },
+    "012": {
+        "name": "BONTOKADDOPEPE",
+        "lat": -5.259067860921827,
+        "lng": 119.4259282010157,
+        "postal": 92255
+    },
+    "013": {
+        "name": "MACCINI SOMBALA",
+        "lat": -5.161128127906423,
+        "lng": 119.39916482030225,
+        "postal": 90224
+    },
+    "014": {
+        "name": "SAWAKUNG BEBA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "BIRING KASSIG",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "KABALLOKANG PAKKABBA",
+        "lat": null,
+        "lng": null
+    }
+}

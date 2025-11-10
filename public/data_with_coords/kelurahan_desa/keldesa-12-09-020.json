@@ -1,0 +1,83 @@
+{
+    "002": {
+        "name": "KINALANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TIGA RUNGGU",
+        "lat": 2.8919004871323213,
+        "lng": 98.73319415140219,
+        "postal": 21166
+    },
+    "007": {
+        "name": "PURBA TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PEMATANG PURBA",
+        "lat": 2.9113461362187976,
+        "lng": 98.70477399471258,
+        "postal": 21166
+    },
+    "009": {
+        "name": "PURBA SIPINGGAN",
+        "lat": 2.920875998238147,
+        "lng": 98.64698761952386,
+        "postal": 21166
+    },
+    "010": {
+        "name": "URUNG PURBA",
+        "lat": 2.9452746880000493,
+        "lng": 98.6903890083,
+        "postal": 21166
+    },
+    "011": {
+        "name": "TANOH TINGGIR",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PURBA DOLOK",
+        "lat": 1.9849950503099385,
+        "lng": 98.78096791345939,
+        "postal": 22453
+    },
+    "013": {
+        "name": "SARIBU JANDI",
+        "lat": 3.0159924866093757,
+        "lng": 98.57978231274936,
+        "postal": 21167
+    },
+    "014": {
+        "name": "HUTARAJA",
+        "lat": 1.9317517095042502,
+        "lng": 99.12916469201683,
+        "postal": 22472
+    },
+    "015": {
+        "name": "NAGORI TONGAH",
+        "lat": 2.865932571867597,
+        "lng": 98.74116782343714,
+        "postal": 21166
+    },
+    "016": {
+        "name": "URUNG PANE",
+        "lat": 2.855407824233995,
+        "lng": 98.75343704625689,
+        "postal": 21166
+    },
+    "017": {
+        "name": "BUNGA SAMPANG",
+        "lat": 2.915461017962313,
+        "lng": 98.65916231633969,
+        "postal": 21166
+    },
+    "018": {
+        "name": "BANDAR SAUHUR",
+        "lat": 2.96808226700436,
+        "lng": 98.66091165728021,
+        "postal": 21166
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "002": {
+        "name": "KACANG PEDANG",
+        "lat": -2.123598751232404,
+        "lng": 106.09284175813475,
+        "postal": 33125
+    },
+    "003": {
+        "name": "TUATUNU INDAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BUKIT MERAPIN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BUKIT SARI",
+        "lat": 4.40229532765502,
+        "lng": 96.76000820277898,
+        "postal": 24564
+    },
+    "006": {
+        "name": "TAMAN BUNGA",
+        "lat": -2.110866827765278,
+        "lng": 106.10004762649253,
+        "postal": 33123
+    },
+    "007": {
+        "name": "AIR KEPALA TUJUH",
+        "lat": -2.1184884904040517,
+        "lng": 106.07897357844227,
+        "postal": 33123
+    }
+}

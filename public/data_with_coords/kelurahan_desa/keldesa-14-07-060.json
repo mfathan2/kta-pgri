@@ -1,0 +1,60 @@
+{
+    "004": {
+        "name": "KEPENUHAN TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEPENUHAN BARAT",
+        "lat": 1.049487557536634,
+        "lng": 100.5195722473903,
+        "postal": 28563
+    },
+    "006": {
+        "name": "KEPENUHAN RAYA",
+        "lat": 1.1192199868750485,
+        "lng": 100.53723568281256,
+        "postal": 28563
+    },
+    "007": {
+        "name": "KEPENUHAN BARU",
+        "lat": 1.1399525662121697,
+        "lng": 100.53141678384854,
+        "postal": 28563
+    },
+    "009": {
+        "name": "KEPENUHAN TIMUR",
+        "lat": 1.1234068213889354,
+        "lng": 100.60581320338893,
+        "postal": 28563
+    },
+    "010": {
+        "name": "KEPENUHAN HILIR",
+        "lat": 1.0886536373750495,
+        "lng": 100.66208963303134,
+        "postal": 28563
+    },
+    "013": {
+        "name": "ULAK PATIAN",
+        "lat": 1.1909342839000467,
+        "lng": 100.7138412028334,
+        "postal": 28563
+    },
+    "016": {
+        "name": "RANTAU BINUANG SAKTI",
+        "lat": 1.2694640400802073,
+        "lng": 100.67248591869657,
+        "postal": 28563
+    },
+    "017": {
+        "name": "KEPENUHAN BARAT MULYA",
+        "lat": 1.050997356671144,
+        "lng": 100.48807864130906,
+        "postal": 28563
+    },
+    "018": {
+        "name": "KEPENUHAN BARAT SUNGAI ROKAN JAYA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "SITUBAN MAKMUR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "LAE BALNO",
+        "lat": 2.259640890800044,
+        "lng": 98.16907100305005,
+        "postal": 24784
+    },
+    "003": {
+        "name": "SIKORAN",
+        "lat": 2.2842995008605125,
+        "lng": 98.12365267437214,
+        "postal": 24784
+    },
+    "004": {
+        "name": "NAPA GALUH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BISKANG",
+        "lat": 2.3332930564842282,
+        "lng": 98.08619818727223,
+        "postal": 24784
+    },
+    "006": {
+        "name": "SITUBUH-TUBUH",
+        "lat": 2.3830803281945667,
+        "lng": 98.09080228296179,
+        "postal": 24784
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "001": {
+        "name": "WIOY",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "WIOY SATU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WIOY DUA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "WIOY TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WIOY TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "WONGKAI",
+        "lat": 1.0590003233216037,
+        "lng": 124.85719050397527,
+        "postal": 95995
+    },
+    "007": {
+        "name": "WONGKAI SATU",
+        "lat": 1.0763744990798956,
+        "lng": 124.85828998981756,
+        "postal": 95995
+    },
+    "008": {
+        "name": "PANGU",
+        "lat": 1.087898311908634,
+        "lng": 124.83477540842128,
+        "postal": 95995
+    },
+    "009": {
+        "name": "PANGU SATU",
+        "lat": 1.0998460848699096,
+        "lng": 124.81895314182196,
+        "postal": 95995
+    },
+    "010": {
+        "name": "PANGU DUA",
+        "lat": 1.083284892776872,
+        "lng": 124.81973386881558,
+        "postal": 95995
+    }
+}

@@ -1,0 +1,152 @@
+{
+    "001": {
+        "name": "KUTA RIH",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KUTACANE LAMA",
+        "lat": 3.4723641785231254,
+        "lng": 97.82084842280004,
+        "postal": 24664
+    },
+    "003": {
+        "name": "PERAPAT HILIR",
+        "lat": 3.476512935539734,
+        "lng": 97.81240433287307,
+        "postal": 24664
+    },
+    "004": {
+        "name": "PERAPAT HULU",
+        "lat": 3.479279427866715,
+        "lng": 97.81015892500005,
+        "postal": 24664
+    },
+    "005": {
+        "name": "PULO LATONG",
+        "lat": 3.48141268725719,
+        "lng": 97.81404229760004,
+        "postal": 24664
+    },
+    "010": {
+        "name": "KOTA KUTACANE",
+        "lat": 3.486317787742905,
+        "lng": 97.81007609504763,
+        "postal": 24664
+    },
+    "011": {
+        "name": "MUARA LAWE BULAN",
+        "lat": 3.4856206278621147,
+        "lng": 97.8046532299656,
+        "postal": 24664
+    },
+    "012": {
+        "name": "MBARUNG",
+        "lat": 3.4905757335641474,
+        "lng": 97.80107743743596,
+        "postal": 24664
+    },
+    "013": {
+        "name": "PULONAS",
+        "lat": 3.49131556388529,
+        "lng": 97.80874277875418,
+        "postal": 24664
+    },
+    "021": {
+        "name": "BATU BULAN I",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "BATU BULAN II",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "BATU BULAN ASLI",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "KAMPUNG RAJA",
+        "lat": 3.5013494364834914,
+        "lng": 97.80714286454304,
+        "postal": 24664
+    },
+    "026": {
+        "name": "KAMPUNG MELAYU GABUNGAN",
+        "lat": 3.5013612565833845,
+        "lng": 97.80390973976195,
+        "postal": 24664
+    },
+    "027": {
+        "name": "TERUTUNG PEDI",
+        "lat": 3.5001089701304817,
+        "lng": 97.79487752428268,
+        "postal": 24664
+    },
+    "029": {
+        "name": "GUMPANG JAYA",
+        "lat": 3.4683036670959364,
+        "lng": 97.82412422289048,
+        "postal": 24664
+    },
+    "030": {
+        "name": "BATUMBULAN BARU",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "UJUNG BARAT",
+        "lat": 3.4929879114821896,
+        "lng": 97.79767196125009,
+        "postal": 24664
+    },
+    "032": {
+        "name": "PULO PEDING",
+        "lat": 3.5048920628898785,
+        "lng": 97.80429488255089,
+        "postal": 24664
+    },
+    "033": {
+        "name": "MEDABE",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "PERAPAT SEPAKAT",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "PERAPAT TITI PANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "PULO SANGGAR",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "MBARUNG DATUK SAUDANE",
+        "lat": 3.489449359636409,
+        "lng": 97.79495251475763,
+        "postal": 24664
+    },
+    "038": {
+        "name": "BATU BULAN SEPAKAT",
+        "lat": null,
+        "lng": null
+    },
+    "039": {
+        "name": "KAMPUNG MELAYU I",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "ALAS MERANCAR",
+        "lat": null,
+        "lng": null
+    }
+}

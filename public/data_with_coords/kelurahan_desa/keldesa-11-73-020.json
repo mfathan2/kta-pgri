@@ -1,0 +1,78 @@
+{
+    "008": {
+        "name": "LHOK BANIE",
+        "lat": 4.494189719871843,
+        "lng": 97.97991620118589,
+        "postal": 24415
+    },
+    "009": {
+        "name": "PAYA BUJOK TEUNGOH",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PAYA BUJOK. BEURAMOE",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SIMPANG LHEE",
+        "lat": 3.0848652023182264,
+        "lng": 97.32209589378793,
+        "postal": 23771
+    },
+    "012": {
+        "name": "SEURIGET",
+        "lat": 4.525663050141984,
+        "lng": 97.9706701042646,
+        "postal": 24415
+    },
+    "019": {
+        "name": "MATANG SEULIMENG",
+        "lat": 4.4835356559231245,
+        "lng": 97.97166863064106,
+        "postal": 24413
+    },
+    "020": {
+        "name": "SUNGAI PAUH",
+        "lat": 4.4948318934162925,
+        "lng": 97.98536387720817,
+        "postal": 24410
+    },
+    "021": {
+        "name": "KUALA LANGSA",
+        "lat": 4.533194941277895,
+        "lng": 98.02205491425035,
+        "postal": 24410
+    },
+    "022": {
+        "name": "TELAGA TUJUH",
+        "lat": 3.794679937533381,
+        "lng": 98.58880922470595,
+        "postal": 20373
+    },
+    "023": {
+        "name": "SERAMBI INDAH",
+        "lat": 4.498774559650047,
+        "lng": 97.95962234165005,
+        "postal": 24410
+    },
+    "024": {
+        "name": "SUNGAI PAUH PUSAKA",
+        "lat": 4.4826405701087415,
+        "lng": 97.98769189050545,
+        "postal": 24410
+    },
+    "025": {
+        "name": "SUNGAI PAUH TANJONG",
+        "lat": 4.479796206414606,
+        "lng": 97.99334417800327,
+        "postal": 24410
+    },
+    "026": {
+        "name": "SUNGAI PAUH FIRDAUS",
+        "lat": 4.475934209460052,
+        "lng": 97.97983212900007,
+        "postal": 24410
+    }
+}

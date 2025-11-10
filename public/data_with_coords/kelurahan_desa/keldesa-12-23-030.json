@@ -1,0 +1,49 @@
+{
+    "001": {
+        "name": "PADANG MANINJAU",
+        "lat": 2.3118153986629686,
+        "lng": 99.76263888110121,
+        "postal": 21455
+    },
+    "002": {
+        "name": "PERKEBUNAN PANIGORAN",
+        "lat": 2.317612566428617,
+        "lng": 99.80630140390483,
+        "postal": 21455
+    },
+    "003": {
+        "name": "SIDOMULYO",
+        "lat": 3.676814801186715,
+        "lng": 98.49351254370673,
+        "postal": 20761
+    },
+    "004": {
+        "name": "KARANG ANYAR",
+        "lat": 3.984604765735588,
+        "lng": 96.54967338890084,
+        "postal": 23662
+    },
+    "005": {
+        "name": "PERKEBUNAN PADANG HALABAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "AEK KORSIK",
+        "lat": 2.6240301322887047,
+        "lng": 99.67842806086605,
+        "postal": 21277
+    },
+    "007": {
+        "name": "PURWOREJO",
+        "lat": 4.079772870867515,
+        "lng": 96.26943446854223,
+        "postal": 23661
+    },
+    "008": {
+        "name": "BANDAR SELAMAT",
+        "lat": 3.114300317623941,
+        "lng": 99.1612162673894,
+        "postal": 21155
+    }
+}

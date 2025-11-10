@@ -1,0 +1,37 @@
+{
+    "01": {
+        "name": "KAB. BANGKA",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. BELITUNG",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. BANGKA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. BANGKA TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. BANGKA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. BELITUNG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA PANGKAL PINANG",
+        "lat": -2.1315060399975203,
+        "lng": 106.12817527122266
+    }
+}

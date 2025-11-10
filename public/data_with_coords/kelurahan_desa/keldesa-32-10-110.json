@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "BANTAR AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PADAHERANG",
+        "lat": -6.801668611839672,
+        "lng": 108.39160087099302,
+        "postal": 45474
+    },
+    "003": {
+        "name": "LENGKONGWETAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LENGKONGKULON",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "JERUKLEUEUT",
+        "lat": -6.784671195851896,
+        "lng": 108.38253858291029,
+        "postal": 45474
+    },
+    "006": {
+        "name": "SINDANGWANGI",
+        "lat": -6.7929907725548135,
+        "lng": 108.37433257601262,
+        "postal": 45474
+    },
+    "007": {
+        "name": "BUAHKAPAS",
+        "lat": -6.786079450169181,
+        "lng": 108.35769987151536,
+        "postal": 45474
+    },
+    "008": {
+        "name": "UJUNGBERUNG",
+        "lat": -6.7736285038022395,
+        "lng": 108.37392449624542,
+        "postal": 45474
+    },
+    "009": {
+        "name": "LEUWILAJA",
+        "lat": -6.774945560420587,
+        "lng": 108.35450258848955,
+        "postal": 45474
+    },
+    "010": {
+        "name": "BALAGEDOG",
+        "lat": -6.767083421330506,
+        "lng": 108.35857243820011,
+        "postal": 45474
+    }
+}

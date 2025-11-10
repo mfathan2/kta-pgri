@@ -1,0 +1,74 @@
+{
+    "001": {
+        "name": "MEYERGA",
+        "lat": -1.690240644778933,
+        "lng": 132.95767435175503,
+        "postal": 98154
+    },
+    "002": {
+        "name": "MACOK",
+        "lat": -1.7146915658013724,
+        "lng": 132.99771148853446,
+        "postal": 98154
+    },
+    "003": {
+        "name": "ISTIKEM",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MAJNIK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MEYOHDA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "INOKRA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "IGEMI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MEROK",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MAHTI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MESERKIR",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MOFICKIN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MERENEITEJ",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MEYAH",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "MASEFA",
+        "lat": null,
+        "lng": null
+    }
+}

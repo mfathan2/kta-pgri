@@ -1,0 +1,79 @@
+{
+    "006": {
+        "name": "SOYA",
+        "lat": -3.6977451140571325,
+        "lng": 128.22092238900586,
+        "postal": 97129
+    },
+    "007": {
+        "name": "WAIHOKA",
+        "lat": -3.6924211181358255,
+        "lng": 128.2023762793316,
+        "postal": 97129
+    },
+    "008": {
+        "name": "KEL KARANG PANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KEL BATU MEJA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KEL BATU GAJA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KEL AHUSEN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KEL HONIPOPU",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "URITETU",
+        "lat": -3.692996357798403,
+        "lng": 128.18509683705437,
+        "postal": 97124
+    },
+    "014": {
+        "name": "KEL RIJALI",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "KEL AMANTELU",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "BATU MERAH",
+        "lat": 1.1787597398424725,
+        "lng": 104.00678957377582,
+        "postal": 29452
+    },
+    "017": {
+        "name": "PANDAN KASTURI",
+        "lat": -3.6761358218803353,
+        "lng": 128.19248492397134,
+        "postal": 97128
+    },
+    "018": {
+        "name": "HATIVE KECIL",
+        "lat": -3.671940261658776,
+        "lng": 128.20079244097263,
+        "postal": 97128
+    },
+    "019": {
+        "name": "GALALA",
+        "lat": -3.6650075011966736,
+        "lng": 128.19994244336073,
+        "postal": 97128
+    }
+}

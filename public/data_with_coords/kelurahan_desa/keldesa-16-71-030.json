@@ -1,0 +1,38 @@
+{
+    "007": {
+        "name": "SENTOSA",
+        "lat": 5.280666670428622,
+        "lng": 95.9851502506984,
+        "postal": 24173
+    },
+    "008": {
+        "name": "ENAM-BELAS ULU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TANGGATAKAT",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "EMPAT-BELAS ULU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TIGA-BELAS ULU",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "DUA-BELAS ULU",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SEBELAS ULU",
+        "lat": null,
+        "lng": null
+    }
+}

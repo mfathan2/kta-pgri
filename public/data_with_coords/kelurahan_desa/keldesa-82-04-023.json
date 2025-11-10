@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "PASIR PUTIH",
+        "lat": 4.829190438665548,
+        "lng": 97.90390565013949,
+        "postal": 24453
+    },
+    "002": {
+        "name": "CAP",
+        "lat": -1.2431513581341804,
+        "lng": 127.48252481877529,
+        "postal": 97792
+    },
+    "003": {
+        "name": "GALALA",
+        "lat": -3.6650075011966736,
+        "lng": 128.19994244336073,
+        "postal": 97128
+    },
+    "004": {
+        "name": "MADAPOLO BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MADAPOLO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MADAPOLO TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "WARINGI",
+        "lat": -1.1879260739469715,
+        "lng": 127.5657628437848,
+        "postal": 97792
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "001": {
+        "name": "KUTA LESUNG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BERANDANG",
+        "lat": 3.462298892909139,
+        "lng": 97.85605078421827,
+        "postal": 24670
+    },
+    "003": {
+        "name": "LAWE SUMUR",
+        "lat": 3.3259692870000457,
+        "lng": 97.89602794018754,
+        "postal": 24675
+    },
+    "004": {
+        "name": "TERUTUNG MEGARE LAWE PASARAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KISAM GABUNGAN",
+        "lat": 3.4707867817959634,
+        "lng": 97.83334434915311,
+        "postal": 24670
+    },
+    "006": {
+        "name": "PENOSAN",
+        "lat": 3.999813,
+        "lng": 97.2389844,
+        "postal": 24655
+    },
+    "007": {
+        "name": "KISAM KUTE PASIR",
+        "lat": 3.4675042362857633,
+        "lng": 97.83936844566672,
+        "postal": 24670
+    },
+    "008": {
+        "name": "BUAH PALA",
+        "lat": 3.467801154108157,
+        "lng": 97.85794237194601,
+        "postal": 24670
+    },
+    "009": {
+        "name": "KUTE BUNIN",
+        "lat": 3.4575275499383205,
+        "lng": 97.85492646069143,
+        "postal": 24670
+    },
+    "010": {
+        "name": "LAWE SUMUR BARU",
+        "lat": 3.4599968043125475,
+        "lng": 97.85204599603135,
+        "postal": 24670
+    },
+    "011": {
+        "name": "SETIA BARU",
+        "lat": 3.4550372876792927,
+        "lng": 97.86132119639626,
+        "postal": 24670
+    },
+    "012": {
+        "name": "LAWE POLAK",
+        "lat": 3.4602211944911714,
+        "lng": 97.84739587135512,
+        "postal": 24670
+    },
+    "013": {
+        "name": "LAWE SUMUR SEPAKAT",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "TERUTUNG MEGARA BARU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "LAWE PASARAN TENGKU MBELIN",
+        "lat": 3.4543068711143334,
+        "lng": 97.84904816094293,
+        "postal": 24670
+    },
+    "016": {
+        "name": "KISAM LESTARI",
+        "lat": 3.4754513277187975,
+        "lng": 97.82926827962507,
+        "postal": 24670
+    },
+    "017": {
+        "name": "KISAM KUTA RAMBE",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "TIGER MIKO",
+        "lat": null,
+        "lng": null
+    }
+}

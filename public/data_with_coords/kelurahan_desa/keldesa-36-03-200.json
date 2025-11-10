@@ -1,0 +1,75 @@
+{
+    "001": {
+        "name": "BOJONG RENGED",
+        "lat": -6.105306490976266,
+        "lng": 106.64611385603803,
+        "postal": 15510
+    },
+    "002": {
+        "name": "KEBON CAU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TELUK NAGA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BABAKAN ASEM",
+        "lat": -6.750676971893728,
+        "lng": 108.05888782334338,
+        "postal": 45391
+    },
+    "005": {
+        "name": "KAMPUNG MELAYU TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KAMPUNG MELAYU BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KAMPUNG BESAR",
+        "lat": -6.057099194042509,
+        "lng": 106.65968552348943,
+        "postal": 15510
+    },
+    "008": {
+        "name": "L E M O",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TEGAL ANGUS",
+        "lat": -6.047393175880904,
+        "lng": 106.66044090863696,
+        "postal": 15510
+    },
+    "010": {
+        "name": "PANGKALAN",
+        "lat": 4.2628817389091385,
+        "lng": 98.04978345476715,
+        "postal": 24477
+    },
+    "011": {
+        "name": "TANJUNG BURUNG",
+        "lat": -6.036521523014117,
+        "lng": 106.63874713821535,
+        "postal": 15510
+    },
+    "012": {
+        "name": "TANJUNG PASIR",
+        "lat": 2.8794063474928304,
+        "lng": 99.20102800525369,
+        "postal": 21181
+    },
+    "013": {
+        "name": "MUARA",
+        "lat": -6.6377860821361026,
+        "lng": 108.54429161367611,
+        "postal": 45150
+    }
+}

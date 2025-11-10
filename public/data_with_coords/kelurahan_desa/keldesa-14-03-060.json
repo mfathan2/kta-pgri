@@ -1,0 +1,49 @@
+{
+    "001": {
+        "name": "SEBERANG TEMBILAHAN",
+        "lat": -0.3462825178332878,
+        "lng": 103.16340935250007,
+        "postal": 29212
+    },
+    "002": {
+        "name": "SUNGAI PERAK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TEMBILAHAN HILIR",
+        "lat": -0.30798254951015475,
+        "lng": 103.18020192100008,
+        "postal": 29211
+    },
+    "004": {
+        "name": "TEMBILAHAN KOTA",
+        "lat": -0.32181307872722764,
+        "lng": 103.15543198718187,
+        "postal": 29212
+    },
+    "005": {
+        "name": "PEKAN ARBA",
+        "lat": -0.29474847048096475,
+        "lng": 103.13580014437983,
+        "postal": 29212
+    },
+    "006": {
+        "name": "SUNGAI BERINGIN",
+        "lat": -0.2257906912643322,
+        "lng": 100.58920189199408,
+        "postal": 26251
+    },
+    "007": {
+        "name": "SEBERANG TEMBILAHAN BARAT",
+        "lat": -0.37194046838197253,
+        "lng": 103.14394622361806,
+        "postal": 29212
+    },
+    "008": {
+        "name": "SEBERANG TEMBILAHAN SELATAN",
+        "lat": -0.38604524237032195,
+        "lng": 103.18229534788895,
+        "postal": 29212
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "KEL. MAUTAPAGA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KEL. REWARANGGA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KEDEBODU",
+        "lat": -8.804652532567523,
+        "lng": 121.65710204151364,
+        "postal": 86361
+    },
+    "004": {
+        "name": "NDUNGGA",
+        "lat": -8.785115286528622,
+        "lng": 121.67557077191731,
+        "postal": 86361
+    },
+    "005": {
+        "name": "TIWUTEWA",
+        "lat": -8.773632862982488,
+        "lng": 121.68114536765938,
+        "postal": 86361
+    },
+    "006": {
+        "name": "KEL. REWARANGGA SELATAN",
+        "lat": null,
+        "lng": null
+    }
+}

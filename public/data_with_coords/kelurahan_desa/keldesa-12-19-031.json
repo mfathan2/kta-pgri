@@ -1,0 +1,62 @@
+{
+    "001": {
+        "name": "PETATAL",
+        "lat": 3.1340836,
+        "lng": 99.4882539,
+        "postal": 21254
+    },
+    "002": {
+        "name": "PERKEBUNAN TANAH DATAR",
+        "lat": 3.1283864,
+        "lng": 99.5192119,
+        "postal": 21254
+    },
+    "003": {
+        "name": "KARANG BARU",
+        "lat": 3.1265775,
+        "lng": 99.513456,
+        "postal": 21254
+    },
+    "004": {
+        "name": "BANGUN SARI",
+        "lat": 2.6251173529231218,
+        "lng": 97.904157191995,
+        "postal": 24782
+    },
+    "005": {
+        "name": "BINJAI BARU",
+        "lat": 3.134005,
+        "lng": 99.549698,
+        "postal": 21254
+    },
+    "006": {
+        "name": "SEI MUKA",
+        "lat": 3.150313,
+        "lng": 99.548942,
+        "postal": 21254
+    },
+    "007": {
+        "name": "PERKEBUNAN PETATAL",
+        "lat": 3.1432239,
+        "lng": 99.5024239,
+        "postal": 21254
+    },
+    "008": {
+        "name": "GLUGUR MAKMUR",
+        "lat": 3.1283864,
+        "lng": 99.5192119,
+        "postal": 21254
+    },
+    "009": {
+        "name": "MEKAR BARU",
+        "lat": 2.9873040382955014,
+        "lng": 99.62160102284093,
+        "postal": 21216
+    },
+    "010": {
+        "name": "SUMBER TANI",
+        "lat": 3.1283864,
+        "lng": 99.5192119,
+        "postal": 21254
+    }
+}

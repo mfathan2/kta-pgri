@@ -1,0 +1,80 @@
+{
+    "001": {
+        "name": "RIWO",
+        "lat": -8.671735633736047,
+        "lng": 118.35546344946054,
+        "postal": 84251
+    },
+    "002": {
+        "name": "MADAPRAMA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BARA",
+        "lat": 1.3884830684754577,
+        "lng": 99.7071163381394,
+        "postal": 22741
+    },
+    "004": {
+        "name": "NOWA",
+        "lat": -8.526992408598511,
+        "lng": 118.39595131234069,
+        "postal": 84251
+    },
+    "005": {
+        "name": "WAWONDURU",
+        "lat": -8.57382815548194,
+        "lng": 118.421076658568,
+        "postal": 84251
+    },
+    "006": {
+        "name": "MATUA",
+        "lat": -8.516446814954408,
+        "lng": 118.42179362705696,
+        "postal": 84251
+    },
+    "007": {
+        "name": "MONTABARU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KANDAI DUA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SIMPASAI",
+        "lat": -8.523032862759568,
+        "lng": 118.44697114510576,
+        "postal": 84216
+    },
+    "010": {
+        "name": "SANEO",
+        "lat": -8.440676239204215,
+        "lng": 118.45295429457661,
+        "postal": 84251
+    },
+    "011": {
+        "name": "MUMBU",
+        "lat": -8.593623417613287,
+        "lng": 118.38562857748896,
+        "postal": 84251
+    },
+    "012": {
+        "name": "BAKAJAYA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "RABABAKA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SERAKAPI",
+        "lat": null,
+        "lng": null
+    }
+}

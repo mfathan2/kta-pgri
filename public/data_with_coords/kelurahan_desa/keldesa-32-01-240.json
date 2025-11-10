@@ -1,0 +1,52 @@
+{
+    "009": {
+        "name": "IWUL",
+        "lat": -6.455644066746436,
+        "lng": 106.71587215662692,
+        "postal": 16330
+    },
+    "010": {
+        "name": "JABON MEKAR",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PAMAGER SARI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PARUNG",
+        "lat": -6.425144885628444,
+        "lng": 106.73315541307491,
+        "postal": 16330
+    },
+    "013": {
+        "name": "WARU",
+        "lat": -6.421626585113507,
+        "lng": 106.71702011932244,
+        "postal": 16330
+    },
+    "014": {
+        "name": "WARUJAYA",
+        "lat": -6.425184957497603,
+        "lng": 106.70839720721366,
+        "postal": 16330
+    },
+    "015": {
+        "name": "BOJONG SEMPU",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "BOJONG INDAH",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "COGREG",
+        "lat": -6.420554570296622,
+        "lng": 106.69063513458163,
+        "postal": 16330
+    }
+}

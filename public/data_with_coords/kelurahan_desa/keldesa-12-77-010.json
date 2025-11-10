@@ -1,0 +1,105 @@
+{
+    "001": {
+        "name": "SIHITANG",
+        "lat": 1.350100801497607,
+        "lng": 99.29222368004396,
+        "postal": 22730
+    },
+    "002": {
+        "name": "PAL IV P KOLING",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SALAMBUE",
+        "lat": 0.8827669202887093,
+        "lng": 100.0822867599897,
+        "postal": 22742
+    },
+    "004": {
+        "name": "SIGULANG",
+        "lat": 1.3263469209375498,
+        "lng": 99.30412160026567,
+        "postal": 22730
+    },
+    "005": {
+        "name": "HUTA KOJE",
+        "lat": 1.3316372457438501,
+        "lng": 99.31412044866947,
+        "postal": 22730
+    },
+    "006": {
+        "name": "HUTA LIMBONG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "HUTA PADANG PK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PIJOR KOLING",
+        "lat": 1.8280492351134505,
+        "lng": 99.67305461722171,
+        "postal": 22756
+    },
+    "009": {
+        "name": "GOTI",
+        "lat": 1.3123112224876814,
+        "lng": 99.31999392627917,
+        "postal": 22730
+    },
+    "010": {
+        "name": "MANEGEN",
+        "lat": 1.3076852738508782,
+        "lng": 99.31789886891717,
+        "postal": 22730
+    },
+    "011": {
+        "name": "MANUNGGANG JAE",
+        "lat": 1.3272375334098798,
+        "lng": 99.3319436472296,
+        "postal": 22730
+    },
+    "012": {
+        "name": "LABUHAN RASOKI",
+        "lat": 1.3303969856972933,
+        "lng": 99.33783079531203,
+        "postal": 22730
+    },
+    "013": {
+        "name": "PURBATUA P KOLING",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "MANUNGGANG JULU",
+        "lat": 1.3208768615652633,
+        "lng": 99.3172613556136,
+        "postal": 22730
+    },
+    "015": {
+        "name": "TARUTUNG BARU",
+        "lat": 1.3139028963750456,
+        "lng": 99.34742841087507,
+        "postal": 22730
+    },
+    "016": {
+        "name": "HUTA LOMBANG",
+        "lat": 0.6990039012616283,
+        "lng": 99.58020914603829,
+        "postal": 22995
+    },
+    "017": {
+        "name": "PERKEBUNAN P KOLING",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "LABUHAN LABO",
+        "lat": 1.3601524811606305,
+        "lng": 99.31716741602564,
+        "postal": 22730
+    }
+}

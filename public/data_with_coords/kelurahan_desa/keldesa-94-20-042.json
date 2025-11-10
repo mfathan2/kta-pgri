@@ -1,0 +1,44 @@
+{
+    "001": {
+        "name": "UPT ARSO X \/ YATURAHARJA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "UPT ARSO XI \/ IFIA-FIA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "UPT ARSO VI \/ YAMMUA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "UPT ARSO VIII \/ DUKWIA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "UPT ARSO I \/ SANGGARIA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "UPT ARSO VII \/ WARBO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "YOWONG",
+        "lat": -2.7433915250193985,
+        "lng": 140.7848819767812,
+        "postal": 99473
+    },
+    "008": {
+        "name": "BABURIA",
+        "lat": -2.7993839206352886,
+        "lng": 140.7024570801504,
+        "postal": 99473
+    }
+}

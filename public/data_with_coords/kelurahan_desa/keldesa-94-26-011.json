@@ -1,0 +1,40 @@
+{
+    "005": {
+        "name": "TOIRE SP I",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "AWASO",
+        "lat": -2.644879725364631,
+        "lng": 136.1648977910574,
+        "postal": 98661
+    },
+    "007": {
+        "name": "SOIMIANGGA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "HARAPAN JAYA SP II",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DEMISA SP III",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "OTODEMO",
+        "lat": -2.7424735952940695,
+        "lng": 136.48435923084128,
+        "postal": 98661
+    },
+    "011": {
+        "name": "FIRO",
+        "lat": -2.861299831673156,
+        "lng": 136.58616627453605,
+        "postal": 98661
+    }
+}

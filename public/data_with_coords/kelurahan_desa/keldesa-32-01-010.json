@@ -1,0 +1,63 @@
+{
+    "001": {
+        "name": "MALASARI",
+        "lat": -6.70995135618869,
+        "lng": 106.52224798672273,
+        "postal": 16650
+    },
+    "002": {
+        "name": "BANTAR KARET",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "CISARUA",
+        "lat": -6.652180493984467,
+        "lng": 106.55034312473492,
+        "postal": 16650
+    },
+    "004": {
+        "name": "CURUG BITUNG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NANGGUNG",
+        "lat": -6.61473636894882,
+        "lng": 106.52365094664484,
+        "postal": 16650
+    },
+    "006": {
+        "name": "PANGKAL JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SUKALUYU",
+        "lat": -6.591052088148745,
+        "lng": 106.57123183481792,
+        "postal": 16650
+    },
+    "008": {
+        "name": "HAMBARO",
+        "lat": -6.586959572148366,
+        "lng": 106.56123276811317,
+        "postal": 16650
+    },
+    "009": {
+        "name": "KALONG LIUD",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PARAKAN MUNCANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BATU TULIS",
+        "lat": -6.571158349656732,
+        "lng": 106.55009683325005,
+        "postal": 16650
+    }
+}

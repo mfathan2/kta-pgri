@@ -1,0 +1,19 @@
+{
+    "001": {
+        "name": "CATUR TUNGGAL",
+        "lat": -4.060295734095388,
+        "lng": 104.94424893396274,
+        "postal": 30682
+    },
+    "002": {
+        "name": "MAGUWOHARJO",
+        "lat": -7.766760528164317,
+        "lng": 110.42996569141152,
+        "postal": 55282
+    },
+    "003": {
+        "name": "CONDONG CATUR",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,131 @@
+{
+    "001": {
+        "name": "TANJUNG SIRAM",
+        "lat": 1.8627745560549922,
+        "lng": 99.84519194987554,
+        "postal": 21451
+    },
+    "002": {
+        "name": "S SATU AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KAMPUNG DALAM",
+        "lat": 3.10761564430707,
+        "lng": 98.493767469272,
+        "postal": 22113
+    },
+    "004": {
+        "name": "LINGGA TIGA",
+        "lat": 1.9999141478550087,
+        "lng": 99.88407392242753,
+        "postal": 21451
+    },
+    "005": {
+        "name": "BANDAR TINGGI",
+        "lat": 3.2830191041921206,
+        "lng": 99.2984574134512,
+        "postal": 21185
+    },
+    "006": {
+        "name": "S TIGA AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "S EMPAT AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "S LIMA AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "S ENAM AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "N DELAPAN AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "N LIMA AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "S DUA AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "N TIGA AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "N DUA AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "N EMPAT AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PERBAUNGAN",
+        "lat": 2.064830297459124,
+        "lng": 99.97455348496798,
+        "postal": 21451
+    },
+    "017": {
+        "name": "N TUJUH AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "MERANTI",
+        "lat": 3.3542073814687985,
+        "lng": 97.88246280040632,
+        "postal": 24675
+    },
+    "019": {
+        "name": "GUNUNG SELAMAT",
+        "lat": 2.070392224685762,
+        "lng": 100.03242564392512,
+        "postal": 21451
+    },
+    "020": {
+        "name": "N ENAM AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "PEMATANG SELENG",
+        "lat": 2.0846469367386478,
+        "lng": 100.01154220995446,
+        "postal": 21451
+    },
+    "022": {
+        "name": "PONDOK BATU",
+        "lat": 1.7052600364684884,
+        "lng": 98.7944081763258,
+        "postal": 22616
+    },
+    "023": {
+        "name": "EMPLASMEN AEK NABARA",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "N SATU AEK NABARA",
+        "lat": null,
+        "lng": null
+    }
+}

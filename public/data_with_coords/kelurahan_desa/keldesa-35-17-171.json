@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "KEBOAN",
+        "lat": -7.446718288944208,
+        "lng": 112.32719592836247,
+        "postal": 61450
+    },
+    "002": {
+        "name": "KETAPANG KUNING",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KEDUNG BOGO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NGUSIKAN",
+        "lat": -7.416753576829347,
+        "lng": 112.34181055620486,
+        "postal": 61450
+    },
+    "005": {
+        "name": "SUMBER NONGKO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MANUNGGAL",
+        "lat": 3.6530916462642713,
+        "lng": 98.65130871232036,
+        "postal": 20373
+    },
+    "007": {
+        "name": "NGAMPEL",
+        "lat": -7.684414348250998,
+        "lng": 109.86084942918417,
+        "postal": 54263
+    },
+    "008": {
+        "name": "MOJODANU",
+        "lat": -7.397103058428522,
+        "lng": 112.32535480089926,
+        "postal": 61450
+    },
+    "009": {
+        "name": "CUPAK",
+        "lat": -0.8842980581910508,
+        "lng": 100.6612542076885,
+        "postal": 27365
+    },
+    "010": {
+        "name": "ASEM GEDE",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KROMONG",
+        "lat": -7.350855119829378,
+        "lng": 112.32309459905979,
+        "postal": 61450
+    }
+}

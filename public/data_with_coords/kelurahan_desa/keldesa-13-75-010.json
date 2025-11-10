@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "BUKIT CANGANG KAYU RAMANG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TAROK DIPO",
+        "lat": -0.31166337675309,
+        "lng": 100.3804322968495,
+        "postal": 26117
+    },
+    "003": {
+        "name": "PAKAN KURAI",
+        "lat": -0.3051961599999543,
+        "lng": 100.37798826401222,
+        "postal": 26112
+    },
+    "004": {
+        "name": "AUR TAJUNGKANG TENGAH SAWAH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BENTENG PASAR ATAS",
+        "lat": -0.30188187803356653,
+        "lng": 100.36891798876476,
+        "postal": 26113
+    },
+    "006": {
+        "name": "KAYU KUBU",
+        "lat": -0.3048622062276063,
+        "lng": 100.36129976066914,
+        "postal": 26115
+    },
+    "007": {
+        "name": "BUKIT APIT PUHUN",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "YAMOUWITINA",
+        "lat": -4.1831306,
+        "lng": 136.1838255,
+        "postal": 98752
+    },
+    "002": {
+        "name": "MOGODAGI",
+        "lat": -4.171688083873371,
+        "lng": 136.04676372956968,
+        "postal": 98752
+    },
+    "003": {
+        "name": "KOMAUTO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "UWE ONAGEI",
+        "lat": -4.1831306,
+        "lng": 136.1838255,
+        "postal": 98752
+    },
+    "005": {
+        "name": "IDEEGO",
+        "lat": null,
+        "lng": null
+    }
+}

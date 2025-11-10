@@ -1,0 +1,26 @@
+{
+    "001": {
+        "name": "LANDASAN ULIN TENGAH",
+        "lat": -3.475960303888839,
+        "lng": 114.72369010229632,
+        "postal": 70723
+    },
+    "002": {
+        "name": "LANDASAN ULIN UTARA",
+        "lat": -3.40655700732179,
+        "lng": 114.72672787031036,
+        "postal": 70724
+    },
+    "003": {
+        "name": "LANDASAN ULIN BARAT",
+        "lat": -3.436109851041492,
+        "lng": 114.69319629167947,
+        "postal": 70722
+    },
+    "004": {
+        "name": "LANDASAN ULIN SELATAN",
+        "lat": -3.487358445321985,
+        "lng": 114.70267524125425,
+        "postal": 70724
+    }
+}

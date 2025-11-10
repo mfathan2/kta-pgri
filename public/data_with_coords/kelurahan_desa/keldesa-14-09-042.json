@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "BANTAYAN",
+        "lat": 5.022245834081298,
+        "lng": 97.6565920530626,
+        "postal": 24467
+    },
+    "002": {
+        "name": "BANTAYAN BARU",
+        "lat": 1.9566350115714763,
+        "lng": 100.93141020850008,
+        "postal": 28912
+    },
+    "003": {
+        "name": "BANTAYAN HILIR",
+        "lat": 1.9528618853000501,
+        "lng": 100.90858752278005,
+        "postal": 28912
+    },
+    "004": {
+        "name": "SUNGAI SIALANG HULU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUNGAI SIALANG",
+        "lat": null,
+        "lng": null
+    }
+}

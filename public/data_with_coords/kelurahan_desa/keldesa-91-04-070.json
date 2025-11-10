@@ -1,0 +1,45 @@
+{
+    "008": {
+        "name": "MANUNGGAL JAYA\/HTI 2",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KECAP",
+        "lat": -2.1853008282845683,
+        "lng": 133.0283654038423,
+        "postal": 98151
+    },
+    "010": {
+        "name": "ARANDAY",
+        "lat": -2.1440554105270073,
+        "lng": 133.14863739155004,
+        "postal": 98151
+    },
+    "011": {
+        "name": "KAMPUNG BARU",
+        "lat": 3.1645054430909556,
+        "lng": 97.29635509045461,
+        "postal": 23755
+    },
+    "012": {
+        "name": "YAKORA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "IRIRA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BOTONIK",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "KANDARIN",
+        "lat": null,
+        "lng": null
+    }
+}

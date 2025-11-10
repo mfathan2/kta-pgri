@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "TEJOSARI",
+        "lat": -5.146165297237493,
+        "lng": 105.32339483712326,
+        "postal": 34124
+    },
+    "002": {
+        "name": "TEJOAGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "IRINGMULYO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "YOSOREJO",
+        "lat": -5.113764470910589,
+        "lng": 105.31777975488941,
+        "postal": 34112
+    },
+    "005": {
+        "name": "YOSODADI",
+        "lat": -5.108061430086615,
+        "lng": 105.33628497002344,
+        "postal": 34111
+    }
+}

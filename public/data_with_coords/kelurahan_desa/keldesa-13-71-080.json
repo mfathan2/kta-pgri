@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "TABIANG BANDA GADANG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "GURUN LAWEH",
+        "lat": -0.9071928356732598,
+        "lng": 100.37822185344822,
+        "postal": 25145
+    },
+    "003": {
+        "name": "KAMPUNG OLO",
+        "lat": -0.9036001789670596,
+        "lng": 100.36710184473026,
+        "postal": 25143
+    },
+    "005": {
+        "name": "KAMPUNG LAPAI BARU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SURAU GADANG",
+        "lat": -0.8977211912768273,
+        "lng": 100.37159839130297,
+        "postal": 25146
+    },
+    "007": {
+        "name": "KURAO PAGANG",
+        "lat": -0.8899821362671936,
+        "lng": 100.37433664826877,
+        "postal": 25147
+    }
+}

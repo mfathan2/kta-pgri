@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "GUNUNG SARI ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "GUNUNG SARI ULU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MEKAR SARI",
+        "lat": 3.502718508309138,
+        "lng": 98.67923664777584,
+        "postal": 20355
+    },
+    "004": {
+        "name": "KARANG REJO",
+        "lat": 4.717930050101497,
+        "lng": 96.83951607681476,
+        "postal": 24581
+    },
+    "005": {
+        "name": "SUMBER REJO",
+        "lat": 3.1953914,
+        "lng": 99.4747513,
+        "postal": 21255
+    },
+    "006": {
+        "name": "KARANG JATI",
+        "lat": -7.781232587435748,
+        "lng": 113.01005592264599,
+        "postal": 67183
+    }
+}

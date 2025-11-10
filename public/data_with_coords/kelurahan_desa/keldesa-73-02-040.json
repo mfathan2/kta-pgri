@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "CARAMMING",
+        "lat": -5.496384415694397,
+        "lng": 120.39151469594451,
+        "postal": 92572
+    },
+    "002": {
+        "name": "PAKUBALAHO",
+        "lat": -5.489657045877813,
+        "lng": 120.4173593825573,
+        "postal": 92572
+    },
+    "003": {
+        "name": "TRITIRO",
+        "lat": -5.495683633301632,
+        "lng": 120.43243395319554,
+        "postal": 92572
+    },
+    "004": {
+        "name": "EKATIRO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BUHUNG BUNDANG",
+        "lat": -5.471441853659048,
+        "lng": 120.41409312415917,
+        "postal": 92572
+    },
+    "006": {
+        "name": "DWI TIRO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BONTO BULAENG",
+        "lat": -5.4838209186997116,
+        "lng": 119.94913801122944,
+        "postal": 92450
+    },
+    "008": {
+        "name": "BATANG",
+        "lat": -6.819062310132139,
+        "lng": 120.79425909348866,
+        "postal": 92860
+    },
+    "009": {
+        "name": "TAMALANREA",
+        "lat": -5.923309281903181,
+        "lng": 120.4705662569678,
+        "postal": 92854
+    },
+    "010": {
+        "name": "BONTO TANGNGA",
+        "lat": -5.459547893258125,
+        "lng": 119.92182874865689,
+        "postal": 92452
+    },
+    "011": {
+        "name": "BONTU MARANNU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BONTO BARUA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "LAMANDA",
+        "lat": -5.484163186423029,
+        "lng": 120.398220986577,
+        "postal": 92572
+    }
+}

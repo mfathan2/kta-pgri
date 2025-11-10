@@ -1,0 +1,51 @@
+{
+    "005": {
+        "name": "KAMBATA TANA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MAU BOKUL",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KADUMBUL",
+        "lat": -9.706720079794767,
+        "lng": 120.54230683848587,
+        "postal": 87176
+    },
+    "010": {
+        "name": "PALAKAHEMBI",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "WATUMBAKA",
+        "lat": -9.653210167355779,
+        "lng": 120.38634074896194,
+        "postal": 87176
+    },
+    "012": {
+        "name": "KAWANGU",
+        "lat": -9.735570319966277,
+        "lng": 120.3567213960619,
+        "postal": 87176
+    },
+    "015": {
+        "name": "LAINDEHA",
+        "lat": -9.819761738312861,
+        "lng": 120.3430313217663,
+        "postal": 87176
+    },
+    "016": {
+        "name": "DESA PERSIAPAN PRAI KILIMBATU",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "DESA PERSIAPAN WALATUNGGA",
+        "lat": null,
+        "lng": null
+    }
+}

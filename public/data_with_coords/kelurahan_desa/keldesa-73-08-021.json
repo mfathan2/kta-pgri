@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "PABENTENGAN",
+        "lat": -5.480708174496846,
+        "lng": 119.99098295492865,
+        "postal": 92415
+    },
+    "002": {
+        "name": "TEMAPPADDUAE",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MARUMPA",
+        "lat": -5.059955108542811,
+        "lng": 119.5234102815652,
+        "postal": 90551
+    },
+    "004": {
+        "name": "TELLUMPOCCOE",
+        "lat": -5.042577064423309,
+        "lng": 119.52899563769714,
+        "postal": 90551
+    },
+    "005": {
+        "name": "BONTO MATENE",
+        "lat": -5.393665517099456,
+        "lng": 120.11855129839797,
+        "postal": 92553
+    },
+    "006": {
+        "name": "A BULOSIBATANG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "NISOMBALIA",
+        "lat": -5.02360670338322,
+        "lng": 119.48370958132354,
+        "postal": 90551
+    }
+}

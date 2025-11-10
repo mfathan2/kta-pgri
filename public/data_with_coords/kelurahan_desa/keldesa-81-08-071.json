@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "POTA BESAR",
+        "lat": -7.935969607174265,
+        "lng": 129.5484580811927,
+        "postal": 97452
+    },
+    "002": {
+        "name": "POTA KECIL",
+        "lat": -7.937496336946383,
+        "lng": 129.53299194607152,
+        "postal": 97452
+    },
+    "003": {
+        "name": "UPUHUPUN",
+        "lat": -7.911940171770061,
+        "lng": 129.55696932818964,
+        "postal": 97452
+    },
+    "004": {
+        "name": "WASARILI",
+        "lat": -7.913922562635467,
+        "lng": 129.5287427648038,
+        "postal": 97452
+    },
+    "005": {
+        "name": "RUMAH LEWANG BESAR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "HERLEI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "RUMAH LEWANG KECIL",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NUSIATA",
+        "lat": -7.853690608687455,
+        "lng": 129.5229798230894,
+        "postal": 97452
+    }
+}

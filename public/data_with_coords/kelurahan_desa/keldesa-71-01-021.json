@@ -1,0 +1,69 @@
+{
+    "001": {
+        "name": "TORAUT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MATAYANGAN",
+        "lat": 0.45950951111993094,
+        "lng": 123.93807640853514,
+        "postal": 95731
+    },
+    "003": {
+        "name": "UUWAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "IKHWAN",
+        "lat": 0.4886162133531476,
+        "lng": 123.93330148000003,
+        "postal": 95731
+    },
+    "005": {
+        "name": "DOLODUO",
+        "lat": 0.5375903405132062,
+        "lng": 123.96360589594192,
+        "postal": 95731
+    },
+    "006": {
+        "name": "MEKARUO",
+        "lat": 0.5333579665322117,
+        "lng": 123.9382847174094,
+        "postal": 95731
+    },
+    "007": {
+        "name": "WANGGA BARU",
+        "lat": 0.5332547976000479,
+        "lng": 123.97589140631167,
+        "postal": 95731
+    },
+    "008": {
+        "name": "TORAUT UTARA",
+        "lat": 0.5685646777580534,
+        "lng": 123.83449228163967,
+        "postal": 95731
+    },
+    "009": {
+        "name": "DOLODUO I",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "DOLODUO II",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "DOLODUO III",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TORAUT TENGAH",
+        "lat": 0.5497244754742926,
+        "lng": 123.82059772058786,
+        "postal": 95731
+    }
+}

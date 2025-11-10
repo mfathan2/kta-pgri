@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "RANDU AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "CUMEDAK",
+        "lat": -8.101105381765903,
+        "lng": 113.89526177127253,
+        "postal": 68195
+    },
+    "003": {
+        "name": "GUNUNG MALANG",
+        "lat": -6.670788378483908,
+        "lng": 106.71923286731166,
+        "postal": 16371
+    },
+    "004": {
+        "name": "ROWOSARI",
+        "lat": -7.768728679074949,
+        "lng": 109.80978969892503,
+        "postal": 54395
+    },
+    "005": {
+        "name": "SUMBERJAMBE",
+        "lat": -8.067770376940784,
+        "lng": 113.90212321916286,
+        "postal": 68195
+    },
+    "006": {
+        "name": "SUMBER PAKEM",
+        "lat": -8.043459672064607,
+        "lng": 113.80477938067688,
+        "postal": 68262
+    },
+    "007": {
+        "name": "PLEREYAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PRINGGONDANI",
+        "lat": -8.28388639121461,
+        "lng": 112.56766682952728,
+        "postal": 65179
+    },
+    "009": {
+        "name": "JAMBE ARUM",
+        "lat": null,
+        "lng": null
+    }
+}

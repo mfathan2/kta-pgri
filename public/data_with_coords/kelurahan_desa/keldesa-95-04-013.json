@@ -1,0 +1,68 @@
+{
+    "001": {
+        "name": "EMENE",
+        "lat": -6.388254620093973,
+        "lng": 138.4763675706625,
+        "postal": 99774
+    },
+    "002": {
+        "name": "TAREO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SEMENDORO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SAMAN",
+        "lat": -6.294090438098916,
+        "lng": 138.51691525946535,
+        "postal": 99774
+    },
+    "005": {
+        "name": "AWORKET",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PRIMAPUN",
+        "lat": -6.2985193354419575,
+        "lng": 138.4235890095392,
+        "postal": 99774
+    },
+    "007": {
+        "name": "KAIRIN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BAYUN",
+        "lat": -6.183264876169134,
+        "lng": 138.42625354339876,
+        "postal": 99774
+    },
+    "009": {
+        "name": "SANTAMBOR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "YAPTAMBOR",
+        "lat": -6.125335000911514,
+        "lng": 138.3780821445896,
+        "postal": 99774
+    },
+    "011": {
+        "name": "SIMSAGAR",
+        "lat": -6.181907978429886,
+        "lng": 138.47893332828355,
+        "postal": 99774
+    },
+    "012": {
+        "name": "ITERSOK",
+        "lat": null,
+        "lng": null
+    }
+}

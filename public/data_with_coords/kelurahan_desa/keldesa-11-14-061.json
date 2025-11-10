@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "SUKAJADI",
+        "lat": 3.1195556539000497,
+        "lng": 99.62019842996254,
+        "postal": 21264
+    },
+    "002": {
+        "name": "SUKA DAMAI",
+        "lat": 3.348383347923127,
+        "lng": 97.89660223523086,
+        "postal": 24676
+    },
+    "003": {
+        "name": "PAYA RAHAT",
+        "lat": 4.411802268541451,
+        "lng": 98.12658627717842,
+        "postal": 24472
+    },
+    "004": {
+        "name": "SUKA MULIA\/UPAH HULU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MATANG SEUPING",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "GAMPONG BESAR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TELAGA MEUKU DUA",
+        "lat": 4.435084815997946,
+        "lng": 98.12105533322074,
+        "postal": 24472
+    },
+    "008": {
+        "name": "TELAGA MEUKU SA",
+        "lat": 4.434298045308087,
+        "lng": 98.13306283902685,
+        "postal": 24472
+    },
+    "009": {
+        "name": "TANJUNG KERAMAT",
+        "lat": 4.451062276628954,
+        "lng": 98.14792676214458,
+        "postal": 24472
+    },
+    "010": {
+        "name": "ALUR NUNANG",
+        "lat": 4.465219360388546,
+        "lng": 98.151946991763,
+        "postal": 24472
+    }
+}

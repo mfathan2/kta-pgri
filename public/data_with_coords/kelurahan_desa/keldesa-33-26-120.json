@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "JETAK KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SASTRODIRJAN",
+        "lat": -7.002766671389788,
+        "lng": 109.64068840678534,
+        "postal": 51181
+    },
+    "003": {
+        "name": "LEGOK GUNUNG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "GALANG PENGAMPON GEDE",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KWAGEAN",
+        "lat": -6.990041746990059,
+        "lng": 109.6405565665891,
+        "postal": 51181
+    },
+    "006": {
+        "name": "GETAS",
+        "lat": -7.3147576665644145,
+        "lng": 111.3949406315275,
+        "postal": 58383
+    },
+    "007": {
+        "name": "ROWOKEMBU",
+        "lat": -6.9915281056355445,
+        "lng": 109.6355205763645,
+        "postal": 51181
+    },
+    "008": {
+        "name": "WONOPRINGGO",
+        "lat": -6.989046199440745,
+        "lng": 109.6295905082895,
+        "postal": 51181
+    },
+    "009": {
+        "name": "SAMPIH",
+        "lat": -6.856040363043694,
+        "lng": 108.60964564244378,
+        "postal": 45185
+    },
+    "010": {
+        "name": "GONDANG",
+        "lat": -7.223474247789656,
+        "lng": 109.34914381023617,
+        "postal": 53358
+    },
+    "011": {
+        "name": "WONOREJO",
+        "lat": 0.5030100604265212,
+        "lng": 101.444905819353,
+        "postal": 28125
+    },
+    "012": {
+        "name": "JETAK LENGKONG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PEGADEN TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SURABAYAN",
+        "lat": -7.0973995508097705,
+        "lng": 112.3483904615522,
+        "postal": 62253
+    }
+}

@@ -1,0 +1,134 @@
+{
+    "003": {
+        "name": "MATANG WENG",
+        "lat": 5.08737071571058,
+        "lng": 97.51977645702638,
+        "postal": 24465
+    },
+    "005": {
+        "name": "ALUE MULIENG",
+        "lat": 5.093131379410764,
+        "lng": 97.51887971205362,
+        "postal": 24465
+    },
+    "009": {
+        "name": "PUCOK ALUE BARAT",
+        "lat": 5.085896258964335,
+        "lng": 97.52973824101795,
+        "postal": 24465
+    },
+    "010": {
+        "name": "PUCOK ALUE SATU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MATANG KUMBANG",
+        "lat": 5.076075970619093,
+        "lng": 97.55969189712393,
+        "postal": 24465
+    },
+    "012": {
+        "name": "TITI BAROEH",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "ARA KUNDO",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "ALUE BULOH DUA",
+        "lat": 5.080249304341507,
+        "lng": 97.57205141248787,
+        "postal": 24465
+    },
+    "015": {
+        "name": "MATANG RAYEUK",
+        "lat": 5.079604180232371,
+        "lng": 97.57914357022233,
+        "postal": 24465
+    },
+    "016": {
+        "name": "TEUPIN BREUH",
+        "lat": 5.095591695296459,
+        "lng": 97.6122844095659,
+        "postal": 24465
+    },
+    "017": {
+        "name": "BLANG ME",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "PUCOK ALUE DUA",
+        "lat": 5.092433124863062,
+        "lng": 97.53073897247955,
+        "postal": 24465
+    },
+    "019": {
+        "name": "PEULALU",
+        "lat": 5.094015739823917,
+        "lng": 97.54935615615346,
+        "postal": 24465
+    },
+    "023": {
+        "name": "ALUE BULOH SATU",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "KUALA SIMPANG ULIM",
+        "lat": 5.13974075781293,
+        "lng": 97.59250153324392,
+        "postal": 24465
+    },
+    "025": {
+        "name": "KAMPONG BARO",
+        "lat": 5.244413867200045,
+        "lng": 95.95237666324452,
+        "postal": 24164
+    },
+    "026": {
+        "name": "NICAH AWE",
+        "lat": 5.071753373267652,
+        "lng": 97.55050441236624,
+        "postal": 24465
+    },
+    "027": {
+        "name": "BANTAYAN",
+        "lat": 5.022245834081298,
+        "lng": 97.6565920530626,
+        "postal": 24467
+    },
+    "028": {
+        "name": "KEUDE TUHA",
+        "lat": 5.103978236891615,
+        "lng": 97.54133673786757,
+        "postal": 24465
+    },
+    "030": {
+        "name": "GAMPONG BLANG",
+        "lat": 5.110642832575436,
+        "lng": 97.53009762908313,
+        "postal": 24465
+    },
+    "031": {
+        "name": "LAMPUH RAYEUK",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "TEUPIN MAMPLAM",
+        "lat": 5.118767048842601,
+        "lng": 97.5572836193661,
+        "postal": 24465
+    },
+    "034": {
+        "name": "MATANG SEUPENG",
+        "lat": 5.082937222882401,
+        "lng": 97.54235342723537,
+        "postal": 24465
+    }
+}

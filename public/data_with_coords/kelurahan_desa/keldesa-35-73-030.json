@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "KASIN",
+        "lat": -7.9932327027026515,
+        "lng": 112.625603891892,
+        "postal": 65117
+    },
+    "002": {
+        "name": "SUKOHARJO",
+        "lat": -4.162390908842057,
+        "lng": 104.57971375894739,
+        "postal": 32360
+    },
+    "003": {
+        "name": "KIDUL DALEM",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KAUMAN",
+        "lat": -7.480118466520536,
+        "lng": 109.8752351146804,
+        "postal": 56364
+    },
+    "005": {
+        "name": "BARENG",
+        "lat": -7.701887478002427,
+        "lng": 110.60559095097248,
+        "postal": 57414
+    },
+    "006": {
+        "name": "GADINGKASRI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "ORO ORO DOWO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KLOJEN",
+        "lat": -7.973965772357678,
+        "lng": 112.63427154471546,
+        "postal": 65111
+    },
+    "009": {
+        "name": "RAMPAL CELAKET",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SAMAAN",
+        "lat": -7.964112715231743,
+        "lng": 112.62912417218543,
+        "postal": 65112
+    },
+    "011": {
+        "name": "PENANGGUNGAN",
+        "lat": -4.44459467756517,
+        "lng": 103.92081200117393,
+        "postal": 32270
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "ALUE TUWI",
+        "lat": 4.580802450307397,
+        "lng": 97.75319471104154,
+        "postal": 24451
+    },
+    "002": {
+        "name": "ALUE KAOL",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ALUE PUNTI",
+        "lat": 4.6068019438017656,
+        "lng": 97.8302474730838,
+        "postal": 24451
+    },
+    "004": {
+        "name": "DAMAR SIPUT",
+        "lat": 4.610655873854334,
+        "lng": 97.8722258344315,
+        "postal": 24451
+    },
+    "005": {
+        "name": "SIMPANG PEUT",
+        "lat": 4.6226549259711485,
+        "lng": 97.89826357179774,
+        "postal": 24451
+    },
+    "006": {
+        "name": "SARAH KAYEE",
+        "lat": 4.607846614889916,
+        "lng": 97.89751477383705,
+        "postal": 24451
+    },
+    "007": {
+        "name": "ALUR SEULEUMAK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SIMPANG ANEUH",
+        "lat": 4.620506686356713,
+        "lng": 97.91351750549335,
+        "postal": 24451
+    },
+    "009": {
+        "name": "GAMPONG BAYEUN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SARAH TEUBEE",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "RANTAU PANJANG",
+        "lat": 4.617811518216269,
+        "lng": 97.9370482882771,
+        "postal": 24451
+    },
+    "012": {
+        "name": "ALUE RAYA",
+        "lat": 4.6149497934197985,
+        "lng": 97.98822212015554,
+        "postal": 24451
+    },
+    "013": {
+        "name": "SEUNEUBOK DALAM",
+        "lat": 4.986972891478771,
+        "lng": 97.66380789233519,
+        "postal": 24467
+    },
+    "014": {
+        "name": "ALUE KUMBA",
+        "lat": 4.6423386112236065,
+        "lng": 97.95689195607221,
+        "postal": 24451
+    }
+}

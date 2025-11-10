@@ -1,0 +1,70 @@
+{
+    "001": {
+        "name": "MAMASA",
+        "lat": -2.9443242912747114,
+        "lng": 119.37944434493619,
+        "postal": 91362
+    },
+    "002": {
+        "name": "OSANGO",
+        "lat": -2.951449918297705,
+        "lng": 119.36587387447476,
+        "postal": 91362
+    },
+    "003": {
+        "name": "RAMBU SARATU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LAMBANAN",
+        "lat": -3.4545150100743327,
+        "lng": 120.12515818249594,
+        "postal": 91921
+    },
+    "005": {
+        "name": "LEMBANGNA SALULO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TAUPE",
+        "lat": -2.9194986204307996,
+        "lng": 119.35211357479531,
+        "postal": 91362
+    },
+    "007": {
+        "name": "BUNTUBUDA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TONDOK BAKARU",
+        "lat": -2.88435070750957,
+        "lng": 119.38727484803637,
+        "postal": 91362
+    },
+    "009": {
+        "name": "PEBASSIAN",
+        "lat": -2.9612629993657693,
+        "lng": 119.32151669652262,
+        "postal": 91362
+    },
+    "010": {
+        "name": "MAMBULILLING",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BOMBONG LAMBE",
+        "lat": -2.970035136129882,
+        "lng": 119.35624531213233,
+        "postal": 91362
+    },
+    "012": {
+        "name": "BUBUN BATU",
+        "lat": -2.9341081907996633,
+        "lng": 119.33805711280847,
+        "postal": 91362
+    }
+}

@@ -1,0 +1,90 @@
+{
+    "001": {
+        "name": "LOLOLAKHA",
+        "lat": 1.2043766341081559,
+        "lng": 97.61562867681089,
+        "postal": 22851
+    },
+    "002": {
+        "name": "ONOZITOLI TABALOHO",
+        "lat": 1.1920427173333812,
+        "lng": 97.62679898325234,
+        "postal": 22851
+    },
+    "003": {
+        "name": "SIHAREO I TABALOHO",
+        "lat": 1.2072194983294593,
+        "lng": 97.63325084075302,
+        "postal": 22851
+    },
+    "004": {
+        "name": "OMBOLATA SIMENARI",
+        "lat": 1.2252476451818635,
+        "lng": 97.63192617209096,
+        "postal": 22851
+    },
+    "005": {
+        "name": "MAZINGO TABALOHO",
+        "lat": 1.2177380896579404,
+        "lng": 97.64261750301755,
+        "postal": 22851
+    },
+    "006": {
+        "name": "ONONAMOLO I LOT",
+        "lat": 1.226719188716359,
+        "lng": 97.65135928501422,
+        "postal": 22851
+    },
+    "007": {
+        "name": "LUAHA LARAGA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LOLOMBOLI",
+        "lat": 0.7081612956000469,
+        "lng": 97.85931729920009,
+        "postal": 22865
+    },
+    "009": {
+        "name": "FODO",
+        "lat": 1.2462478238584176,
+        "lng": 97.64209775975971,
+        "postal": 22851
+    },
+    "010": {
+        "name": "FAEKHU",
+        "lat": 1.2386469670545932,
+        "lng": 97.63490924018191,
+        "postal": 22851
+    },
+    "011": {
+        "name": "LOLOFAOSO TABALOHO",
+        "lat": 1.236564779978772,
+        "lng": 97.62663120276599,
+        "postal": 22851
+    },
+    "012": {
+        "name": "HILIGARA",
+        "lat": 1.2227883977273253,
+        "lng": 97.6210763407728,
+        "postal": 22851
+    },
+    "013": {
+        "name": "HILIGODU OMBOLATA",
+        "lat": 1.218094980061276,
+        "lng": 97.60212934824497,
+        "postal": 22851
+    },
+    "014": {
+        "name": "TETEHOSI OMBALATA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SISOBAHILI II TANOSEO",
+        "lat": 1.2153416809000475,
+        "lng": 97.56824395398576,
+        "postal": 22851
+    }
+}

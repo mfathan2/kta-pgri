@@ -1,0 +1,51 @@
+{
+    "001": {
+        "name": "KRIM \/ PODENA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "ANUS",
+        "lat": -2.201383913545057,
+        "lng": 139.45099045560437,
+        "postal": 99381
+    },
+    "003": {
+        "name": "RIMSERSARI",
+        "lat": -2.2183022812834436,
+        "lng": 139.43935403628745,
+        "postal": 99381
+    },
+    "006": {
+        "name": "KORUR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "YARSUN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "ROTEA",
+        "lat": -3.4093318733558857,
+        "lng": 139.360742298034,
+        "postal": 99381
+    },
+    "009": {
+        "name": "ANUS II",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PODENA II",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MAWESWARES",
+        "lat": -2.2196772906194524,
+        "lng": 139.39668178528106,
+        "postal": 99381
+    }
+}

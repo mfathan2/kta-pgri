@@ -1,0 +1,86 @@
+{
+    "001": {
+        "name": "BEUREULEUNG",
+        "lat": 5.364316708848533,
+        "lng": 95.89624396936371,
+        "postal": 24150
+    },
+    "002": {
+        "name": "PANGGE\/PILOK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "NICAH",
+        "lat": 5.368996090267907,
+        "lng": 95.90798715030363,
+        "postal": 24150
+    },
+    "004": {
+        "name": "MESJID MEMEUANEUK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SENTOSA",
+        "lat": 5.280666670428622,
+        "lng": 95.9851502506984,
+        "postal": 24173
+    },
+    "006": {
+        "name": "SUKON",
+        "lat": 5.3281095403651255,
+        "lng": 96.02750436207945,
+        "postal": 24182
+    },
+    "007": {
+        "name": "DAKA",
+        "lat": 5.375559844811646,
+        "lng": 95.90891729601454,
+        "postal": 24150
+    },
+    "008": {
+        "name": "BAROH BEUREULEUNG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TEUNGOH BEUREULEUNG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MESJID BEUREULEUNG",
+        "lat": 5.370597479580691,
+        "lng": 95.90019802162907,
+        "postal": 24150
+    },
+    "011": {
+        "name": "MEE BEUREULEUNG",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PAYA",
+        "lat": 5.357834973842904,
+        "lng": 95.95926096157147,
+        "postal": 24151
+    },
+    "013": {
+        "name": "GINTONG",
+        "lat": 5.375444108194332,
+        "lng": 95.89108746589432,
+        "postal": 24150
+    },
+    "014": {
+        "name": "KARIENG",
+        "lat": 5.280500177370418,
+        "lng": 96.00760937277784,
+        "postal": 24175
+    },
+    "015": {
+        "name": "GRONG GRONG",
+        "lat": null,
+        "lng": null
+    }
+}

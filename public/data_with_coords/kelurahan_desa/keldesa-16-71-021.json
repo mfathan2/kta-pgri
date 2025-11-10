@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "KARYAJAYA",
+        "lat": -7.274755189663163,
+        "lng": 107.84353251106221,
+        "postal": 44162
+    },
+    "002": {
+        "name": "KERAMASAN",
+        "lat": -3.032529118979119,
+        "lng": 104.70635321040112,
+        "postal": 30259
+    },
+    "003": {
+        "name": "KEMANGAGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KEMASRINDO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "OGANBARU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KERTAPATI",
+        "lat": -3.020070974643792,
+        "lng": 104.74768163095897,
+        "postal": 30258
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "004": {
+        "name": "RANOTANA",
+        "lat": 1.4610158177218806,
+        "lng": 124.83590668861268,
+        "postal": 95116
+    },
+    "006": {
+        "name": "SARIO KOTA BARU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SARIO",
+        "lat": 1.4667433106715468,
+        "lng": 124.8339334921064,
+        "postal": 95114
+    },
+    "008": {
+        "name": "SARIO TUMPAAN",
+        "lat": 1.4665012579978105,
+        "lng": 124.82961333392839,
+        "postal": 95114
+    },
+    "009": {
+        "name": "SARIO UTARA",
+        "lat": 1.4716412056584487,
+        "lng": 124.83448606204692,
+        "postal": 95114
+    },
+    "011": {
+        "name": "TITIWUNGEN SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TITIWUNGEN UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

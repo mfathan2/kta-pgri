@@ -1,0 +1,28 @@
+{
+    "001": {
+        "name": "BARROS",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MALADUK",
+        "lat": -1.130559237443134,
+        "lng": 131.50002062594328,
+        "postal": 98442
+    },
+    "003": {
+        "name": "KLAMONO OLIE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TILIGUM",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KWAWILIBE",
+        "lat": null,
+        "lng": null
+    }
+}

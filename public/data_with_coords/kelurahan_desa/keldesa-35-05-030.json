@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "SERANG",
+        "lat": -7.367635131873242,
+        "lng": 108.04379897268846,
+        "postal": 46472
+    },
+    "002": {
+        "name": "SUMBERSIH",
+        "lat": -8.336679408524194,
+        "lng": 112.24683527100042,
+        "postal": 66174
+    },
+    "003": {
+        "name": "KALI GAMBIR",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BALE REJO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUMBER AGUNG",
+        "lat": -1.8627172602902344,
+        "lng": 102.355147966218,
+        "postal": 37359
+    },
+    "006": {
+        "name": "PANGGUNG REJO",
+        "lat": -4.10109222088884,
+        "lng": 105.66376566022228,
+        "postal": 34696
+    },
+    "007": {
+        "name": "KALITENGAH",
+        "lat": -6.685988686079501,
+        "lng": 108.52256969851706,
+        "postal": 45168
+    },
+    "008": {
+        "name": "MARGO MULYO",
+        "lat": 3.0010434999091373,
+        "lng": 99.1727773223637,
+        "postal": 21175
+    },
+    "009": {
+        "name": "BUMIAYU",
+        "lat": -7.527528663084294,
+        "lng": 110.08873870367883,
+        "postal": 56163
+    },
+    "010": {
+        "name": "PANGGUNG ASRI",
+        "lat": null,
+        "lng": null
+    }
+}

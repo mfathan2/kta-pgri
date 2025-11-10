@@ -1,0 +1,107 @@
+{
+    "001": {
+        "name": "WOLOMEZE",
+        "lat": -8.548588819968009,
+        "lng": 120.9470400978288,
+        "postal": 86421
+    },
+    "002": {
+        "name": "RIA",
+        "lat": -8.51681047455809,
+        "lng": 120.95444658232347,
+        "postal": 86421
+    },
+    "003": {
+        "name": "LANAMAI",
+        "lat": -8.522795990511527,
+        "lng": 120.89520982041138,
+        "postal": 86421
+    },
+    "004": {
+        "name": "BENTENG TAWA",
+        "lat": -8.605894218326076,
+        "lng": 120.88820738558161,
+        "postal": 86421
+    },
+    "005": {
+        "name": "NGARA",
+        "lat": -8.51082844924955,
+        "lng": 120.99164994353843,
+        "postal": 86421
+    },
+    "006": {
+        "name": "RIA I",
+        "lat": -8.454457353188877,
+        "lng": 120.94851829596338,
+        "postal": 86421
+    },
+    "007": {
+        "name": "WOLOMEZE I",
+        "lat": -8.534988575627237,
+        "lng": 120.91711186473626,
+        "postal": 86421
+    },
+    "008": {
+        "name": "LANAMAI I",
+        "lat": -8.520797069236684,
+        "lng": 120.85757188582039,
+        "postal": 86421
+    },
+    "009": {
+        "name": "BENTENG TAWA I",
+        "lat": -8.591860206685443,
+        "lng": 120.87349204558332,
+        "postal": 86421
+    },
+    "010": {
+        "name": "WOLOMEZE II",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BENTENG TAWA II",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BENTENG TAWA III",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BENTENG TAWA IV",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BENTENG TAWA V",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "NILI WARU SAE",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "WATE",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "NGARA I",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "KEMBANG",
+        "lat": -7.4615231,
+        "lng": 110.5354155,
+        "postal": 57352
+    },
+    "019": {
+        "name": "LANAMAI II",
+        "lat": null,
+        "lng": null
+    }
+}

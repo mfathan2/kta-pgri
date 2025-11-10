@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "MAU RAMBA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KAMBATA BUNDUNG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KAMANGGIH",
+        "lat": -9.925628577122266,
+        "lng": 120.46564998253959,
+        "postal": 87171
+    },
+    "004": {
+        "name": "KATAKA",
+        "lat": -9.9023944306791,
+        "lng": 120.51918309349819,
+        "postal": 87171
+    },
+    "005": {
+        "name": "MATAWAI MARINGU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MATAWAI KATINGGA",
+        "lat": -9.84536302360791,
+        "lng": 120.47259290439786,
+        "postal": 87171
+    },
+    "007": {
+        "name": "KOTAK KAWAU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LAI MBONGA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MEO RUMBA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "DESA PERSIAPAN PRAI PAHADA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "DESA PERSIAPAN YUBUWAI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "DESA PERSIAPAN MADU TOLUNG",
+        "lat": null,
+        "lng": null
+    }
+}

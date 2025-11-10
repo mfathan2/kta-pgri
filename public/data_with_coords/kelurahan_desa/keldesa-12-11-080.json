@@ -1,0 +1,97 @@
+{
+    "001": {
+        "name": "BEGANDING",
+        "lat": 3.11304071267862,
+        "lng": 98.42743839120413,
+        "postal": 22150
+    },
+    "002": {
+        "name": "SERUMBIA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "NANG BELAWAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LINGGA",
+        "lat": 3.1177405916352448,
+        "lng": 98.47916280451076,
+        "postal": 22150
+    },
+    "005": {
+        "name": "LINGGA JULU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "NDOKUM SIROGA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SURBAKTI",
+        "lat": 3.1285653919882157,
+        "lng": 98.44996226429,
+        "postal": 22150
+    },
+    "008": {
+        "name": "TIGA PANCUR",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BERASTEPU",
+        "lat": 3.137434190019659,
+        "lng": 98.41492686636283,
+        "postal": 22150
+    },
+    "010": {
+        "name": "PINTU BESI",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "JERAYA",
+        "lat": 3.1392643774085003,
+        "lng": 98.43567131590146,
+        "postal": 22150
+    },
+    "012": {
+        "name": "PERTEGUHEN",
+        "lat": 3.147972459974733,
+        "lng": 98.453008922557,
+        "postal": 22150
+    },
+    "013": {
+        "name": "KUTA TENGAH",
+        "lat": 2.6240634243529906,
+        "lng": 98.0380214882484,
+        "postal": 24780
+    },
+    "014": {
+        "name": "TORONG",
+        "lat": 3.168491841489629,
+        "lng": 98.45176131669797,
+        "postal": 22150
+    },
+    "015": {
+        "name": "GAJAH",
+        "lat": 4.147465623654954,
+        "lng": 97.41679614758644,
+        "postal": 24659
+    },
+    "016": {
+        "name": "BULAN BARU",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "GAMBER",
+        "lat": 3.150221333854593,
+        "lng": 98.42256803130913,
+        "postal": 22150
+    }
+}

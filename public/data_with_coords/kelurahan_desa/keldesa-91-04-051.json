@@ -1,0 +1,73 @@
+{
+    "001": {
+        "name": "BUMI SANIARI (SP III)",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BANJAR AUSOY (SP IV)",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WARAITAMA (SPI)",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "ATIBO \/ MANIMERY",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PASAMAI",
+        "lat": -3.401752005499951,
+        "lng": 120.3544149448049,
+        "postal": 91983
+    },
+    "006": {
+        "name": "KORANO JAYA (SP II)",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "HORNA BARU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TINANTERI \/ MANADO",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "IDUT",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MUTURI",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TIHIBO",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TIRASAI",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BOTAI",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "RUBOBO",
+        "lat": null,
+        "lng": null
+    }
+}

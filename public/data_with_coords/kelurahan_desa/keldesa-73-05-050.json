@@ -1,0 +1,74 @@
+{
+    "001": {
+        "name": "MANGINDARA",
+        "lat": -5.405592177171965,
+        "lng": 119.36120156074361,
+        "postal": 92254
+    },
+    "002": {
+        "name": "BONTO MARANNU",
+        "lat": -5.448508633820513,
+        "lng": 119.91468145380762,
+        "postal": 92452
+    },
+    "003": {
+        "name": "BARAMAMASE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BONTO KASSI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SAWAKONG",
+        "lat": -5.362927827656733,
+        "lng": 119.39318303043231,
+        "postal": 92254
+    },
+    "006": {
+        "name": "BENTANG",
+        "lat": -5.355989145762938,
+        "lng": 119.38652729621768,
+        "postal": 92254
+    },
+    "007": {
+        "name": "BONTOKANANG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "POPO",
+        "lat": -8.708810477818961,
+        "lng": 120.37915384051577,
+        "postal": 86562
+    },
+    "016": {
+        "name": "TAROWANG",
+        "lat": -5.589817200836709,
+        "lng": 119.86026358623673,
+        "postal": 92362
+    },
+    "017": {
+        "name": "KADATONG",
+        "lat": -5.363017152903177,
+        "lng": 119.37716357691133,
+        "postal": 92254
+    },
+    "018": {
+        "name": "KALEBENTANG",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "KALUKU BODO",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "KANAENG",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "BENYOM JAYA I",
+        "lat": -2.5522995839681037,
+        "lng": 140.1046342848791,
+        "postal": 99362
+    },
+    "002": {
+        "name": "BENYOM JAYA II",
+        "lat": -2.5351823330856678,
+        "lng": 140.10370126140714,
+        "postal": 99362
+    },
+    "003": {
+        "name": "NEMBUKRANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NIMBOKRANG SARI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BERAB",
+        "lat": -2.4971832253419555,
+        "lng": 140.10636586945674,
+        "postal": 99362
+    },
+    "006": {
+        "name": "WAHAB",
+        "lat": -2.5546779630666188,
+        "lng": 140.19204644396672,
+        "postal": 99362
+    },
+    "007": {
+        "name": "HAMONGKRANG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BUNYOM",
+        "lat": -2.558843875365992,
+        "lng": 140.12033696833964,
+        "postal": 99362
+    },
+    "009": {
+        "name": "RHEPANG MUAIB",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "01": {
+        "name": "KAB. BOALEMO",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. GORONTALO",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. POHUWATO",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. BONE BOLANGO",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. GORONTALO UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA GORONTALO",
+        "lat": 0.5509254978678635,
+        "lng": 123.00340019578738
+    }
+}

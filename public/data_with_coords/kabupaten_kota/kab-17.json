@@ -1,0 +1,52 @@
+{
+    "01": {
+        "name": "KAB. BENGKULU SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. REJANG LEBONG",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. BENGKULU UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. KAUR",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. SELUMA",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. MUKO MUKO",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. LEBONG",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. KEPAHIANG",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. BENGKULU TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA BENGKULU",
+        "lat": -3.841691347530542,
+        "lng": 102.31646249710452
+    }
+}

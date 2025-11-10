@@ -1,0 +1,70 @@
+{
+    "001": {
+        "name": "MANGKAI BARU",
+        "lat": 3.1589759638558164,
+        "lng": 99.37915241200969,
+        "postal": 21255
+    },
+    "002": {
+        "name": "MANGKAI LAMA",
+        "lat": 3.160096274783486,
+        "lng": 99.39907446711791,
+        "postal": 21255
+    },
+    "003": {
+        "name": "LIMA PULUH KOTA",
+        "lat": 3.1682283139830023,
+        "lng": 99.41633167084662,
+        "postal": 21255
+    },
+    "004": {
+        "name": "PERKEBUNAN DOLOK",
+        "lat": 3.1610059063598057,
+        "lng": 99.42115680192688,
+        "postal": 21255
+    },
+    "005": {
+        "name": "SUMBER PADI",
+        "lat": 3.1690002206441177,
+        "lng": 99.45070901799158,
+        "postal": 21255
+    },
+    "006": {
+        "name": "PERKEBUNAN LIMAU MANIS",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "ANTARA",
+        "lat": 4.369026568473551,
+        "lng": 96.8418117617437,
+        "postal": 24565
+    },
+    "008": {
+        "name": "PERKEBUNAN KWALA GUNUNG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PERKEBUNAN LIMA PULUH",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SUMBER MAKMUR",
+        "lat": 3.88184945285719,
+        "lng": 96.50562281193417,
+        "postal": 23662
+    },
+    "015": {
+        "name": "PERKEBUNAN TANAH GAMBUS",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "SIMPANG GAMBUS",
+        "lat": 3.2544593436842577,
+        "lng": 99.41419243156852,
+        "postal": 21255
+    }
+}

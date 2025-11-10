@@ -1,0 +1,122 @@
+{
+    "002": {
+        "name": "MUARA SITULEN",
+        "lat": 3.2644304844272307,
+        "lng": 97.92604359926706,
+        "postal": 24673
+    },
+    "003": {
+        "name": "PARDAMEAN",
+        "lat": 3.296739692075046,
+        "lng": 97.95437293325006,
+        "postal": 24673
+    },
+    "004": {
+        "name": "SEJAHTERA",
+        "lat": 3.2908085786765175,
+        "lng": 97.95844784679419,
+        "postal": 24673
+    },
+    "005": {
+        "name": "KAMPUNG BHAKTI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LAWE PERBUNGA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "CINTA DAMAI",
+        "lat": 3.4420850100000506,
+        "lng": 97.87445135274291,
+        "postal": 24672
+    },
+    "008": {
+        "name": "PARDOMUAN II",
+        "lat": 3.307105126600048,
+        "lng": 97.93809215712504,
+        "postal": 24673
+    },
+    "009": {
+        "name": "LAWE DESKI SABAS",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PARDOMUAN I",
+        "lat": 3.296801303629675,
+        "lng": 97.94184105509264,
+        "postal": 24673
+    },
+    "011": {
+        "name": "LAWE DESKI I",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "MUSARA SETIA",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "SEJAHTERA BARU",
+        "lat": 3.2764487403816913,
+        "lng": 97.95819374058473,
+        "postal": 24673
+    },
+    "019": {
+        "name": "TANOH ALAS",
+        "lat": 3.281200724688475,
+        "lng": 97.97266202521668,
+        "postal": 24673
+    },
+    "020": {
+        "name": "CINTA MAKMUR",
+        "lat": 3.294830264128248,
+        "lng": 97.96011758556412,
+        "postal": 24673
+    },
+    "021": {
+        "name": "LAWE MANTIK",
+        "lat": 3.2999405485128697,
+        "lng": 97.95357148741033,
+        "postal": 24673
+    },
+    "022": {
+        "name": "KUTE MAKMUR",
+        "lat": 3.31247607398576,
+        "lng": 97.95149772200006,
+        "postal": 24673
+    },
+    "023": {
+        "name": "LAWE DESKY TONGAH",
+        "lat": 3.3113516967500463,
+        "lng": 97.95222579657822,
+        "postal": 24673
+    },
+    "024": {
+        "name": "LAWE TAWAKH",
+        "lat": 3.2936962753962757,
+        "lng": 97.96995832105665,
+        "postal": 24673
+    },
+    "025": {
+        "name": "SABILUSSALAM",
+        "lat": 3.3196083243684718,
+        "lng": 97.9477747483685,
+        "postal": 24673
+    },
+    "026": {
+        "name": "DESKI JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "PINTU ALAS",
+        "lat": 3.2872992329043966,
+        "lng": 97.98243726802617,
+        "postal": 24673
+    }
+}

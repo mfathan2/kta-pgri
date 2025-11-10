@@ -1,0 +1,60 @@
+{
+    "001": {
+        "name": "INDERAPURA",
+        "lat": -2.075461014797058,
+        "lng": 100.97700628700004,
+        "postal": 25671
+    },
+    "002": {
+        "name": "MUARO SAKAI INDERAPURA",
+        "lat": -2.0570602896499532,
+        "lng": 100.91572244166005,
+        "postal": 25671
+    },
+    "003": {
+        "name": "INDERAPURA BARAT",
+        "lat": -2.0874856367326244,
+        "lng": 100.9218384663367,
+        "postal": 25671
+    },
+    "004": {
+        "name": "TIGO SEPAKAT INDERAPURA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "INDERAPURA SELATAN",
+        "lat": -2.075646937098066,
+        "lng": 101.03318789238128,
+        "postal": 25671
+    },
+    "006": {
+        "name": "KUDO-KUDO INDERAPURA",
+        "lat": -2.023142949364297,
+        "lng": 100.97085941263569,
+        "postal": 25671
+    },
+    "009": {
+        "name": "SIMPANG LAMA INDERAPURA",
+        "lat": -2.0673546322267597,
+        "lng": 100.95672391282484,
+        "postal": 25671
+    },
+    "010": {
+        "name": "TLUK AMPLU INDRAPURA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "INDERAPURA TENGAH",
+        "lat": -2.080453012630723,
+        "lng": 100.93480675233079,
+        "postal": 25671
+    },
+    "014": {
+        "name": "TIGO SUNGAI INDERAPURA",
+        "lat": -2.052066221109043,
+        "lng": 101.00519134529097,
+        "postal": 25671
+    }
+}

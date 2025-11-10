@@ -1,0 +1,62 @@
+{
+    "001": {
+        "name": "BAGAN SINEMBAH KOTA",
+        "lat": 1.7838864,
+        "lng": 100.496965,
+        "postal": 28992
+    },
+    "002": {
+        "name": "HARAPAN MAKMUR SELATAN",
+        "lat": 1.719689,
+        "lng": 100.4313549,
+        "postal": 28992
+    },
+    "003": {
+        "name": "HARAPAN MAKMUR",
+        "lat": 3.9550955096810814,
+        "lng": 98.2214922176639,
+        "postal": 20776
+    },
+    "004": {
+        "name": "BAGAN SINEMBAH",
+        "lat": 1.7723485,
+        "lng": 100.5140131,
+        "postal": 28992
+    },
+    "005": {
+        "name": "SALAK",
+        "lat": -0.617035016307646,
+        "lng": 100.76977113090003,
+        "postal": 27447
+    },
+    "006": {
+        "name": "PANCA MUKTI",
+        "lat": 1.809052,
+        "lng": 100.4786848,
+        "postal": 28992
+    },
+    "007": {
+        "name": "MAKMUR JAYA",
+        "lat": 3.6042936010541053,
+        "lng": 97.72688343272982,
+        "postal": 24663
+    },
+    "008": {
+        "name": "BAGAN SINEMBAH BARAT",
+        "lat": 1.82058,
+        "lng": 100.4537675,
+        "postal": 28992
+    },
+    "009": {
+        "name": "BAGAN SINEMBAH TIMUR",
+        "lat": 1.7723485,
+        "lng": 100.5140131,
+        "postal": 28992
+    },
+    "010": {
+        "name": "BAGAN SINEMBAH UTARA",
+        "lat": 1.918228,
+        "lng": 100.5468669,
+        "postal": 28992
+    }
+}

@@ -1,0 +1,139 @@
+{
+    "001": {
+        "name": "PA' INAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PA' MULAK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LONG MANGAN",
+        "lat": 3.787643512097876,
+        "lng": 115.71421102413049,
+        "postal": 77455
+    },
+    "004": {
+        "name": "LONG KABID",
+        "lat": 3.757920230483917,
+        "lng": 115.69686302646777,
+        "postal": 77455
+    },
+    "005": {
+        "name": "PA' BUTAL",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PA' URUD",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PA' KEMUT",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BUDUK KUBUL",
+        "lat": 3.809361733472834,
+        "lng": 115.69549072501358,
+        "postal": 77455
+    },
+    "009": {
+        "name": "LONG TUGUL",
+        "lat": 3.7428984999524264,
+        "lng": 115.65559238961119,
+        "postal": 77455
+    },
+    "010": {
+        "name": "LONG PUAK",
+        "lat": 3.7942916914172105,
+        "lng": 115.7599872427634,
+        "postal": 77455
+    },
+    "011": {
+        "name": "LEMBUDUD",
+        "lat": 3.763925074630209,
+        "lng": 115.60747452223465,
+        "postal": 77455
+    },
+    "012": {
+        "name": "PA' DELUNG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PA' KIDANG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "LEMBADA",
+        "lat": 3.8723543421786206,
+        "lng": 115.62976844603578,
+        "postal": 77455
+    },
+    "015": {
+        "name": "LIANG TURAN",
+        "lat": 3.8931815518608066,
+        "lng": 115.64337148731654,
+        "postal": 77455
+    },
+    "016": {
+        "name": "LIANG ALIQ",
+        "lat": 3.8898883247200478,
+        "lng": 115.63828071866669,
+        "postal": 77455
+    },
+    "017": {
+        "name": "PA' PAYAK",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "PA' MERING",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "LEPATAR",
+        "lat": 3.886669339117693,
+        "lng": 115.66784724517657,
+        "postal": 77455
+    },
+    "020": {
+        "name": "LIANG BUA",
+        "lat": -8.53886181858582,
+        "lng": 120.43848783204359,
+        "postal": 86522
+    },
+    "021": {
+        "name": "PA' PIRIT",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "MA' LIBU",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "PA' LUTUT",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "SEMBUDUD",
+        "lat": 3.8780301018205634,
+        "lng": 115.65203408300007,
+        "postal": 77455
+    },
+    "025": {
+        "name": "PA' PANI",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,98 @@
+{
+    "001": {
+        "name": "KETANON AGENG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MRICAN",
+        "lat": -6.961012941771377,
+        "lng": 109.51156450129807,
+        "postal": 51155
+    },
+    "003": {
+        "name": "BULAKSARI",
+        "lat": -7.530837721706325,
+        "lng": 108.90276305529932,
+        "postal": 53281
+    },
+    "004": {
+        "name": "SUMUB LOR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUMUB KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KALIJAMBE",
+        "lat": -7.585262952868148,
+        "lng": 110.0714433639686,
+        "postal": 54183
+    },
+    "007": {
+        "name": "PURWOREJO",
+        "lat": 4.079772870867515,
+        "lng": 96.26943446854223,
+        "postal": 23661
+    },
+    "008": {
+        "name": "KEDUNGJARAN",
+        "lat": -6.950014084270787,
+        "lng": 109.58835314106261,
+        "postal": 51155
+    },
+    "009": {
+        "name": "KLUNJUKAN",
+        "lat": -6.941221522633423,
+        "lng": 109.58765453427897,
+        "postal": 51155
+    },
+    "010": {
+        "name": "GEBANGKEREP",
+        "lat": -6.948795731904213,
+        "lng": 109.56885436950007,
+        "postal": 51155
+    },
+    "011": {
+        "name": "PURWODADI",
+        "lat": 3.522280400767494,
+        "lng": 97.79412329211634,
+        "postal": 24666
+    },
+    "012": {
+        "name": "BULAK PELEM",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "TEGAL SURUH",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KRASAKAGENG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SIJERUK",
+        "lat": -7.318912386752638,
+        "lng": 109.71341795331729,
+        "postal": 53452
+    },
+    "016": {
+        "name": "SRAGI",
+        "lat": -6.927318087482713,
+        "lng": 109.56201209022662,
+        "postal": 51155
+    },
+    "017": {
+        "name": "TEGALONTAR",
+        "lat": -6.929629248245146,
+        "lng": 109.57922243973086,
+        "postal": 51155
+    }
+}

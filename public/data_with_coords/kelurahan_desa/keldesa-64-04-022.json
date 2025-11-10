@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "SIDOMULYO",
+        "lat": 3.676814801186715,
+        "lng": 98.49351254370673,
+        "postal": 20761
+    },
+    "002": {
+        "name": "SRI PANTUN",
+        "lat": 1.0518624589745704,
+        "lng": 116.97242262996826,
+        "postal": 75555
+    },
+    "003": {
+        "name": "KONGBENG INDAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUKA MAJU",
+        "lat": 3.3484185771622093,
+        "lng": 97.92356818262166,
+        "postal": 24676
+    },
+    "005": {
+        "name": "MARGA MULIA",
+        "lat": -3.028814160487757,
+        "lng": 101.58005427300006,
+        "postal": 38764
+    },
+    "006": {
+        "name": "MAKMUR JAYA",
+        "lat": 3.6042936010541053,
+        "lng": 97.72688343272982,
+        "postal": 24663
+    },
+    "007": {
+        "name": "MIAU BARU",
+        "lat": 1.3555043431997684,
+        "lng": 116.9176414492095,
+        "postal": 75555
+    },
+    "008": {
+        "name": "DESA PERSIAPAN MIAU BARU UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

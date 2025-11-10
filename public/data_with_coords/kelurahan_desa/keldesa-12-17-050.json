@@ -1,0 +1,89 @@
+{
+    "001": {
+        "name": "PASARAN PARSAORAN",
+        "lat": 2.4683318020395095,
+        "lng": 98.85867630813557,
+        "postal": 22394
+    },
+    "002": {
+        "name": "PASARAN I",
+        "lat": 2.457540135638211,
+        "lng": 98.86148654295917,
+        "postal": 22394
+    },
+    "003": {
+        "name": "SIBONOR OMPURATUS",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SINAGA URUK PANDIANGAN",
+        "lat": 2.4495827758676763,
+        "lng": 98.87208566874665,
+        "postal": 22394
+    },
+    "005": {
+        "name": "NAINGGOLAN",
+        "lat": 2.4389971079897905,
+        "lng": 98.8812011529385,
+        "postal": 22394
+    },
+    "006": {
+        "name": "SIRUMA HOMBAR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SIPINGGAN LUMBAN SIANTAR",
+        "lat": 2.459214136570225,
+        "lng": 98.89613445367549,
+        "postal": 22394
+    },
+    "008": {
+        "name": "PANGALOAN",
+        "lat": 2.4429839900150476,
+        "lng": 98.9125424181575,
+        "postal": 22394
+    },
+    "009": {
+        "name": "TOGUAN GALUNG",
+        "lat": 2.4896258458802625,
+        "lng": 98.9217659989486,
+        "postal": 22394
+    },
+    "010": {
+        "name": "HUTA RIHIT",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PARHUSIP III",
+        "lat": 2.455411016895342,
+        "lng": 98.88132820853266,
+        "postal": 22394
+    },
+    "012": {
+        "name": "PANANGGANGAN",
+        "lat": 2.4822685354919103,
+        "lng": 98.87796496331103,
+        "postal": 22394
+    },
+    "013": {
+        "name": "JANJI MARAPOT",
+        "lat": 2.4696888603202796,
+        "lng": 98.89323472089092,
+        "postal": 22394
+    },
+    "014": {
+        "name": "SIPINGGAN",
+        "lat": 3.1716906681915322,
+        "lng": 98.72295559225542,
+        "postal": 20582
+    },
+    "015": {
+        "name": "PANANGGANGAN II",
+        "lat": 2.510743339976658,
+        "lng": 98.87624869219992,
+        "postal": 22394
+    }
+}

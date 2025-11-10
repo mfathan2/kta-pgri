@@ -1,0 +1,177 @@
+{
+    "01": {
+        "name": "KAB. CILACAP",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. BANYUMAS",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. PURBALINGGA",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. BANJARNEGARA",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. KEBUMEN",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. PURWOREJO",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. WONOSOBO",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. MAGELANG",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. BOYOLALI",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. KLATEN",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. SUKOHARJO",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. WONOGIRI",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. KARANGANYAR",
+        "lat": null,
+        "lng": null
+    },
+    "14": {
+        "name": "KAB. SRAGEN",
+        "lat": null,
+        "lng": null
+    },
+    "15": {
+        "name": "KAB. GROBOGAN",
+        "lat": null,
+        "lng": null
+    },
+    "16": {
+        "name": "KAB. BLORA",
+        "lat": null,
+        "lng": null
+    },
+    "17": {
+        "name": "KAB. REMBANG",
+        "lat": null,
+        "lng": null
+    },
+    "18": {
+        "name": "KAB. PATI",
+        "lat": null,
+        "lng": null
+    },
+    "19": {
+        "name": "KAB. KUDUS",
+        "lat": null,
+        "lng": null
+    },
+    "20": {
+        "name": "KAB. JEPARA",
+        "lat": null,
+        "lng": null
+    },
+    "21": {
+        "name": "KAB. DEMAK",
+        "lat": null,
+        "lng": null
+    },
+    "22": {
+        "name": "KAB. SEMARANG",
+        "lat": null,
+        "lng": null
+    },
+    "23": {
+        "name": "KAB. TEMANGGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "24": {
+        "name": "KAB. KENDAL",
+        "lat": null,
+        "lng": null
+    },
+    "25": {
+        "name": "KAB. BATANG",
+        "lat": null,
+        "lng": null
+    },
+    "26": {
+        "name": "KAB. PEKALONGAN",
+        "lat": null,
+        "lng": null
+    },
+    "27": {
+        "name": "KAB. PEMALANG",
+        "lat": null,
+        "lng": null
+    },
+    "28": {
+        "name": "KAB. TEGAL",
+        "lat": null,
+        "lng": null
+    },
+    "29": {
+        "name": "KAB. BREBES",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA MAGELANG",
+        "lat": -7.4925349237618555,
+        "lng": 110.22469766811119
+    },
+    "72": {
+        "name": "KOTA SURAKARTA",
+        "lat": -7.568136663110118,
+        "lng": 110.78746877928533
+    },
+    "73": {
+        "name": "KOTA SALATIGA",
+        "lat": -7.300074505632493,
+        "lng": 110.48069764617064
+    },
+    "74": {
+        "name": "KOTA SEMARANG",
+        "lat": -6.983308888054007,
+        "lng": 110.41771053613522
+    },
+    "75": {
+        "name": "KOTA PEKALONGAN",
+        "lat": -6.902919341963374,
+        "lng": 109.66588595134154
+    },
+    "76": {
+        "name": "KOTA TEGAL",
+        "lat": -6.873231371752172,
+        "lng": 109.11625544073458
+    }
+}

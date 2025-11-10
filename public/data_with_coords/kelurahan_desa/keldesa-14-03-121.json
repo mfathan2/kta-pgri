@@ -1,0 +1,94 @@
+{
+    "001": {
+        "name": "TANJUNG SIMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SIMPANG KATEMAN",
+        "lat": 0.14621654506456963,
+        "lng": 103.37086643461298,
+        "postal": 29257
+    },
+    "003": {
+        "name": "PELANGIRAN",
+        "lat": 0.16885353665629843,
+        "lng": 103.4985920790313,
+        "postal": 29257
+    },
+    "004": {
+        "name": "ROTAN SEMELUR",
+        "lat": 0.1895685249385075,
+        "lng": 103.56056789041546,
+        "postal": 29257
+    },
+    "005": {
+        "name": "BAUNG REJO JAYA",
+        "lat": 0.2265140260000429,
+        "lng": 103.45313195806256,
+        "postal": 29257
+    },
+    "006": {
+        "name": "TAGAGIRI TAMA JAYA",
+        "lat": 0.22020868522731843,
+        "lng": 103.41071523395459,
+        "postal": 29257
+    },
+    "007": {
+        "name": "PINANG JAYA",
+        "lat": 0.20970878183337682,
+        "lng": 103.35908782950008,
+        "postal": 29257
+    },
+    "008": {
+        "name": "WONOSARI",
+        "lat": 4.724284312925972,
+        "lng": 96.94548514690376,
+        "postal": 24582
+    },
+    "009": {
+        "name": "TEGAL REJO JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "INTAN MULYA JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SAKA PALAS JAYA",
+        "lat": 0.2011438542500521,
+        "lng": 103.29381563150005,
+        "postal": 29257
+    },
+    "012": {
+        "name": "CATUR KARYA",
+        "lat": 0.2503317921905201,
+        "lng": 103.53304925471436,
+        "postal": 29257
+    },
+    "013": {
+        "name": "BAGAN JAYA",
+        "lat": -0.5513498657339945,
+        "lng": 102.98805480939365,
+        "postal": 29272
+    },
+    "014": {
+        "name": "TELUK BUNIAN",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "HIDAYAH",
+        "lat": 0.22568843615629497,
+        "lng": 103.51907491968755,
+        "postal": 29257
+    },
+    "016": {
+        "name": "TERUSAN BERINGIN JAYA",
+        "lat": 0.14290234800004703,
+        "lng": 103.43406871305888,
+        "postal": 29257
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "SUMBER KLAMPOK",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PEJARAKAN",
+        "lat": -8.154957470293603,
+        "lng": 114.56823016973173,
+        "postal": 81155
+    },
+    "003": {
+        "name": "SUMBERKIMA",
+        "lat": -8.168546960063008,
+        "lng": 114.62026394345642,
+        "postal": 81155
+    },
+    "004": {
+        "name": "PEMUTERAN",
+        "lat": -8.166490400192446,
+        "lng": 114.63406665534954,
+        "postal": 81155
+    },
+    "005": {
+        "name": "BANYUPOH",
+        "lat": -8.189476233964694,
+        "lng": 114.68010539847619,
+        "postal": 81155
+    },
+    "006": {
+        "name": "PENYABANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MUSI",
+        "lat": -8.18875238403917,
+        "lng": 114.74442856655646,
+        "postal": 81155
+    },
+    "008": {
+        "name": "SANGGALANGIT",
+        "lat": -8.18860869252355,
+        "lng": 114.7605306578022,
+        "postal": 81155
+    },
+    "009": {
+        "name": "GEROKGAK",
+        "lat": -8.201009432873356,
+        "lng": 114.78356497013347,
+        "postal": 81155
+    },
+    "010": {
+        "name": "PATAS",
+        "lat": -8.20216881331996,
+        "lng": 114.8045366839315,
+        "postal": 81155
+    },
+    "011": {
+        "name": "PENGULON",
+        "lat": -8.210977777945956,
+        "lng": 114.81993664900732,
+        "postal": 81155
+    },
+    "012": {
+        "name": "TINGA TINGA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "CELUKAN BAWANG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "TUKAD SUMAGA",
+        "lat": null,
+        "lng": null
+    }
+}

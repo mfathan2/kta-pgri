@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "TANJUNG RAMAN",
+        "lat": -3.600160523664874,
+        "lng": 103.7735506328639,
+        "postal": 31351
+    },
+    "002": {
+        "name": "MUARA GULA BARU",
+        "lat": -3.5772285607058385,
+        "lng": 103.79732829576477,
+        "postal": 31351
+    },
+    "003": {
+        "name": "MUARA GULA LAMA",
+        "lat": -3.5785423271533254,
+        "lng": 103.74914543590796,
+        "postal": 31351
+    },
+    "004": {
+        "name": "PINANG BELARIK",
+        "lat": -3.5630276060155746,
+        "lng": 103.74863753906256,
+        "postal": 31351
+    },
+    "005": {
+        "name": "UJANMAS LAMA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "UJANMAS BARU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "GUCI",
+        "lat": 5.307322773224539,
+        "lng": 95.93811991655112,
+        "postal": 24171
+    },
+    "008": {
+        "name": "ULAK BANDUNG",
+        "lat": -3.506671515679957,
+        "lng": 103.76866588636003,
+        "postal": 31351
+    },
+    "009": {
+        "name": "UJANMAS ULU",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,92 @@
+{
+    "001": {
+        "name": "KOTO BENAI",
+        "lat": -0.4965594465689172,
+        "lng": 101.62428068506901,
+        "postal": 29566
+    },
+    "002": {
+        "name": "TALONTAM",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BANJAR BENAI",
+        "lat": -0.536957516481237,
+        "lng": 101.68512276748673,
+        "postal": 29566
+    },
+    "004": {
+        "name": "GUNUNG KESIANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BANJAR LOPAK",
+        "lat": -0.47685230182118143,
+        "lng": 101.67146976775427,
+        "postal": 29566
+    },
+    "006": {
+        "name": "PULAU KALIMANTING",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TANJUNG",
+        "lat": 4.706258147616682,
+        "lng": 96.45521814007508,
+        "postal": 24567
+    },
+    "008": {
+        "name": "PULAU INGU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SIMANDOLAK",
+        "lat": -0.4628958064570952,
+        "lng": 101.63972986908583,
+        "postal": 29566
+    },
+    "012": {
+        "name": "TEBING TINGGI",
+        "lat": 4.139607226460826,
+        "lng": 97.97171750761771,
+        "postal": 24477
+    },
+    "013": {
+        "name": "PULAU LANCANG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "PULAU TONGAH",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "UJUNG TANJUNG",
+        "lat": 4.440978878655021,
+        "lng": 98.06017823028075,
+        "postal": 24471
+    },
+    "016": {
+        "name": "SIBERAKUN",
+        "lat": -0.4851291448332861,
+        "lng": 101.64008438652085,
+        "postal": 29566
+    },
+    "017": {
+        "name": "BENAI",
+        "lat": -0.4834816441568184,
+        "lng": 101.62343439017653,
+        "postal": 29566
+    },
+    "018": {
+        "name": "BENAI KECIL",
+        "lat": -0.4858039678783349,
+        "lng": 101.6151552052703,
+        "postal": 29566
+    }
+}

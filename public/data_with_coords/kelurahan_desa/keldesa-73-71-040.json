@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "MARICAYA",
+        "lat": -5.150219490388303,
+        "lng": 119.42036158525254,
+        "postal": 90142
+    },
+    "002": {
+        "name": "MARICAYA BARU",
+        "lat": -5.149080844321633,
+        "lng": 119.42363506523782,
+        "postal": 90142
+    },
+    "003": {
+        "name": "MARADEKAYA SELATAN",
+        "lat": -5.145578251390579,
+        "lng": 119.42418536954695,
+        "postal": 90141
+    },
+    "004": {
+        "name": "BARA-BARAYA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BARA-BARAYA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MARADEKAYA",
+        "lat": -5.271973089264354,
+        "lng": 119.44676148443727,
+        "postal": 92152
+    },
+    "007": {
+        "name": "MARADEKAYA UTARA",
+        "lat": -5.141636649936893,
+        "lng": 119.42483676529731,
+        "postal": 90141
+    },
+    "008": {
+        "name": "BARA-BARAYA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BARA-BARAYA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MACCINI PARANG",
+        "lat": -5.140356415846732,
+        "lng": 119.43180573451616,
+        "postal": 90144
+    },
+    "011": {
+        "name": "MACCINI",
+        "lat": -5.1370058635917,
+        "lng": 119.4297657579955,
+        "postal": 90144
+    },
+    "012": {
+        "name": "MACCINI GUSUNG",
+        "lat": -5.137750079374102,
+        "lng": 119.42771277602728,
+        "postal": 90144
+    },
+    "013": {
+        "name": "BARANA",
+        "lat": -5.457354271066946,
+        "lng": 119.54116407568642,
+        "postal": 92353
+    },
+    "014": {
+        "name": "LARIANG BANGI",
+        "lat": null,
+        "lng": null
+    }
+}

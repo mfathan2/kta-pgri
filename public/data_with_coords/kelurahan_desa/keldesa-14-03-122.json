@@ -1,0 +1,77 @@
+{
+    "001": {
+        "name": "GRIYA MUKTI JAYA",
+        "lat": 0.2521013828261353,
+        "lng": 103.48445577365223,
+        "postal": 29258
+    },
+    "002": {
+        "name": "TUNGGAL RAHAYU JAYA",
+        "lat": 0.24797137741671804,
+        "lng": 103.44615917566672,
+        "postal": 29258
+    },
+    "003": {
+        "name": "HIBRIDA MULYA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BERINGIN MULYA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "INDRA SARI JAYA",
+        "lat": 0.2479677410000459,
+        "lng": 103.39726913552637,
+        "postal": 29258
+    },
+    "006": {
+        "name": "SUMBER MAKMUR JAYA",
+        "lat": 0.3390771986154321,
+        "lng": 103.26165246407699,
+        "postal": 29258
+    },
+    "007": {
+        "name": "SUMBER JAYA",
+        "lat": 4.773774981662016,
+        "lng": 96.76408906399165,
+        "postal": 24555
+    },
+    "008": {
+        "name": "HIBRIDA JAYA",
+        "lat": 0.2867093324375496,
+        "lng": 103.24053555975004,
+        "postal": 29258
+    },
+    "009": {
+        "name": "SUMBER SARI JAYA",
+        "lat": 0.3335038451000457,
+        "lng": 103.2290361235334,
+        "postal": 29258
+    },
+    "010": {
+        "name": "KELAPA PATIH JAYA",
+        "lat": 0.3408866833571998,
+        "lng": 103.18388688664292,
+        "postal": 29258
+    },
+    "011": {
+        "name": "SAPTA MULYA JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "GEMBARAN",
+        "lat": 0.2685363397709961,
+        "lng": 103.32725045684926,
+        "postal": 29258
+    },
+    "013": {
+        "name": "SAKA ROTAN",
+        "lat": 0.3231495910599534,
+        "lng": 103.44034999046097,
+        "postal": 29258
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "010": {
+        "name": "BUKIT BESTARI",
+        "lat": 0.9152349848342186,
+        "lng": 104.45787370407045
+    },
+    "020": {
+        "name": "TANJUNGPINANG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "TANJUNGPINANG KOTA",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "TANJUNGPINANG BARAT",
+        "lat": null,
+        "lng": null
+    }
+}

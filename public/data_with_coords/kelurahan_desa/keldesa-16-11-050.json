@@ -1,0 +1,83 @@
+{
+    "016": {
+        "name": "AIR KELINSAR",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "TALANG BENGKULU",
+        "lat": -3.7935039153635874,
+        "lng": 102.72058837823236,
+        "postal": 31597
+    },
+    "018": {
+        "name": "KUNDURAN",
+        "lat": -3.7680077083157397,
+        "lng": 102.71511737463506,
+        "postal": 31597
+    },
+    "019": {
+        "name": "SIMPANG PERIGI",
+        "lat": -3.7450229401620088,
+        "lng": 102.74195472034788,
+        "postal": 31597
+    },
+    "020": {
+        "name": "MUARA KALANGAN",
+        "lat": -3.775145988473007,
+        "lng": 102.76068588882043,
+        "postal": 31597
+    },
+    "021": {
+        "name": "BATU LINTANG",
+        "lat": -3.7135851108548525,
+        "lng": 102.78439656348242,
+        "postal": 31597
+    },
+    "022": {
+        "name": "GALANG",
+        "lat": -3.6808908186698086,
+        "lng": 102.79755663729657,
+        "postal": 31597
+    },
+    "023": {
+        "name": "TANJUNG AGUNG",
+        "lat": -1.5217430019360152,
+        "lng": 102.03321920425837,
+        "postal": 37216
+    },
+    "024": {
+        "name": "PADANG TEPONG",
+        "lat": -3.780840537069992,
+        "lng": 102.7843717384125,
+        "postal": 31597
+    },
+    "025": {
+        "name": "MUARA BETUNG",
+        "lat": -3.7878596315162936,
+        "lng": 102.8075599418563,
+        "postal": 31597
+    },
+    "026": {
+        "name": "PULAU KEMANG",
+        "lat": -3.770725370711062,
+        "lng": 102.81931320897783,
+        "postal": 31597
+    },
+    "027": {
+        "name": "LUBUK PUDING BARU",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "LUBUK PUDING LAMA",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "BATU BIDUNG",
+        "lat": -3.8083058838055055,
+        "lng": 102.82135233214824,
+        "postal": 31597
+    }
+}

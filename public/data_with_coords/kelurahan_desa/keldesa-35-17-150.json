@@ -1,0 +1,83 @@
+{
+    "001": {
+        "name": "MOJOKRAPAK",
+        "lat": -7.505712893979124,
+        "lng": 112.2264698825574,
+        "postal": 61452
+    },
+    "002": {
+        "name": "KALI KEJAMBON",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KEDUNG LOSARI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TAMPING MOJO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PESANTREN",
+        "lat": -7.615244657808777,
+        "lng": 109.42146973894123,
+        "postal": 53196
+    },
+    "006": {
+        "name": "TEMBELANG",
+        "lat": -5.1567272393403005,
+        "lng": 104.23929232508794,
+        "postal": 34882
+    },
+    "007": {
+        "name": "KEDUNG OTOK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "REJOSO PINGGIR",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PULOREJO",
+        "lat": -7.063996111180009,
+        "lng": 110.8584364057203,
+        "postal": 58114
+    },
+    "010": {
+        "name": "SENTUL",
+        "lat": -3.2951051965311424,
+        "lng": 104.54067613509473,
+        "postal": 30665
+    },
+    "011": {
+        "name": "BEDAH LAWAK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "GABUSBANARAN",
+        "lat": -7.463329210395992,
+        "lng": 112.24338417695057,
+        "postal": 61452
+    },
+    "013": {
+        "name": "PULO GEDANG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "JATI WATES",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "KEPUH DOKO",
+        "lat": null,
+        "lng": null
+    }
+}

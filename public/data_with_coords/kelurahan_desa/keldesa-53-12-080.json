@@ -1,0 +1,161 @@
+{
+    "006": {
+        "name": "TAEN TERONG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "RAWANGKALO",
+        "lat": -8.484719966628527,
+        "lng": 121.09270915369534,
+        "postal": 86419
+    },
+    "008": {
+        "name": "WANGKA",
+        "lat": -8.507762507027733,
+        "lng": 121.07296395080562,
+        "postal": 86419
+    },
+    "010": {
+        "name": "LENGKOSAMBI",
+        "lat": -8.4900628353891,
+        "lng": 121.13200249937962,
+        "postal": 86419
+    },
+    "011": {
+        "name": "TADHO",
+        "lat": -8.438728479412116,
+        "lng": 121.08075009450681,
+        "postal": 86419
+    },
+    "012": {
+        "name": "BENTENG TENGAH",
+        "lat": -8.43331706266959,
+        "lng": 121.0211808159018,
+        "postal": 86419
+    },
+    "013": {
+        "name": "NANGAMESE",
+        "lat": -8.417161660673715,
+        "lng": 121.02999774777314,
+        "postal": 86419
+    },
+    "014": {
+        "name": "LATUNG",
+        "lat": -8.425623678866925,
+        "lng": 120.9999320080781,
+        "postal": 86419
+    },
+    "015": {
+        "name": "SAMBINASI",
+        "lat": -8.380471635023008,
+        "lng": 120.97251007927956,
+        "postal": 86419
+    },
+    "016": {
+        "name": "WANGKA SELATAN",
+        "lat": -8.549494736789429,
+        "lng": 121.06665062114217,
+        "postal": 86419
+    },
+    "017": {
+        "name": "LENGKOSAMBI TIMUR",
+        "lat": -8.490630665468935,
+        "lng": 121.1647357773668,
+        "postal": 86419
+    },
+    "018": {
+        "name": "LENGKOSAMBI BARAT",
+        "lat": -8.476847121845372,
+        "lng": 121.13125541026537,
+        "postal": 86419
+    },
+    "019": {
+        "name": "TAEN TERONG I",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "TAEN TERONG II",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "LENGKOSAMBI UTARA",
+        "lat": -8.432542496310765,
+        "lng": 121.13476127299327,
+        "postal": 86419
+    },
+    "022": {
+        "name": "SAMBINASI BARAT",
+        "lat": -8.424519762933675,
+        "lng": 120.9313841545605,
+        "postal": 86419
+    },
+    "023": {
+        "name": "TADHO TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "TADHO BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "TADHO TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "RAWANGKALO I",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "RAWANGKALO II",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "WAKAMANGA",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "LENGKOSAMBI BARAT DAYA",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "LENGKOSAMBI TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "WANGKA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "LATUNG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "SAMBINASI TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "KOTA RAJA",
+        "lat": -1.709121828321982,
+        "lng": 102.36916545033903,
+        "postal": 37358
+    },
+    "035": {
+        "name": "ITE JAYA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "RAWABADAK SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TUGU SELATAN",
+        "lat": -6.1368726960410465,
+        "lng": 106.91153898161927,
+        "postal": 14260
+    },
+    "003": {
+        "name": "TUGU UTARA",
+        "lat": -6.124459937522518,
+        "lng": 106.91449746356015,
+        "postal": 14260
+    },
+    "004": {
+        "name": "LAGOA",
+        "lat": -6.113526722242805,
+        "lng": 106.90893872570001,
+        "postal": 14270
+    },
+    "005": {
+        "name": "RAWABADAK UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KOJA",
+        "lat": -6.109406066499956,
+        "lng": 106.90047151265799,
+        "postal": 14210
+    }
+}

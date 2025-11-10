@@ -1,0 +1,148 @@
+{
+    "001": {
+        "name": "ALUE LHOK",
+        "lat": 4.955120052367164,
+        "lng": 97.67670641820948,
+        "postal": 24455
+    },
+    "002": {
+        "name": "PADANG KASAH",
+        "lat": 4.882340147022775,
+        "lng": 97.71590456031824,
+        "postal": 24443
+    },
+    "003": {
+        "name": "SEUNEUBOK BUYA",
+        "lat": 4.850690194245904,
+        "lng": 97.72982883380536,
+        "postal": 24443
+    },
+    "004": {
+        "name": "PAYA AWE",
+        "lat": 4.379572476894789,
+        "lng": 98.0774455210527,
+        "postal": 24476
+    },
+    "005": {
+        "name": "PAYA GABOH",
+        "lat": 4.904285236192819,
+        "lng": 97.73278053930126,
+        "postal": 24443
+    },
+    "006": {
+        "name": "SEUNEUBOK DRIEN",
+        "lat": 4.9074974894404155,
+        "lng": 97.72885784451383,
+        "postal": 24443
+    },
+    "007": {
+        "name": "KEUDE KEUMUNENG",
+        "lat": 4.905955388723454,
+        "lng": 97.71281282272346,
+        "postal": 24443
+    },
+    "008": {
+        "name": "GAMPONG KEUMUNING",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SEUNEUBOK MEURUDU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SEUNEUBOK PUNTI",
+        "lat": 4.906829131375051,
+        "lng": 97.73888823320604,
+        "postal": 24443
+    },
+    "011": {
+        "name": "SEUNEUBOK DALAM",
+        "lat": 4.986972891478771,
+        "lng": 97.66380789233519,
+        "postal": 24467
+    },
+    "012": {
+        "name": "SEUNEUBOK JALAN",
+        "lat": 4.930542431827497,
+        "lng": 97.73444066908625,
+        "postal": 24443
+    },
+    "013": {
+        "name": "BUKET TEUKUH",
+        "lat": 4.921473610544921,
+        "lng": 97.72462480654814,
+        "postal": 24443
+    },
+    "014": {
+        "name": "KEUMUNING LHOK",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "BUKET RUMIYA",
+        "lat": 4.944277515226131,
+        "lng": 97.73399415863491,
+        "postal": 24443
+    },
+    "016": {
+        "name": "ALUE KUMBANG M",
+        "lat": 4.918114422492584,
+        "lng": 97.70862400605976,
+        "postal": 24443
+    },
+    "017": {
+        "name": "ALUE KUMBANG A",
+        "lat": 4.925518520080051,
+        "lng": 97.70127724334009,
+        "postal": 24443
+    },
+    "018": {
+        "name": "SEUNEUBOK BARO",
+        "lat": 4.9975070712500465,
+        "lng": 97.59539671359462,
+        "postal": 24459
+    },
+    "019": {
+        "name": "BUKET PUUK",
+        "lat": 4.942927976678616,
+        "lng": 97.72630487253572,
+        "postal": 24443
+    },
+    "020": {
+        "name": "SEUNEUBOK BULOH",
+        "lat": 4.976789671048829,
+        "lng": 97.67939329684152,
+        "postal": 24455
+    },
+    "021": {
+        "name": "BLANG MINJEI",
+        "lat": 4.934565518170991,
+        "lng": 97.72835207121375,
+        "postal": 24443
+    },
+    "022": {
+        "name": "BLANG SEGUCI",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "BANTAYAN BARAT",
+        "lat": 4.937160244644025,
+        "lng": 97.75095042592147,
+        "postal": 24443
+    },
+    "024": {
+        "name": "SEUNEUBOK TEUPIN PANAH",
+        "lat": 4.935874717810301,
+        "lng": 97.73714011056934,
+        "postal": 24443
+    },
+    "025": {
+        "name": "TEUPIN PANAH",
+        "lat": 4.941470881448828,
+        "lng": 97.74097062892685,
+        "postal": 24443
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "PLAJU DARAT",
+        "lat": -3.0126011811843934,
+        "lng": 104.80922836210455,
+        "postal": 30267
+    },
+    "002": {
+        "name": "TALANGPUTRI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KOMPERTA",
+        "lat": -2.9982168177581365,
+        "lng": 104.83143699867766,
+        "postal": 30268
+    },
+    "004": {
+        "name": "PLAJU ILIR",
+        "lat": -2.997108060515741,
+        "lng": 104.81842960666852,
+        "postal": 30268
+    },
+    "005": {
+        "name": "TALANGBUBUK",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PLAJU ULU",
+        "lat": -3.001590820363591,
+        "lng": 104.80953874771129,
+        "postal": 30266
+    },
+    "007": {
+        "name": "BAGUSKUNING",
+        "lat": null,
+        "lng": null
+    }
+}

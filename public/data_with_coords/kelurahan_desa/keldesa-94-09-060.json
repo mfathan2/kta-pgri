@@ -1,0 +1,105 @@
+{
+    "001": {
+        "name": "SAMOFA",
+        "lat": -1.1694649162948259,
+        "lng": 136.0770844226539,
+        "postal": 98551
+    },
+    "002": {
+        "name": "SUMBERKER",
+        "lat": -1.1536133404895335,
+        "lng": 136.1309686785209,
+        "postal": 98551
+    },
+    "003": {
+        "name": "MANDOUW",
+        "lat": -1.1578107802968258,
+        "lng": 136.0900825023594,
+        "postal": 98551
+    },
+    "004": {
+        "name": "BRAMBAKEN",
+        "lat": -1.1626377534299497,
+        "lng": 136.08378436879002,
+        "postal": 98551
+    },
+    "005": {
+        "name": "YAFDAS",
+        "lat": -1.156822299129579,
+        "lng": 136.07174171740746,
+        "postal": 98551
+    },
+    "006": {
+        "name": "MARYENDI",
+        "lat": -1.1362431901219037,
+        "lng": 136.07961968029275,
+        "postal": 98551
+    },
+    "007": {
+        "name": "SAMBAWOFUAR",
+        "lat": -1.10886205669226,
+        "lng": 136.0551919494616,
+        "postal": 98551
+    },
+    "008": {
+        "name": "KARANG MULIA",
+        "lat": -3.3669820852074213,
+        "lng": 135.5062987009046,
+        "postal": 98815
+    },
+    "009": {
+        "name": "ADAINASNOSEN",
+        "lat": -1.1469964202257592,
+        "lng": 136.0704887224194,
+        "postal": 98551
+    },
+    "010": {
+        "name": "DAFUAR",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "ANJEREUW",
+        "lat": -1.1681294150422046,
+        "lng": 136.1146774381057,
+        "postal": 98551
+    },
+    "012": {
+        "name": "WISATA BINSARI",
+        "lat": -1.1688559994932854,
+        "lng": 136.08878877558675,
+        "postal": 98551
+    },
+    "013": {
+        "name": "KAMORFUAR",
+        "lat": -1.1544335389824087,
+        "lng": 136.08030014517544,
+        "postal": 98551
+    },
+    "014": {
+        "name": "KINMOM",
+        "lat": -1.1650547709511747,
+        "lng": 136.0798757602196,
+        "postal": 98551
+    },
+    "015": {
+        "name": "KELURAHAN MANSINYAS",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "KELURAHAN YAFDAS",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "KELURAHAN ANJAREUW",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "KELURAHAN SNERBO",
+        "lat": null,
+        "lng": null
+    }
+}

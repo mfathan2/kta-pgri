@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "GENUKHARJO",
+        "lat": -7.921400909433378,
+        "lng": 110.83557741889301,
+        "postal": 57661
+    },
+    "002": {
+        "name": "SUMBEREJO",
+        "lat": 3.5503420441678775,
+        "lng": 98.92088474686021,
+        "postal": 20551
+    },
+    "003": {
+        "name": "MOJOPURO",
+        "lat": -7.941468467707317,
+        "lng": 110.86950052968055,
+        "postal": 57661
+    },
+    "004": {
+        "name": "WURYANTORO",
+        "lat": -7.897054124681934,
+        "lng": 110.86935695664143,
+        "postal": 57661
+    },
+    "005": {
+        "name": "MLOPOHARJO",
+        "lat": -7.891957578085725,
+        "lng": 110.85793759490642,
+        "postal": 57661
+    },
+    "006": {
+        "name": "PULUTANKULON",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PULUTANWETAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "GUMIWANGLOR",
+        "lat": null,
+        "lng": null
+    }
+}

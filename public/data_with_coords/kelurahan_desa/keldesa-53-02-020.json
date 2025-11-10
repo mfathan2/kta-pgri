@@ -1,0 +1,97 @@
+{
+    "001": {
+        "name": "TARIMBANG",
+        "lat": -9.968874975538714,
+        "lng": 119.9498217253919,
+        "postal": 87160
+    },
+    "002": {
+        "name": "TAPIL",
+        "lat": -9.953302182359186,
+        "lng": 120.02718711210449,
+        "postal": 87160
+    },
+    "003": {
+        "name": "BILLA",
+        "lat": -9.6615221218035,
+        "lng": 124.57623084757533,
+        "postal": 85572
+    },
+    "004": {
+        "name": "PRAING KAREHA",
+        "lat": -10.020400775819141,
+        "lng": 120.06150494509411,
+        "postal": 87160
+    },
+    "010": {
+        "name": "WAIKANABU",
+        "lat": -9.939875007573473,
+        "lng": 120.18523984725488,
+        "postal": 87160
+    },
+    "011": {
+        "name": "KARITA",
+        "lat": -9.905066875878237,
+        "lng": 120.05158044326814,
+        "postal": 87160
+    },
+    "013": {
+        "name": "WUDI PANDAK",
+        "lat": -9.962393595821055,
+        "lng": 120.04623335944044,
+        "postal": 87160
+    },
+    "014": {
+        "name": "PINDU HURANI",
+        "lat": -10.029443595478357,
+        "lng": 120.00180728097234,
+        "postal": 87160
+    },
+    "015": {
+        "name": "KUKI TALU",
+        "lat": -9.882589044269185,
+        "lng": 120.13236319223466,
+        "postal": 87160
+    },
+    "016": {
+        "name": "BANGGA WATU",
+        "lat": -9.925636899042575,
+        "lng": 119.98530855821643,
+        "postal": 87160
+    },
+    "017": {
+        "name": "DESA PERSIAPAN MARADA BOKUL",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "DESA PERSIAPAN UIMANU",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "DESA PERSIAPAN PRIMUNDI",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "DESA PERSIAPAN WATU BOKUL",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "DESA PERSIAPAN PRAKOMBA",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DESA PERSIAPAN TARALODU",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "DESA PERSIAPAN LAPUTI",
+        "lat": null,
+        "lng": null
+    }
+}

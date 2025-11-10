@@ -1,0 +1,73 @@
+{
+    "001": {
+        "name": "TANJUNG BERINGIN",
+        "lat": 3.065279819935946,
+        "lng": 98.37001184606422,
+        "postal": 22161
+    },
+    "002": {
+        "name": "JAMBAK",
+        "lat": 4.46386403400828,
+        "lng": 96.3662151645489,
+        "postal": 23680
+    },
+    "003": {
+        "name": "DURIAN TINGGI",
+        "lat": 0.2871169334084254,
+        "lng": 100.46633136522001,
+        "postal": 26273
+    },
+    "004": {
+        "name": "PAUAH",
+        "lat": 0.1404138059857008,
+        "lng": 100.18323570759708,
+        "postal": 26318
+    },
+    "005": {
+        "name": "AIA MANGGIH",
+        "lat": 0.16441149379922743,
+        "lng": 100.16932725003281,
+        "postal": 26318
+    },
+    "006": {
+        "name": "SUNDATA",
+        "lat": 0.22600230246433434,
+        "lng": 100.05779082477459,
+        "postal": 26318
+    },
+    "007": {
+        "name": "NAGARI TANJUANG BARINGIN SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NAGARI TANJUANG BARINGIN UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "NAGARI AIA MANGGIH BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "NAGARI AIA MANGGIH SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "NAGARI AIA MANGGIH UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "NAGARI SUNDATA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "NAGARI SUNDATA UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

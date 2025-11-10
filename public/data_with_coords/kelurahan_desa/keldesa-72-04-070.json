@@ -1,0 +1,42 @@
+{
+    "006": {
+        "name": "GEBANG REJO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MOENGKO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MOENGKO BARU",
+        "lat": -1.383441424364441,
+        "lng": 120.73800627676638,
+        "postal": 94618
+    },
+    "009": {
+        "name": "KAYAMANYA",
+        "lat": -1.3907658226283053,
+        "lng": 120.74358389085833,
+        "postal": 94617
+    },
+    "010": {
+        "name": "GEBANGREJO TIMUR",
+        "lat": -1.3918490948973954,
+        "lng": 120.75667512530774,
+        "postal": 94619
+    },
+    "011": {
+        "name": "GEBANGREJO BARAT",
+        "lat": -1.3970284589766968,
+        "lng": 120.74853779695357,
+        "postal": 94619
+    },
+    "012": {
+        "name": "KAYAMANYA SENTRAL",
+        "lat": -1.3967165744071388,
+        "lng": 120.74461078051506,
+        "postal": 94617
+    }
+}

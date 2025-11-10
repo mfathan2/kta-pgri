@@ -1,0 +1,105 @@
+{
+    "001": {
+        "name": "PLINTAHAN",
+        "lat": -7.664556300982639,
+        "lng": 112.6799588436494,
+        "postal": 67156
+    },
+    "002": {
+        "name": "DURENSEWU",
+        "lat": -7.675199619459547,
+        "lng": 112.6868551812324,
+        "postal": 67156
+    },
+    "003": {
+        "name": "KARANG JATI",
+        "lat": -7.781232587435748,
+        "lng": 113.01005592264599,
+        "postal": 67183
+    },
+    "004": {
+        "name": "WEDORO",
+        "lat": -7.087616728047568,
+        "lng": 110.827254925,
+        "postal": 58161
+    },
+    "005": {
+        "name": "TUNGGUL WULUNG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KUTOREJO",
+        "lat": -7.025495305079951,
+        "lng": 109.55529569617723,
+        "postal": 51161
+    },
+    "007": {
+        "name": "JOGOSARI",
+        "lat": -7.657584104531031,
+        "lng": 112.69966334994918,
+        "postal": 67156
+    },
+    "008": {
+        "name": "PANDAAN",
+        "lat": -7.649547056048028,
+        "lng": 112.69718410315399,
+        "postal": 67156
+    },
+    "009": {
+        "name": "PETUNGASRI",
+        "lat": -7.656496395716174,
+        "lng": 112.68799516190545,
+        "postal": 67156
+    },
+    "010": {
+        "name": "SUMBER GEDANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TAWANG REJO",
+        "lat": -4.204487327699602,
+        "lng": 104.63509521611819,
+        "postal": 32382
+    },
+    "012": {
+        "name": "SUMBER REJO",
+        "lat": 3.1953914,
+        "lng": 99.4747513,
+        "postal": 21255
+    },
+    "013": {
+        "name": "NOGOSARI",
+        "lat": -8.173411855156088,
+        "lng": 111.34147582999272,
+        "postal": 63572
+    },
+    "014": {
+        "name": "KEMIRI SEWU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "KEBON WARIS",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SEBANI",
+        "lat": -7.643392220339244,
+        "lng": 112.73516770120666,
+        "postal": 67156
+    },
+    "017": {
+        "name": "BANJARSARI",
+        "lat": -4.100449981533287,
+        "lng": 104.08469204613341,
+        "postal": 32156
+    },
+    "018": {
+        "name": "BANJAR KEJEN",
+        "lat": null,
+        "lng": null
+    }
+}

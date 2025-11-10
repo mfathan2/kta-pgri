@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "LAM ARA",
+        "lat": 5.524233112292087,
+        "lng": 95.30996333296316,
+        "postal": 23238
+    },
+    "002": {
+        "name": "LAMPUOT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MIBO",
+        "lat": 5.5221788969865075,
+        "lng": 95.31693635305876,
+        "postal": 23238
+    },
+    "004": {
+        "name": "LHONG CUT",
+        "lat": 5.5268969408493005,
+        "lng": 95.31605559964828,
+        "postal": 23238
+    },
+    "005": {
+        "name": "LHONG RAYA",
+        "lat": 5.525058057476109,
+        "lng": 95.32261016523239,
+        "postal": 23238
+    },
+    "006": {
+        "name": "PEUNYEURAT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LAM LAGANG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "GEUCEU KOMPLEK",
+        "lat": 5.530773863262543,
+        "lng": 95.30954765377146,
+        "postal": 23239
+    },
+    "009": {
+        "name": "GEUCEU INIEM",
+        "lat": 5.527496956883764,
+        "lng": 95.30421968595184,
+        "postal": 23239
+    },
+    "010": {
+        "name": "GEUCEU KAYEE JATO",
+        "lat": 5.532788333679235,
+        "lng": 95.30643084756362,
+        "postal": 23239
+    }
+}

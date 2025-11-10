@@ -1,0 +1,124 @@
+{
+    "007": {
+        "name": "SARASEDU",
+        "lat": -8.799904242339037,
+        "lng": 121.10811997050968,
+        "postal": 86461
+    },
+    "008": {
+        "name": "MALANUZA",
+        "lat": -8.804280554698506,
+        "lng": 121.08378809247544,
+        "postal": 86461
+    },
+    "009": {
+        "name": "TODABELU",
+        "lat": -8.822801840965303,
+        "lng": 121.06552460874761,
+        "postal": 86461
+    },
+    "010": {
+        "name": "RATOGESA",
+        "lat": -8.837026340993102,
+        "lng": 121.04644798275348,
+        "postal": 86461
+    },
+    "011": {
+        "name": "DADAWEA",
+        "lat": -8.84859507611359,
+        "lng": 121.04992112703795,
+        "postal": 86461
+    },
+    "012": {
+        "name": "WERE I",
+        "lat": -8.886848553630191,
+        "lng": 121.05516424013491,
+        "postal": 86461
+    },
+    "013": {
+        "name": "RADABATA",
+        "lat": -8.855750361069878,
+        "lng": 121.05234018347555,
+        "postal": 86461
+    },
+    "019": {
+        "name": "MATALOKO",
+        "lat": -8.813164942417702,
+        "lng": 121.05156740395306,
+        "postal": 86461
+    },
+    "020": {
+        "name": "SANGADETO",
+        "lat": -8.76437129012839,
+        "lng": 121.09631011519052,
+        "postal": 86461
+    },
+    "026": {
+        "name": "WERE",
+        "lat": -8.869554760572543,
+        "lng": 121.05329303217746,
+        "postal": 86461
+    },
+    "027": {
+        "name": "WERE IV",
+        "lat": -8.884048569104468,
+        "lng": 121.07067623073942,
+        "postal": 86461
+    },
+    "030": {
+        "name": "SARASEDU I",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "MALANUZA I",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "ULU BELU",
+        "lat": -8.828778932342608,
+        "lng": 121.0623656941889,
+        "postal": 86461
+    },
+    "033": {
+        "name": "EKO ROKA",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "WAE IA",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "RADABATA I",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "BODOSARE",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "WOGO",
+        "lat": null,
+        "lng": null
+    },
+    "038": {
+        "name": "KELIMOLO",
+        "lat": null,
+        "lng": null
+    },
+    "039": {
+        "name": "DOLUPORE",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "TIWO TODA",
+        "lat": null,
+        "lng": null
+    }
+}

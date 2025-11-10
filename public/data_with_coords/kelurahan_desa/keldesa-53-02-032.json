@@ -1,0 +1,45 @@
+{
+    "001": {
+        "name": "KARIPI",
+        "lat": -10.051658943320016,
+        "lng": 120.30997151152432,
+        "postal": 87174
+    },
+    "002": {
+        "name": "WANGGAMETI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KATIKUWAI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KATIKUTANA",
+        "lat": -9.996928071312729,
+        "lng": 120.2302575929501,
+        "postal": 87174
+    },
+    "005": {
+        "name": "PRAI BOKUL",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KATIKU LUKU",
+        "lat": -9.952822380564038,
+        "lng": 120.33389391910201,
+        "postal": 87174
+    },
+    "007": {
+        "name": "DESA PERSIAPAN HAWURUT",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "DESA PERSIAPAN WAI KALIMBUNG",
+        "lat": null,
+        "lng": null
+    }
+}

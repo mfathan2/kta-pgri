@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "KALIGONDO",
+        "lat": -8.319541720209086,
+        "lng": 114.11533075731744,
+        "postal": 68465
+    },
+    "002": {
+        "name": "SETAIL",
+        "lat": -8.34358153745778,
+        "lng": 114.1299140697421,
+        "postal": 68465
+    },
+    "003": {
+        "name": "GENTENG KULON",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "GENTENG WETAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEMBIRITAN",
+        "lat": -8.371389934348587,
+        "lng": 114.18645742668357,
+        "postal": 68465
+    }
+}

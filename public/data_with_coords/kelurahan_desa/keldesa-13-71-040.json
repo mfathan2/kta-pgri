@@ -1,0 +1,71 @@
+{
+    "003": {
+        "name": "AIR MANIS",
+        "lat": -0.9887519633974934,
+        "lng": 100.36395485838318,
+        "postal": 25217
+    },
+    "008": {
+        "name": "BUKIK GADO GADO",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BATANG ARAU",
+        "lat": -0.9669709429928095,
+        "lng": 100.3548120719644,
+        "postal": 25215
+    },
+    "011": {
+        "name": "SEBERANG PALINGGAM",
+        "lat": -0.9654458540777281,
+        "lng": 100.36873078922783,
+        "postal": 25215
+    },
+    "016": {
+        "name": "PASA GADANG",
+        "lat": -0.9608544202582877,
+        "lng": 100.36846993562499,
+        "postal": 25213
+    },
+    "021": {
+        "name": "BELAKANG PONDOK",
+        "lat": -0.9564851575570962,
+        "lng": 100.36275434738577,
+        "postal": 25211
+    },
+    "024": {
+        "name": "ALANG LAWEH",
+        "lat": -0.9532292216999528,
+        "lng": 100.36605538325459,
+        "postal": 25211
+    },
+    "025": {
+        "name": "TALUAK BAYUA",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "RAWANG",
+        "lat": -0.9841084181966738,
+        "lng": 100.37703302251376,
+        "postal": 25216
+    },
+    "027": {
+        "name": "MATO AIE",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "SEBERANG PADANG",
+        "lat": -0.9593990040512349,
+        "lng": 100.37465818298297,
+        "postal": 25214
+    },
+    "029": {
+        "name": "RANAH PARAK RUMBIO",
+        "lat": -0.9569591359708294,
+        "lng": 100.36754634615541,
+        "postal": 25212
+    }
+}

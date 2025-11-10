@@ -1,0 +1,87 @@
+{
+    "001": {
+        "name": "MEKAR JAYA",
+        "lat": 3.4635589561930855,
+        "lng": 98.47051250709025,
+        "postal": 20771
+    },
+    "002": {
+        "name": "HARAPAN",
+        "lat": 2.9369745094153465,
+        "lng": 98.20665233040266,
+        "postal": 22253
+    },
+    "003": {
+        "name": "SUKA MAJU",
+        "lat": 3.3484185771622093,
+        "lng": 97.92356818262166,
+        "postal": 24676
+    },
+    "004": {
+        "name": "BONGO DUA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BONGO TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PANGEA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "JATI MULYA",
+        "lat": 0.5177563559583801,
+        "lng": 101.89039353193756,
+        "postal": 28654
+    },
+    "008": {
+        "name": "TRI RUKUN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "RAHARJA",
+        "lat": -6.922919754815747,
+        "lng": 107.81784726140795,
+        "postal": 45362
+    },
+    "010": {
+        "name": "DIMITO",
+        "lat": 0.6986091580657174,
+        "lng": 122.39462977106828,
+        "postal": 96262
+    },
+    "011": {
+        "name": "SUKA MULYA",
+        "lat": 5.431579760735362,
+        "lng": 95.75385549005132,
+        "postal": 23952
+    },
+    "012": {
+        "name": "SARI TANI",
+        "lat": 0.7704739447030413,
+        "lng": 122.33392562812116,
+        "postal": 96262
+    },
+    "013": {
+        "name": "TANJUNG HARAPAN",
+        "lat": 3.451790900717997,
+        "lng": 97.06414216141886,
+        "postal": 23754
+    },
+    "014": {
+        "name": "DULOHUPA",
+        "lat": 0.5937685096875484,
+        "lng": 123.05972119374383,
+        "postal": 96181
+    },
+    "018": {
+        "name": "UPT SP3 SARI TANI",
+        "lat": null,
+        "lng": null
+    }
+}

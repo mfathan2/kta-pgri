@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Keanggotaan PGRI - Menunggu Persetujuan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        },
+                        secondary: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.3s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(10px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="h-full bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <!-- Header -->
+    <header class="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <img src="https://placehold.co/40x40/3b82f6/ffffff?text=PGRI" alt="Logo PGRI" class="h-10 w-10 rounded-lg">
+                    <h1 class="ml-3 text-xl font-bold text-gray-900 dark:text-white">Portal Keanggotaan PGRI</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="darkModeToggle" class="p-2 rounded-lg text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                    <div class="relative">
+                        <button class="flex items-center text-sm rounded-full focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500" id="userMenuButton">
+                            <img class="h-8 w-8 rounded-full" src="https://placehold.co/40x40/64748b/ffffff?text=U" alt="User Avatar">
+                            <span class="ml-2 text-gray-700 dark:text-gray-300 font-medium">User</span>
+                            <i class="fas fa-chevron-down ml-1 text-gray-500 dark:text-gray-400 text-xs"></i>
+                        </button>
+                        <div id="userMenu" class="hidden origin-top-right absolute right-0 mt-2 w-48 rounded-md shadow-lg bg-white dark:bg-gray-800 ring-1 ring-black ring-opacity-5 divide-y divide-gray-100 dark:divide-gray-700 z-10">
+                            <div class="py-1">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Profil</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Pengaturan</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Keluar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <!-- Alert Status -->
+            <div class="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-400 p-4 mb-6 rounded-md animate-fade-in">
+                <div class="flex">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-exclamation-triangle text-amber-400"></i>
+                    </div>
+                    <div class="ml-3">
+                        <p class="text-sm text-amber-700 dark:text-amber-300">
+                            Status keanggotaan Anda <span class="font-semibold">belum disetujui</span>. Silakan lengkapi data diri Anda untuk proses verifikasi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Steps -->
+            <div class="mb-8">
+                <div class="flex items-center justify-between w-full">
+                    <div class="flex items-center">
+                        <div class="flex items-center text-primary-600 dark:text-primary-400">
+                            <span class="flex items-center justify-center w-10 h-10 bg-primary-600 dark:bg-primary-500 rounded-full text-white font-bold">1</span>
+                            <span class="ml-2 font-medium">Data Pribadi</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="flex items-center text-gray-500 dark:text-gray-400">
+                            <span class="flex items-center justify-center w-10 h-10 bg-gray-300 dark:bg-gray-600 rounded-full text-white font-bold">2</span>
+                            <span class="ml-2 font-medium">Data Pekerjaan</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="flex items-center text-gray-500 dark:text-gray-400">
+                            <span class="flex items-center justify-center w-10 h-10 bg-gray-300 dark:bg-gray-600 rounded-full text-white font-bold">3</span>
+                            <span class="ml-2 font-medium">Unggah Dokumen</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="flex items-center text-gray-500 dark:text-gray-400">
+                            <span class="flex items-center justify-center w-10 h-10 bg-gray-300 dark:bg-gray-600 rounded-full text-white font-bold">4</span>
+                            <span class="ml-2 font-medium">Permohonan KTA</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="flex items-center text-gray-500 dark:text-gray-400">
+                            <span class="flex items-center justify-center w-10 h-10 bg-gray-300 dark:bg-gray-600 rounded-full text-white font-bold">5</span>
+                            <span class="ml-2 font-medium">Persetujuan</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                        <div class="bg-primary-600 dark:bg-primary-500 h-2 rounded-full" style="width: 20%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Container -->
+            <div class="bg-white dark:bg-gray-800 shadow-lg rounded-xl overflow-hidden animate-slide-up">
+                <div class="px-6 py-4 border-b border-gray-200 dark:border-gray-700">
+                    <h2 class="text-lg font-semibold text-gray-900 dark:text-white">Lengkapi Data Diri</h2>
+                </div>
+                <div class="p-6">
+                    <form id="memberForm">
+                        <!-- Section I: Data Pribadi -->
+                        <div class="mb-8">
+                            <h3 class="text-base font-medium text-gray-900 dark:text-white mb-4 flex items-center">
+                                <i class="fas fa-user-circle mr-2 text-primary-600 dark:text-primary-400"></i>
+                                I. DATA PRIBADI
+                            </h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="npa_lama" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">NPA Lama (opsional)</label>
+                                    <input type="text" id="npa_lama" name="npa_lama" class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div>
+                                    <label for="nik" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">NIK (16 digit) <span class="text-red-500">*</span></label>
+                                    <input type="text" id="nik" name="nik" maxlength="16" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Nama Lengkap <span class="text-red-500">*</span></label>
+                                    <input type="text" id="name" name="name" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div>
+                                    <label for="tmp_lhr" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Tempat Lahir <span class="text-red-500">*</span></label>
+                                    <input type="text" id="tmp_lhr" name="tmp_lhr" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div>
+                                    <label for="tgl_lhr" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Tanggal Lahir <span class="text-red-500">*</span></label>
+                                    <input type="date" id="tgl_lhr" name="tgl_lhr" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div>
+                                    <label for="id_jk" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Jenis Kelamin <span class="text-red-500">*</span></label>
+                                    <select id="id_jk" name="id_jk" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Jenis Kelamin</option>
+                                        <option value="L">Laki-laki</option>
+                                        <option value="P">Perempuan</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="id_agama" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Agama <span class="text-red-500">*</span></label>
+                                    <select id="id_agama" name="id_agama" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Agama</option>
+                                        <option value="1">Islam</option>
+                                        <option value="2">Kristen</option>
+                                        <option value="3">Katolik</option>
+                                        <option value="4">Hindu</option>
+                                        <option value="5">Budha</option>
+                                        <option value="6">Konghucu</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="id_goldar" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Golongan Darah <span class="text-red-500">*</span></label>
+                                    <select id="id_goldar" name="id_goldar" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Golongan Darah</option>
+                                        <option value="A">A</option>
+                                        <option value="B">B</option>
+                                        <option value="AB">AB</option>
+                                        <option value="O">O</option>
+                                    </select>
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label for="alamat_ktp" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Alamat sesuai KTP <span class="text-red-500">*</span></label>
+                                    <textarea id="alamat_ktp" name="alamat_ktp" rows="3" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white"></textarea>
+                                </div>
+                                <div>
+                                    <label for="pos" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Kode Pos <span class="text-red-500">*</span></label>
+                                    <input type="number" id="pos" name="pos" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div>
+                                    <label for="hp" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Nomor Handphone <span class="text-red-500">*</span></label>
+                                    <input type="number" id="hp" name="hp" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Section II: Data Pekerjaan -->
+                        <div class="mb-8">
+                            <h3 class="text-base font-medium text-gray-900 dark:text-white mb-4 flex items-center">
+                                <i class="fas fa-briefcase mr-2 text-primary-600 dark:text-primary-400"></i>
+                                II. DATA PEKERJAAN
+                            </h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="id_prov" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Provinsi <span class="text-red-500">*</span></label>
+                                    <select id="id_prov" name="id_prov" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Provinsi</option>
+                                        <option value="1">DKI Jakarta</option>
+                                        <option value="2">Jawa Barat</option>
+                                        <option value="3">Jawa Tengah</option>
+                                        <option value="4">Jawa Timur</option>
+                                        <option value="5">Bali</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="id_kab" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Kabupaten/Kota <span class="text-red-500">*</span></label>
+                                    <select id="id_kab" name="id_kab" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Kabupaten/Kota</option>
+                                        <option value="1">Jakarta Pusat</option>
+                                        <option value="2">Jakarta Utara</option>
+                                        <option value="3">Jakarta Barat</option>
+                                        <option value="4">Jakarta Selatan</option>
+                                        <option value="5">Jakarta Timur</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="id_kec" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Kecamatan <span class="text-red-500">*</span></label>
+                                    <select id="id_kec" name="id_kec" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Kecamatan</option>
+                                        <option value="1">Menteng</option>
+                                        <option value="2">Gambir</option>
+                                        <option value="3">Tanah Abang</option>
+                                        <option value="4">Cempaka Putih</option>
+                                        <option value="5">Sawah Besar</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="id_kel" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Desa/Kelurahan <span class="text-red-500">*</span></label>
+                                    <select id="id_kel" name="id_kel" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Desa/Kelurahan</option>
+                                        <option value="1">Menteng</option>
+                                        <option value="2">Cikini</option>
+                                        <option value="3">Kebon Sirih</option>
+                                        <option value="4">Pegangsaan</option>
+                                        <option value="5">Gondangdia</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="tmp_tgs" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Nama Instansi/Tempat Tugas <span class="text-red-500">*</span></label>
+                                    <input type="text" id="tmp_tgs" name="tmp_tgs" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div>
+                                    <label for="id_pekerjaan" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Pekerjaan <span class="text-red-500">*</span></label>
+                                    <select id="id_pekerjaan" name="id_pekerjaan" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Pekerjaan</option>
+                                        <option value="1">Guru SD</option>
+                                        <option value="2">Guru SMP</option>
+                                        <option value="3">Guru SMA</option>
+                                        <option value="4">Guru SMK</option>
+                                        <option value="5">Dosen</option>
+                                        <option value="6">Lainnya</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="id_pendidikan" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Pendidikan Terakhir <span class="text-red-500">*</span></label>
+                                    <select id="id_pendidikan" name="id_pendidikan" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Pendidikan</option>
+                                        <option value="1">SMA/SMK</option>
+                                        <option value="2">D1</option>
+                                        <option value="3">D2</option>
+                                        <option value="4">D3</option>
+                                        <option value="5">S1/D4</option>
+                                        <option value="6">S2</option>
+                                        <option value="7">S3</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="id_sp" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Status Pegawai <span class="text-red-500">*</span></label>
+                                    <select id="id_sp" name="id_sp" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Status</option>
+                                        <option value="1">PNS</option>
+                                        <option value="2">CPNS</option>
+                                        <option value="3">Honorer</option>
+                                        <option value="4">Kontrak</option>
+                                        <option value="5">Swasta</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="pangol" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Pangkat/Golongan</label>
+                                    <input type="text" id="pangol" name="pangol" class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div>
+                                    <label for="id_serdik" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Sertifikat Pendidik <span class="text-red-500">*</span></label>
+                                    <select id="id_serdik" name="id_serdik" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Sertifikat</option>
+                                        <option value="1">Sudah</option>
+                                        <option value="2">Belum</option>
+                                        <option value="3">Sedang Proses</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="id_jemeng" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Jenjang Mengajar <span class="text-red-500">*</span></label>
+                                    <select id="id_jemeng" name="id_jemeng" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                        <option value="">Pilih Jenjang</option>
+                                        <option value="1">TK</option>
+                                        <option value="2">SD</option>
+                                        <option value="3">SMP</option>
+                                        <option value="4">SMA</option>
+                                        <option value="5">SMK</option>
+                                        <option value="6">PT</option>
+                                        <option value="7">Lainnya</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="mapel" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Mata Pelajaran</label>
+                                    <input type="text" id="mapel" name="mapel" class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white">
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label for="alamat_tinggal" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Alamat Tempat Tugas <span class="text-red-500">*</span></label>
+                                    <textarea id="alamat_tinggal" name="alamat_tinggal" rows="3" required class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:text-white"></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Section III: Unggah -->
+                        <div class="mb-8">
+                            <h3 class="text-base font-medium text-gray-900 dark:text-white mb-4 flex items-center">
+                                <i class="fas fa-cloud-upload-alt mr-2 text-primary-600 dark:text-primary-400"></i>
+                                III. UNGGAH DOKUMEN
+                            </h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="gambar" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Foto (3x4, batik PGRI) <span class="text-red-500">*</span></label>
+                                    <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-gray-300 dark:border-gray-600 border-dashed rounded-md hover:border-primary-400 transition-colors">
+                                        <div class="space-y-1 text-center">
+                                            <i class="fas fa-image mx-auto h-12 w-12 text-gray-400"></i>
+                                            <div class="flex text-sm text-gray-600 dark:text-gray-400">
+                                                <label for="gambar" class="relative cursor-pointer bg-white dark:bg-gray-800 rounded-md font-medium text-primary-600 dark:text-primary-400 hover:text-primary-500 focus-within:outline-none focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-primary-500">
+                                                    <span>Unggah file</span>
+                                                    <input id="gambar" name="gambar" type="file" accept="image/*" class="sr-only">
+                                                </label>
+                                                <p class="pl-1">atau seret dan lepas</p>
+                                            </div>
+                                            <p class="text-xs text-gray-500 dark:text-gray-400">PNG, JPG, GIF hingga 10MB</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label for="ktp" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Scan KTP/E-KTP <span class="text-red-500">*</span></label>
+                                    <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-gray-300 dark:border-gray-600 border-dashed rounded-md hover:border-primary-400 transition-colors">
+                                        <div class="space-y-1 text-center">
+                                            <i class="fas fa-id-card mx-auto h-12 w-12 text-gray-400"></i>
+                                            <div class="flex text-sm text-gray-600 dark:text-gray-400">
+                                                <label for="ktp" class="relative cursor-pointer bg-white dark:bg-gray-800 rounded-md font-medium text-primary-600 dark:text-primary-400 hover:text-primary-500 focus-within:outline-none focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-primary-500">
+                                                    <span>Unggah file</span>
+                                                    <input id="ktp" name="ktp" type="file" accept="image/*" class="sr-only">
+                                                </label>
+                                                <p class="pl-1">atau seret dan lepas</p>
+                                            </div>
+                                            <p class="text-xs text-gray-500 dark:text-gray-400">PNG, JPG, PDF hingga 10MB</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Section IV: Permohonan Cetak KTA -->
+                        <div class="mb-8">
+                            <h3 class="text-base font-medium text-gray-900 dark:text-white mb-4 flex items-center">
+                                <i class="fas fa-id-badge mr-2 text-primary-600 dark:text-primary-400"></i>
+                                IV. PERMOHONAN CETAK KTA
+                            </h3>
+                            <div class="space-y-4">
+                                <div class="flex items-center">
+                                    <input id="cetak1_ya" name="cetak1" type="radio" value="ya" class="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 dark:border-gray-600">
+                                    <label for="cetak1_ya" class="ml-3 block text-sm font-medium text-gray-700 dark:text-gray-300">
+                                        Ya, saya ingin mencetak KTA Biasa
+                                    </label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input id="cetak1_tidak" name="cetak1" type="radio" value="tidak" class="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 dark:border-gray-600">
+                                    <label for="cetak1_tidak" class="ml-3 block text-sm font-medium text-gray-700 dark:text-gray-300">
+                                        Tidak, saya tidak ingin mencetak KTA Biasa
+                                    </label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input id="cetak2_ya" name="cetak2" type="radio" value="ya" class="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 dark:border-gray-600">
+                                    <label for="cetak2_ya" class="ml-3 block text-sm font-medium text-gray-700 dark:text-gray-300">
+                                        Ya, saya ingin mencetak Smart Card
+                                    </label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input id="cetak2_tidak" name="cetak2" type="radio" value="tidak" class="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 dark:border-gray-600">
+                                    <label for="cetak2_tidak" class="ml-3 block text-sm font-medium text-gray-700 dark:text-gray-300">
+                                        Tidak, saya tidak ingin mencetak Smart Card
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Section V: Persetujuan -->
+                        <div class="mb-8">
+                            <h3 class="text-base font-medium text-gray-900 dark:text-white mb-4 flex items-center">
+                                <i class="fas fa-check-circle mr-2 text-primary-600 dark:text-primary-400"></i>
+                                V. PERSETUJUAN
+                            </h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <input id="check1" name="check1" type="checkbox" class="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 dark:border-gray-600 rounded mt-1">
+                                    <label for="check1" class="ml-3 block text-sm text-gray-700 dark:text-gray-300">
+                                        Saya menyetujui untuk menjadi anggota PGRI dan akan mematuhi semua peraturan yang berlaku dalam organisasi.
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Form Actions -->
+                        <div class="flex justify-end space-x-3">
+                            <button type="button" class="px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm text-sm font-medium text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 transition-colors">
+                                Simpan Draft
+                            </button>
+                            <button type="submit" class="px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary-600 hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 transition-colors">
+                                Kirim untuk Verifikasi
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex justify-between items-center">
+                <p class="text-sm text-gray-500 dark:text-gray-400">© 2023 Persatuan Guru Indonesia (PGRI). All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode toggle
+        document.getElementById('darkModeToggle').addEventListener('click', function() {
+            document.documentElement.classList.toggle('dark');
+            localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
+        });
+
+        // Check for saved dark mode preference
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.documentElement.classList.add('dark');
+        }
+
+        // User menu toggle
+        document.getElementById('userMenuButton').addEventListener('click', function() {
+            document.getElementById('userMenu').classList.toggle('hidden');
+        });
+
+        // Close user menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const userMenu = document.getElementById('userMenu');
+            const userMenuButton = document.getElementById('userMenuButton');
+
+            if (!userMenuButton.contains(event.target) && !userMenu.contains(event.target)) {
+                userMenu.classList.add('hidden');
+            }
+        });
+
+        // Form submission
+        document.getElementById('memberForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Show success notification
+            const notification = document.createElement('div');
+            notification.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50 animate-slide-up';
+            notification.innerHTML = `
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle mr-2"></i>
+                    <span>Data berhasil dikirim untuk verifikasi!</span>
+                </div>
+            `;
+            document.body.appendChild(notification);
+
+            // Remove notification after 3 seconds
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>

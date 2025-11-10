@@ -1,0 +1,70 @@
+{
+    "003": {
+        "name": "LAIRURU",
+        "lat": -9.8893632852819,
+        "lng": 120.56546809574033,
+        "postal": 87180
+    },
+    "004": {
+        "name": "WATU PUDA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "UMALULU",
+        "lat": -9.952796039563529,
+        "lng": 120.58758557470017,
+        "postal": 87180
+    },
+    "013": {
+        "name": "LUMBUKORE",
+        "lat": -9.888803632032364,
+        "lng": 120.66442212229639,
+        "postal": 87180
+    },
+    "014": {
+        "name": "WATU HADANG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "MUTUNGGEDING",
+        "lat": -9.8489848017987,
+        "lng": 120.62416458851274,
+        "postal": 87180
+    },
+    "016": {
+        "name": "MATAWAI ATU",
+        "lat": -9.853116202660242,
+        "lng": 120.64670793154076,
+        "postal": 87180
+    },
+    "017": {
+        "name": "PATAWANG",
+        "lat": -9.80908371770342,
+        "lng": 120.60078963109628,
+        "postal": 87180
+    },
+    "018": {
+        "name": "WANGA",
+        "lat": -9.760844609987089,
+        "lng": 120.5701724161913,
+        "postal": 87180
+    },
+    "019": {
+        "name": "NGARU KANORU",
+        "lat": -9.992222712423926,
+        "lng": 120.57166187228118,
+        "postal": 87180
+    },
+    "020": {
+        "name": "DESA PERSIAPAN LAIMANDAR",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "DESA PERSIAPAN HAMAPENJI",
+        "lat": null,
+        "lng": null
+    }
+}

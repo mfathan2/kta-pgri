@@ -1,0 +1,35 @@
+{
+    "002": {
+        "name": "AMUTU",
+        "lat": -2.4646037462623256,
+        "lng": 133.54639791186256,
+        "postal": 98132
+    },
+    "003": {
+        "name": "NUSEI",
+        "lat": -2.6203994012288496,
+        "lng": 133.57547903025056,
+        "postal": 98132
+    },
+    "004": {
+        "name": "KASIRA",
+        "lat": -2.511632,
+        "lng": 133.417892,
+        "postal": 98132
+    },
+    "009": {
+        "name": "IRARUTU III \/ BABO",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MODAN FISAURA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KANAISI",
+        "lat": null,
+        "lng": null
+    }
+}

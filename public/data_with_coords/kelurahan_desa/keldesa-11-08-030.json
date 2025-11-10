@@ -1,0 +1,299 @@
+{
+    "001": {
+        "name": "ANEUK GLEE",
+        "lat": 5.3911829212156634,
+        "lng": 95.389532087409,
+        "postal": 23363
+    },
+    "002": {
+        "name": "LAM ILIE GANTO",
+        "lat": 5.383273320039084,
+        "lng": 95.40207756644041,
+        "postal": 23363
+    },
+    "003": {
+        "name": "LAM ILIE TEUNGOH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "REUKIH DAYAH",
+        "lat": 5.383375291235555,
+        "lng": 95.42303983635149,
+        "postal": 23363
+    },
+    "005": {
+        "name": "KRUENG LAMKAREUNG",
+        "lat": 5.338471109786716,
+        "lng": 95.40316052123339,
+        "postal": 23363
+    },
+    "006": {
+        "name": "RITING",
+        "lat": 5.356677237257421,
+        "lng": 95.44010806355091,
+        "postal": 23363
+    },
+    "028": {
+        "name": "LAMPANAH TUNONG",
+        "lat": 5.396813021439324,
+        "lng": 95.46773712794837,
+        "postal": 23363
+    },
+    "029": {
+        "name": "LAMPANAH BARO",
+        "lat": 5.405680539530663,
+        "lng": 95.46359875774999,
+        "postal": 23363
+    },
+    "030": {
+        "name": "LAMPANAH TEUNGOH",
+        "lat": 5.41288254490416,
+        "lng": 95.46818447869866,
+        "postal": 23363
+    },
+    "031": {
+        "name": "LAMPANAH DAYAH",
+        "lat": 5.4149074324098825,
+        "lng": 95.47110145068858,
+        "postal": 23363
+    },
+    "032": {
+        "name": "LAMPANAH RANJO",
+        "lat": 5.416470564115429,
+        "lng": 95.47175053217312,
+        "postal": 23363
+    },
+    "033": {
+        "name": "SEUOT TUNONG",
+        "lat": 5.40823849289588,
+        "lng": 95.46010419541672,
+        "postal": 23363
+    },
+    "034": {
+        "name": "SIHOM COT",
+        "lat": 5.406337640118472,
+        "lng": 95.45456464692113,
+        "postal": 23363
+    },
+    "035": {
+        "name": "SIHOM LHOK",
+        "lat": 5.394290128866714,
+        "lng": 95.44914756052007,
+        "postal": 23363
+    },
+    "036": {
+        "name": "SINYEU",
+        "lat": 5.403897487712969,
+        "lng": 95.44880310733028,
+        "postal": 23363
+    },
+    "037": {
+        "name": "SEUOT BAROH",
+        "lat": 5.434474022985483,
+        "lng": 95.49680574538962,
+        "postal": 23363
+    },
+    "038": {
+        "name": "PASAR INDRAPURI",
+        "lat": 5.414234798600046,
+        "lng": 95.45027605020005,
+        "postal": 23363
+    },
+    "039": {
+        "name": "INDRA PURI",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "REUKIH KEUPULA",
+        "lat": null,
+        "lng": null
+    },
+    "041": {
+        "name": "LAMLEUBOK",
+        "lat": null,
+        "lng": null
+    },
+    "042": {
+        "name": "LAM ILIE MESJID",
+        "lat": 5.372236532947728,
+        "lng": 95.40827565151163,
+        "postal": 23363
+    },
+    "043": {
+        "name": "EMPE ARA",
+        "lat": null,
+        "lng": null
+    },
+    "044": {
+        "name": "ULEE KAREUNG",
+        "lat": 5.428610738888937,
+        "lng": 95.44335397164816,
+        "postal": 23363
+    },
+    "045": {
+        "name": "SEUREMO",
+        "lat": null,
+        "lng": null
+    },
+    "046": {
+        "name": "MEUNARA",
+        "lat": 5.428571896500051,
+        "lng": 95.42553320167656,
+        "postal": 23363
+    },
+    "047": {
+        "name": "LINGOM",
+        "lat": 5.434777887868469,
+        "lng": 95.41635618952635,
+        "postal": 23363
+    },
+    "048": {
+        "name": "LAMBUNOT",
+        "lat": 5.420671101069014,
+        "lng": 95.32910011091039,
+        "postal": 23375
+    },
+    "049": {
+        "name": "LAMSIOT",
+        "lat": 5.445363173342155,
+        "lng": 95.41286732660532,
+        "postal": 23363
+    },
+    "050": {
+        "name": "ULEE UE",
+        "lat": 5.450525573726668,
+        "lng": 95.40942030036695,
+        "postal": 23363
+    },
+    "051": {
+        "name": "JRUEK BAK KREH",
+        "lat": 5.452450744415431,
+        "lng": 95.41355666821543,
+        "postal": 23363
+    },
+    "052": {
+        "name": "JRUEK BALEE",
+        "lat": 5.452171596281299,
+        "lng": 95.42029945414589,
+        "postal": 23363
+    },
+    "053": {
+        "name": "GROT MANYANG",
+        "lat": null,
+        "lng": null
+    },
+    "054": {
+        "name": "GROT BARO",
+        "lat": null,
+        "lng": null
+    },
+    "055": {
+        "name": "MON ALUE",
+        "lat": 5.444717733792503,
+        "lng": 95.41962374758496,
+        "postal": 23363
+    },
+    "056": {
+        "name": "GROT BLANG",
+        "lat": null,
+        "lng": null
+    },
+    "057": {
+        "name": "SEULANGAI",
+        "lat": 5.436959347437548,
+        "lng": 95.42745238679693,
+        "postal": 23363
+    },
+    "058": {
+        "name": "LAMPUPOK BARO",
+        "lat": 5.436571679316502,
+        "lng": 95.43510745179755,
+        "postal": 23363
+    },
+    "059": {
+        "name": "LAMPUPOK RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "LAMBEUTONG",
+        "lat": 5.434865445200043,
+        "lng": 95.44236819010008,
+        "postal": 23363
+    },
+    "061": {
+        "name": "LIMO LAMLUWEUNG",
+        "lat": null,
+        "lng": null
+    },
+    "062": {
+        "name": "LIMO MESJID",
+        "lat": 5.435412169631624,
+        "lng": 95.45319789227823,
+        "postal": 23363
+    },
+    "063": {
+        "name": "LIMO BLANG",
+        "lat": 5.43241465132637,
+        "lng": 95.45533639862634,
+        "postal": 23363
+    },
+    "064": {
+        "name": "COT KAREUNG",
+        "lat": 5.490090669599191,
+        "lng": 95.51430738048741,
+        "postal": 23363
+    },
+    "065": {
+        "name": "CUREH",
+        "lat": 5.451335230020967,
+        "lng": 95.50676355240734,
+        "postal": 23363
+    },
+    "066": {
+        "name": "LHEUE",
+        "lat": 5.426376025954999,
+        "lng": 95.46312862247756,
+        "postal": 23363
+    },
+    "067": {
+        "name": "MESALEE",
+        "lat": null,
+        "lng": null
+    },
+    "068": {
+        "name": "LAMLUNG",
+        "lat": 5.431383873697756,
+        "lng": 95.49276172872368,
+        "postal": 23363
+    },
+    "069": {
+        "name": "MUREU ULE TITIE",
+        "lat": null,
+        "lng": null
+    },
+    "070": {
+        "name": "MUREU BUNG U",
+        "lat": null,
+        "lng": null
+    },
+    "071": {
+        "name": "MUREU BARO",
+        "lat": 5.4244658181173095,
+        "lng": 95.49624900913066,
+        "postal": 23363
+    },
+    "072": {
+        "name": "MUREU LAMGLUMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "073": {
+        "name": "MANGGRA",
+        "lat": 5.410421250137302,
+        "lng": 95.47876852761772,
+        "postal": 23363
+    }
+}

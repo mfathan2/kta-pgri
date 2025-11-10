@@ -1,0 +1,28 @@
+{
+    "001": {
+        "name": "SIMPANG BARU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TOBEK GODANG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "DELIMA",
+        "lat": 0.48718675558338137,
+        "lng": 101.40761759677088,
+        "postal": 28290
+    },
+    "004": {
+        "name": "BINA WIDYA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUNGAI SIBAM",
+        "lat": null,
+        "lng": null
+    }
+}

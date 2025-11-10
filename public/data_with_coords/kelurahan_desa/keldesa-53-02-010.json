@@ -1,0 +1,67 @@
+{
+    "009": {
+        "name": "KONDAMARA",
+        "lat": -9.66290396823072,
+        "lng": 119.91820884760439,
+        "postal": 87150
+    },
+    "010": {
+        "name": "LEWAPAKU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TANARARA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KAMBATA WUNDUT",
+        "lat": -9.665586883682911,
+        "lng": 119.85680720456793,
+        "postal": 87150
+    },
+    "015": {
+        "name": "RAKAWATU",
+        "lat": -9.593226605860602,
+        "lng": 119.90971359918036,
+        "postal": 87150
+    },
+    "017": {
+        "name": "KAMBU HAPANG",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "MATAWAI PAWALI",
+        "lat": -9.624466886071591,
+        "lng": 119.96671758687468,
+        "postal": 87150
+    },
+    "019": {
+        "name": "BIDI HUNGA",
+        "lat": -9.570320500269796,
+        "lng": 119.86295444043128,
+        "postal": 87150
+    },
+    "020": {
+        "name": "DESA PERSIAPAN PADA NJARA HAMU",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "DESA PERSIAPAN PINDU WANGGA WUNDUT",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DESA PERSIAPAN TANA NUWA",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "DESA PERSIAPAN UTA PAMBAPANG",
+        "lat": null,
+        "lng": null
+    }
+}

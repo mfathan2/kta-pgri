@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "PANGARENGAN",
+        "lat": -6.20739472340659,
+        "lng": 107.82871945542395,
+        "postal": 41254
+    },
+    "002": {
+        "name": "APAAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "GULBUNG",
+        "lat": -7.214169600910166,
+        "lng": 113.19819223139336,
+        "postal": 69271
+    },
+    "004": {
+        "name": "PANYERANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PACANGGAAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "RAGUNG",
+        "lat": -7.17108008694113,
+        "lng": 113.16573882968405,
+        "postal": 69271
+    }
+}

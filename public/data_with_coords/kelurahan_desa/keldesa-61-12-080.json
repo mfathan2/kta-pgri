@@ -1,0 +1,105 @@
+{
+    "001": {
+        "name": "DURIAN",
+        "lat": 4.29533552997998,
+        "lng": 98.0954753252375,
+        "postal": 24474
+    },
+    "002": {
+        "name": "SIMPANG KANAN",
+        "lat": 4.2311423175232585,
+        "lng": 98.03170015948949,
+        "postal": 24477
+    },
+    "003": {
+        "name": "PUGUK",
+        "lat": -4.010112486043758,
+        "lng": 102.61966875903138,
+        "postal": 38884
+    },
+    "004": {
+        "name": "BENGKAREK",
+        "lat": -0.16391561853736739,
+        "lng": 109.55248027991838,
+        "postal": 78393
+    },
+    "005": {
+        "name": "PASAK PIANG",
+        "lat": -0.13396363439157746,
+        "lng": 109.60126072369462,
+        "postal": 78393
+    },
+    "006": {
+        "name": "PASAK",
+        "lat": -0.11941798837428243,
+        "lng": 109.59140876767387,
+        "postal": 78393
+    },
+    "007": {
+        "name": "PANCA ROBA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LINGGA",
+        "lat": 3.1177405916352448,
+        "lng": 98.47916280451076,
+        "postal": 22150
+    },
+    "009": {
+        "name": "KOREK",
+        "lat": -0.04800119446830609,
+        "lng": 109.5180722224178,
+        "postal": 78393
+    },
+    "010": {
+        "name": "JAWA TENGAH",
+        "lat": -0.03486021911589475,
+        "lng": 109.46437384656525,
+        "postal": 78393
+    },
+    "011": {
+        "name": "SUNGAI AMBAWANG KUALA",
+        "lat": -0.03488213807856837,
+        "lng": 109.39323151726107,
+        "postal": 78393
+    },
+    "012": {
+        "name": "MEGA TIMUR",
+        "lat": -0.01470109360677066,
+        "lng": 109.38622709638638,
+        "postal": 78393
+    },
+    "013": {
+        "name": "TELUK BAKUNG",
+        "lat": 3.9171167102299322,
+        "lng": 98.42064807433341,
+        "postal": 20853
+    },
+    "014": {
+        "name": "AMPERA RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SUNGAI MALAYA",
+        "lat": 0.021436662244066353,
+        "lng": 109.37477169932544,
+        "postal": 78393
+    },
+    "016": {
+        "name": "DESA PERSIAPAN SIMPANG RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "DESA PERSIAPAN KUALA BAKUNG",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "DESA PERSIAPAN LINTANG BATANG",
+        "lat": null,
+        "lng": null
+    }
+}

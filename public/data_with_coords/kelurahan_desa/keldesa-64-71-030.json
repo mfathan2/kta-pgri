@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "MUARA RAPAK",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "GUNUNG SAMARINDA",
+        "lat": 3.952021566274816,
+        "lng": 96.64507207851055,
+        "postal": 23767
+    },
+    "003": {
+        "name": "BATU AMPAR",
+        "lat": -0.9984969810583012,
+        "lng": 102.7209005913665,
+        "postal": 29274
+    },
+    "004": {
+        "name": "KARANG JOANG",
+        "lat": -1.1369000925577828,
+        "lng": 116.88565720976489,
+        "postal": 76127
+    },
+    "005": {
+        "name": "GUNUNG SAMARINDA BARU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "GRAHA INDAH",
+        "lat": -1.192613527988058,
+        "lng": 116.86392113697819,
+        "postal": 76129
+    }
+}

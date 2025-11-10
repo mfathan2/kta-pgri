@@ -1,0 +1,45 @@
+{
+    "001": {
+        "name": "BANYU REJO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TAMBAK REJO",
+        "lat": -3.410096319653179,
+        "lng": 102.16157072733071,
+        "postal": 38657
+    },
+    "003": {
+        "name": "SUMBER REJO",
+        "lat": 3.1953914,
+        "lng": 99.4747513,
+        "postal": 21255
+    },
+    "004": {
+        "name": "PONDOK REJO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MORO REJO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MARGO REJO",
+        "lat": -4.011396882929158,
+        "lng": 104.69640262002657,
+        "postal": 32386
+    },
+    "007": {
+        "name": "LUMBUNG REJO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MERDIKO REJO",
+        "lat": null,
+        "lng": null
+    }
+}

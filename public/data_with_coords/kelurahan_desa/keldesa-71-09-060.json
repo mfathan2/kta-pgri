@@ -1,0 +1,59 @@
+{
+    "009": {
+        "name": "RANOKETANG ATAS",
+        "lat": 1.0339291407944404,
+        "lng": 124.64948731539258,
+        "postal": 95981
+    },
+    "010": {
+        "name": "TOUNDANOU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "LOBU DUA",
+        "lat": 1.0692393287584738,
+        "lng": 124.63910312350005,
+        "postal": 95981
+    },
+    "012": {
+        "name": "LOBU SATU",
+        "lat": 1.0647263138462046,
+        "lng": 124.64955894750005,
+        "postal": 95981
+    },
+    "015": {
+        "name": "TOUNDANOU SATU",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "RANOKETANG ATAS SATU",
+        "lat": 1.0363524000221063,
+        "lng": 124.63571375043388,
+        "postal": 95981
+    },
+    "019": {
+        "name": "TOUNDANOU ATAS",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "LOBU",
+        "lat": 1.093387414582327,
+        "lng": 124.60010569925956,
+        "postal": 95981
+    },
+    "021": {
+        "name": "LOBU KOTA",
+        "lat": 1.0572576403810021,
+        "lng": 124.65105632909528,
+        "postal": 95981
+    },
+    "022": {
+        "name": "LOBU ATAS",
+        "lat": 1.0568207964074583,
+        "lng": 124.65555477537042,
+        "postal": 95981
+    }
+}

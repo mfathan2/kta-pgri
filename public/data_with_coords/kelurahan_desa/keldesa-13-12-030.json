@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "PARIK",
+        "lat": 2.4716094359316942,
+        "lng": 99.06468862586817,
+        "postal": 22385
+    },
+    "002": {
+        "name": "KOTO TANGAH",
+        "lat": -0.4601320337024311,
+        "lng": 100.66807511939679,
+        "postal": 27280
+    },
+    "003": {
+        "name": "KOTO TUO",
+        "lat": -0.697520658391893,
+        "lng": 100.91783141654582,
+        "postal": 27561
+    },
+    "004": {
+        "name": "KOTO NAN DUO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PAMATANG PANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "RANAH KOTO TINGGI",
+        "lat": null,
+        "lng": null
+    }
+}

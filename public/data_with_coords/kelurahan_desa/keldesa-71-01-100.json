@@ -1,0 +1,61 @@
+{
+    "001": {
+        "name": "KOMANGAAN",
+        "lat": 0.7811923374993193,
+        "lng": 124.19237264734366,
+        "postal": 95752
+    },
+    "002": {
+        "name": "SOLIMANDUNGAN DUA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SOLIMANDUNGAN SATU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BANGOMOLUNOW",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LANGAGON",
+        "lat": 0.875135771125948,
+        "lng": 124.11288966340297,
+        "postal": 95752
+    },
+    "006": {
+        "name": "INOBONTO SATU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "INOBONTO DUA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "INOBONTO",
+        "lat": 0.9127188496423005,
+        "lng": 124.09825120873525,
+        "postal": 95752
+    },
+    "009": {
+        "name": "SOLIMANDUNGAN BARU",
+        "lat": 0.7831775452247218,
+        "lng": 124.16553524102723,
+        "postal": 95752
+    },
+    "010": {
+        "name": "LANGAGON II",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "LANGAGON I",
+        "lat": null,
+        "lng": null
+    }
+}

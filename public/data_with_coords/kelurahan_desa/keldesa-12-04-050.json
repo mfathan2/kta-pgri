@@ -1,0 +1,84 @@
+{
+    "001": {
+        "name": "UNTE MUNGKUR IV",
+        "lat": 1.8096889236262834,
+        "lng": 98.70543358351236,
+        "postal": 22562
+    },
+    "003": {
+        "name": "UNTE MUNGKUR III",
+        "lat": 1.8268213684751589,
+        "lng": 98.69699725148419,
+        "postal": 22562
+    },
+    "004": {
+        "name": "UNTE MUNGKUR II",
+        "lat": 1.850964268982372,
+        "lng": 98.67278094895455,
+        "postal": 22562
+    },
+    "006": {
+        "name": "UNTE MUNGKUR I",
+        "lat": 1.8421043293061696,
+        "lng": 98.68322372729801,
+        "postal": 22562
+    },
+    "007": {
+        "name": "SATAHI NAULI",
+        "lat": 1.8628245840876476,
+        "lng": 98.65844472989092,
+        "postal": 22562
+    },
+    "008": {
+        "name": "HURLANG MUARA NAULI",
+        "lat": 1.8700651513935809,
+        "lng": 98.63144971518062,
+        "postal": 22562
+    },
+    "009": {
+        "name": "KOLANG NAULI",
+        "lat": 1.891571240173126,
+        "lng": 98.64598847128083,
+        "postal": 22562
+    },
+    "010": {
+        "name": "PASAR ONAN HURLANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SIPAKPAHI AEK LOBU",
+        "lat": 1.897355747602026,
+        "lng": 98.77739886771106,
+        "postal": 22562
+    },
+    "012": {
+        "name": "HUDOPA NAULI",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "RAWA MAKMUR",
+        "lat": 1.8233068815816378,
+        "lng": 98.63396570637245,
+        "postal": 22562
+    },
+    "014": {
+        "name": "MAKARTI NAULI",
+        "lat": 1.797291669489018,
+        "lng": 98.65578192490081,
+        "postal": 22562
+    },
+    "015": {
+        "name": "PARGARINGAN",
+        "lat": 1.937864253282742,
+        "lng": 98.78193999793467,
+        "postal": 22562
+    },
+    "016": {
+        "name": "SIMARPINGGAN",
+        "lat": 1.358480958137844,
+        "lng": 99.20337611333872,
+        "postal": 22732
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "010": {
+        "name": "PADANGSIDIMPUAN TENGGARA",
+        "lat": 1.350100801497607,
+        "lng": 99.29222368004396
+    },
+    "020": {
+        "name": "PADANGSIDIMPUAN SELATAN",
+        "lat": 1.37632955520005,
+        "lng": 99.27453100551584
+    },
+    "030": {
+        "name": "PADANGSIDIMPUAN BATUNADUA",
+        "lat": 1.4067799540833805,
+        "lng": 99.27911655737505
+    },
+    "040": {
+        "name": "PADANGSIDIMPUAN UTARA",
+        "lat": 1.3857039511316271,
+        "lng": 99.26607370026758
+    },
+    "050": {
+        "name": "PADANGSIDIMPUAN HUTAIMBARU",
+        "lat": 1.398789549410547,
+        "lng": 99.23770137785694
+    },
+    "051": {
+        "name": "PADANGSIDIMPUAN ANGKOLA JULU",
+        "lat": 1.4520792249344758,
+        "lng": 99.25146812618037
+    }
+}

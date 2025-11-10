@@ -1,0 +1,77 @@
+{
+    "01": {
+        "name": "KAB. BOLAANG MONGONDOW",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. MINAHASA",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. KEPULAUAN SANGIHE",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. KEPULAUAN TALAUD",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. MINAHASA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. MINAHASA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. BOLAANG MONGONDOW UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. KEP. SIAU TAGULANDANG BIARO",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. MINAHASA TENGGARA",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. BOLAANG MONGONDOW SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. BOLAANG MONGONDOW TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA MANADO",
+        "lat": 1.5372467308106348,
+        "lng": 124.83944080120422
+    },
+    "72": {
+        "name": "KOTA BITUNG",
+        "lat": 1.3969500593691109,
+        "lng": 125.17818865188781
+    },
+    "73": {
+        "name": "KOTA TOMOHON",
+        "lat": 1.293234622130482,
+        "lng": 124.78501120876268
+    },
+    "74": {
+        "name": "KOTA KOTAMOBAGU",
+        "lat": 0.7485464258808011,
+        "lng": 124.32107398697914
+    }
+}

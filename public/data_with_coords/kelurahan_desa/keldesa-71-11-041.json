@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "MOAT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BONGKUDAI SELATAN",
+        "lat": 0.7573176046320712,
+        "lng": 124.44572995821476,
+        "postal": 95784
+    },
+    "003": {
+        "name": "BONGKUDAI BARU",
+        "lat": 0.7583481104123272,
+        "lng": 124.42807064418432,
+        "postal": 95784
+    },
+    "004": {
+        "name": "BONGKUDAI UTARA",
+        "lat": 0.7689018676221512,
+        "lng": 124.42678162021208,
+        "postal": 95784
+    },
+    "005": {
+        "name": "BONGKUDAI TIMUR",
+        "lat": 0.7642768583042815,
+        "lng": 124.44955057567729,
+        "postal": 95784
+    },
+    "006": {
+        "name": "GUAAN",
+        "lat": 0.7725058192929424,
+        "lng": 124.4381842600519,
+        "postal": 95784
+    },
+    "007": {
+        "name": "MOTOTOMPIAAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MOKITOMPIA",
+        "lat": 0.771526255920515,
+        "lng": 124.4495693852715,
+        "postal": 95784
+    },
+    "009": {
+        "name": "KOKAPOY",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KOKAPOY TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

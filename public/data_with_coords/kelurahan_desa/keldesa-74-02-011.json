@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "KULIDAWA",
+        "lat": -5.174344054491757,
+        "lng": 122.48814252555742,
+        "postal": 93665
+    },
+    "002": {
+        "name": "WALE-ALE",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LABASA",
+        "lat": -5.1859862723266845,
+        "lng": 122.51206110302984,
+        "postal": 93665
+    },
+    "004": {
+        "name": "LAWAMA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WATONDO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LIANOSA",
+        "lat": -5.169874841138414,
+        "lng": 122.51031116447696,
+        "postal": 93665
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "WELUK PRAI MEMANG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MARADESA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BOLUBOKAT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BOLUBOKAT UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MARADESA TIMUR",
+        "lat": -9.511702214183778,
+        "lng": 119.72279177924975,
+        "postal": 87283
+    },
+    "006": {
+        "name": "MARADESA SELATAN",
+        "lat": -9.57143468323579,
+        "lng": 119.72032511117935,
+        "postal": 87283
+    },
+    "007": {
+        "name": "BOLUBOKAT BARAT",
+        "lat": -9.482408789664188,
+        "lng": 119.65506860958043,
+        "postal": 87283
+    },
+    "008": {
+        "name": "SAMBALI LOKU",
+        "lat": -9.495917455834809,
+        "lng": 119.61645785082491,
+        "postal": 87281
+    },
+    "009": {
+        "name": "WANGGA WAIYENGU",
+        "lat": -9.531027090311994,
+        "lng": 119.63772507732821,
+        "postal": 87281
+    },
+    "010": {
+        "name": "HOLUR KAMBATA",
+        "lat": -9.479799390155058,
+        "lng": 119.62062952310764,
+        "postal": 87281
+    }
+}

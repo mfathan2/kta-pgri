@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "GANG BUNTU",
+        "lat": 3.589925334615588,
+        "lng": 98.68124797349408,
+        "postal": 20231
+    },
+    "002": {
+        "name": "SIDODADI",
+        "lat": 2.4285186229444915,
+        "lng": 98.0022996288334,
+        "postal": 24794
+    },
+    "003": {
+        "name": "PERINTIS",
+        "lat": 3.5967718321756896,
+        "lng": 98.68351739951702,
+        "postal": 20231
+    },
+    "004": {
+        "name": "GAHARU",
+        "lat": 3.598740272173964,
+        "lng": 98.67979405236765,
+        "postal": 20235
+    },
+    "005": {
+        "name": "DURIAN",
+        "lat": 4.29533552997998,
+        "lng": 98.0954753252375,
+        "postal": 24474
+    },
+    "006": {
+        "name": "GLUGUR DARAT II",
+        "lat": 3.610575671045325,
+        "lng": 98.6790734210454,
+        "postal": 20238
+    },
+    "007": {
+        "name": "GLUGUR DARAT I",
+        "lat": 3.6170045941099374,
+        "lng": 98.68193468381325,
+        "postal": 20238
+    },
+    "008": {
+        "name": "PULO BRAYAN DARAT I",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PULO BRAYAN DARAT II",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PULO BRAYAN BENGKEL BARU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PULO BRAYAN BENGKEL",
+        "lat": null,
+        "lng": null
+    }
+}

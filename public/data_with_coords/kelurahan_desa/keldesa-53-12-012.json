@@ -1,0 +1,75 @@
+{
+    "001": {
+        "name": "PAUPAGA",
+        "lat": -8.880703177597542,
+        "lng": 120.92257260402879,
+        "postal": 86450
+    },
+    "002": {
+        "name": "SEBOWULI",
+        "lat": -8.900503648614981,
+        "lng": 120.90996124925826,
+        "postal": 86450
+    },
+    "003": {
+        "name": "INERIE",
+        "lat": -8.895070725879231,
+        "lng": 120.92824113117082,
+        "postal": 86450
+    },
+    "004": {
+        "name": "WARUPELE II",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WARUPELE I",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KELITEI",
+        "lat": -8.918392785909795,
+        "lng": 120.95055170019886,
+        "postal": 86450
+    },
+    "007": {
+        "name": "MANUBHARA",
+        "lat": -8.905204353163214,
+        "lng": 120.97296954238271,
+        "postal": 86450
+    },
+    "008": {
+        "name": "TIWURANA",
+        "lat": -8.925932490055237,
+        "lng": 120.97434002838699,
+        "postal": 86450
+    },
+    "009": {
+        "name": "WAEBELA",
+        "lat": -8.939692644196125,
+        "lng": 120.97735705155502,
+        "postal": 86450
+    },
+    "010": {
+        "name": "LEGERIWU",
+        "lat": -8.930417563781464,
+        "lng": 121.00420566101124,
+        "postal": 86450
+    },
+    "011": {
+        "name": "RUTO",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "ENABHARA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "NAGEBARU",
+        "lat": null,
+        "lng": null
+    }
+}

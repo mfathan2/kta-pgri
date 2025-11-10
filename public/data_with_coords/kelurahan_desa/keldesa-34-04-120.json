@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "SARI HARJO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SINDUHARJO",
+        "lat": -7.725744951050302,
+        "lng": 110.39947494528548,
+        "postal": 55581
+    },
+    "003": {
+        "name": "MINOMARTANI",
+        "lat": -7.738705149776469,
+        "lng": 110.40592021395342,
+        "postal": 55581
+    },
+    "004": {
+        "name": "SUKO HARJO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SARDONOHARJO",
+        "lat": -7.706459637821682,
+        "lng": 110.40191872138169,
+        "postal": 55581
+    },
+    "006": {
+        "name": "DONOHARJO",
+        "lat": -7.696300755133915,
+        "lng": 110.38101793375866,
+        "postal": 55581
+    }
+}

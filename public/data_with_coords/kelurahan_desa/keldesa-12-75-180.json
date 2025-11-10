@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "TANJUNG MULIA",
+        "lat": 4.362736438323126,
+        "lng": 98.18298968212315,
+        "postal": 24470
+    },
+    "002": {
+        "name": "TANJUNG MULIA HILIR",
+        "lat": 3.639597645646084,
+        "lng": 98.66454203829338,
+        "postal": 20241
+    },
+    "003": {
+        "name": "MABAR HILIR",
+        "lat": 3.6560484682963463,
+        "lng": 98.68733066339604,
+        "postal": 20242
+    },
+    "004": {
+        "name": "M A B A R",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KOTA BANGUN",
+        "lat": 3.6732695710366348,
+        "lng": 98.66629365388414,
+        "postal": 20243
+    },
+    "006": {
+        "name": "TITI PAPAN",
+        "lat": null,
+        "lng": null
+    }
+}

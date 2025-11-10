@@ -1,0 +1,79 @@
+{
+    "001": {
+        "name": "KEDUNG BETIK",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KEDUNG MLATI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WATU DAKON",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "CARANG REJO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "JOMBOK",
+        "lat": -8.096314707071793,
+        "lng": 111.5818782140418,
+        "postal": 66362
+    },
+    "006": {
+        "name": "BLIMBING",
+        "lat": -7.462549377094068,
+        "lng": 109.4779932080588,
+        "postal": 53473
+    },
+    "007": {
+        "name": "WULUH",
+        "lat": -7.464132687147677,
+        "lng": 112.36190358503414,
+        "postal": 61484
+    },
+    "008": {
+        "name": "POJOK REJO",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KESAMBEN",
+        "lat": -8.140993560541158,
+        "lng": 112.3609681942858,
+        "postal": 66191
+    },
+    "010": {
+        "name": "PODOROTO",
+        "lat": -7.465427342104895,
+        "lng": 112.32001069598158,
+        "postal": 61484
+    },
+    "011": {
+        "name": "JOMBATAN",
+        "lat": -7.557330864129955,
+        "lng": 112.22928136641006,
+        "postal": 61419
+    },
+    "012": {
+        "name": "JATI DUWUR",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "POJOK KULON",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "GUMULAN",
+        "lat": -7.719696920616118,
+        "lng": 110.6155861803276,
+        "postal": 57417
+    }
+}

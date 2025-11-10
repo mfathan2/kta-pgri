@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "BOSAR NAULI",
+        "lat": 2.66833096481994,
+        "lng": 99.08848272386298,
+        "postal": 21178
+    },
+    "002": {
+        "name": "TANGGA BATU",
+        "lat": 2.765179659322629,
+        "lng": 99.09083759289113,
+        "postal": 21178
+    },
+    "003": {
+        "name": "BUNTU TURUNAN",
+        "lat": 2.7566098824273215,
+        "lng": 99.14901038751827,
+        "postal": 21178
+    },
+    "004": {
+        "name": "BUNTU BAYU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SARIBU ASIH",
+        "lat": 2.8127760967473607,
+        "lng": 99.160733226871,
+        "postal": 21178
+    },
+    "006": {
+        "name": "JAWA TONGAH",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TONDUHAN",
+        "lat": 2.8182059065870075,
+        "lng": 99.22040747547828,
+        "postal": 21178
+    },
+    "008": {
+        "name": "PARHUNDALIAN JAWADIPAR",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "JAWA TONGAH II",
+        "lat": 2.83812418030005,
+        "lng": 99.19189534746954,
+        "postal": 21178
+    }
+}

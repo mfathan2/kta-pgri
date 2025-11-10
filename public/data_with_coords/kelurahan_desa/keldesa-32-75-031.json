@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "PADURENAN",
+        "lat": -6.3907019307382384,
+        "lng": 106.7014322177578,
+        "postal": 16340
+    },
+    "002": {
+        "name": "CIMUNING",
+        "lat": -6.323008048993017,
+        "lng": 107.0251197218189,
+        "postal": 17155
+    },
+    "003": {
+        "name": "MUSTIKA JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MUSTIKA SARI",
+        "lat": null,
+        "lng": null
+    }
+}

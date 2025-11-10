@@ -1,0 +1,49 @@
+{
+    "001": {
+        "name": "MEYADO",
+        "lat": -1.9169129977408097,
+        "lng": 133.1529005759762,
+        "postal": 98153
+    },
+    "002": {
+        "name": "BARMA",
+        "lat": -1.911540239510881,
+        "lng": 133.06001304237452,
+        "postal": 98153
+    },
+    "003": {
+        "name": "BARMA BARU \/ STEKOOL 2",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "VESCO DAMNEM \/ STENKOOL 3",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MEYADO II",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "DAGU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KAIBUR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MANOFI",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KALI HITAM",
+        "lat": null,
+        "lng": null
+    }
+}

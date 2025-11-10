@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "TAAR",
+        "lat": -5.655904517189031,
+        "lng": 132.76819938116572,
+        "postal": 97611
+    },
+    "002": {
+        "name": "KEL. KETSOBLAK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TUAL",
+        "lat": -5.58664873188966,
+        "lng": 132.7241455400993,
+        "postal": 97611
+    },
+    "004": {
+        "name": "KEL. MASRUM",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEL. LODAR EL",
+        "lat": null,
+        "lng": null
+    }
+}

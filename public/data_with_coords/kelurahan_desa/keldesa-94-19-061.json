@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "SASAWAPECE",
+        "lat": -2.194696532420137,
+        "lng": 138.55536112407725,
+        "postal": 99374
+    },
+    "002": {
+        "name": "WAMARIRI",
+        "lat": -2.040477510163383,
+        "lng": 138.54615669791204,
+        "postal": 99374
+    },
+    "003": {
+        "name": "AURIMI",
+        "lat": -2.1671503189775465,
+        "lng": 138.45087446788298,
+        "postal": 99374
+    },
+    "004": {
+        "name": "TAMAYA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SYURIMANIA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KWAPITANIA",
+        "lat": null,
+        "lng": null
+    }
+}

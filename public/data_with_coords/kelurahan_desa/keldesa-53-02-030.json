@@ -1,0 +1,51 @@
+{
+    "010": {
+        "name": "KANANGGAR",
+        "lat": -10.055210426680228,
+        "lng": 120.38606737719721,
+        "postal": 87175
+    },
+    "011": {
+        "name": "KARERA JANGGA",
+        "lat": -10.083327030429304,
+        "lng": 120.37624644569577,
+        "postal": 87175
+    },
+    "018": {
+        "name": "MEHANG MATA",
+        "lat": -10.012026941224118,
+        "lng": 120.3975606841923,
+        "postal": 87175
+    },
+    "020": {
+        "name": "PRAI MBANA",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "PABERA MANERA",
+        "lat": -10.002237931251944,
+        "lng": 120.49693133895758,
+        "postal": 87175
+    },
+    "025": {
+        "name": "WINU MURU",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "LAI TAKU",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "DESA PERSIAPAN NARA",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "DESA PERSIAPAN LAIHOBU",
+        "lat": null,
+        "lng": null
+    }
+}

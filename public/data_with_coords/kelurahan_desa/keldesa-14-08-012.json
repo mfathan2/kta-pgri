@@ -1,0 +1,71 @@
+{
+    "001": {
+        "name": "BULUH MANIS",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PETANI",
+        "lat": 1.332326069933627,
+        "lng": 101.09450544238216,
+        "postal": 28785
+    },
+    "003": {
+        "name": "TAMBUSAI BATANG DUI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SIMPANG PADANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PEMATANG OBO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BALAI MAKAM",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "AIR KULIM",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BONCAH MAHANG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SEBANGAR",
+        "lat": 1.3572449761615872,
+        "lng": 101.16072186154,
+        "postal": 28785
+    },
+    "010": {
+        "name": "PAMESI",
+        "lat": 1.394917050921617,
+        "lng": 101.32216767621574,
+        "postal": 28785
+    },
+    "011": {
+        "name": "BUMBUNG",
+        "lat": 1.4153939408645464,
+        "lng": 101.378963534477,
+        "postal": 28785
+    },
+    "012": {
+        "name": "KESUMBO AMPAI",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BATHIN SOBANGA",
+        "lat": null,
+        "lng": null
+    }
+}

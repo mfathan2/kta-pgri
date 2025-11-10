@@ -1,0 +1,46 @@
+{
+    "002": {
+        "name": "LAINJANJI",
+        "lat": -10.245109268956163,
+        "lng": 120.46986190886855,
+        "postal": 87183
+    },
+    "003": {
+        "name": "LA TENA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LAI PANDAK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LUMBU MANGGIT",
+        "lat": -10.229000657186681,
+        "lng": 120.53682241478018,
+        "postal": 87183
+    },
+    "006": {
+        "name": "PARANDA",
+        "lat": -10.188031871731303,
+        "lng": 120.57143433888069,
+        "postal": 87183
+    },
+    "007": {
+        "name": "HADAKAMALI",
+        "lat": -10.235860445731749,
+        "lng": 120.57708882572034,
+        "postal": 87183
+    },
+    "008": {
+        "name": "W U L A",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DESA PERSIAPAN MATAWAI MBANA",
+        "lat": null,
+        "lng": null
+    }
+}

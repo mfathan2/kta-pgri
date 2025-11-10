@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "LOGANDENG",
+        "lat": -6.990037061054371,
+        "lng": 109.67973411844673,
+        "postal": 51174
+    },
+    "002": {
+        "name": "JREBENG KEMBANG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PAGUMENGAN MAS",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KEDUNG KEBO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KALIGAWE",
+        "lat": -6.878186249638371,
+        "lng": 108.62494182099444,
+        "postal": 45185
+    },
+    "006": {
+        "name": "KARANGDADAP",
+        "lat": -7.4770924029368935,
+        "lng": 109.2893637506397,
+        "postal": 53191
+    },
+    "007": {
+        "name": "KALILEMBU",
+        "lat": -6.967564326647011,
+        "lng": 109.69593221154719,
+        "postal": 51174
+    },
+    "008": {
+        "name": "PANGKAH",
+        "lat": -6.957694388711952,
+        "lng": 109.68929797573605,
+        "postal": 51174
+    },
+    "009": {
+        "name": "KEBONROWO PUCANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KEBONSARI",
+        "lat": -7.725685831903799,
+        "lng": 109.59462362023085,
+        "postal": 54382
+    },
+    "011": {
+        "name": "PEGANDON",
+        "lat": -6.967926367613284,
+        "lng": 110.15525430418,
+        "postal": 51358
+    }
+}

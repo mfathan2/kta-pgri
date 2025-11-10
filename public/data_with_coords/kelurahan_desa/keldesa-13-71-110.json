@@ -1,0 +1,78 @@
+{
+    "001": {
+        "name": "DADOK TUNGGUL HITAM",
+        "lat": -0.8779934,
+        "lng": 100.368044,
+        "postal": 25176
+    },
+    "002": {
+        "name": "AIR PACAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LUBUK MINTURUN",
+        "lat": -0.8319083486041184,
+        "lng": 100.41028745757814,
+        "postal": 25175
+    },
+    "007": {
+        "name": "BUNGO PASANG",
+        "lat": -0.8641716756382496,
+        "lng": 100.3484910460191,
+        "postal": 25171
+    },
+    "008": {
+        "name": "PARUPUK TABING",
+        "lat": -0.8778593312148787,
+        "lng": 100.34520225924192,
+        "postal": 25171
+    },
+    "012": {
+        "name": "BATANG KABUNG",
+        "lat": -0.60855280427773,
+        "lng": 100.14423858141672,
+        "postal": 25519
+    },
+    "021": {
+        "name": "LUBUK BUAYA",
+        "lat": -0.8295648533055058,
+        "lng": 100.32415978400012,
+        "postal": 25173
+    },
+    "023": {
+        "name": "PADANG SARAI",
+        "lat": -0.8145249948977312,
+        "lng": 100.31086380410231,
+        "postal": 25173
+    },
+    "025": {
+        "name": "KOTO PANJANG IKUA KOTO",
+        "lat": -0.8556253828448708,
+        "lng": 100.3656628472995,
+        "postal": 25175
+    },
+    "026": {
+        "name": "PASIR NAN TIGO",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "KOTO PULAI",
+        "lat": -0.8438211462884144,
+        "lng": 100.34792783752701,
+        "postal": 25171
+    },
+    "028": {
+        "name": "BALAI GADANG",
+        "lat": -0.8101070600321192,
+        "lng": 100.37191803222805,
+        "postal": 25171
+    },
+    "029": {
+        "name": "BATIPUH PANJANG",
+        "lat": -0.8256327390219164,
+        "lng": 100.3365720415788,
+        "postal": 25171
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "LIMAU PURUIK",
+        "lat": -0.5694447004518031,
+        "lng": 100.13378312457036,
+        "postal": 25575
+    },
+    "002": {
+        "name": "KUDU GANTIANG",
+        "lat": -0.5191335344842571,
+        "lng": 100.16763881799555,
+        "postal": 25575
+    },
+    "003": {
+        "name": "GUNUANG PADANG ALAI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KUDU GANTIANG BARAT",
+        "lat": -0.5102811976874513,
+        "lng": 100.15577103847919,
+        "postal": 25575
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "CISARANTEN KULON",
+        "lat": -6.925301500609082,
+        "lng": 107.68135034192265,
+        "postal": 40293
+    },
+    "002": {
+        "name": "CISARANTEN BINA HARAPAN",
+        "lat": -6.911296735488538,
+        "lng": 107.68307657024882,
+        "postal": 40294
+    },
+    "003": {
+        "name": "SUKAMISKIN",
+        "lat": -6.912472245643829,
+        "lng": 107.67424857663606,
+        "postal": 40293
+    },
+    "005": {
+        "name": "CISARANTEN ENDAH",
+        "lat": null,
+        "lng": null
+    }
+}

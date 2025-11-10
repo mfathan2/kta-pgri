@@ -1,0 +1,43 @@
+{
+    "001": {
+        "name": "BUMI NABUNG SELATAN",
+        "lat": -4.722577238810455,
+        "lng": 105.5124923818678,
+        "postal": 34168
+    },
+    "002": {
+        "name": "BUMI NABUNG BARU",
+        "lat": -4.716074880803569,
+        "lng": 105.53115567689149,
+        "postal": 34168
+    },
+    "003": {
+        "name": "SRI KENCONO",
+        "lat": -4.725598235897839,
+        "lng": 105.57524896529942,
+        "postal": 34168
+    },
+    "004": {
+        "name": "BUMI NABUNG TIMUR",
+        "lat": -4.705721511168415,
+        "lng": 105.56914916274198,
+        "postal": 34168
+    },
+    "005": {
+        "name": "BUMI NABUNG ILIR",
+        "lat": -4.666052919342872,
+        "lng": 105.54453572668984,
+        "postal": 34168
+    },
+    "006": {
+        "name": "BUMI NABUNG UTARA",
+        "lat": -4.659280890119952,
+        "lng": 105.57764888960006,
+        "postal": 34168
+    },
+    "007": {
+        "name": "SRI KENCONO BARU",
+        "lat": null,
+        "lng": null
+    }
+}

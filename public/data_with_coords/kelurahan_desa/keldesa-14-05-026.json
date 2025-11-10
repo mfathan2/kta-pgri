@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "MEREMPAN HILIR",
+        "lat": 0.7848996305229794,
+        "lng": 101.98562913955972,
+        "postal": 28773
+    },
+    "002": {
+        "name": "SUNGAI MEMPURA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KAMPUNG TENGAH",
+        "lat": 3.821825616792638,
+        "lng": 96.78622034278024,
+        "postal": 23766
+    },
+    "004": {
+        "name": "BENTENG HULU",
+        "lat": 0.7703044657305882,
+        "lng": 102.06032093622164,
+        "postal": 28773
+    },
+    "005": {
+        "name": "BENTENG HILIR",
+        "lat": 0.7799465694796872,
+        "lng": 102.07991393623539,
+        "postal": 28773
+    },
+    "006": {
+        "name": "PALUH",
+        "lat": 0.8049369568310816,
+        "lng": 102.09237589079319,
+        "postal": 28773
+    },
+    "007": {
+        "name": "KOTA RINGIN",
+        "lat": 0.8304342781948518,
+        "lng": 102.07809675095243,
+        "postal": 28773
+    },
+    "008": {
+        "name": "TELUK MEREMPAN",
+        "lat": null,
+        "lng": null
+    }
+}

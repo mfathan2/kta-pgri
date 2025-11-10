@@ -1,0 +1,121 @@
+{
+    "006": {
+        "name": "PUSUK II SIMANINGGIR",
+        "lat": 2.243724436062937,
+        "lng": 98.55963300599842,
+        "postal": 22456
+    },
+    "007": {
+        "name": "PUSUK I",
+        "lat": 2.271264851079296,
+        "lng": 98.54406902774619,
+        "postal": 22456
+    },
+    "008": {
+        "name": "BARINGIN",
+        "lat": 2.068480656234498,
+        "lng": 98.58559172867707,
+        "postal": 22568
+    },
+    "009": {
+        "name": "SIHOTANG HASUGIAN TONGA",
+        "lat": 2.3160304823172693,
+        "lng": 98.4663644779509,
+        "postal": 22456
+    },
+    "010": {
+        "name": "SIONOM HUDON SELATAN",
+        "lat": 2.344171741186155,
+        "lng": 98.43265713674879,
+        "postal": 22456
+    },
+    "011": {
+        "name": "SIHOTANG HASUGIAN DOLOK I",
+        "lat": 2.334895829452143,
+        "lng": 98.49715194946823,
+        "postal": 22456
+    },
+    "012": {
+        "name": "SIONOM HUDON TIMUR I",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SIONOM HUDON UTARA",
+        "lat": 2.400585291012415,
+        "lng": 98.47231002636042,
+        "postal": 22456
+    },
+    "014": {
+        "name": "SIONOM HUDON JULU",
+        "lat": 2.4338592637273213,
+        "lng": 98.39733682455714,
+        "postal": 22456
+    },
+    "015": {
+        "name": "SIONOM HUDON TONGA",
+        "lat": 2.412457636038198,
+        "lng": 98.39252461284352,
+        "postal": 22456
+    },
+    "016": {
+        "name": "SIONOM HUDON TORUAN",
+        "lat": 2.376277854041301,
+        "lng": 98.41017065571121,
+        "postal": 22456
+    },
+    "017": {
+        "name": "SIONOM HUDON VII",
+        "lat": 2.3535869743828735,
+        "lng": 98.34320230083557,
+        "postal": 22456
+    },
+    "018": {
+        "name": "SIMATANIARI",
+        "lat": 1.9029832639044308,
+        "lng": 99.02927231733871,
+        "postal": 22463
+    },
+    "019": {
+        "name": "SIHOTANG HASUGIAN HABINSARAN",
+        "lat": 2.3157790937717646,
+        "lng": 98.48639375908519,
+        "postal": 22456
+    },
+    "020": {
+        "name": "SIHOTANG HASUGIAN DOLOK II",
+        "lat": 2.3303572324522013,
+        "lng": 98.55692613568559,
+        "postal": 22456
+    },
+    "021": {
+        "name": "SIONOM HUDON TIMUR II",
+        "lat": 2.376766261649959,
+        "lng": 98.52418411119581,
+        "postal": 22456
+    },
+    "022": {
+        "name": "SIONOM HUDON SIBULBULON",
+        "lat": 2.388874948559117,
+        "lng": 98.4394884022289,
+        "postal": 22456
+    },
+    "023": {
+        "name": "JANJI HUTANAPA",
+        "lat": 2.2555319334336947,
+        "lng": 98.58766849350411,
+        "postal": 22456
+    },
+    "024": {
+        "name": "BARINGIN NATAM",
+        "lat": 2.3068665695554817,
+        "lng": 98.57794601554002,
+        "postal": 22456
+    },
+    "025": {
+        "name": "SIONOM HUDON RUNGGU",
+        "lat": 2.35171597412477,
+        "lng": 98.421544288011,
+        "postal": 22456
+    }
+}

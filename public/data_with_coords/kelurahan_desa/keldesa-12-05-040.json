@@ -1,0 +1,90 @@
+{
+    "001": {
+        "name": "PAGARAN LAMBUNG I",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SIBALANGA",
+        "lat": 1.7661944170993595,
+        "lng": 98.91493933833934,
+        "postal": 22461
+    },
+    "003": {
+        "name": "PAGARAN LAMBUNG II",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PAGARAN LAMBUNG III",
+        "lat": 1.8795412954606536,
+        "lng": 98.858576035297,
+        "postal": 22461
+    },
+    "005": {
+        "name": "PAGARAN PISANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "ADIANKOTING",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DOLOK NAULI",
+        "lat": 3.353234661131625,
+        "lng": 97.86555063331586,
+        "postal": 24675
+    },
+    "008": {
+        "name": "BANUAJI IV",
+        "lat": 1.9307816931991646,
+        "lng": 98.98153978631862,
+        "postal": 22461
+    },
+    "009": {
+        "name": "BANUAJI I",
+        "lat": 1.902680077718898,
+        "lng": 98.97636380132595,
+        "postal": 22461
+    },
+    "010": {
+        "name": "BANUAJI II",
+        "lat": 1.9507069556272885,
+        "lng": 98.94595809435495,
+        "postal": 22461
+    },
+    "011": {
+        "name": "PANSUR BATU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PARDOMUAN NAULI",
+        "lat": 1.9494193580395207,
+        "lng": 98.87414030530708,
+        "postal": 22461
+    },
+    "013": {
+        "name": "SIANTAR NAI POSPOS",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "PAGARAN LAMBUNG IV",
+        "lat": 1.9025701553413943,
+        "lng": 98.84259703135102,
+        "postal": 22461
+    },
+    "015": {
+        "name": "PANSUR BATU II",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PANSUR BATU I",
+        "lat": null,
+        "lng": null
+    }
+}

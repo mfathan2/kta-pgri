@@ -1,0 +1,48 @@
+{
+    "002": {
+        "name": "PALASARI HILIR",
+        "lat": -6.8590717232044645,
+        "lng": 106.7370226542163,
+        "postal": 43357
+    },
+    "003": {
+        "name": "SUNDAWENANG",
+        "lat": -6.853548534149116,
+        "lng": 106.75576830627517,
+        "postal": 43357
+    },
+    "004": {
+        "name": "PARUNGKUDA",
+        "lat": -6.842008007637417,
+        "lng": 106.75705153326288,
+        "postal": 43357
+    },
+    "008": {
+        "name": "LANGENSARI",
+        "lat": -6.8292236596114195,
+        "lng": 106.75194249230584,
+        "postal": 43357
+    },
+    "009": {
+        "name": "BOJONG KOKOSAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KOMPA",
+        "lat": -6.8147489216467,
+        "lng": 106.7565582952953,
+        "postal": 43357
+    },
+    "011": {
+        "name": "PONDOK KASO LANDEUH",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BABAKANJAYA",
+        "lat": -6.806339216529369,
+        "lng": 106.75974150674617,
+        "postal": 43357
+    }
+}

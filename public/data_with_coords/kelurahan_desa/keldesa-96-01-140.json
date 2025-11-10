@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "FAKA FUKU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KILIARMA",
+        "lat": -4.499141526214388,
+        "lng": 137.51557468859517,
+        "postal": 99964
+    },
+    "003": {
+        "name": "AMUNGUN",
+        "lat": -4.7319472242074205,
+        "lng": 137.4083251855229,
+        "postal": 99964
+    },
+    "004": {
+        "name": "ARAMSOLKI",
+        "lat": -4.626570786202283,
+        "lng": 137.64614131404286,
+        "postal": 99964
+    },
+    "005": {
+        "name": "HINAT UNTUNG",
+        "lat": -4.6427995,
+        "lng": 137.4871024,
+        "postal": 99964
+    },
+    "006": {
+        "name": "MASAIMAMO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "EMKOMA HALAMA",
+        "lat": -4.588266999123003,
+        "lng": 137.42109805747458,
+        "postal": 99964
+    },
+    "008": {
+        "name": "EMOGORA",
+        "lat": null,
+        "lng": null
+    }
+}

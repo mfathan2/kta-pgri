@@ -1,0 +1,55 @@
+{
+    "007": {
+        "name": "TELUK MERBAU",
+        "lat": 0.6674124050533828,
+        "lng": 101.91413734680005,
+        "postal": 28671
+    },
+    "008": {
+        "name": "RANTAU PANJANG KANAN",
+        "lat": 2.069207465772776,
+        "lng": 100.63160215640913,
+        "postal": 28991
+    },
+    "009": {
+        "name": "SUNGAI KUBU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TANJUNG LEBAN",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SUNGAI SIGAJAH",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TELUK PIYAI",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SEI SEGAJAH MAKMUR",
+        "lat": 2.0486484609590625,
+        "lng": 100.55016501777057,
+        "postal": 28991
+    },
+    "016": {
+        "name": "SUNGAI KUBU HULU",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "TELUK PIYAI PESISIR",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "SUNGAI SIGAJAH JAYA",
+        "lat": null,
+        "lng": null
+    }
+}

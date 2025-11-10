@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "BATU MANJULUA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PADANG SIBUSUAK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PAMUATAN",
+        "lat": -0.6900775313437026,
+        "lng": 100.8367113587735,
+        "postal": 27564
+    },
+    "004": {
+        "name": "KAMPUNG BARU",
+        "lat": 3.1645054430909556,
+        "lng": 97.29635509045461,
+        "postal": 23755
+    }
+}

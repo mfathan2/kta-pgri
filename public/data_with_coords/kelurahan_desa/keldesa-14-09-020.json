@@ -1,0 +1,89 @@
+{
+    "001": {
+        "name": "BAHTERA MAKMUR",
+        "lat": 1.673872297523634,
+        "lng": 100.43530958703774,
+        "postal": 28992
+    },
+    "002": {
+        "name": "GELORA",
+        "lat": 1.6849988241932308,
+        "lng": 100.4530427406932,
+        "postal": 28992
+    },
+    "003": {
+        "name": "PELITA",
+        "lat": 1.923154928840047,
+        "lng": 98.65279699791436,
+        "postal": 22560
+    },
+    "014": {
+        "name": "BAGAN BATU",
+        "lat": 1.691355995506897,
+        "lng": 100.40042972477175,
+        "postal": 28992
+    },
+    "015": {
+        "name": "SUKA MAJU",
+        "lat": 3.3484185771622093,
+        "lng": 97.92356818262166,
+        "postal": 24676
+    },
+    "016": {
+        "name": "BAGAN MANUNGGAL",
+        "lat": 1.6995048412569194,
+        "lng": 100.36989189399898,
+        "postal": 28992
+    },
+    "017": {
+        "name": "BAGAN SAPTA PERMAI",
+        "lat": 1.7415741977333836,
+        "lng": 100.38874838724449,
+        "postal": 28992
+    },
+    "018": {
+        "name": "BAKTI MAKMUR",
+        "lat": 1.6086663240947845,
+        "lng": 100.4247570379649,
+        "postal": 28992
+    },
+    "021": {
+        "name": "JAYA AGUNG",
+        "lat": 1.6626306273476061,
+        "lng": 100.48695561696957,
+        "postal": 28992
+    },
+    "022": {
+        "name": "MERANTI MAKMUR",
+        "lat": 1.6436035847697843,
+        "lng": 100.41426118805924,
+        "postal": 28992
+    },
+    "025": {
+        "name": "BAYANGKARA JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "BAHTERA MAKMUR KOTA",
+        "lat": 1.6717336311759372,
+        "lng": 100.41076594267983,
+        "postal": 28992
+    },
+    "032": {
+        "name": "BAGAN BATU KOTA",
+        "lat": 1.7053619559480242,
+        "lng": 100.40555788130064,
+        "postal": 28992
+    },
+    "035": {
+        "name": "BAGAN BATU BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "MURINI MAKMUR",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "005": {
+        "name": "PANYINGKIRAN",
+        "lat": -7.330452251981021,
+        "lng": 108.31421203506949,
+        "postal": 46211
+    },
+    "006": {
+        "name": "PARAKANNYASAG",
+        "lat": -7.304815050385554,
+        "lng": 108.21399592686902,
+        "postal": 46151
+    },
+    "007": {
+        "name": "SIRNAGALIH",
+        "lat": -6.47253944373847,
+        "lng": 107.09264144048764,
+        "postal": 16830
+    },
+    "008": {
+        "name": "INDIHIANG",
+        "lat": -7.296495984141133,
+        "lng": 108.19741100221182,
+        "postal": 46151
+    },
+    "012": {
+        "name": "SUKAMAJUKIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SUKAMAJUKALER",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "001": {
+        "name": "SENEUBOK ALUR BULAH",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "ALURDUAMAS",
+        "lat": 3.0065074694187093,
+        "lng": 97.5937496427252,
+        "postal": 23778
+    },
+    "003": {
+        "name": "JAMBO KEUPOK",
+        "lat": 3.048542292707646,
+        "lng": 97.57579023593559,
+        "postal": 23778
+    },
+    "004": {
+        "name": "UJUNG TANOH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BEUTONG",
+        "lat": 3.515747061323126,
+        "lng": 97.03627452105387,
+        "postal": 23758
+    },
+    "006": {
+        "name": "UJUNG GUNONG RAYEK",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "UJUNG GUNUNG CUT",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "RAMBONG",
+        "lat": 2.980248397591445,
+        "lng": 97.52116643445167,
+        "postal": 23778
+    },
+    "009": {
+        "name": "SEUNEUBOK KEURANJI",
+        "lat": 3.024495352234876,
+        "lng": 97.50776735364911,
+        "postal": 23778
+    },
+    "010": {
+        "name": "BUKIT GADING",
+        "lat": null,
+        "lng": null
+    }
+}

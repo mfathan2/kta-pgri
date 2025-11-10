@@ -1,0 +1,78 @@
+{
+    "001": {
+        "name": "PARTUNGKO NAGINJANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SIPARMAHAN",
+        "lat": 2.5078429734706353,
+        "lng": 98.70860766043852,
+        "postal": 22391
+    },
+    "005": {
+        "name": "DOLOK RAJA",
+        "lat": 2.519836485620739,
+        "lng": 98.72110494286208,
+        "postal": 22391
+    },
+    "006": {
+        "name": "SAMPUR TOBA",
+        "lat": 2.535292442352047,
+        "lng": 98.71165638029883,
+        "postal": 22391
+    },
+    "007": {
+        "name": "HARIARA POHAN",
+        "lat": 2.5224140167563,
+        "lng": 98.69257517691263,
+        "postal": 22391
+    },
+    "008": {
+        "name": "JANJI MARTAHAN",
+        "lat": 2.539260697843686,
+        "lng": 98.67696618976736,
+        "postal": 22391
+    },
+    "009": {
+        "name": "TURPUK SIHOTANG",
+        "lat": 2.546675796743544,
+        "lng": 98.6658775610819,
+        "postal": 22391
+    },
+    "010": {
+        "name": "SOSOR DOLOK",
+        "lat": 2.5473329120244395,
+        "lng": 98.64341029013427,
+        "postal": 22391
+    },
+    "011": {
+        "name": "TURPUK SAGALA",
+        "lat": 2.545975149583757,
+        "lng": 98.65882508473311,
+        "postal": 22391
+    },
+    "012": {
+        "name": "TURPUK MALAU",
+        "lat": 2.5483864097941673,
+        "lng": 98.6545910065736,
+        "postal": 22391
+    },
+    "013": {
+        "name": "TURPUK LIMBONG",
+        "lat": 2.5627340058911128,
+        "lng": 98.66794632434365,
+        "postal": 22391
+    },
+    "014": {
+        "name": "HUTAGALUNG",
+        "lat": 2.4371993165988854,
+        "lng": 98.6429646978896,
+        "postal": 22391
+    },
+    "015": {
+        "name": "HARIARAPINTU",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,90 @@
+{
+    "001": {
+        "name": "PALOH IGEUH",
+        "lat": 5.2297159269027045,
+        "lng": 96.99570929249558,
+        "postal": 24354
+    },
+    "002": {
+        "name": "PALOH GADENG",
+        "lat": 5.217827599735683,
+        "lng": 97.03034556422993,
+        "postal": 24354
+    },
+    "003": {
+        "name": "TAMBON TUNONG",
+        "lat": 5.224157577554267,
+        "lng": 97.03140903794583,
+        "postal": 24354
+    },
+    "004": {
+        "name": "TAMBON BAROH",
+        "lat": 5.240170362114489,
+        "lng": 97.03690396702731,
+        "postal": 24354
+    },
+    "005": {
+        "name": "PALOH LADA",
+        "lat": 5.225934612964336,
+        "lng": 97.01209132560726,
+        "postal": 24354
+    },
+    "006": {
+        "name": "PULO RUNGKOM",
+        "lat": 5.229405638280269,
+        "lng": 97.00191148533521,
+        "postal": 24354
+    },
+    "007": {
+        "name": "ULEE PULO",
+        "lat": 5.24218616700005,
+        "lng": 97.00057006928579,
+        "postal": 24354
+    },
+    "008": {
+        "name": "ULEE REULEUNG",
+        "lat": 5.24575990319785,
+        "lng": 96.99353372908794,
+        "postal": 24354
+    },
+    "009": {
+        "name": "LANCANG BARAT",
+        "lat": 5.252421156714882,
+        "lng": 96.9761423402358,
+        "postal": 24354
+    },
+    "010": {
+        "name": "GEULUMPANG SULU BARAT",
+        "lat": 5.250034309373673,
+        "lng": 96.9891193144177,
+        "postal": 24354
+    },
+    "011": {
+        "name": "GEULUMPANG SULU TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "UTEUN GEULINGGANG",
+        "lat": 5.244604792145589,
+        "lng": 97.01494681496723,
+        "postal": 24354
+    },
+    "013": {
+        "name": "KEUDE KRUENG GEUKUEH",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BANGKA JAYA",
+        "lat": 5.246569835315838,
+        "lng": 97.01554731293868,
+        "postal": 24354
+    },
+    "015": {
+        "name": "BLUKA TEUBAI",
+        "lat": 5.252243729366388,
+        "lng": 97.00413859785148,
+        "postal": 24354
+    }
+}

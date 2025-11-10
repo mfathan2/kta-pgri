@@ -1,0 +1,38 @@
+{
+    "001": {
+        "name": "FRUATA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MARYEDI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "RIENDO",
+        "lat": -2.914973928953469,
+        "lng": 133.61506397236587,
+        "postal": 98133
+    },
+    "004": {
+        "name": "TAROFA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MAMBRIEMA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MONIARA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "WARAROMA",
+        "lat": null,
+        "lng": null
+    }
+}

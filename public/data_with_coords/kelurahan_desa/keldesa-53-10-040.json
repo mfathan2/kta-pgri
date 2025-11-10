@@ -1,0 +1,113 @@
+{
+    "010": {
+        "name": "NANGAHALE",
+        "lat": -8.556758616002348,
+        "lng": 122.52131744690914,
+        "postal": 86183
+    },
+    "015": {
+        "name": "TALIBURA",
+        "lat": -8.528997919035826,
+        "lng": 122.5442823532809,
+        "postal": 86183
+    },
+    "016": {
+        "name": "DARAT GUNUNG",
+        "lat": -8.521525007902499,
+        "lng": 122.55523236284043,
+        "postal": 86183
+    },
+    "017": {
+        "name": "DARAT PANTAI",
+        "lat": -8.49839151471891,
+        "lng": 122.5040597670088,
+        "postal": 86183
+    },
+    "018": {
+        "name": "NEBE",
+        "lat": -8.473357114218132,
+        "lng": 122.55877943623639,
+        "postal": 86183
+    },
+    "019": {
+        "name": "HIKONG",
+        "lat": -8.525317496419905,
+        "lng": 122.65670830377975,
+        "postal": 86183
+    },
+    "020": {
+        "name": "KRINGA",
+        "lat": -8.480531411561248,
+        "lng": 122.62148634870447,
+        "postal": 86183
+    },
+    "021": {
+        "name": "OJANG",
+        "lat": -8.463558094400282,
+        "lng": 122.64466519016571,
+        "postal": 86183
+    },
+    "022": {
+        "name": "WAILAMUNG",
+        "lat": -8.423888008823207,
+        "lng": 122.58890369031167,
+        "postal": 86183
+    },
+    "023": {
+        "name": "LEWOMADA",
+        "lat": -8.414820562277017,
+        "lng": 122.65793268678499,
+        "postal": 86183
+    },
+    "026": {
+        "name": "TIMUTAWA",
+        "lat": -8.492899962747716,
+        "lng": 122.66097541830129,
+        "postal": 86183
+    },
+    "027": {
+        "name": "BAANG KOOR",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "WATU OMOK",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "MAMAI",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "HENGA",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "WATUBAING",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "LIKONGGETE",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "UDEK DU'EN",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "WAIPAAR",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "BAOKREMOT",
+        "lat": null,
+        "lng": null
+    }
+}

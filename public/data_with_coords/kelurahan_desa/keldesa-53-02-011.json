@@ -1,0 +1,71 @@
+{
+    "005": {
+        "name": "PULU PANJANG",
+        "lat": -9.76895002157488,
+        "lng": 120.06780760514071,
+        "postal": 87155
+    },
+    "006": {
+        "name": "MAKAMENGGIT",
+        "lat": -9.709400534797595,
+        "lng": 120.06684627484947,
+        "postal": 87155
+    },
+    "007": {
+        "name": "PRAI KARANG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PRAI PAHA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PRAIHAMBULI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TANDULA JANGGA",
+        "lat": -9.636790598204477,
+        "lng": 120.0664734502329,
+        "postal": 87155
+    },
+    "011": {
+        "name": "TANATUKU",
+        "lat": -9.750211940390768,
+        "lng": 119.98804197877072,
+        "postal": 87155
+    },
+    "013": {
+        "name": "NGADU LANGGI",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "DESA PERSIAPAN MATAWAI TORUNG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "DESA PERSIAPAN MBINU DITA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "DESA PERSIAPAN PADA DALU",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "DESA PERSIAPAN PEPU WATU",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "DESA PERSIAPAN PAHOMBA",
+        "lat": null,
+        "lng": null
+    }
+}

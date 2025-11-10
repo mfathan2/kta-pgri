@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "LUBUK KAMBING",
+        "lat": -1.2847301459577012,
+        "lng": 102.87187001819005,
+        "postal": 36559
+    },
+    "002": {
+        "name": "SUNGAI ROTAN",
+        "lat": -1.973308311456203,
+        "lng": 102.9207804863501,
+        "postal": 37492
+    },
+    "003": {
+        "name": "CINTA DAMAI",
+        "lat": 3.4420850100000506,
+        "lng": 97.87445135274291,
+        "postal": 24672
+    },
+    "004": {
+        "name": "LAMPISI",
+        "lat": -1.3498686453635897,
+        "lng": 102.95567760439398,
+        "postal": 36559
+    },
+    "005": {
+        "name": "PULAU PAUH",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "RANTAU BENAR",
+        "lat": -1.261016417807122,
+        "lng": 102.91237306785591,
+        "postal": 36559
+    },
+    "007": {
+        "name": "MUARA DANAU",
+        "lat": -2.3428972025348385,
+        "lng": 102.72724058809308,
+        "postal": 37482
+    },
+    "008": {
+        "name": "TANAH TUMBUH",
+        "lat": 2.7530296146565347,
+        "lng": 97.81194888439704,
+        "postal": 24779
+    },
+    "009": {
+        "name": "SUNGAI PAUR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BUKIT BAKAR",
+        "lat": null,
+        "lng": null
+    }
+}

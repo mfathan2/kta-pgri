@@ -1,0 +1,71 @@
+{
+    "006": {
+        "name": "SEMELINANG TEBING",
+        "lat": -0.7239665121450412,
+        "lng": 102.03819182968081,
+        "postal": 29357
+    },
+    "007": {
+        "name": "PAUH RANAP",
+        "lat": -0.6327191883011577,
+        "lng": 101.98655289428913,
+        "postal": 29357
+    },
+    "010": {
+        "name": "BATURIJAL HULU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BATURIJAL HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PERANAP",
+        "lat": -0.5235019560338535,
+        "lng": 101.97250924967808,
+        "postal": 29357
+    },
+    "013": {
+        "name": "GUMANTI",
+        "lat": -0.5358053569332848,
+        "lng": 101.99397178657338,
+        "postal": 29357
+    },
+    "014": {
+        "name": "SEMELINANG DARAT",
+        "lat": -0.4975993802036574,
+        "lng": 101.99673470522222,
+        "postal": 29357
+    },
+    "015": {
+        "name": "PANDAN WANGI",
+        "lat": 1.6849800730000468,
+        "lng": 98.82362505636965,
+        "postal": 22616
+    },
+    "016": {
+        "name": "SERAI WANGI",
+        "lat": -0.42984776730153884,
+        "lng": 101.96423473182544,
+        "postal": 29357
+    },
+    "017": {
+        "name": "KATIPO PURA",
+        "lat": -0.5268213327316608,
+        "lng": 102.01889876529273,
+        "postal": 29357
+    },
+    "018": {
+        "name": "SETAKO RAYA",
+        "lat": -0.5404164195555173,
+        "lng": 101.96806287602784,
+        "postal": 29357
+    },
+    "019": {
+        "name": "BATURIJAL BARAT",
+        "lat": null,
+        "lng": null
+    }
+}

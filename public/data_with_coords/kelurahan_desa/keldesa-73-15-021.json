@@ -1,0 +1,40 @@
+{
+    "001": {
+        "name": "LANRISANG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "LERANG",
+        "lat": -3.902274109256657,
+        "lng": 119.57250795757481,
+        "postal": 91272
+    },
+    "003": {
+        "name": "SAMAULUE",
+        "lat": -3.8878945593014245,
+        "lng": 119.58276870994867,
+        "postal": 91272
+    },
+    "004": {
+        "name": "MALLONGI LONGI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "AMASSANGANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BARANG PALIE",
+        "lat": -3.857750594535087,
+        "lng": 119.58658867355675,
+        "postal": 91272
+    },
+    "007": {
+        "name": "WAE TUWOE",
+        "lat": null,
+        "lng": null
+    }
+}

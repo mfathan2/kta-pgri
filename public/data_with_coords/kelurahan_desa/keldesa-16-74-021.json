@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "RAHMA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PERUMNAS RAHMA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "JUKUNG",
+        "lat": -3.354883638774913,
+        "lng": 102.94856330357835,
+        "postal": 31629
+    },
+    "004": {
+        "name": "AIR KATI",
+        "lat": -3.347208703622904,
+        "lng": 102.90807635181153,
+        "postal": 31629
+    },
+    "005": {
+        "name": "LUBUK BINJAI",
+        "lat": -3.3675652207321836,
+        "lng": 102.91218244704285,
+        "postal": 31629
+    },
+    "006": {
+        "name": "LUBUK KUPANG",
+        "lat": -3.2726440282434783,
+        "lng": 102.96031187506223,
+        "postal": 31629
+    },
+    "007": {
+        "name": "AIR TEMAM",
+        "lat": null,
+        "lng": null
+    }
+}

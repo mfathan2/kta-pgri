@@ -1,0 +1,100 @@
+{
+    "010": {
+        "name": "WUREH",
+        "lat": -8.317336072801575,
+        "lng": 123.04220891900414,
+        "postal": 86263
+    },
+    "011": {
+        "name": "BUGALIMA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KIMA KAMAK",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "ILEPATI",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "DANIBAO",
+        "lat": -8.305720566258017,
+        "lng": 123.09764564433338,
+        "postal": 86263
+    },
+    "018": {
+        "name": "PAJINIAN",
+        "lat": -8.294873843060559,
+        "lng": 123.0715494866516,
+        "postal": 86263
+    },
+    "019": {
+        "name": "HURUNG",
+        "lat": -8.282374938182876,
+        "lng": 123.080984885183,
+        "postal": 86263
+    },
+    "020": {
+        "name": "WAIWADAN",
+        "lat": -8.288036139728764,
+        "lng": 123.09507969258485,
+        "postal": 86263
+    },
+    "021": {
+        "name": "TONUWOTAN",
+        "lat": -8.299029417303238,
+        "lng": 123.10884239994265,
+        "postal": 86263
+    },
+    "022": {
+        "name": "BUKIT SEBURI",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "BUKIT SEBURI II",
+        "lat": -8.321028386699139,
+        "lng": 123.12565352599194,
+        "postal": 86263
+    },
+    "027": {
+        "name": "HOMA",
+        "lat": -8.274930608836312,
+        "lng": 123.10065349581822,
+        "postal": 86263
+    },
+    "028": {
+        "name": "DUWANUR",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "NIMUN DANI BAO",
+        "lat": null,
+        "lng": null
+    },
+    "041": {
+        "name": "WATO BAYA",
+        "lat": null,
+        "lng": null
+    },
+    "042": {
+        "name": "WAI TUKAN",
+        "lat": null,
+        "lng": null
+    },
+    "043": {
+        "name": "RIANG PADU",
+        "lat": null,
+        "lng": null
+    },
+    "044": {
+        "name": "WOLOKLIBANG",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "SEI SENTOSA",
+        "lat": 2.449489700054841,
+        "lng": 100.14532556128773,
+        "postal": 21470
+    },
+    "002": {
+        "name": "AJAMU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MERANTI PAHAM",
+        "lat": 2.3860801192222665,
+        "lng": 100.17645137270945,
+        "postal": 21470
+    },
+    "004": {
+        "name": "TELUK SENTOSA",
+        "lat": 2.4553620750000515,
+        "lng": 100.18271774092602,
+        "postal": 21470
+    },
+    "005": {
+        "name": "CINTA MAKMUR",
+        "lat": 3.294830264128248,
+        "lng": 97.96011758556412,
+        "postal": 24673
+    },
+    "006": {
+        "name": "TANJUNG SARANG ELANG",
+        "lat": 2.4850692391348814,
+        "lng": 100.13902516980903,
+        "postal": 21470
+    },
+    "007": {
+        "name": "SEI JAWI JAWI",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "060": {
+        "name": "IDANO GAWO",
+        "lat": null,
+        "lng": null
+    },
+    "061": {
+        "name": "BAWOLATO",
+        "lat": 0.9479102816500443,
+        "lng": 97.91224564715006
+    },
+    "062": {
+        "name": "ULUGAWO",
+        "lat": 0.9923880531807713,
+        "lng": 97.73168370072293
+    },
+    "070": {
+        "name": "GIDO",
+        "lat": 1.0739294890000441,
+        "lng": 97.68748579342312
+    },
+    "071": {
+        "name": "SOGAEADU",
+        "lat": 1.102908,
+        "lng": 97.7116765
+    },
+    "081": {
+        "name": "MA U",
+        "lat": null,
+        "lng": null
+    },
+    "082": {
+        "name": "SOMOLO - MOLO",
+        "lat": null,
+        "lng": null
+    },
+    "130": {
+        "name": "HILIDUHO",
+        "lat": 1.2324080760833809,
+        "lng": 97.50817958875008
+    },
+    "131": {
+        "name": "HILI SERANGKAI",
+        "lat": null,
+        "lng": null
+    },
+    "132": {
+        "name": "BOTOMUZOI",
+        "lat": 1.1641649781218393,
+        "lng": 97.50976852051286
+    }
+}

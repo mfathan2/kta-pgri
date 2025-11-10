@@ -1,0 +1,42 @@
+{
+    "01": {
+        "name": "KAB. PANDEGLANG",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. LEBAK",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. TANGERANG",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. SERANG",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA TANGERANG",
+        "lat": -6.17152551110485,
+        "lng": 106.63153298439173
+    },
+    "72": {
+        "name": "KOTA CILEGON",
+        "lat": -6.030645330255314,
+        "lng": 106.07095685924958
+    },
+    "73": {
+        "name": "KOTA SERANG",
+        "lat": -6.126323286900715,
+        "lng": 106.14989310638173
+    },
+    "74": {
+        "name": "KOTA TANGERANG SELATAN",
+        "lat": -6.326040370038995,
+        "lng": 106.69671345626735
+    }
+}

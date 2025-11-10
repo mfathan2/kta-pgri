@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "LEBUNG-GAJAH",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SRIMULYA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUKAMULYA",
+        "lat": 0.5205846040000477,
+        "lng": 101.46066877410644,
+        "postal": 28133
+    },
+    "004": {
+        "name": "KARYAMULYA",
+        "lat": -7.32137793989673,
+        "lng": 108.50833786175922,
+        "postal": 46386
+    }
+}

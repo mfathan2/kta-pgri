@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "PULAU PALAS",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TEMBILAHAN HULU",
+        "lat": -0.3274300163454065,
+        "lng": 103.13965596145462,
+        "postal": 29213
+    },
+    "003": {
+        "name": "SIALANG PANJANG",
+        "lat": -0.35354572398570117,
+        "lng": 103.04066658320906,
+        "postal": 29213
+    },
+    "004": {
+        "name": "PEKAN KAMIS",
+        "lat": 3.3459031859492034,
+        "lng": 99.05589513169497,
+        "postal": 20991
+    },
+    "005": {
+        "name": "SUNGAI INTAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TEMBILAHAN BARAT",
+        "lat": -0.3396794932753114,
+        "lng": 103.11899186446381,
+        "postal": 29213
+    }
+}

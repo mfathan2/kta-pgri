@@ -1,0 +1,41 @@
+{
+    "014": {
+        "name": "SAWARA JAYA SP VI",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "WAREN SATU",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "WAREN DUA",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "SARAFAMBAI",
+        "lat": -2.233845239298199,
+        "lng": 136.38170899073688,
+        "postal": 98662
+    },
+    "018": {
+        "name": "NONOMI",
+        "lat": -2.2215738372856655,
+        "lng": 136.39676042352596,
+        "postal": 98662
+    },
+    "029": {
+        "name": "URI",
+        "lat": -2.2479711349285316,
+        "lng": 136.3849639743572,
+        "postal": 98662
+    },
+    "030": {
+        "name": "BATU ZAMAN",
+        "lat": -2.229236112833285,
+        "lng": 136.42052952905564,
+        "postal": 98662
+    }
+}

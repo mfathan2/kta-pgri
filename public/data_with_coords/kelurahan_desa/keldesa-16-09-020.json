@@ -1,0 +1,77 @@
+{
+    "001": {
+        "name": "NEGERI AGUNG",
+        "lat": -4.24026593635289,
+        "lng": 104.010153457353,
+        "postal": 32158
+    },
+    "002": {
+        "name": "BANUMAS",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BANUAYU",
+        "lat": -3.4030832,
+        "lng": 104.032775,
+        "postal": 31172
+    },
+    "004": {
+        "name": "PULAU NEGARA",
+        "lat": -4.267565726101406,
+        "lng": 104.40639178078268,
+        "postal": 32367
+    },
+    "005": {
+        "name": "BANTAN",
+        "lat": 4.222769651876016,
+        "lng": 96.35154657139539,
+        "postal": 23671
+    },
+    "006": {
+        "name": "NEGERI PAKUAN",
+        "lat": -4.215162405883673,
+        "lng": 104.41484267411634,
+        "postal": 32367
+    },
+    "007": {
+        "name": "BANDAR JAYA",
+        "lat": 4.779620711405279,
+        "lng": 96.893360184255,
+        "postal": 24583
+    },
+    "008": {
+        "name": "PAHANG ASRI",
+        "lat": -4.276525687999953,
+        "lng": 104.43859756900007,
+        "postal": 32367
+    },
+    "009": {
+        "name": "PEMETUNG BASUKI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SAUNG DADI",
+        "lat": -4.310671185626289,
+        "lng": 104.43400661079372,
+        "postal": 32367
+    },
+    "011": {
+        "name": "TERANTANG SAKTI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "NEGERI AGUNG JAYA",
+        "lat": -4.322542250891846,
+        "lng": 104.41968012611723,
+        "postal": 32367
+    },
+    "013": {
+        "name": "BANTAN PELITA",
+        "lat": -4.2380464293332825,
+        "lng": 104.39150288431583,
+        "postal": 32367
+    }
+}

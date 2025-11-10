@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "BUMIWARAS",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PAJAR BULAN",
+        "lat": -4.3202104619632555,
+        "lng": 104.1421941182019,
+        "postal": 32158
+    },
+    "003": {
+        "name": "PENGGAWA LIMA",
+        "lat": -5.167501246618512,
+        "lng": 103.94400714545368,
+        "postal": 34898
+    },
+    "004": {
+        "name": "PENGGAWA LIMA ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BANJAR AGUNG",
+        "lat": -4.576755522914484,
+        "lng": 104.02695570054705,
+        "postal": 32211
+    },
+    "006": {
+        "name": "SUKA BARU",
+        "lat": -2.9487066969715725,
+        "lng": 101.86481735788792,
+        "postal": 38325
+    },
+    "007": {
+        "name": "ULU KRUI",
+        "lat": -5.1561463702645405,
+        "lng": 103.96696482916737,
+        "postal": 34898
+    },
+    "008": {
+        "name": "GUNUNG KEMALA",
+        "lat": -3.402021891945689,
+        "lng": 104.15946727866677,
+        "postal": 31122
+    },
+    "009": {
+        "name": "LABUHAN MANDI",
+        "lat": -5.12992778303943,
+        "lng": 103.97435526371058,
+        "postal": 34898
+    },
+    "010": {
+        "name": "GUNUNG KEMALA TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

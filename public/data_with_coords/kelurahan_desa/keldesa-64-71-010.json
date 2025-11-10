@@ -1,0 +1,42 @@
+{
+    "006": {
+        "name": "GUNUNG BAHAGIA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SEPINGGAN",
+        "lat": 1.160386197008394,
+        "lng": 109.08699267689434,
+        "postal": 79457
+    },
+    "008": {
+        "name": "DAMAI BARU",
+        "lat": -1.2493371130745285,
+        "lng": 116.86496910688486,
+        "postal": 76114
+    },
+    "009": {
+        "name": "DAMAI BAHAGIA",
+        "lat": -1.2717406333381025,
+        "lng": 116.86852962282813,
+        "postal": 76114
+    },
+    "010": {
+        "name": "SUNGAI NANGKA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SEPINGGAN RAYA",
+        "lat": -1.2641010160498976,
+        "lng": 116.90443693759836,
+        "postal": 76115
+    },
+    "012": {
+        "name": "SEPINGGAN BARU",
+        "lat": -1.2338981021008302,
+        "lng": 116.89289462992548,
+        "postal": 76115
+    }
+}

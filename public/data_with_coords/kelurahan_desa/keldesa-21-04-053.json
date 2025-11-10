@@ -1,0 +1,37 @@
+{
+    "001": {
+        "name": "PULAU MEDANG",
+        "lat": 0.3764534,
+        "lng": 104.4268105,
+        "postal": 29873
+    },
+    "002": {
+        "name": "PULAU DUYUNG",
+        "lat": 0.4472426,
+        "lng": 104.403555,
+        "postal": 29873
+    },
+    "003": {
+        "name": "MENSANAK",
+        "lat": 0.3840427,
+        "lng": 104.4674902,
+        "postal": 29873
+    },
+    "004": {
+        "name": "PULAU BUKIT",
+        "lat": 0.4816592,
+        "lng": 104.3900829,
+        "postal": 29873
+    },
+    "005": {
+        "name": "BENAN",
+        "lat": 0.466924,
+        "lng": 104.410796,
+        "postal": 29873
+    },
+    "006": {
+        "name": "DESA PERSIAPAN BUSUNG",
+        "lat": null,
+        "lng": null
+    }
+}

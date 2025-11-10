@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "MARGO RUKUN",
+        "lat": -0.8230292829306437,
+        "lng": 103.03611174348522,
+        "postal": 36513
+    },
+    "002": {
+        "name": "SUNGAI RAMBAI",
+        "lat": -0.5639609261267311,
+        "lng": 100.11346355984747,
+        "postal": 25529
+    },
+    "003": {
+        "name": "TELUK KETAPANG",
+        "lat": 0.9601551403404076,
+        "lng": 102.502063170741,
+        "postal": 28750
+    },
+    "004": {
+        "name": "SUNGAI KAYU ARO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SENYERANG",
+        "lat": -0.8619662891199522,
+        "lng": 103.13417192598011,
+        "postal": 36513
+    },
+    "006": {
+        "name": "LUMAHAN",
+        "lat": -0.8737827040466818,
+        "lng": 102.98188104622437,
+        "postal": 36513
+    },
+    "007": {
+        "name": "KEMPAS JAYA",
+        "lat": -0.5328436926773199,
+        "lng": 102.78588836631458,
+        "postal": 29261
+    },
+    "008": {
+        "name": "SUNGSANG",
+        "lat": -0.8595379442461072,
+        "lng": 103.09173541875901,
+        "postal": 36513
+    },
+    "009": {
+        "name": "SUNGAI KEPAYANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUNGAI LANDAK",
+        "lat": null,
+        "lng": null
+    }
+}

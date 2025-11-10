@@ -1,0 +1,237 @@
+{
+    "001": {
+        "name": "MANGUNJAYAN",
+        "lat": -7.777978225222177,
+        "lng": 109.83985458872226,
+        "postal": 54264
+    },
+    "002": {
+        "name": "KEDUNGMULYO",
+        "lat": -7.783339745235246,
+        "lng": 109.84771200437258,
+        "postal": 54264
+    },
+    "003": {
+        "name": "SIDOMULYO",
+        "lat": 3.676814801186715,
+        "lng": 98.49351254370673,
+        "postal": 20761
+    },
+    "004": {
+        "name": "SUMBERSARI",
+        "lat": -7.004164565257767,
+        "lng": 107.70351691423797,
+        "postal": 40381
+    },
+    "005": {
+        "name": "LANGENREJO",
+        "lat": -7.770328110495887,
+        "lng": 109.86378411115452,
+        "postal": 54264
+    },
+    "006": {
+        "name": "TAMANSARI",
+        "lat": -6.397743649138017,
+        "lng": 106.62560476310459,
+        "postal": 16350
+    },
+    "007": {
+        "name": "WARENG",
+        "lat": -7.769124582911188,
+        "lng": 109.87707764492909,
+        "postal": 54264
+    },
+    "008": {
+        "name": "KETUG",
+        "lat": -7.763537974521144,
+        "lng": 109.8676634939322,
+        "postal": 54264
+    },
+    "009": {
+        "name": "ROWODADI",
+        "lat": -4.233009394081773,
+        "lng": 104.59753516056372,
+        "postal": 32360
+    },
+    "010": {
+        "name": "KEDUNGSARI",
+        "lat": -6.633207496536318,
+        "lng": 108.34159445932737,
+        "postal": 45456
+    },
+    "011": {
+        "name": "TANJUNGANOM",
+        "lat": -7.199880555718343,
+        "lng": 107.82778650441958,
+        "postal": 44160
+    },
+    "012": {
+        "name": "KARANGANOM",
+        "lat": -7.770867018620647,
+        "lng": 109.83720720224143,
+        "postal": 54264
+    },
+    "013": {
+        "name": "WONODADI",
+        "lat": -2.5704369,
+        "lng": 104.5140946,
+        "postal": 30959
+    },
+    "014": {
+        "name": "SRUWOH DUKUH",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "KEDUNGSRI",
+        "lat": -7.753682429690862,
+        "lng": 109.84894610914553,
+        "postal": 54264
+    },
+    "016": {
+        "name": "KEDUNGAGUNG",
+        "lat": -7.750112381033011,
+        "lng": 109.85684659929764,
+        "postal": 54264
+    },
+    "017": {
+        "name": "SRUWOHREJO",
+        "lat": -7.75037926693855,
+        "lng": 109.87042741077205,
+        "postal": 54264
+    },
+    "018": {
+        "name": "LUGUREJO",
+        "lat": -7.739108923048335,
+        "lng": 109.87973790784953,
+        "postal": 54264
+    },
+    "019": {
+        "name": "KUNIR",
+        "lat": -7.744393486952335,
+        "lng": 109.86133274623826,
+        "postal": 54264
+    },
+    "020": {
+        "name": "WONOREJO WETAN",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "WONOREJO KULON",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "KUNIREJO KULON",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "KUNIREJO WETAN",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "LUBANG DUKUH",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "TLOGOREJO",
+        "lat": -7.7607257735332835,
+        "lng": 109.81367344841675,
+        "postal": 54395
+    },
+    "026": {
+        "name": "POLOMARTO",
+        "lat": -7.727676444777727,
+        "lng": 109.83288913756148,
+        "postal": 54264
+    },
+    "027": {
+        "name": "WIRONATAN",
+        "lat": -7.717871619605927,
+        "lng": 109.83351003745976,
+        "postal": 54264
+    },
+    "028": {
+        "name": "KLEPU",
+        "lat": -7.718934256048338,
+        "lng": 109.84128331943553,
+        "postal": 54264
+    },
+    "029": {
+        "name": "TEGALGONDO",
+        "lat": -7.725507389859604,
+        "lng": 109.84060743352634,
+        "postal": 54264
+    },
+    "030": {
+        "name": "LUBANG INDANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "LUBANG LOR",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "LUBANG KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "LUBANG SAMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "BUTUH",
+        "lat": -7.72327224145123,
+        "lng": 109.85748639872834,
+        "postal": 54264
+    },
+    "035": {
+        "name": "BINANGUN",
+        "lat": -7.402126898814621,
+        "lng": 108.52291074880748,
+        "postal": 46316
+    },
+    "036": {
+        "name": "PANGGELDLANGGU",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "DLANGU",
+        "lat": -7.727165566890579,
+        "lng": 109.87057412708337,
+        "postal": 54264
+    },
+    "038": {
+        "name": "LUGU",
+        "lat": 2.497922314583806,
+        "lng": 96.3616548792881,
+        "postal": 23891
+    },
+    "039": {
+        "name": "ANDONG",
+        "lat": -7.726025964453079,
+        "lng": 109.87820298703915,
+        "postal": 54264
+    },
+    "040": {
+        "name": "KALIWATUKRANGGAN",
+        "lat": -7.71718668828654,
+        "lng": 109.87968387059156,
+        "postal": 54264
+    },
+    "041": {
+        "name": "KALIWATUBUMI",
+        "lat": -7.71727681118968,
+        "lng": 109.88790248970366,
+        "postal": 54264
+    }
+}

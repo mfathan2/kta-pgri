@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "ALAHAN MATI",
+        "lat": -0.02576523458736424,
+        "lng": 100.160126116507,
+        "postal": 26382
+    },
+    "002": {
+        "name": "SIMPANG",
+        "lat": 2.9246455519507855,
+        "lng": 97.56863788429557,
+        "postal": 23777
+    },
+    "003": {
+        "name": "NAGARI ALAHAN MATI HILIA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NAGARI SIMPANG UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

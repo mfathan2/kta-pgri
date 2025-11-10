@@ -1,0 +1,30 @@
+{
+    "003": {
+        "name": "ANDUONOHU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "RAHANDOUNA",
+        "lat": -4.0273561317526365,
+        "lng": 122.55626005447859,
+        "postal": 93232
+    },
+    "005": {
+        "name": "ANGGOEYA",
+        "lat": -4.0324556850435,
+        "lng": 122.57349769620545,
+        "postal": 93231
+    },
+    "007": {
+        "name": "MATABUBU",
+        "lat": -4.2854221371287995,
+        "lng": 122.26972349804538,
+        "postal": 93883
+    },
+    "008": {
+        "name": "WUNDUMBATU",
+        "lat": null,
+        "lng": null
+    }
+}

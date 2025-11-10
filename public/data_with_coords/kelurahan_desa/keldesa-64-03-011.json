@@ -1,0 +1,60 @@
+{
+    "001": {
+        "name": "SUNGAI MERDEKA",
+        "lat": -0.9760633365062306,
+        "lng": 116.90382386569938,
+        "postal": 75271
+    },
+    "002": {
+        "name": "SALOK API DARAT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TANI BAKTI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SALOK API LAUT",
+        "lat": -1.13145216483988,
+        "lng": 117.02001255187774,
+        "postal": 75271
+    },
+    "005": {
+        "name": "AMBARAWANG DARAT",
+        "lat": -1.0721126181225948,
+        "lng": 117.00620844186798,
+        "postal": 75274
+    },
+    "006": {
+        "name": "ARGOSARI",
+        "lat": -7.726054157356487,
+        "lng": 109.42638194684358,
+        "postal": 54473
+    },
+    "007": {
+        "name": "AMBARAWANG LAUT",
+        "lat": -1.1046216716351236,
+        "lng": 117.05382641161688,
+        "postal": 75274
+    },
+    "008": {
+        "name": "MARGOMULYO",
+        "lat": -5.550368684179441,
+        "lng": 104.48924335268869,
+        "postal": 35386
+    },
+    "009": {
+        "name": "BUKIT MERDEKA",
+        "lat": 3.3754469143644545,
+        "lng": 97.90580345408483,
+        "postal": 24676
+    },
+    "010": {
+        "name": "KARYA MERDEKA",
+        "lat": -1.0484310619962498,
+        "lng": 116.87228115538468,
+        "postal": 75271
+    }
+}

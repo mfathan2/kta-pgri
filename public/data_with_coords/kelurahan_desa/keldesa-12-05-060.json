@@ -1,0 +1,176 @@
+{
+    "001": {
+        "name": "SIANDOR ANDOR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "HUTAPEA BANUAREA",
+        "lat": 1.9540936726905245,
+        "lng": 99.00060641757871,
+        "postal": 22411
+    },
+    "008": {
+        "name": "PARBUBU PEA",
+        "lat": 2.0141431120380195,
+        "lng": 98.97909198845576,
+        "postal": 22414
+    },
+    "009": {
+        "name": "PARBUBU II",
+        "lat": 1.9877825607468849,
+        "lng": 98.97789641396207,
+        "postal": 22414
+    },
+    "010": {
+        "name": "PARBUBU DOLOK",
+        "lat": 1.9874371059791076,
+        "lng": 98.9579423271205,
+        "postal": 22414
+    },
+    "011": {
+        "name": "HUTA TORUAN VIII",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PARBUBU I",
+        "lat": 2.0005164942267895,
+        "lng": 98.96950208291861,
+        "postal": 22414
+    },
+    "013": {
+        "name": "HUTATORUAN I",
+        "lat": 2.006255550210046,
+        "lng": 98.97485251990011,
+        "postal": 22414
+    },
+    "019": {
+        "name": "SOSUNGGULON",
+        "lat": 2.020502887631628,
+        "lng": 98.98604268946323,
+        "postal": 22411
+    },
+    "020": {
+        "name": "PARBAJU TORUAN",
+        "lat": 2.021934166362116,
+        "lng": 98.98002997413798,
+        "postal": 22416
+    },
+    "021": {
+        "name": "HAPOLTAHAN",
+        "lat": 2.0195844980238564,
+        "lng": 98.97382087739295,
+        "postal": 22416
+    },
+    "022": {
+        "name": "HUTA TORUAN IV",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "AEK SIAN SIMUN",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "HUTA TORUAN V",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "HUTA TORUAN VI",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "HUTA TORUAN XI",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "HUTA TORUAN IX",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "HUTA TORUAN X",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "HUTA TORUAN VII",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "PARTALI TORUAN",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "PARBAJU TONGA",
+        "lat": 2.0617467500585898,
+        "lng": 99.00170150556514,
+        "postal": 22416
+    },
+    "034": {
+        "name": "SIMAMORA",
+        "lat": 2.0254648370180646,
+        "lng": 98.937037185892,
+        "postal": 22411
+    },
+    "035": {
+        "name": "HUTAGALUNG SIWALUOMPU",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "SIRAJA OLOAN",
+        "lat": 2.033507401910049,
+        "lng": 98.95827388432006,
+        "postal": 22415
+    },
+    "037": {
+        "name": "HUTAURUK",
+        "lat": 2.0342579641964753,
+        "lng": 98.94987127610122,
+        "postal": 22411
+    },
+    "038": {
+        "name": "PARBAJU JULU",
+        "lat": 2.051782382295287,
+        "lng": 98.97465710242385,
+        "postal": 22411
+    },
+    "039": {
+        "name": "PARTALI JULU",
+        "lat": 2.059760456893953,
+        "lng": 98.9853803218037,
+        "postal": 22416
+    },
+    "040": {
+        "name": "SITAMPURUNG",
+        "lat": 2.104041853407024,
+        "lng": 98.97183815128686,
+        "postal": 22415
+    },
+    "041": {
+        "name": "JAMBUR NAULI",
+        "lat": 2.111430736065266,
+        "lng": 98.99647710298552,
+        "postal": 22452
+    },
+    "042": {
+        "name": "SIHUJUR",
+        "lat": 2.10416830080931,
+        "lng": 99.0204638603398,
+        "postal": 22452
+    },
+    "043": {
+        "name": "HUTATORUAN III",
+        "lat": 2.007629789433378,
+        "lng": 98.96268786185004,
+        "postal": 22414
+    }
+}

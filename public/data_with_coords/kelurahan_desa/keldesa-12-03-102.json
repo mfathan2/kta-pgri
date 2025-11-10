@@ -1,0 +1,54 @@
+{
+    "001": {
+        "name": "MUARA UPU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BANDAR HAPINIS",
+        "lat": 1.4552346892019743,
+        "lng": 99.01237551103856,
+        "postal": 22736
+    },
+    "003": {
+        "name": "HUTA RAJA",
+        "lat": 2.137177855409885,
+        "lng": 98.9612743893608,
+        "postal": 22452
+    },
+    "004": {
+        "name": "MUARA MANOMPAS",
+        "lat": 1.4329132985664805,
+        "lng": 98.94246905011201,
+        "postal": 22736
+    },
+    "006": {
+        "name": "PARDAMEAN",
+        "lat": 3.296739692075046,
+        "lng": 97.95437293325006,
+        "postal": 24673
+    },
+    "007": {
+        "name": "TERAPUNG RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MUARA HUTA RAJA",
+        "lat": 1.4241893427178391,
+        "lng": 98.98861488412889,
+        "postal": 22736
+    },
+    "009": {
+        "name": "MUARA AMPOLU",
+        "lat": 1.4189024317007282,
+        "lng": 98.90507227248307,
+        "postal": 22736
+    },
+    "010": {
+        "name": "SIMARLELAN",
+        "lat": 1.432996539326781,
+        "lng": 98.91864229258418,
+        "postal": 22736
+    }
+}

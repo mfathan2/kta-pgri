@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "BALODANO",
+        "lat": 1.0390534484545946,
+        "lng": 97.62837744142053,
+        "postal": 22855
+    },
+    "002": {
+        "name": "LEWUOGURU II",
+        "lat": 1.0129832794911973,
+        "lng": 97.63781627395139,
+        "postal": 22855
+    },
+    "003": {
+        "name": "SISARAHILI MA U",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SIHAREO III",
+        "lat": 1.0572099523809964,
+        "lng": 97.65601536290482,
+        "postal": 22855
+    },
+    "005": {
+        "name": "DEKHA",
+        "lat": 1.0700252555000502,
+        "lng": 97.66026503810008,
+        "postal": 22855
+    },
+    "006": {
+        "name": "LASARA SIWALUBANUA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TUHEMBERUA",
+        "lat": 1.0690053216296809,
+        "lng": 97.62097160648156,
+        "postal": 22855
+    },
+    "008": {
+        "name": "ATUALUO",
+        "lat": 1.0696201591429062,
+        "lng": 97.63014240400005,
+        "postal": 22855
+    },
+    "009": {
+        "name": "LEWA - LEWA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SIHAREO III BAWOSALOO BERUA",
+        "lat": 1.0542835993636908,
+        "lng": 97.64899557631826,
+        "postal": 22855
+    },
+    "011": {
+        "name": "SIHAREO III HILIBADALU",
+        "lat": 1.058163897684258,
+        "lng": 97.65915502415794,
+        "postal": 22855
+    }
+}

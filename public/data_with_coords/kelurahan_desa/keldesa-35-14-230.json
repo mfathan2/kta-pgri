@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "ROWO GEMPOL",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "GEJUG JATI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ALAS TLOGO",
+        "lat": -7.693948155977475,
+        "lng": 113.03048133894384,
+        "postal": 67186
+    },
+    "004": {
+        "name": "BALUNG ANYAR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BRANANG",
+        "lat": -7.686849864845112,
+        "lng": 112.99719331372913,
+        "postal": 67186
+    },
+    "006": {
+        "name": "TAMPUNG",
+        "lat": -7.677367048271382,
+        "lng": 112.78789879093345,
+        "postal": 67152
+    },
+    "007": {
+        "name": "TAMBAK LEKOK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "JATIREJO",
+        "lat": -7.780988167126081,
+        "lng": 110.08761821062474,
+        "postal": 54175
+    },
+    "009": {
+        "name": "PASINAN",
+        "lat": -7.672869601788913,
+        "lng": 113.01607349451949,
+        "postal": 67186
+    },
+    "010": {
+        "name": "WATES",
+        "lat": -5.1043979921078835,
+        "lng": 105.18800999187312,
+        "postal": 34160
+    },
+    "011": {
+        "name": "SEMEDUSARI",
+        "lat": -7.668311306261321,
+        "lng": 113.04580877723875,
+        "postal": 67186
+    }
+}

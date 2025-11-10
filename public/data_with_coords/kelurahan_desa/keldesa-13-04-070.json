@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "MUARO",
+        "lat": -0.6668033762075302,
+        "lng": 100.92847296560316,
+        "postal": 27554
+    },
+    "002": {
+        "name": "KANDANG BARU",
+        "lat": -0.719642072430721,
+        "lng": 100.94037591872315,
+        "postal": 27554
+    },
+    "003": {
+        "name": "PEMATANG PANJANG",
+        "lat": 3.262090416772049,
+        "lng": 99.40849275141998,
+        "postal": 21256
+    },
+    "004": {
+        "name": "SIJUNJUNG",
+        "lat": -0.7148033586076681,
+        "lng": 100.99232183027019,
+        "postal": 27554
+    },
+    "005": {
+        "name": "AIA ANGEK",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SOLOK AMBAH",
+        "lat": -0.7120458860224612,
+        "lng": 101.13303273832484,
+        "postal": 27554
+    },
+    "007": {
+        "name": "PARUH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MUARO SILOKEK",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DURIAN GADANG",
+        "lat": -0.5125020143230881,
+        "lng": 101.03704200783952,
+        "postal": 27554
+    }
+}

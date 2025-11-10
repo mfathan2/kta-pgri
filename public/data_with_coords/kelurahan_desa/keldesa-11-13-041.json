@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "TETINGI",
+        "lat": 3.8715689244736917,
+        "lng": 97.26584643168565,
+        "postal": 24653
+    },
+    "002": {
+        "name": "REMUKUT",
+        "lat": 4.1497654906726495,
+        "lng": 97.1473214593258,
+        "postal": 24654
+    },
+    "003": {
+        "name": "SENEREN",
+        "lat": 4.099377625283594,
+        "lng": 97.22473554773427,
+        "postal": 24654
+    },
+    "004": {
+        "name": "KENYARAN",
+        "lat": 4.159546323466041,
+        "lng": 97.19083806408561,
+        "postal": 24654
+    },
+    "005": {
+        "name": "ATU KAPUR",
+        "lat": 4.148334609624047,
+        "lng": 97.20476826690404,
+        "postal": 24654
+    },
+    "006": {
+        "name": "UNING KURNIA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SURI MUSARA",
+        "lat": 4.221095776784119,
+        "lng": 97.16765675588749,
+        "postal": 24654
+    },
+    "008": {
+        "name": "CANE BARU",
+        "lat": 4.186546636635955,
+        "lng": 97.21591397905723,
+        "postal": 24654
+    },
+    "009": {
+        "name": "AIH SELAH",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "ISE ISE",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PANTAN KOTA",
+        "lat": null,
+        "lng": null
+    }
+}

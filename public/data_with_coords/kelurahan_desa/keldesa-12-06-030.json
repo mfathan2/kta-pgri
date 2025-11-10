@@ -1,0 +1,205 @@
+{
+    "004": {
+        "name": "AEK BOLON JULU",
+        "lat": 2.2909474354552968,
+        "lng": 99.04599761637664,
+        "postal": 22312
+    },
+    "005": {
+        "name": "AEK BOLON JAE",
+        "lat": 2.298615267662858,
+        "lng": 99.06522785077696,
+        "postal": 22312
+    },
+    "006": {
+        "name": "SIBORUON",
+        "lat": 2.2957189115414254,
+        "lng": 99.08482742515369,
+        "postal": 22312
+    },
+    "007": {
+        "name": "HUTAGAOL PEATALUM",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BONAN DOLOK II",
+        "lat": 2.2845700300819605,
+        "lng": 99.11228472809908,
+        "postal": 22312
+    },
+    "009": {
+        "name": "HUTA NAMORA",
+        "lat": 2.571194532450049,
+        "lng": 98.72579870361157,
+        "postal": 22390
+    },
+    "010": {
+        "name": "HUTA DAME",
+        "lat": 2.300985392143727,
+        "lng": 99.1407439481303,
+        "postal": 22312
+    },
+    "011": {
+        "name": "BONAN DOLOK I",
+        "lat": 2.3074086504527958,
+        "lng": 99.11142140296995,
+        "postal": 22312
+    },
+    "012": {
+        "name": "BONAN DOLOK III",
+        "lat": 2.3120849134001986,
+        "lng": 99.12409812046748,
+        "postal": 22312
+    },
+    "013": {
+        "name": "SIBUNTUON",
+        "lat": 2.8508234183226313,
+        "lng": 98.83115600887102,
+        "postal": 21163
+    },
+    "014": {
+        "name": "LUMBAN GORAT",
+        "lat": 2.8411655014672603,
+        "lng": 99.08690642166403,
+        "postal": 21173
+    },
+    "015": {
+        "name": "SIANIPAR SIHAIL HAIL",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SILALAHI PAGAR BATU",
+        "lat": 2.31210123745349,
+        "lng": 99.044192972,
+        "postal": 22312
+    },
+    "017": {
+        "name": "HINALANG BAGASAN",
+        "lat": 2.326198763513917,
+        "lng": 99.05130298088577,
+        "postal": 22312
+    },
+    "018": {
+        "name": "SANGKAR NIHUTA",
+        "lat": 2.327412913992199,
+        "lng": 99.0562907321263,
+        "postal": 22312
+    },
+    "019": {
+        "name": "PARDEDE ONAN",
+        "lat": 2.327364561507173,
+        "lng": 99.06008190400168,
+        "postal": 22313
+    },
+    "020": {
+        "name": "NAPITUPULU BAGASAN",
+        "lat": 2.3355303229947553,
+        "lng": 99.0633232613616,
+        "postal": 22311
+    },
+    "021": {
+        "name": "BALIGE III",
+        "lat": 2.3235137801814463,
+        "lng": 99.06862382034521,
+        "postal": 22315
+    },
+    "022": {
+        "name": "BALIGE II",
+        "lat": 2.334392126775485,
+        "lng": 99.06961863448076,
+        "postal": 22316
+    },
+    "023": {
+        "name": "PAINDOAN",
+        "lat": 2.342938201916373,
+        "lng": 99.08019402285812,
+        "postal": 22312
+    },
+    "024": {
+        "name": "PARSURATAN",
+        "lat": 2.3140039223678293,
+        "lng": 99.08756341658477,
+        "postal": 22312
+    },
+    "025": {
+        "name": "HUTA BULU MEJAN",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "SARIBURAJA JANJI MARIA",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "BARU ARA",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "MATIO",
+        "lat": 2.3180332186099473,
+        "lng": 99.11097961818861,
+        "postal": 22312
+    },
+    "029": {
+        "name": "LUMBAN PEA",
+        "lat": 2.3525545557254492,
+        "lng": 99.10210627356685,
+        "postal": 22312
+    },
+    "030": {
+        "name": "LUMBAN GAOL",
+        "lat": 1.8352216842024585,
+        "lng": 99.05795460571808,
+        "postal": 22463
+    },
+    "031": {
+        "name": "SIBOLA HOTANGSAS",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "LUMBAN BUL BUL",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "BALIGE I",
+        "lat": 2.3306974004683036,
+        "lng": 99.07932914505567,
+        "postal": 22316
+    },
+    "034": {
+        "name": "LUMBAN DOLOK",
+        "lat": 1.8502687212136142,
+        "lng": 99.04044169960815,
+        "postal": 22463
+    },
+    "035": {
+        "name": "LONGAT",
+        "lat": 2.329574355808129,
+        "lng": 99.03239087854203,
+        "postal": 22312
+    },
+    "037": {
+        "name": "LUMBAN SILINTONG",
+        "lat": 2.1806239651030457,
+        "lng": 98.8674588894663,
+        "postal": 22458
+    },
+    "038": {
+        "name": "LUMBAN PEA TIMUR",
+        "lat": 2.357941937440643,
+        "lng": 99.11184077830912,
+        "postal": 22312
+    },
+    "039": {
+        "name": "TAMBUNAN SUNGE",
+        "lat": 2.3424374395846,
+        "lng": 99.09491804060852,
+        "postal": 22312
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "SUNGAI SIMBAR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KUALA SELAT",
+        "lat": 0.20922855340464142,
+        "lng": 103.75297830154602,
+        "postal": 29255
+    },
+    "003": {
+        "name": "PENJURU",
+        "lat": 0.2119067717792685,
+        "lng": 103.67729393870133,
+        "postal": 29255
+    },
+    "004": {
+        "name": "TAGARAJA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SARI MULYA",
+        "lat": 0.02231829789325253,
+        "lng": 102.15191358665051,
+        "postal": 28387
+    },
+    "006": {
+        "name": "AIR TAWAR",
+        "lat": 0.37674122704507346,
+        "lng": 103.5805307460138,
+        "postal": 29255
+    },
+    "007": {
+        "name": "TANJUNG RAJA",
+        "lat": 3.1894585,
+        "lng": 98.680968,
+        "postal": 20582
+    },
+    "008": {
+        "name": "SUNGAI TERITIP",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MAKMUR JAYA",
+        "lat": 3.6042936010541053,
+        "lng": 97.72688343272982,
+        "postal": 24663
+    },
+    "010": {
+        "name": "AMAL BAKTI",
+        "lat": 0.25374225264155664,
+        "lng": 103.64911610654724,
+        "postal": 29255
+    },
+    "011": {
+        "name": "BANDAR SRI GEMILANG",
+        "lat": 0.33887809682498826,
+        "lng": 103.6301189475372,
+        "postal": 29255
+    }
+}

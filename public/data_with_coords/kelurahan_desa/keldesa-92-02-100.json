@@ -1,0 +1,51 @@
+{
+    "001": {
+        "name": "KLASUGLEY",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KLAUBLE",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KLABLIM",
+        "lat": -0.9224749929321867,
+        "lng": 131.3229758279507,
+        "postal": 98417
+    },
+    "004": {
+        "name": "KLAWUMUK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KLAGANA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KLAGILWALA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MALAFLON",
+        "lat": -0.8929071,
+        "lng": 131.2643957,
+        "postal": 98446
+    },
+    "008": {
+        "name": "MAIBO",
+        "lat": -0.9409629771674645,
+        "lng": 131.28259198047482,
+        "postal": 98444
+    },
+    "009": {
+        "name": "KABANMOLO",
+        "lat": -0.8929071,
+        "lng": 131.2643957,
+        "postal": 98446
+    }
+}

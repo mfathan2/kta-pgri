@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "BALE",
+        "lat": 5.107753106678613,
+        "lng": 97.19910727271437,
+        "postal": 24370
+    },
+    "002": {
+        "name": "GUNTARANO",
+        "lat": -0.7645522955875526,
+        "lng": 119.89464060662813,
+        "postal": 94342
+    },
+    "003": {
+        "name": "NUPA BOMBA",
+        "lat": -0.7150338988497386,
+        "lng": 119.96132324086169,
+        "postal": 94342
+    },
+    "004": {
+        "name": "WOMBO",
+        "lat": -0.6753531830876722,
+        "lng": 119.91148785694841,
+        "postal": 94342
+    },
+    "005": {
+        "name": "WANI I",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "WANI II",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "WOMBO PANAU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "WOMBO KALONGGO",
+        "lat": -0.6692897360508694,
+        "lng": 119.9518822795492,
+        "postal": 94342
+    },
+    "009": {
+        "name": "WANI III",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "WANI LUMBUMPETIGO",
+        "lat": -0.6760816620544967,
+        "lng": 119.84814781092734,
+        "postal": 94342
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "001": {
+        "name": "DOLOK SARIBU BANGUN",
+        "lat": 3.1159244910328705,
+        "lng": 98.81261113468273,
+        "postal": 21157
+    },
+    "002": {
+        "name": "SIMANABUN",
+        "lat": 3.109162154609141,
+        "lng": 98.81666255090602,
+        "postal": 21157
+    },
+    "003": {
+        "name": "MARIAH BUTTU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PARDOMUAN TONGAH",
+        "lat": 3.1588994440633376,
+        "lng": 98.84376837443045,
+        "postal": 21157
+    },
+    "005": {
+        "name": "DOLOK MARAWA",
+        "lat": 3.1448226057123265,
+        "lng": 98.80581162689482,
+        "postal": 21157
+    },
+    "006": {
+        "name": "NEGERI DOLOK",
+        "lat": 2.7922960606667124,
+        "lng": 99.04878459375013,
+        "postal": 21173
+    },
+    "007": {
+        "name": "BANDAR NAGORI",
+        "lat": 3.2298803122636612,
+        "lng": 98.8790717103708,
+        "postal": 21157
+    },
+    "008": {
+        "name": "BANDAR MARUHUR",
+        "lat": 3.2295614167808226,
+        "lng": 98.90915261411931,
+        "postal": 21157
+    },
+    "009": {
+        "name": "SILAU PARIBUAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SILAU DUNIA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BUTTU BAYU",
+        "lat": 2.79523728153338,
+        "lng": 99.2048747934911,
+        "postal": 21178
+    },
+    "012": {
+        "name": "NAGORI TANI",
+        "lat": 3.189755583787162,
+        "lng": 98.8617342497423,
+        "postal": 21157
+    },
+    "013": {
+        "name": "BAH SARIMAH",
+        "lat": 3.2713125435362254,
+        "lng": 98.94829104400007,
+        "postal": 21157
+    },
+    "014": {
+        "name": "SINASIH",
+        "lat": 3.147236972906152,
+        "lng": 98.87358796372772,
+        "postal": 21157
+    },
+    "015": {
+        "name": "DAMAKITANG",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PARDOMUAN BANDAR",
+        "lat": 3.14406709772732,
+        "lng": 98.83544821584496,
+        "postal": 21157
+    }
+}

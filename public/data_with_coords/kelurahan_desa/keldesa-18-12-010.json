@@ -1,0 +1,75 @@
+{
+    "010": {
+        "name": "MARGA KENCANA",
+        "lat": -4.594800095022423,
+        "lng": 105.07702642616857,
+        "postal": 34791
+    },
+    "011": {
+        "name": "KAGUNGAN RATU",
+        "lat": -5.349472983228343,
+        "lng": 105.0942424938457,
+        "postal": 35353
+    },
+    "012": {
+        "name": "KARTA RAHARJA",
+        "lat": -4.624473892199956,
+        "lng": 105.04274089500007,
+        "postal": 34791
+    },
+    "013": {
+        "name": "WAY SIDO",
+        "lat": -4.608543627297575,
+        "lng": 105.02916850259528,
+        "postal": 34791
+    },
+    "014": {
+        "name": "KARTA SARI",
+        "lat": -4.587577832779433,
+        "lng": 105.00928593592144,
+        "postal": 34791
+    },
+    "015": {
+        "name": "KARTA",
+        "lat": -4.570878487496736,
+        "lng": 105.00845933693833,
+        "postal": 34791
+    },
+    "016": {
+        "name": "GUNUNG KATUN MALAY",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "GUNUNG KATUN TANJUNGAN",
+        "lat": -4.529633340571373,
+        "lng": 104.97067002228577,
+        "postal": 34791
+    },
+    "018": {
+        "name": "GEDUNG RATU",
+        "lat": -4.987035224060515,
+        "lng": 104.90310672166795,
+        "postal": 35513
+    },
+    "019": {
+        "name": "DESA PERSIAPAN KAGUNGAN RATU AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "DESA PERSIAPAN GADING KENCANA",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "DESA PERSIAPAN KARTA RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DESA PERSIAPAN KARTA TANJUNG SELAMAT",
+        "lat": null,
+        "lng": null
+    }
+}

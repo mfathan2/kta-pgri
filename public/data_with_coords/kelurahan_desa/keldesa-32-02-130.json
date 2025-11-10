@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "BANTARPANJANG",
+        "lat": -7.12653579044376,
+        "lng": 106.77840005896239,
+        "postal": 43171
+    },
+    "009": {
+        "name": "BOJONGTIPAR",
+        "lat": -7.059345042341663,
+        "lng": 106.86272077280395,
+        "postal": 43171
+    },
+    "010": {
+        "name": "CIJULANG",
+        "lat": -7.079003568538332,
+        "lng": 106.81356155896214,
+        "postal": 43171
+    },
+    "011": {
+        "name": "NANGERANG",
+        "lat": -7.119136864965264,
+        "lng": 106.81304113097046,
+        "postal": 43171
+    },
+    "012": {
+        "name": "BOJONG JENGKOL",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BANTAR AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "JAMPANG TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PANUMBANGAN",
+        "lat": -7.050038233572512,
+        "lng": 106.82104370552489,
+        "postal": 43171
+    },
+    "016": {
+        "name": "SINDANGRESMI",
+        "lat": -7.028649804878715,
+        "lng": 106.80937330776739,
+        "postal": 43171
+    },
+    "017": {
+        "name": "TANJUNGSARI",
+        "lat": 3.5516463080440714,
+        "lng": 98.62853813986555,
+        "postal": 20132
+    },
+    "018": {
+        "name": "PADABEUNGHAR",
+        "lat": -7.01702090303221,
+        "lng": 106.7715084896453,
+        "postal": 43171
+    }
+}

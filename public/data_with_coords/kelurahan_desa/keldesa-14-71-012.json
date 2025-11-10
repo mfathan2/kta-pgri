@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "TUAH MADANI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TUAH KARYA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SIALANG MUNGGU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SIDOMULYO BARAT",
+        "lat": 0.43996726981323664,
+        "lng": 101.41012201071435,
+        "postal": 28294
+    },
+    "005": {
+        "name": "AIR PUTIH",
+        "lat": 3.101658973911439,
+        "lng": 99.62730633300006,
+        "postal": 21264
+    }
+}

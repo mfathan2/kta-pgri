@@ -1,0 +1,275 @@
+{
+    "001": {
+        "name": "BLUEK ARAB",
+        "lat": 5.29702749907698,
+        "lng": 95.94680849284622,
+        "postal": 24172
+    },
+    "002": {
+        "name": "SIALET ALET",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MEE TANOH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PUUK",
+        "lat": 4.27151879713894,
+        "lng": 96.19171323902783,
+        "postal": 23681
+    },
+    "005": {
+        "name": "BALEE",
+        "lat": 4.187688970677571,
+        "lng": 96.22689086370781,
+        "postal": 23615
+    },
+    "006": {
+        "name": "MEUNJEE MESJID",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SUMBOE BUGA",
+        "lat": 5.295636731409881,
+        "lng": 95.95936961613117,
+        "postal": 24172
+    },
+    "008": {
+        "name": "RAMBAYAN KUPULA",
+        "lat": 5.295975895666714,
+        "lng": 95.96325285588892,
+        "postal": 24172
+    },
+    "009": {
+        "name": "RAMBAYAN LUENG",
+        "lat": 5.297757406550042,
+        "lng": 95.96660051030007,
+        "postal": 24172
+    },
+    "010": {
+        "name": "DAYAH BUBUE",
+        "lat": 5.30256195534005,
+        "lng": 95.96699244966007,
+        "postal": 24172
+    },
+    "011": {
+        "name": "TANJONG HAGU",
+        "lat": 5.305916763930283,
+        "lng": 95.96043869520938,
+        "postal": 24172
+    },
+    "012": {
+        "name": "DUA PAYA",
+        "lat": 5.306931129074125,
+        "lng": 95.96998362151862,
+        "postal": 24172
+    },
+    "013": {
+        "name": "MEE LAMPOIH SAKA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "LUENG GUCI RUMPONG",
+        "lat": 5.315021113280047,
+        "lng": 95.96807847100007,
+        "postal": 24172
+    },
+    "015": {
+        "name": "COT MULU",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "KUMBANG WAIDO",
+        "lat": 5.312350756825049,
+        "lng": 95.9811767433501,
+        "postal": 24172
+    },
+    "017": {
+        "name": "WAIDO",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "DAYAH SEUMIDEN",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "BLANG SEUPENG",
+        "lat": 5.322776163379358,
+        "lng": 95.96073796044836,
+        "postal": 24172
+    },
+    "020": {
+        "name": "DAYAH MUARA",
+        "lat": 5.334776191272777,
+        "lng": 95.92508233023639,
+        "postal": 24171
+    },
+    "021": {
+        "name": "MEULEUWEUK",
+        "lat": 5.3250921531982485,
+        "lng": 95.94837411049554,
+        "postal": 24172
+    },
+    "022": {
+        "name": "JIM",
+        "lat": 5.325366576730815,
+        "lng": 95.95250594292315,
+        "postal": 24172
+    },
+    "023": {
+        "name": "KABAT",
+        "lat": 5.327195357387149,
+        "lng": 95.95932213245167,
+        "postal": 24172
+    },
+    "024": {
+        "name": "LEUHOB",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "PEUNAYONG",
+        "lat": 5.325319583448322,
+        "lng": 95.96792922837939,
+        "postal": 24172
+    },
+    "026": {
+        "name": "MESJID GUCI RUMPONG",
+        "lat": 5.3199659137500515,
+        "lng": 95.97116486339293,
+        "postal": 24172
+    },
+    "027": {
+        "name": "MEE KRUKON",
+        "lat": 5.320402944371471,
+        "lng": 95.97948059631435,
+        "postal": 24172
+    },
+    "028": {
+        "name": "REUBA WAIDO",
+        "lat": 5.322351691851894,
+        "lng": 95.976722580926,
+        "postal": 24172
+    },
+    "029": {
+        "name": "CEMPALA KUNENG",
+        "lat": 5.3299655322500525,
+        "lng": 95.96699621928852,
+        "postal": 24172
+    },
+    "030": {
+        "name": "ULEE COT SEUPENG",
+        "lat": 5.330663353510253,
+        "lng": 95.95913245091843,
+        "postal": 24172
+    },
+    "031": {
+        "name": "SAWIET",
+        "lat": 5.328205729757192,
+        "lng": 95.95554427431435,
+        "postal": 24172
+    },
+    "032": {
+        "name": "ULEE TUTUE",
+        "lat": 5.329752621602991,
+        "lng": 95.95212707304418,
+        "postal": 24172
+    },
+    "033": {
+        "name": "KEUTAPANG",
+        "lat": 5.223507127172888,
+        "lng": 95.27564834066672,
+        "postal": 23354
+    },
+    "034": {
+        "name": "JURONG",
+        "lat": 5.309563710650843,
+        "lng": 95.96077125599211,
+        "postal": 24171
+    },
+    "035": {
+        "name": "RAYA KRUENG SEUMIDEN",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "KRUENG SEUMIDEN",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "SUKON KRUENG SEUMIDEN",
+        "lat": null,
+        "lng": null
+    },
+    "038": {
+        "name": "BLANG KRUENG SEUMIDEN",
+        "lat": null,
+        "lng": null
+    },
+    "039": {
+        "name": "KEUREUMBOK",
+        "lat": 5.317939617559369,
+        "lng": 96.01728477379665,
+        "postal": 24182
+    },
+    "040": {
+        "name": "MEE KRUENG SEUMIDEN",
+        "lat": null,
+        "lng": null
+    },
+    "041": {
+        "name": "BLANG RAYA",
+        "lat": 5.523759139863898,
+        "lng": 95.81868950753997,
+        "postal": 24153
+    },
+    "042": {
+        "name": "DAYAH TEUNGKU",
+        "lat": null,
+        "lng": null
+    },
+    "043": {
+        "name": "JURONG RAYA",
+        "lat": 5.332898402800045,
+        "lng": 95.97256507170003,
+        "postal": 24172
+    },
+    "044": {
+        "name": "BALEE RASTONG",
+        "lat": null,
+        "lng": null
+    },
+    "045": {
+        "name": "LUENG MESJID",
+        "lat": 5.342210666214336,
+        "lng": 95.96413666700003,
+        "postal": 24172
+    },
+    "046": {
+        "name": "TEUNGOH BAROH",
+        "lat": 5.348907324500046,
+        "lng": 95.96590433076672,
+        "postal": 24172
+    },
+    "047": {
+        "name": "MEE HAGU",
+        "lat": 5.344390915885763,
+        "lng": 95.97139269840005,
+        "postal": 24172
+    },
+    "048": {
+        "name": "DAYAH SUKON",
+        "lat": 5.348002575857193,
+        "lng": 95.97150473935721,
+        "postal": 24172
+    }
+}

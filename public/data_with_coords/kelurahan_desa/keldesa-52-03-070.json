@@ -1,0 +1,70 @@
+{
+    "001": {
+        "name": "DENGGEN",
+        "lat": -8.670244857032124,
+        "lng": 116.5138692646301,
+        "postal": 83618
+    },
+    "005": {
+        "name": "KELAYU JORONG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KEMBANG SARI",
+        "lat": -8.668347440977533,
+        "lng": 116.53378530190139,
+        "postal": 83618
+    },
+    "007": {
+        "name": "MAJIDI",
+        "lat": -8.659850821577225,
+        "lng": 116.52361803374545,
+        "postal": 83619
+    },
+    "008": {
+        "name": "RAKAM",
+        "lat": -8.656215380690343,
+        "lng": 116.51287839044848,
+        "postal": 83619
+    },
+    "009": {
+        "name": "PANCOR",
+        "lat": -6.952458532356166,
+        "lng": 113.33901497191087,
+        "postal": 69261
+    },
+    "010": {
+        "name": "SEKARTEJA",
+        "lat": -7.669014158241333,
+        "lng": 109.53926186500007,
+        "postal": 54363
+    },
+    "011": {
+        "name": "SANDUBAYA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KHUSUS KOTA SELONG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "KELAYU SELATAN",
+        "lat": -8.665034755938313,
+        "lng": 116.54973097278774,
+        "postal": 83613
+    },
+    "014": {
+        "name": "KELAYU UTARA",
+        "lat": -8.650174265986616,
+        "lng": 116.55744585698675,
+        "postal": 83619
+    },
+    "015": {
+        "name": "DENGGEN TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

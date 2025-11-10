@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran Keanggotaan PGRI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://app.sandbox.midtrans.com/snap/snap.js" data-client-key="SB-Mid-client-YOUR_CLIENT_KEY"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        },
+                        secondary: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.3s ease-out',
+                        'pulse-slow': 'pulse 3s infinite',
+                        'scale-in': 'scaleIn 0.3s ease-out',
+                        'shimmer': 'shimmer 2s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        scaleIn: {
+                            '0%': { transform: 'scale(0.9)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-1000px 0' },
+                            '100%': { backgroundPosition: '1000px 0' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="h-full bg-gradient-to-br from-blue-50 via-white to-indigo-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 transition-colors duration-300">
+    <!-- Header -->
+    <header class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md shadow-sm border-b border-gray-200/50 dark:border-gray-700/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <img src="https://placehold.co/40x40/3b82f6/ffffff?text=PGRI" alt="Logo PGRI" class="h-10 w-10 rounded-lg">
+                    <h1 class="ml-3 text-xl font-bold text-gray-900 dark:text-white">Portal Keanggotaan PGRI</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="darkModeToggle" class="p-2 rounded-lg text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                    <div class="relative">
+                        <button class="flex items-center text-sm rounded-full focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500" id="userMenuButton">
+                            <img class="h-8 w-8 rounded-full" src="https://placehold.co/40x40/64748b/ffffff?text=U" alt="User Avatar">
+                            <span class="ml-2 text-gray-700 dark:text-gray-300 font-medium">Budi Santoso</span>
+                            <i class="fas fa-chevron-down ml-1 text-gray-500 dark:text-gray-400 text-xs"></i>
+                        </button>
+                        <div id="userMenu" class="hidden origin-top-right absolute right-0 mt-2 w-48 rounded-md shadow-lg bg-white dark:bg-gray-800 ring-1 ring-black ring-opacity-5 divide-y divide-gray-100 dark:divide-gray-700 z-10">
+                            <div class="py-1">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Profil</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Pengaturan</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Keluar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex items-center justify-center p-4">
+        <div class="w-full max-w-5xl">
+            <!-- Payment Status Alert -->
+            <div id="paymentAlert" class="hidden fixed top-4 right-4 z-50 animate-slide-up">
+                <div class="bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg flex items-center">
+                    <i class="fas fa-check-circle mr-2"></i>
+                    <span>Pembayaran berhasil!</span>
+                </div>
+            </div>
+
+            <!-- Payment Card -->
+            <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl overflow-hidden animate-fade-in">
+                <div class="bg-gradient-to-r from-green-500 to-emerald-600 p-6 text-white">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h2 class="text-2xl font-bold mb-2">Pembayaran Keanggotaan</h2>
+                            <p class="opacity-90">Lengkapi pembayaran untuk aktivasi keanggotaan Anda</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-sm opacity-90">Total Pembayaran</p>
+                            <p class="text-3xl font-bold">Rp 25.000</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8">
+                    <!-- Progress Steps -->
+                    <div class="mb-8">
+                        <div class="flex items-center justify-between w-full">
+                            <div class="flex items-center">
+                                <div class="flex items-center text-green-600 dark:text-green-400">
+                                    <span class="flex items-center justify-center w-10 h-10 bg-green-600 dark:bg-green-500 rounded-full text-white font-bold">
+                                        <i class="fas fa-check"></i>
+                                    </span>
+                                    <span class="ml-2 font-medium">Data Lengkap</span>
+                                </div>
+                            </div>
+                            <div class="flex-1 h-1 bg-green-600 mx-2"></div>
+                            <div class="flex items-center">
+                                <div class="flex items-center text-primary-600 dark:text-primary-400">
+                                    <span class="flex items-center justify-center w-10 h-10 bg-primary-600 dark:bg-primary-500 rounded-full text-white font-bold animate-pulse">2</span>
+                                    <span class="ml-2 font-medium">Pembayaran</span>
+                                </div>
+                            </div>
+                            <div class="flex-1 h-1 bg-gray-300 dark:bg-gray-600 mx-2"></div>
+                            <div class="flex items-center">
+                                <div class="flex items-center text-gray-500 dark:text-gray-400">
+                                    <span class="flex items-center justify-center w-10 h-10 bg-gray-300 dark:bg-gray-600 rounded-full text-white font-bold">3</span>
+                                    <span class="ml-2 font-medium">Aktif</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Methods -->
+                    <div class="mb-8">
+                        <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Pilih Metode Pembayaran</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <!-- QRIS Payment -->
+                            <div class="payment-method border-2 border-primary-500 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-all animate-scale-in" data-method="qris">
+                                <div class="flex items-center justify-between mb-4">
+                                    <div class="flex items-center">
+                                        <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center mr-3">
+                                            <i class="fas fa-qrcode text-white text-xl"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-gray-900 dark:text-white">QRIS</h4>
+                                            <p class="text-sm text-gray-500 dark:text-gray-400">Scan dengan e-wallet</p>
+                                        </div>
+                                    </div>
+                                    <div class="w-6 h-6 rounded-full border-2 border-primary-500 bg-primary-500 flex items-center justify-center">
+                                        <i class="fas fa-check text-white text-xs"></i>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <img src="https://placehold.co/30x30/ffffff/000000?text=G" alt="Gopay" class="h-8 rounded">
+                                    <img src="https://placehold.co/30x30/ffffff/000000?text=O" alt="OVO" class="h-8 rounded">
+                                    <img src="https://placehold.co/30x30/ffffff/000000?text=D" alt="Dana" class="h-8 rounded">
+                                    <img src="https://placehold.co/30x30/ffffff/000000?text=S" alt="ShopeePay" class="h-8 rounded">
+                                    <span class="text-sm text-gray-500 dark:text-gray-400">+ lainnya</span>
+                                </div>
+                            </div>
+
+                            <!-- Bank Transfer -->
+                            <div class="payment-method border-2 border-gray-200 dark:border-gray-600 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-all hover:border-primary-500" data-method="transfer">
+                                <div class="flex items-center justify-between mb-4">
+                                    <div class="flex items-center">
+                                        <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-teal-600 rounded-lg flex items-center justify-center mr-3">
+                                            <i class="fas fa-university text-white text-xl"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-gray-900 dark:text-white">Transfer Bank</h4>
+                                            <p class="text-sm text-gray-500 dark:text-gray-400">Virtual Account</p>
+                                        </div>
+                                    </div>
+                                    <div class="w-6 h-6 rounded-full border-2 border-gray-300 dark:border-gray-600"></div>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <img src="https://placehold.co/30x30/ffffff/000000?text=BCA" alt="BCA" class="h-8 rounded">
+                                    <img src="https://placehold.co/30x30/ffffff/000000?text=M" alt="Mandiri" class="h-8 rounded">
+                                    <img src="https://placehold.co/30x30/ffffff/000000?text=BNI" alt="BNI" class="h-8 rounded">
+                                    <img src="https://placehold.co/30x30/ffffff/000000?text=BRI" alt="BRI" class="h-8 rounded">
+                                    <span class="text-sm text-gray-500 dark:text-gray-400">+ lainnya</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QR Code Section (Initially Hidden) -->
+                    <div id="qrisSection" class="hidden animate-scale-in">
+                        <div class="bg-gray-50 dark:bg-gray-700/50 rounded-xl p-6 mb-6">
+                            <div class="text-center mb-6">
+                                <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Scan QR Code Berikut</h4>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Gunakan aplikasi e-wallet untuk melakukan pembayaran</p>
+                            </div>
+
+                            <div class="flex justify-center mb-6">
+                                <div class="relative">
+                                    <div class="w-64 h-64 bg-white p-4 rounded-xl shadow-lg">
+                                        <img src="https://placehold.co/240x240/000000/ffffff?text=QR+CODE" alt="QR Code" class="w-full h-full">
+                                    </div>
+                                    <div class="absolute -bottom-2 -right-2 bg-green-500 text-white rounded-full p-2 animate-pulse">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">Nomor Referensi: <span class="font-mono font-semibold">PGRI-20230715-1234</span></p>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Berlaku hingga: <span id="expiryTime">15:45</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Payment Status -->
+                        <div class="bg-blue-50 dark:bg-blue-900/20 rounded-xl p-4 mb-6 border border-blue-200 dark:border-blue-800">
+                            <div class="flex items-center">
+                                <i class="fas fa-info-circle text-blue-600 dark:text-blue-400 mr-3"></i>
+                                <div>
+                                    <p class="text-sm font-medium text-blue-900 dark:text-blue-300">Menunggu Pembayaran</p>
+                                    <p class="text-xs text-blue-700 dark:text-blue-400">Sistem akan memperbarui status secara otomatis setelah pembayaran berhasil</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex justify-center space-x-4">
+                            <button id="checkPaymentBtn" class="px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-medium rounded-lg shadow hover:shadow-lg transition-all">
+                                <i class="fas fa-sync-alt mr-2"></i>
+                                Cek Status Pembayaran
+                            </button>
+                            <button id="cancelPaymentBtn" class="px-6 py-3 border border-gray-300 dark:border-gray-600 rounded-lg text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 transition-colors">
+                                <i class="fas fa-times mr-2"></i>
+                                Batalkan
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bank Transfer Section (Initially Hidden) -->
+                    <div id="transferSection" class="hidden animate-scale-in">
+                        <div class="bg-gray-50 dark:bg-gray-700/50 rounded-xl p-6 mb-6">
+                            <div class="text-center mb-6">
+                                <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Pilih Bank</h4>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Pilih bank untuk pembayaran via Virtual Account</p>
+                            </div>
+
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+                                <button class="bank-option p-4 border-2 border-gray-200 dark:border-gray-600 rounded-lg hover:border-primary-500 transition-colors">
+                                    <img src="https://placehold.co/60x30/ffffff/000000?text=BCA" alt="BCA" class="h-8 mx-auto mb-2">
+                                    <p class="text-sm font-medium">BCA Virtual Account</p>
+                                </button>
+                                <button class="bank-option p-4 border-2 border-gray-200 dark:border-gray-600 rounded-lg hover:border-primary-500 transition-colors">
+                                    <img src="https://placehold.co/60x30/ffffff/000000?text=Mandiri" alt="Mandiri" class="h-8 mx-auto mb-2">
+                                    <p class="text-sm font-medium">Mandiri Virtual Account</p>
+                                </button>
+                                <button class="bank-option p-4 border-2 border-gray-200 dark:border-gray-600 rounded-lg hover:border-primary-500 transition-colors">
+                                    <img src="https://placehold.co/60x30/ffffff/000000?text=BNI" alt="BNI" class="h-8 mx-auto mb-2">
+                                    <p class="text-sm font-medium">BNI Virtual Account</p>
+                                </button>
+                                <button class="bank-option p-4 border-2 border-gray-200 dark:border-gray-600 rounded-lg hover:border-primary-500 transition-colors">
+                                    <img src="https://placehold.co/60x30/ffffff/000000?text=BRI" alt="BRI" class="h-8 mx-auto mb-2">
+                                    <p class="text-sm font-medium">BRI Virtual Account</p>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Summary -->
+                    <div class="bg-gray-50 dark:bg-gray-700/50 rounded-xl p-6">
+                        <h4 class="font-semibold text-gray-900 dark:text-white mb-4">Detail Pembayaran</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600 dark:text-gray-400">Biaya Pendaftaran</span>
+                                <span class="font-medium text-gray-900 dark:text-white">Rp 25.000</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600 dark:text-gray-400">Biaya Admin</span>
+                                <span class="font-medium text-gray-900 dark:text-white">Rp 0</span>
+                            </div>
+                            <div class="border-t border-gray-200 dark:border-gray-600 pt-3">
+                                <div class="flex justify-between">
+                                    <span class="font-semibold text-gray-900 dark:text-white">Total Pembayaran</span>
+                                    <span class="font-bold text-lg text-primary-600 dark:text-primary-400">Rp 25.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Help Section -->
+            <div class="mt-8 bg-white dark:bg-gray-800 rounded-xl shadow-md p-6">
+                <div class="text-center">
+                    <h4 class="font-medium text-gray-900 dark:text-white mb-3">Butuh Bantuan?</h4>
+                    <div class="flex justify-center space-x-6">
+                        <a href="#" class="flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300">
+                            <i class="fas fa-phone mr-2"></i>
+                            <span>Hubungi Kami</span>
+                        </a>
+                        <a href="#" class="flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300">
+                            <i class="fas fa-comments mr-2"></i>
+                            <span>Live Chat</span>
+                        </a>
+                        <a href="#" class="flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300">
+                            <i class="fas fa-question-circle mr-2"></i>
+                            <span>FAQ</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md border-t border-gray-200/50 dark:border-gray-700/50 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex justify-between items-center">
+                <p class="text-sm text-gray-500 dark:text-gray-400">© 2023 Persatuan Guru Indonesia (PGRI). All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode toggle
+        document.getElementById('darkModeToggle').addEventListener('click', function() {
+            document.documentElement.classList.toggle('dark');
+            localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
+        });
+
+        // Check for saved dark mode preference
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.documentElement.classList.add('dark');
+        }
+
+        // User menu toggle
+        document.getElementById('userMenuButton').addEventListener('click', function() {
+            document.getElementById('userMenu').classList.toggle('hidden');
+        });
+
+        // Close user menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const userMenu = document.getElementById('userMenu');
+            const userMenuButton = document.getElementById('userMenuButton');
+
+            if (!userMenuButton.contains(event.target) && !userMenu.contains(event.target)) {
+                userMenu.classList.add('hidden');
+            }
+        });
+
+        // Payment method selection
+        const paymentMethods = document.querySelectorAll('.payment-method');
+        const qrisSection = document.getElementById('qrisSection');
+        const transferSection = document.getElementById('transferSection');
+
+        paymentMethods.forEach(method => {
+            method.addEventListener('click', function() {
+                // Remove active state from all methods
+                paymentMethods.forEach(m => {
+                    m.classList.remove('border-primary-500');
+                    m.classList.add('border-gray-200', 'dark:border-gray-600');
+                    const checkIcon = m.querySelector('.fa-check');
+                    if (checkIcon) {
+                        checkIcon.parentElement.classList.add('hidden');
+                    }
+                });
+
+                // Add active state to selected method
+                this.classList.remove('border-gray-200', 'dark:border-gray-600');
+                this.classList.add('border-primary-500');
+                const checkIcon = this.querySelector('.fa-check');
+                if (checkIcon) {
+                    checkIcon.parentElement.classList.remove('hidden');
+                }
+
+                // Show appropriate payment section
+                const selectedMethod = this.dataset.method;
+                if (selectedMethod === 'qris') {
+                    qrisSection.classList.remove('hidden');
+                    transferSection.classList.add('hidden');
+                    startCountdown();
+                } else if (selectedMethod === 'transfer') {
+                    transferSection.classList.remove('hidden');
+                    qrisSection.classList.add('hidden');
+                }
+            });
+        });
+
+        // Bank selection
+        const bankOptions = document.querySelectorAll('.bank-option');
+        bankOptions.forEach(bank => {
+            bank.addEventListener('click', function() {
+                bankOptions.forEach(b => {
+                    b.classList.remove('border-primary-500', 'bg-primary-50', 'dark:bg-primary-900/20');
+                    b.classList.add('border-gray-200', 'dark:border-gray-600');
+                });
+                this.classList.remove('border-gray-200', 'dark:border-gray-600');
+                this.classList.add('border-primary-500', 'bg-primary-50', 'dark:bg-primary-900/20');
+            });
+        });
+
+        // Countdown timer for QR code
+        let countdownInterval;
+        function startCountdown() {
+            let minutes = 15;
+            let seconds = 0;
+            const expiryTimeElement = document.getElementById('expiryTime');
+
+            clearInterval(countdownInterval);
+            countdownInterval = setInterval(() => {
+                if (seconds === 0) {
+                    if (minutes === 0) {
+                        clearInterval(countdownInterval);
+                        expiryTimeElement.textContent = 'Kadaluarsa';
+                        expiryTimeElement.classList.add('text-red-500');
+                        return;
+                    }
+                    minutes--;
+                    seconds = 59;
+                } else {
+                    seconds--;
+                }
+
+                const formattedMinutes = minutes.toString().padStart(2, '0');
+                const formattedSeconds = seconds.toString().padStart(2, '0');
+                expiryTimeElement.textContent = `${formattedMinutes}:${formattedSeconds}`;
+            }, 1000);
+        }
+
+        // Check payment status
+        document.getElementById('checkPaymentBtn').addEventListener('click', function() {
+            const btn = this;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Mengecek...';
+
+            // Simulate payment check
+            setTimeout(() => {
+                // Simulate successful payment
+                showPaymentSuccess();
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fas fa-sync-alt mr-2"></i>Cek Status Pembayaran';
+            }, 2000);
+        });
+
+        // Cancel payment
+        document.getElementById('cancelPaymentBtn').addEventListener('click', function() {
+            if (confirm('Apakah Anda yakin ingin membatalkan pembayaran?')) {
+                // Reset payment method selection
+                paymentMethods.forEach(m => {
+                    m.classList.remove('border-primary-500');
+                    m.classList.add('border-gray-200', 'dark:border-gray-600');
+                    const checkIcon = m.querySelector('.fa-check');
+                    if (checkIcon) {
+                        checkIcon.parentElement.classList.add('hidden');
+                    }
+                });
+                qrisSection.classList.add('hidden');
+                transferSection.classList.add('hidden');
+                clearInterval(countdownInterval);
+            }
+        });
+
+        // Show payment success
+        function showPaymentSuccess() {
+            const alert = document.getElementById('paymentAlert');
+            alert.classList.remove('hidden');
+
+            // Update payment status
+            const paymentStatus = document.querySelector('.bg-blue-50');
+            if (paymentStatus) {
+                paymentStatus.classList.remove('bg-blue-50', 'dark:bg-blue-900/20', 'border-blue-200', 'dark:border-blue-800');
+                paymentStatus.classList.add('bg-green-50', 'dark:bg-green-900/20', 'border-green-200', 'dark:border-green-800');
+                paymentStatus.innerHTML = `
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-green-600 dark:text-green-400 mr-3"></i>
+                        <div>
+                            <p class="text-sm font-medium text-green-900 dark:text-green-300">Pembayaran Berhasil</p>
+                            <p class="text-xs text-green-700 dark:text-green-400">Keanggotaan Anda akan segera diaktifkan</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Hide QR code after success
+            setTimeout(() => {
+                qrisSection.classList.add('hidden');
+                alert.classList.add('hidden');
+                // Redirect to dashboard after successful payment
+                // window.location.href = 'dashboard-aktif.html';
+            }, 3000);
+        }
+
+        // Midtrans Snap integration (simulated)
+        function payWithMidtrans() {
+            // In production, this would call your backend to get token
+            const token = 'YOUR_MIDTRANS_SNAP_TOKEN';
+
+            window.snap.pay(token, {
+                onSuccess: function(result) {
+                    showPaymentSuccess();
+                },
+                onPending: function(result) {
+                    console.log('pending', result);
+                },
+                onError: function(result) {
+                    console.log('error', result);
+                },
+                onClose: function() {
+                    console.log('customer closed the popup without finishing the payment');
+                }
+            });
+        }
+    </script>
+</body>
+</html>

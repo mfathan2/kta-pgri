@@ -1,0 +1,24 @@
+{
+    "002": {
+        "name": "LANGGINI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BANGKINANG",
+        "lat": 0.32944799004171443,
+        "lng": 101.0326933444219,
+        "postal": 28411
+    },
+    "013": {
+        "name": "KUMANTAN",
+        "lat": 0.34416875820004406,
+        "lng": 101.0381454230762,
+        "postal": 28411
+    },
+    "014": {
+        "name": "RIDAN PERMAI",
+        "lat": null,
+        "lng": null
+    }
+}

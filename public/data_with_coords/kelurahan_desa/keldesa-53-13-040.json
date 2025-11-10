@@ -1,0 +1,180 @@
+{
+    "009": {
+        "name": "TAL",
+        "lat": -8.77887509918823,
+        "lng": 120.40059207867577,
+        "postal": 86561
+    },
+    "010": {
+        "name": "PAKA",
+        "lat": -8.77726402808951,
+        "lng": 120.41369016285834,
+        "postal": 86561
+    },
+    "011": {
+        "name": "LEGU",
+        "lat": -8.802554877661768,
+        "lng": 120.43678422847279,
+        "postal": 86561
+    },
+    "012": {
+        "name": "LANGGO",
+        "lat": -8.783881645574429,
+        "lng": 120.47199695915444,
+        "postal": 86561
+    },
+    "013": {
+        "name": "TADO",
+        "lat": -8.779991440381702,
+        "lng": 120.48741788097895,
+        "postal": 86561
+    },
+    "014": {
+        "name": "KOAK",
+        "lat": -8.774780406243696,
+        "lng": 120.49917376138825,
+        "postal": 86561
+    },
+    "015": {
+        "name": "LUNGAR",
+        "lat": -8.705420726094045,
+        "lng": 120.46955634329214,
+        "postal": 86561
+    },
+    "016": {
+        "name": "GOLO MUNTAS",
+        "lat": -8.759915258707972,
+        "lng": 120.44741974881096,
+        "postal": 86561
+    },
+    "017": {
+        "name": "GARA",
+        "lat": -8.75932140086055,
+        "lng": 120.43607385529766,
+        "postal": 86561
+    },
+    "018": {
+        "name": "WAE AJANG",
+        "lat": -8.743055660226945,
+        "lng": 120.43206320105928,
+        "postal": 86561
+    },
+    "019": {
+        "name": "WEWO",
+        "lat": -8.722410172262396,
+        "lng": 120.42707401331897,
+        "postal": 86561
+    },
+    "020": {
+        "name": "MOCOK",
+        "lat": -8.720584352332855,
+        "lng": 120.48703904660813,
+        "postal": 86561
+    },
+    "021": {
+        "name": "UMUNG",
+        "lat": -8.69133862980539,
+        "lng": 120.43430608133264,
+        "postal": 86561
+    },
+    "022": {
+        "name": "PONGGEOK",
+        "lat": -8.724433792339571,
+        "lng": 120.41077016286798,
+        "postal": 86561
+    },
+    "028": {
+        "name": "PAPANG",
+        "lat": -8.72287024058429,
+        "lng": 120.40037304017396,
+        "postal": 86561
+    },
+    "029": {
+        "name": "PONGKOR",
+        "lat": -8.688899837162653,
+        "lng": 120.40847419282535,
+        "postal": 86561
+    },
+    "034": {
+        "name": "NGKAER",
+        "lat": -8.672814194920162,
+        "lng": 120.39874365404529,
+        "postal": 86561
+    },
+    "035": {
+        "name": "GOLO LAMBO",
+        "lat": -8.660995257920424,
+        "lng": 120.39238937008959,
+        "postal": 86561
+    },
+    "036": {
+        "name": "JAONG",
+        "lat": -8.645725777650746,
+        "lng": 120.38176387093178,
+        "postal": 86561
+    },
+    "037": {
+        "name": "ITENG",
+        "lat": -8.806991725863591,
+        "lng": 120.42260914185961,
+        "postal": 86561
+    },
+    "038": {
+        "name": "SATAR LOUNG",
+        "lat": -8.797979876738763,
+        "lng": 120.45691336720404,
+        "postal": 86561
+    },
+    "039": {
+        "name": "ULU BELANG",
+        "lat": -8.680163838918396,
+        "lng": 120.42674149882141,
+        "postal": 86561
+    },
+    "040": {
+        "name": "LOLANG",
+        "lat": -8.635450418291091,
+        "lng": 120.37118839867095,
+        "postal": 86561
+    },
+    "041": {
+        "name": "DESA PERSIAPAN ULU NGALI",
+        "lat": null,
+        "lng": null
+    },
+    "042": {
+        "name": "DESA PERSIAPAN NANGA WOJA",
+        "lat": null,
+        "lng": null
+    },
+    "043": {
+        "name": "DESA PERSIAPAN SATAR LOLENG",
+        "lat": null,
+        "lng": null
+    },
+    "044": {
+        "name": "DESA PERSIAPAN BANGKA REDENG",
+        "lat": null,
+        "lng": null
+    },
+    "045": {
+        "name": "DESA PERSIAPAN ULU KOAK",
+        "lat": null,
+        "lng": null
+    },
+    "046": {
+        "name": "DESA PERSIAPAN PONG MELENG",
+        "lat": null,
+        "lng": null
+    },
+    "047": {
+        "name": "DESA PERSIAPAN KACA",
+        "lat": null,
+        "lng": null
+    },
+    "048": {
+        "name": "DESA PERSIAPAN BANGKA GONGGOR",
+        "lat": null,
+        "lng": null
+    }
+}

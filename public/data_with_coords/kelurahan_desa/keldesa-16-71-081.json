@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "SRIJAYA",
+        "lat": -3.9986862940434293,
+        "lng": 104.77117339421744,
+        "postal": 32383
+    },
+    "002": {
+        "name": "KARYABARU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TALANGKELAPA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "ALANG-ALANG LEBAR",
+        "lat": -2.9209361493387953,
+        "lng": 104.68572036755374,
+        "postal": 30154
+    }
+}

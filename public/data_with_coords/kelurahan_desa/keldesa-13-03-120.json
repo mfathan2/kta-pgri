@@ -1,0 +1,51 @@
+{
+    "001": {
+        "name": "KATIALO",
+        "lat": -0.6942956854210061,
+        "lng": 100.67757975042113,
+        "postal": 27355
+    },
+    "002": {
+        "name": "TANJUANG BALIK",
+        "lat": 0.16021987066861745,
+        "lng": 100.7944358537029,
+        "postal": 26272
+    },
+    "003": {
+        "name": "PANINJAUAN",
+        "lat": -0.6858348919081152,
+        "lng": 100.65772899621442,
+        "postal": 27355
+    },
+    "004": {
+        "name": "LABUAH PANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SULIK AIA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PASILIHAN",
+        "lat": -0.5577302970350392,
+        "lng": 100.67081894892993,
+        "postal": 27355
+    },
+    "007": {
+        "name": "BUKIK KANDUANG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KUNCIA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SIBERAMBANG",
+        "lat": null,
+        "lng": null
+    }
+}

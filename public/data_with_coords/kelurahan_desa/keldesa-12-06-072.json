@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "NARUMONDA V",
+        "lat": 2.4190859735304824,
+        "lng": 99.16042796215223,
+        "postal": 22384
+    },
+    "002": {
+        "name": "NARUMONDA VI",
+        "lat": 2.4163623038148625,
+        "lng": 99.1804294660741,
+        "postal": 22384
+    },
+    "003": {
+        "name": "NARUMONDA VII",
+        "lat": 2.413496704850046,
+        "lng": 99.18750734798341,
+        "postal": 22384
+    },
+    "004": {
+        "name": "NARUMONDA VIII",
+        "lat": 2.414268142593185,
+        "lng": 99.19671878880888,
+        "postal": 22384
+    },
+    "005": {
+        "name": "SIANTAR SITIOTIO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "NARUMONDA I",
+        "lat": 2.432163873506019,
+        "lng": 99.18227312876576,
+        "postal": 22384
+    },
+    "007": {
+        "name": "NARUMONDA II",
+        "lat": 2.428048495666714,
+        "lng": 99.17516867364768,
+        "postal": 22384
+    },
+    "008": {
+        "name": "NARUMONDA III",
+        "lat": 2.432378816559681,
+        "lng": 99.17177129766976,
+        "postal": 22384
+    },
+    "009": {
+        "name": "NARUMONDA IV",
+        "lat": 2.428189598383028,
+        "lng": 99.1642712996384,
+        "postal": 22384
+    },
+    "010": {
+        "name": "SIANTAR TONGA TONGA II",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SIANTAR DANGSINA",
+        "lat": 2.4225204425619946,
+        "lng": 99.20262956677882,
+        "postal": 22384
+    },
+    "012": {
+        "name": "SIANTAR TONGA TONGA I",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SIANTAR SIGORDANG",
+        "lat": 2.449064862631625,
+        "lng": 99.22962777016846,
+        "postal": 22384
+    },
+    "014": {
+        "name": "SIANTAR TONGA TONGA III",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "LAWA LAWA LUO IDANOTAE",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "DAO-DAO ZANUWO IDANOTAE",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "FANEDANU",
+        "lat": 0.8323323225678454,
+        "lng": 97.89360408048317,
+        "postal": 22874
+    },
+    "004": {
+        "name": "FANEDANU SIBOHOU",
+        "lat": 0.9284613997073665,
+        "lng": 97.77972183687812,
+        "postal": 22877
+    },
+    "005": {
+        "name": "LOLOZUKHU",
+        "lat": 0.919786,
+        "lng": 97.770824,
+        "postal": 22877
+    },
+    "006": {
+        "name": "DAMAI",
+        "lat": 0.8844760325455061,
+        "lng": 97.77870300918187,
+        "postal": 22877
+    },
+    "007": {
+        "name": "SISIWA EWALI",
+        "lat": 0.9006969548750483,
+        "lng": 97.75747078043756,
+        "postal": 22877
+    },
+    "008": {
+        "name": "SILIMA BANUA",
+        "lat": 0.8147960181379795,
+        "lng": 97.87610267986211,
+        "postal": 22874
+    },
+    "009": {
+        "name": "SINDROLO",
+        "lat": 0.911275,
+        "lng": 97.7714695,
+        "postal": 22877
+    },
+    "010": {
+        "name": "SISARAHILI EWO",
+        "lat": 0.8936661378000508,
+        "lng": 97.81292392290005,
+        "postal": 22877
+    },
+    "011": {
+        "name": "HILIALO OA",
+        "lat": null,
+        "lng": null
+    }
+}

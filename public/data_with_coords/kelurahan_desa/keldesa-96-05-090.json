@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "KADIYAI",
+        "lat": -3.863895042912995,
+        "lng": 136.2608805986958,
+        "postal": 98722
+    },
+    "002": {
+        "name": "OKAITADI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ITOKA",
+        "lat": -3.7531215551234105,
+        "lng": 136.1271938232099,
+        "postal": 98722
+    },
+    "004": {
+        "name": "DIGIUGI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "GEKEITAGO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KITO",
+        "lat": -3.8202219199244816,
+        "lng": 136.24999990981138,
+        "postal": 98722
+    },
+    "007": {
+        "name": "UWODEGE",
+        "lat": -3.845728788026982,
+        "lng": 136.26483133983794,
+        "postal": 98722
+    },
+    "008": {
+        "name": "DIGIYO TUMATAIDA",
+        "lat": null,
+        "lng": null
+    }
+}

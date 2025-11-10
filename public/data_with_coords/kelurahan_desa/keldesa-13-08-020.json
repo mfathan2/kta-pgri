@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "MUNGO",
+        "lat": -0.26171865491512053,
+        "lng": 100.69848132381493,
+        "postal": 26261
+    },
+    "002": {
+        "name": "ANDALEH",
+        "lat": -0.4398353049729234,
+        "lng": 100.4411345878379,
+        "postal": 27265
+    },
+    "003": {
+        "name": "SUNGAI KAMUYANG",
+        "lat": -0.2740458967562027,
+        "lng": 100.67641184012723,
+        "postal": 26261
+    },
+    "004": {
+        "name": "TANJUANG HARO SIKABU-KABU PADANG PANJANG",
+        "lat": null,
+        "lng": null
+    }
+}

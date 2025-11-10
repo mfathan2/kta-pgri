@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "GENDANG TIMBURU",
+        "lat": -2.603582406837981,
+        "lng": 115.93188400150014,
+        "postal": 72167
+    },
+    "004": {
+        "name": "MANUNGGUL LAMA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MANUNGGUL BARU",
+        "lat": -2.5334289061509607,
+        "lng": 116.21765381841946,
+        "postal": 72167
+    },
+    "006": {
+        "name": "RANTAU BUDHA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "RANTAU JAYA",
+        "lat": -1.1351795168147705,
+        "lng": 104.13255828781487,
+        "postal": 36772
+    },
+    "008": {
+        "name": "TEROMBONG SARI",
+        "lat": -2.4903793858946894,
+        "lng": 116.1179544533685,
+        "postal": 72167
+    },
+    "009": {
+        "name": "BULUH KUNING",
+        "lat": -0.05542618288566733,
+        "lng": 111.17044114600006,
+        "postal": 78662
+    }
+}

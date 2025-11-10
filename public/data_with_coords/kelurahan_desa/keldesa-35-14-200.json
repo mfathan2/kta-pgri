@@ -1,0 +1,90 @@
+{
+    "001": {
+        "name": "SADENG REJO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PANDAN REJO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KETEGAN",
+        "lat": -7.710189115056401,
+        "lng": 112.95311683380648,
+        "postal": 67181
+    },
+    "004": {
+        "name": "TOYANING",
+        "lat": -7.702476333349269,
+        "lng": 112.96205668093154,
+        "postal": 67181
+    },
+    "005": {
+        "name": "ARJOSARI",
+        "lat": -7.652067246372041,
+        "lng": 109.55038744476747,
+        "postal": 54363
+    },
+    "006": {
+        "name": "KEMANTREN REJO",
+        "lat": -7.68923911101329,
+        "lng": 112.97411052372668,
+        "postal": 67181
+    },
+    "007": {
+        "name": "SEGORO PURO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PATUGURAN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "REJOSOLOR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KAWIS REJO",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "REJOSO KIDUL",
+        "lat": -7.690629531971703,
+        "lng": 112.93804448324867,
+        "postal": 67181
+    },
+    "012": {
+        "name": "KEDUNG BAKO",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MANIK REJO",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KARANG PANDAN",
+        "lat": -2.139024697903179,
+        "lng": 101.53251908925813,
+        "postal": 37176
+    },
+    "015": {
+        "name": "SAMBIREJO",
+        "lat": -3.45674344766538,
+        "lng": 102.62358657308182,
+        "postal": 39153
+    },
+    "016": {
+        "name": "JARANGAN",
+        "lat": -7.649865641837336,
+        "lng": 112.94858246222255,
+        "postal": 67181
+    }
+}

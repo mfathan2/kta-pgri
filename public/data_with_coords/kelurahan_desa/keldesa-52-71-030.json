@@ -1,0 +1,61 @@
+{
+    "004": {
+        "name": "CAKRANEGARA SELATAN",
+        "lat": -8.594078784072114,
+        "lng": 116.1344211456083,
+        "postal": 83239
+    },
+    "005": {
+        "name": "CAKRANEGARA BARAT",
+        "lat": -8.584002142694075,
+        "lng": 116.12399363178828,
+        "postal": 83239
+    },
+    "006": {
+        "name": "CAKRANEGARA TIMUR",
+        "lat": -8.591505739176428,
+        "lng": 116.13516800767658,
+        "postal": 83239
+    },
+    "007": {
+        "name": "CAKRANEGARA UTARA",
+        "lat": -8.580736042289429,
+        "lng": 116.13414489609657,
+        "postal": 83239
+    },
+    "009": {
+        "name": "SAYANG SAYANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "CAKRANEGARA SELATAN BARU",
+        "lat": -8.597654465700739,
+        "lng": 116.13621695285826,
+        "postal": 83239
+    },
+    "011": {
+        "name": "CILINAYA",
+        "lat": -8.59507908438705,
+        "lng": 116.12039681866129,
+        "postal": 83238
+    },
+    "012": {
+        "name": "SAPTA MARGA",
+        "lat": 4.394312422985558,
+        "lng": 98.0851003435363,
+        "postal": 24471
+    },
+    "013": {
+        "name": "MAYURA",
+        "lat": -8.58677811980865,
+        "lng": 116.13781143363482,
+        "postal": 83238
+    },
+    "014": {
+        "name": "KARANG TALIWANG",
+        "lat": -8.577770582059477,
+        "lng": 116.12806237958345,
+        "postal": 83238
+    }
+}

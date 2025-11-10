@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "SKAMTO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "UPT ARSO XIII \/ NARAMBEN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "UPT ARSO XIV \/ WULUKUBUN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "UPT ARSO V \/ WIYANTRI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "UPT ARSO IV \/ ARSOPURA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "UPT ARSO III \/ JAIFURI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "UPT ARSO IX \/ INTAIMILYAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "UPT ARSO XII \/ TRAIMILYAN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "WALMA",
+        "lat": -2.868124728970396,
+        "lng": 140.64143168233508,
+        "postal": 99469
+    },
+    "010": {
+        "name": "GUDANG GARAM",
+        "lat": 3.2662438827373355,
+        "lng": 98.89973294799162,
+        "postal": 20984
+    },
+    "011": {
+        "name": "SAEFEN 4.2",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "ALANG-ALANG RAYA",
+        "lat": -2.8535735,
+        "lng": 140.5524305,
+        "postal": 99469
+    }
+}

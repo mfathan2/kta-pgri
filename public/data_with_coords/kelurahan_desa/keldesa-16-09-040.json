@@ -1,0 +1,111 @@
+{
+    "001": {
+        "name": "PANDAN JAYA",
+        "lat": -1.19257750152627,
+        "lng": 103.71892758173689,
+        "postal": 36764
+    },
+    "002": {
+        "name": "RIANG BANDUNG",
+        "lat": -4.106071130249951,
+        "lng": 104.46882194409385,
+        "postal": 32366
+    },
+    "003": {
+        "name": "KARANG NEGARA",
+        "lat": -4.105253866076875,
+        "lng": 104.42988302355135,
+        "postal": 32366
+    },
+    "012": {
+        "name": "SUKANEGARA",
+        "lat": -3.805245,
+        "lng": 103.5205025,
+        "postal": 31419
+    },
+    "013": {
+        "name": "JATI MULYO II",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SRI MULYO",
+        "lat": -3.1275855217293076,
+        "lng": 102.89166983193581,
+        "postal": 30771
+    },
+    "015": {
+        "name": "RASUAN BARU",
+        "lat": -4.0427710716799545,
+        "lng": 104.48159515724006,
+        "postal": 32366
+    },
+    "016": {
+        "name": "KERTANEGARA",
+        "lat": -6.448608963494993,
+        "lng": 107.92074860041345,
+        "postal": 45266
+    },
+    "018": {
+        "name": "KOTA NEGARA",
+        "lat": -3.788158475559952,
+        "lng": 103.54614275494005,
+        "postal": 31414
+    },
+    "019": {
+        "name": "PANDAN AGUNG",
+        "lat": -4.032766056434163,
+        "lng": 104.49687426864482,
+        "postal": 32366
+    },
+    "020": {
+        "name": "MARGO TANI",
+        "lat": -4.052208558678523,
+        "lng": 104.51435940785719,
+        "postal": 32366
+    },
+    "021": {
+        "name": "BANBAN REJO",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "RIANG BANDUNG ILIR",
+        "lat": -4.094646233078901,
+        "lng": 104.48052346243425,
+        "postal": 32366
+    },
+    "023": {
+        "name": "DADI MULYO",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "SRI KENCANA",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "MARGOTANI II",
+        "lat": -4.034306875137884,
+        "lng": 104.51619222277593,
+        "postal": 32366
+    },
+    "026": {
+        "name": "KOTANEGARA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "TALANG GIRING",
+        "lat": -4.072577175452508,
+        "lng": 104.45514006369349,
+        "postal": 32366
+    },
+    "028": {
+        "name": "KALIREJO",
+        "lat": -4.0614735,
+        "lng": 104.509747,
+        "postal": 32366
+    }
+}

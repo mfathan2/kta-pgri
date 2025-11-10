@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "BAHAGIA",
+        "lat": 3.47485560792429,
+        "lng": 97.82346196215157,
+        "postal": 24665
+    },
+    "002": {
+        "name": "KEBALEN",
+        "lat": -6.191470328396618,
+        "lng": 107.03620379598499,
+        "postal": 17610
+    },
+    "003": {
+        "name": "BABELAN KOTA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KEDUNGPENGAWAS",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEDUNGJAYA",
+        "lat": -6.702729559923564,
+        "lng": 108.54236017347232,
+        "postal": 45153
+    },
+    "006": {
+        "name": "BUNIBAKTI",
+        "lat": -6.111069508953527,
+        "lng": 107.03399735224288,
+        "postal": 17610
+    },
+    "007": {
+        "name": "MUARABAKTI",
+        "lat": -6.110416883061736,
+        "lng": 107.05283110125151,
+        "postal": 17610
+    },
+    "008": {
+        "name": "PANTAI HURIP",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "HURIPJAYA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,78 @@
+{
+    "001": {
+        "name": "GUNTUNG",
+        "lat": 3.2218002959257226,
+        "lng": 99.60657230535145,
+        "postal": 21253
+    },
+    "002": {
+        "name": "PEMATANG PANJANG",
+        "lat": 3.262090416772049,
+        "lng": 99.40849275141998,
+        "postal": 21256
+    },
+    "003": {
+        "name": "BULAN BULAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PERUPUK",
+        "lat": 4.282995167246254,
+        "lng": 97.95312772942428,
+        "postal": 24478
+    },
+    "005": {
+        "name": "GAMBUS LAUT",
+        "lat": 3.2971675,
+        "lng": 99.478516,
+        "postal": 21255
+    },
+    "006": {
+        "name": "LUBUK CUIK",
+        "lat": 3.280528,
+        "lng": 99.4479635,
+        "postal": 21255
+    },
+    "007": {
+        "name": "PERKEBUNAN TANAH ITAM ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BARUNG-BARUNG",
+        "lat": 3.2539674,
+        "lng": 99.4991478,
+        "postal": 21255
+    },
+    "009": {
+        "name": "PASIR PERMIT",
+        "lat": 3.2491916,
+        "lng": 99.5016088,
+        "postal": 21255
+    },
+    "010": {
+        "name": "TITI PUTIH",
+        "lat": 3.1792032,
+        "lng": 99.4120861,
+        "postal": 21255
+    },
+    "011": {
+        "name": "GUNUNG BANDUNG",
+        "lat": 3.2550181,
+        "lng": 99.4687546,
+        "postal": 21255
+    },
+    "012": {
+        "name": "TITI MERAH",
+        "lat": 3.2634627,
+        "lng": 99.4623553,
+        "postal": 21255
+    },
+    "013": {
+        "name": "PEMATANG TENGAH",
+        "lat": 3.9022234032857637,
+        "lng": 98.40630087078577,
+        "postal": 20853
+    }
+}

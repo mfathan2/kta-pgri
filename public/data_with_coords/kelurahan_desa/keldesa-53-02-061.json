@@ -1,0 +1,40 @@
+{
+    "001": {
+        "name": "WAIMBIDI",
+        "lat": -9.819744289718198,
+        "lng": 120.29172365624252,
+        "postal": 87171
+    },
+    "002": {
+        "name": "LUKU WINGIR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MARADA MUNDI",
+        "lat": -9.783032311604774,
+        "lng": 120.2057419475027,
+        "postal": 87171
+    },
+    "004": {
+        "name": "MAIDANG",
+        "lat": -9.855739759051074,
+        "lng": 120.16368555003719,
+        "postal": 87171
+    },
+    "005": {
+        "name": "LAI META",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MAHU BOKUL",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DESA PERSIAPAN NGARU KAHIRI",
+        "lat": null,
+        "lng": null
+    }
+}

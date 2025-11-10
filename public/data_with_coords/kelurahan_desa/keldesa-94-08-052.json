@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "BORAI",
+        "lat": -1.866425058656856,
+        "lng": 136.29339981805447,
+        "postal": 98654
+    },
+    "002": {
+        "name": "KABUAENA",
+        "lat": -1.8763337290149276,
+        "lng": 136.28029342305823,
+        "postal": 98654
+    },
+    "003": {
+        "name": "YAPANANI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KONTIUNAI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WANIWON",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "RAMBAI",
+        "lat": 3.2763767170835925,
+        "lng": 98.67243181324156,
+        "postal": 20363
+    },
+    "007": {
+        "name": "SANAYOKA",
+        "lat": -1.8157108075793775,
+        "lng": 136.28253586524252,
+        "postal": 98654
+    }
+}

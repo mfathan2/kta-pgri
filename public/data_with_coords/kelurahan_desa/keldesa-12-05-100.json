@@ -1,0 +1,78 @@
+{
+    "001": {
+        "name": "SIBAGANDING",
+        "lat": 1.8639705732483989,
+        "lng": 99.02576204308127,
+        "postal": 22463
+    },
+    "002": {
+        "name": "PADANG SIANDOMANG",
+        "lat": 2.0482806788000474,
+        "lng": 99.2665744823546,
+        "postal": 22473
+    },
+    "003": {
+        "name": "PARINSORAN PANGORIAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "AEK TANGGA",
+        "lat": 2.0110538067654793,
+        "lng": 99.31138674788896,
+        "postal": 22473
+    },
+    "005": {
+        "name": "SIMPANG BOLON",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "GAROGA SIBARGOT",
+        "lat": 1.960723815268147,
+        "lng": 99.37515048450672,
+        "postal": 22473
+    },
+    "007": {
+        "name": "GONTING GAROGA",
+        "lat": 2.0450459429792147,
+        "lng": 99.3267195576667,
+        "postal": 22473
+    },
+    "008": {
+        "name": "SIBALANGA",
+        "lat": 1.7661944170993595,
+        "lng": 98.91493933833934,
+        "postal": 22461
+    },
+    "009": {
+        "name": "PARSOSORAN",
+        "lat": 2.0810653960718186,
+        "lng": 99.36418682300007,
+        "postal": 22473
+    },
+    "010": {
+        "name": "LONTUNG JAE I",
+        "lat": 1.9990989805655044,
+        "lng": 99.44220255600833,
+        "postal": 22473
+    },
+    "011": {
+        "name": "LONTUNG JAE II",
+        "lat": 2.0480820447571038,
+        "lng": 99.41624523176498,
+        "postal": 22473
+    },
+    "012": {
+        "name": "GONTING SALAK",
+        "lat": 2.1188439939843255,
+        "lng": 99.36687463273276,
+        "postal": 22473
+    },
+    "013": {
+        "name": "PARMANUHAN",
+        "lat": 2.0649063867717863,
+        "lng": 99.33382155175008,
+        "postal": 22473
+    }
+}

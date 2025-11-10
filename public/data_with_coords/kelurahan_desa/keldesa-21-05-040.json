@@ -1,0 +1,42 @@
+{
+    "003": {
+        "name": "TAREMPA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TAREMPA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TAREMPA SELATAN",
+        "lat": 3.191349975151127,
+        "lng": 106.22331416263314,
+        "postal": 29791
+    },
+    "006": {
+        "name": "TAREMPA TIMUR",
+        "lat": 3.2446949631547164,
+        "lng": 106.2493782308289,
+        "postal": 29791
+    },
+    "007": {
+        "name": "SRI TANJUNG",
+        "lat": 1.7992969275000474,
+        "lng": 101.73794001318156,
+        "postal": 28781
+    },
+    "008": {
+        "name": "TAREMPA BARAT DAYA",
+        "lat": 3.2150712446351806,
+        "lng": 106.2139073135541,
+        "postal": 29791
+    },
+    "009": {
+        "name": "PESISIR TIMUR",
+        "lat": 3.208900279103209,
+        "lng": 106.25906142090345,
+        "postal": 29791
+    }
+}

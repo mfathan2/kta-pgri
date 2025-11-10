@@ -1,0 +1,23 @@
+{
+    "001": {
+        "name": "PADANG GALUGUA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BAHAGIA PADANG GALUGUA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SITOMBOL PADANG GALUGUA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SONTANG CUBADAK",
+        "lat": 0.43010268409826236,
+        "lng": 100.02598963445686,
+        "postal": 26352
+    }
+}

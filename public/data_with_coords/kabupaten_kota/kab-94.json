@@ -1,0 +1,47 @@
+{
+    "03": {
+        "name": "KAB. JAYAPURA",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. KEPULAUAN YAPEN",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. BIAK NUMFOR",
+        "lat": null,
+        "lng": null
+    },
+    "19": {
+        "name": "KAB. SARMI",
+        "lat": null,
+        "lng": null
+    },
+    "20": {
+        "name": "KAB. KEEROM",
+        "lat": null,
+        "lng": null
+    },
+    "26": {
+        "name": "KAB. WAROPEN",
+        "lat": null,
+        "lng": null
+    },
+    "27": {
+        "name": "KAB. SUPIORI",
+        "lat": null,
+        "lng": null
+    },
+    "28": {
+        "name": "KAB. MAMBERAMO RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA JAYAPURA",
+        "lat": -2.539642189968974,
+        "lng": 140.70357353088377
+    }
+}

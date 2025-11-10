@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "SAFOTIEK",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "ASUON",
+        "lat": -1.0018777085627282,
+        "lng": 132.42388798062464,
+        "postal": 98364
+    },
+    "003": {
+        "name": "ASES",
+        "lat": -0.941715990431979,
+        "lng": 132.32931160753353,
+        "postal": 98364
+    },
+    "004": {
+        "name": "FRASAYUOH",
+        "lat": null,
+        "lng": null
+    }
+}

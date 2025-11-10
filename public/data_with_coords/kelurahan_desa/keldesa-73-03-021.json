@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "ULUGALUNG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MAMAMPANG",
+        "lat": -5.521079370518704,
+        "lng": 119.97100842165,
+        "postal": 92415
+    },
+    "003": {
+        "name": "MAPPILAWING",
+        "lat": -5.506203631503957,
+        "lng": 119.98556886726402,
+        "postal": 92415
+    },
+    "004": {
+        "name": "LONRONG",
+        "lat": -5.460036347481081,
+        "lng": 120.25210939904724,
+        "postal": 92562
+    },
+    "005": {
+        "name": "BARUA",
+        "lat": -5.490921080526708,
+        "lng": 120.0089957254598,
+        "postal": 92415
+    },
+    "006": {
+        "name": "KAMPALA",
+        "lat": -5.456405251199958,
+        "lng": 119.99421489796569,
+        "postal": 92415
+    },
+    "007": {
+        "name": "PA BENTENGAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PARANGLOE",
+        "lat": -5.557150816218008,
+        "lng": 119.76622643038684,
+        "postal": 90244
+    },
+    "009": {
+        "name": "PA BUMBUNGAN",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "NENGGEANGIN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "NENGGEA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WULAGUME",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KOMBAMA",
+        "lat": -4.4361022,
+        "lng": 137.938609,
+        "postal": 99914
+    },
+    "005": {
+        "name": "WENGGENAMBUT",
+        "lat": -4.4361022,
+        "lng": 137.938609,
+        "postal": 99914
+    }
+}

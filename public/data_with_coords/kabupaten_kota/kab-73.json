@@ -1,0 +1,122 @@
+{
+    "01": {
+        "name": "KAB. KEPULAUAN SELAYAR",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. BULUKUMBA",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. BANTAENG",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. JENEPONTO",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. TAKALAR",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. GOWA",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. SINJAI",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. MAROS",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. PANGKAJENE DAN KEPULAUAN",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. BARRU",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. BONE",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. SOPPENG",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. WAJO",
+        "lat": null,
+        "lng": null
+    },
+    "14": {
+        "name": "KAB. SIDENRENG RAPPANG",
+        "lat": null,
+        "lng": null
+    },
+    "15": {
+        "name": "KAB. PINRANG",
+        "lat": null,
+        "lng": null
+    },
+    "16": {
+        "name": "KAB. ENREKANG",
+        "lat": null,
+        "lng": null
+    },
+    "17": {
+        "name": "KAB. LUWU",
+        "lat": null,
+        "lng": null
+    },
+    "18": {
+        "name": "KAB. TANA TORAJA",
+        "lat": null,
+        "lng": null
+    },
+    "22": {
+        "name": "KAB. LUWU UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "25": {
+        "name": "KAB. LUWU TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "26": {
+        "name": "KAB. TORAJA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA MAKASSAR",
+        "lat": -5.162868373772679,
+        "lng": 119.40489735288315
+    },
+    "72": {
+        "name": "KOTA PAREPARE",
+        "lat": null,
+        "lng": null
+    },
+    "73": {
+        "name": "KOTA PALOPO",
+        "lat": -3.006130996730724,
+        "lng": 120.19833277991032
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "MALANGO",
+        "lat": 0.7208402175844343,
+        "lng": 121.7834211197199,
+        "postal": 96464
+    },
+    "002": {
+        "name": "PANCA KARSA I",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PANCA KARSA II",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KALIMAS",
+        "lat": -7.063163515862705,
+        "lng": 109.3145703234756,
+        "postal": 52353
+    },
+    "005": {
+        "name": "MEKARTI JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PUNCAK JAYA",
+        "lat": 0.8588775441631866,
+        "lng": 121.8937903740578,
+        "postal": 96464
+    },
+    "007": {
+        "name": "TIRTO ASRI",
+        "lat": 0.6266839709164868,
+        "lng": 121.8703044603206,
+        "postal": 96464
+    },
+    "008": {
+        "name": "UPT SANDALAN",
+        "lat": null,
+        "lng": null
+    }
+}

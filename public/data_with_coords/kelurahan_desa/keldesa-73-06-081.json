@@ -1,0 +1,47 @@
+{
+    "007": {
+        "name": "PALADINGANG",
+        "lat": -5.339983701399957,
+        "lng": 119.83547686675273,
+        "postal": 92176
+    },
+    "008": {
+        "name": "BONTOLOE",
+        "lat": -5.344802560132303,
+        "lng": 119.36783769505158,
+        "postal": 92254
+    },
+    "009": {
+        "name": "LASSA LASSA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BONTOLEMPANGAN",
+        "lat": -5.993342283399951,
+        "lng": 120.48101853588898,
+        "postal": 92851
+    },
+    "011": {
+        "name": "JULUMATENE",
+        "lat": -5.4421134592435,
+        "lng": 119.79699755544854,
+        "postal": 92176
+    },
+    "012": {
+        "name": "PARANG LAMPOA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BONTOTANGNGA",
+        "lat": -6.193434688765317,
+        "lng": 120.4893808936983,
+        "postal": 92811
+    },
+    "014": {
+        "name": "ULUJANGAN",
+        "lat": null,
+        "lng": null
+    }
+}

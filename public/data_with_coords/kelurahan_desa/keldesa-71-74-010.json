@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "KOPANDAKAN  I",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BUNGKO",
+        "lat": -6.575546470014501,
+        "lng": 108.53195087746558,
+        "postal": 45152
+    },
+    "003": {
+        "name": "TABANG",
+        "lat": 4.285559719772775,
+        "lng": 126.90258934999359,
+        "postal": 95880
+    },
+    "004": {
+        "name": "POYOWA BESAR I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "POYOWA BESAR II",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "POBUNDAYAN",
+        "lat": 0.7116284354059844,
+        "lng": 124.30444829496044,
+        "postal": 95717
+    },
+    "007": {
+        "name": "MOTOBOI KECIL",
+        "lat": 0.7163194698667147,
+        "lng": 124.29969739116974,
+        "postal": 95717
+    },
+    "008": {
+        "name": "MONGONDOW",
+        "lat": 0.72776483678383,
+        "lng": 124.28205381228038,
+        "postal": 95717
+    },
+    "009": {
+        "name": "POYOWA KECIL",
+        "lat": 0.7220831175994872,
+        "lng": 124.2773139085744,
+        "postal": 95717
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "011": {
+        "name": "KARYA MEKAR",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BANTAR KUNING",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "CIKUTAMAHI",
+        "lat": -6.547075777639846,
+        "lng": 107.17014399734035,
+        "postal": 16840
+    },
+    "014": {
+        "name": "CIBATU TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "MEKARWANGI",
+        "lat": -6.52453379283903,
+        "lng": 107.11069586849193,
+        "postal": 16840
+    },
+    "016": {
+        "name": "TEGAL PANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "CARIU",
+        "lat": -6.508255934403713,
+        "lng": 107.1297106677483,
+        "postal": 16840
+    },
+    "018": {
+        "name": "KUTAMEKAR",
+        "lat": -6.510167249709957,
+        "lng": 107.15165790966174,
+        "postal": 16840
+    },
+    "019": {
+        "name": "SUKAJADI",
+        "lat": 3.1195556539000497,
+        "lng": 99.62019842996254,
+        "postal": 21264
+    },
+    "020": {
+        "name": "BABAKAN RADEN",
+        "lat": null,
+        "lng": null
+    }
+}

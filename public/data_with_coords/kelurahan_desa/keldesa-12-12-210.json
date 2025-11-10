@@ -1,0 +1,45 @@
+{
+    "001": {
+        "name": "PATUMBAK SATU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "LANTASAN BARU",
+        "lat": 3.454407056004397,
+        "lng": 98.70542546500442,
+        "postal": 20361
+    },
+    "003": {
+        "name": "LANTASAN LAMA",
+        "lat": 3.4777035075714795,
+        "lng": 98.69788987807799,
+        "postal": 20361
+    },
+    "004": {
+        "name": "PATUMBAK DUA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SIGARA GARA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MARINDAL SATU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PATUMBAK KAMPUNG",
+        "lat": 3.5164237549248414,
+        "lng": 98.71883992989193,
+        "postal": 20361
+    },
+    "008": {
+        "name": "MARINDAL DUA",
+        "lat": null,
+        "lng": null
+    }
+}

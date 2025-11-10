@@ -1,0 +1,205 @@
+{
+    "042": {
+        "name": "DAMA PULO",
+        "lat": 4.943842868213722,
+        "lng": 97.74853771003856,
+        "postal": 24442
+    },
+    "043": {
+        "name": "GUREB BLANG",
+        "lat": 4.951350672366716,
+        "lng": 97.74728848415558,
+        "postal": 24442
+    },
+    "044": {
+        "name": "SEUNEUBOK TUTONG",
+        "lat": 4.948472780872774,
+        "lng": 97.7394760385637,
+        "postal": 24442
+    },
+    "045": {
+        "name": "SAM PAI MAH",
+        "lat": null,
+        "lng": null
+    },
+    "046": {
+        "name": "SEUNEUBOK TUHA",
+        "lat": 4.954178613206618,
+        "lng": 97.73515613568556,
+        "postal": 24442
+    },
+    "047": {
+        "name": "BUKET LANGA",
+        "lat": 4.962934087032833,
+        "lng": 97.74119328395092,
+        "postal": 24442
+    },
+    "048": {
+        "name": "BUKET JUARA",
+        "lat": 4.956977418970638,
+        "lng": 97.75218858666184,
+        "postal": 24442
+    },
+    "049": {
+        "name": "BUKET PALA",
+        "lat": 4.95388564017813,
+        "lng": 97.75872390556172,
+        "postal": 24442
+    },
+    "050": {
+        "name": "MEUNASAH PUUK",
+        "lat": 4.942102200309568,
+        "lng": 97.7620712970477,
+        "postal": 24442
+    },
+    "051": {
+        "name": "KEUDE BLANG",
+        "lat": 4.949030898913842,
+        "lng": 97.76222081828455,
+        "postal": 24442
+    },
+    "078": {
+        "name": "BANTAYAN TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "079": {
+        "name": "GAMPONG ACEH",
+        "lat": 4.948512361566714,
+        "lng": 97.76711199806667,
+        "postal": 24442
+    },
+    "080": {
+        "name": "KEUDE ACEH",
+        "lat": 4.95250253819485,
+        "lng": 97.76708068155848,
+        "postal": 24442
+    },
+    "081": {
+        "name": "KUTA BLANG",
+        "lat": 3.3322495249922026,
+        "lng": 97.1354430030432,
+        "postal": 23752
+    },
+    "083": {
+        "name": "SEUNEUBOK BACEE",
+        "lat": 4.934129740590955,
+        "lng": 97.77559714012504,
+        "postal": 24442
+    },
+    "084": {
+        "name": "TITI BARO",
+        "lat": 4.930979112392575,
+        "lng": 97.78684625239732,
+        "postal": 24442
+    },
+    "103": {
+        "name": "SEUNEUBOK TEUNGOH PP",
+        "lat": null,
+        "lng": null
+    },
+    "104": {
+        "name": "SEUNEUBOK RAMBONG",
+        "lat": 4.9802955400252555,
+        "lng": 97.6095377678656,
+        "postal": 24459
+    },
+    "105": {
+        "name": "TANOH ANOU",
+        "lat": null,
+        "lng": null
+    },
+    "106": {
+        "name": "KAMPUNG TANJONG",
+        "lat": null,
+        "lng": null
+    },
+    "107": {
+        "name": "KUALA PD PUNTONG",
+        "lat": null,
+        "lng": null
+    },
+    "108": {
+        "name": "KAMPUNG JAWA",
+        "lat": 3.990245284687005,
+        "lng": 97.3347676140453,
+        "postal": 24655
+    },
+    "109": {
+        "name": "BLANG GEULUMPANG",
+        "lat": 4.9576787225800505,
+        "lng": 97.77865087972003,
+        "postal": 24442
+    },
+    "111": {
+        "name": "GAMPONG JALAN",
+        "lat": 4.96271873788199,
+        "lng": 97.75884834340287,
+        "postal": 24442
+    },
+    "112": {
+        "name": "BUKET MEULINTEUNG",
+        "lat": 4.966718171940974,
+        "lng": 97.73340606806333,
+        "postal": 24442
+    },
+    "113": {
+        "name": "BUKET JOK",
+        "lat": 4.955604816338028,
+        "lng": 97.72536880584325,
+        "postal": 24442
+    },
+    "114": {
+        "name": "TEUPIN BATEE",
+        "lat": 4.968867488692351,
+        "lng": 97.7438041612736,
+        "postal": 24442
+    },
+    "115": {
+        "name": "ALUE DUA MUKA S",
+        "lat": 4.973354981437551,
+        "lng": 97.74723171343753,
+        "postal": 24442
+    },
+    "116": {
+        "name": "TANJONG KAPAI",
+        "lat": 4.968486214339553,
+        "lng": 97.76051444741367,
+        "postal": 24442
+    },
+    "117": {
+        "name": "GAMPONG BARO",
+        "lat": 2.926276828809764,
+        "lng": 97.49332683634422,
+        "postal": 23773
+    },
+    "118": {
+        "name": "KUALA IDI",
+        "lat": 4.961661431355979,
+        "lng": 97.77596169908477,
+        "postal": 24442
+    },
+    "119": {
+        "name": "KEUTAPANG MAMEH",
+        "lat": 4.963608730255368,
+        "lng": 97.7705814726171,
+        "postal": 24442
+    },
+    "120": {
+        "name": "ULEE BLANG",
+        "lat": 5.0559210462551105,
+        "lng": 97.62596973477334,
+        "postal": 24459
+    },
+    "121": {
+        "name": "ALUE DUA MUKA 0",
+        "lat": null,
+        "lng": null
+    },
+    "122": {
+        "name": "KUTA LAWAH",
+        "lat": 4.970586270547219,
+        "lng": 97.73775939998119,
+        "postal": 24442
+    }
+}

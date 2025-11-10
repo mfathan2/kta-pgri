@@ -1,0 +1,95 @@
+{
+    "001": {
+        "name": "BANGKO SEMPURNA",
+        "lat": 1.6541061839463287,
+        "lng": 100.70414139475209,
+        "postal": 28993
+    },
+    "002": {
+        "name": "BANGKO BAKTI",
+        "lat": 1.6593129291420212,
+        "lng": 100.73703901640135,
+        "postal": 28993
+    },
+    "003": {
+        "name": "BANGKO JAYA",
+        "lat": 1.6379838989373907,
+        "lng": 100.79345971530833,
+        "postal": 28993
+    },
+    "004": {
+        "name": "BANGKO PUSAKA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BANGKO MAKMUR",
+        "lat": 1.7287768325357622,
+        "lng": 100.92476551357149,
+        "postal": 28993
+    },
+    "006": {
+        "name": "BANGKO KIRI",
+        "lat": 1.7837130450114767,
+        "lng": 100.96198442169145,
+        "postal": 28993
+    },
+    "007": {
+        "name": "BANGKO KANAN",
+        "lat": 1.7525316552700887,
+        "lng": 100.92864671591998,
+        "postal": 28993
+    },
+    "008": {
+        "name": "SUNGAI MANASIB",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TELUK BANO I",
+        "lat": 1.8387232074638784,
+        "lng": 100.83885423914046,
+        "postal": 28993
+    },
+    "010": {
+        "name": "PEMATANG IBUL",
+        "lat": 1.6379654073325074,
+        "lng": 100.89872985466084,
+        "postal": 28993
+    },
+    "011": {
+        "name": "PEMATANG DAMAR",
+        "lat": 1.5738137258373543,
+        "lng": 100.71547485272642,
+        "postal": 28993
+    },
+    "012": {
+        "name": "BANGKO PERMATA",
+        "lat": 1.6988836416609838,
+        "lng": 100.87817055721145,
+        "postal": 28993
+    },
+    "013": {
+        "name": "BANGKO MUKTI",
+        "lat": 1.7583216285890895,
+        "lng": 100.94630544442472,
+        "postal": 28993
+    },
+    "014": {
+        "name": "BANGKO LESTARI",
+        "lat": 1.7374016335368088,
+        "lng": 100.71181675376481,
+        "postal": 28993
+    },
+    "015": {
+        "name": "BANGKO BALAM",
+        "lat": 1.6076116730235754,
+        "lng": 100.7118288775754,
+        "postal": 28993
+    },
+    "016": {
+        "name": "BANGKO MASRAYA",
+        "lat": null,
+        "lng": null
+    }
+}

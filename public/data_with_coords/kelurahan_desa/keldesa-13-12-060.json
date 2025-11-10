@@ -1,0 +1,39 @@
+{
+    "001": {
+        "name": "MUARO KIAWAI",
+        "lat": 0.24533887276795507,
+        "lng": 99.774416245874,
+        "postal": 26571
+    },
+    "002": {
+        "name": "RABI JONGGOR",
+        "lat": 0.30693424061294833,
+        "lng": 99.67656619879035,
+        "postal": 26571
+    },
+    "003": {
+        "name": "MUARO KIAWAI BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MUARO KIAWAI HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SEBERANG KENAIKAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BAHORAS",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SUNGAI MAGELANG",
+        "lat": null,
+        "lng": null
+    }
+}

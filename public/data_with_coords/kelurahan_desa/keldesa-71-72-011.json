@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "TANJUNG MERAH",
+        "lat": 1.406423747819473,
+        "lng": 125.1131227536713,
+        "postal": 95547
+    },
+    "002": {
+        "name": "SAGERAT",
+        "lat": 1.4202661681068633,
+        "lng": 125.1017239378104,
+        "postal": 95546
+    },
+    "003": {
+        "name": "MANEMBO NEMBO ATAS",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MANEMBO NEMBO",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SAGERAT WERU SATU",
+        "lat": 1.4282915515934258,
+        "lng": 125.10464164754616,
+        "postal": 95546
+    },
+    "012": {
+        "name": "SAGERAT WERU DUA",
+        "lat": 1.4406145675013269,
+        "lng": 125.09765751218423,
+        "postal": 95546
+    },
+    "013": {
+        "name": "TENDEKI",
+        "lat": 1.4529635829090752,
+        "lng": 125.10259561297916,
+        "postal": 95539
+    },
+    "014": {
+        "name": "MANEMBO-NEMBO TENGAH",
+        "lat": 1.4354879740705868,
+        "lng": 125.11605223717845,
+        "postal": 95545
+    }
+}

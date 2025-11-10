@@ -1,0 +1,66 @@
+{
+    "001": {
+        "name": "PANARIAN",
+        "lat": 0.9428691721078328,
+        "lng": 99.74849981094016,
+        "postal": 22764
+    },
+    "002": {
+        "name": "SAYUR MAHINCAT",
+        "lat": 0.9760908549261842,
+        "lng": 99.75738863500004,
+        "postal": 22764
+    },
+    "003": {
+        "name": "GUNUNG BARANI",
+        "lat": 0.8935922043838307,
+        "lng": 99.532873635946,
+        "postal": 22912
+    },
+    "004": {
+        "name": "GUNUNG INTAN",
+        "lat": 1.6282899703074412,
+        "lng": 99.79645786050196,
+        "postal": 22752
+    },
+    "005": {
+        "name": "BANUA TONGA",
+        "lat": 1.288728006311789,
+        "lng": 99.60154006007288,
+        "postal": 22761
+    },
+    "006": {
+        "name": "BATANG BULU LAMA",
+        "lat": 0.9750975523308755,
+        "lng": 99.72199658353388,
+        "postal": 22764
+    },
+    "007": {
+        "name": "BATANG BULU BARU",
+        "lat": 1.0068211743644524,
+        "lng": 99.76696925247464,
+        "postal": 22764
+    },
+    "008": {
+        "name": "TANJUNG BARINGIN SIMARULA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PAGUR SATIO",
+        "lat": 1.0166906417018031,
+        "lng": 99.75333862122815,
+        "postal": 22764
+    },
+    "010": {
+        "name": "SIDOMULIO",
+        "lat": 3.136863999241121,
+        "lng": 99.49957778262053,
+        "postal": 21252
+    },
+    "011": {
+        "name": "TANJUNG PURBATUA",
+        "lat": null,
+        "lng": null
+    }
+}

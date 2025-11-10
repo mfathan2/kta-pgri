@@ -1,0 +1,31 @@
+{
+    "001": {
+        "name": "BETING KWALA KAPIAS",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KAPIAS PULAU BUAYA",
+        "lat": 2.9981612061736023,
+        "lng": 99.79636927862396,
+        "postal": 21331
+    },
+    "003": {
+        "name": "SEI MERBAU",
+        "lat": 3.065733923189237,
+        "lng": 99.49564390351357,
+        "postal": 21187
+    },
+    "004": {
+        "name": "PEMATANG PASIR",
+        "lat": 3.0081820760099496,
+        "lng": 99.81086669699022,
+        "postal": 21333
+    },
+    "005": {
+        "name": "PERJUANGAN",
+        "lat": 2.7430254515930756,
+        "lng": 98.48680335643033,
+        "postal": 22284
+    }
+}

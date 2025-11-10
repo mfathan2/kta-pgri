@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "NOEBESI",
+        "lat": -9.639016588289966,
+        "lng": 124.10060150232479,
+        "postal": 85544
+    },
+    "002": {
+        "name": "LILIANA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "NUNBENA",
+        "lat": -9.930971594272917,
+        "lng": 124.58745882996108,
+        "postal": 85576
+    },
+    "004": {
+        "name": "TANEOTOP",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "FETOMONE",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TUNBES",
+        "lat": -9.653107884611904,
+        "lng": 124.13293855565206,
+        "postal": 85544
+    }
+}

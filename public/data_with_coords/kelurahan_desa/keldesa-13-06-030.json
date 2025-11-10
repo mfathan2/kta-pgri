@@ -1,0 +1,49 @@
+{
+    "001": {
+        "name": "TAPAKIH",
+        "lat": -0.7107652524897478,
+        "lng": 100.22096474004768,
+        "postal": 25572
+    },
+    "002": {
+        "name": "ULAKAN",
+        "lat": -0.6973966893586033,
+        "lng": 100.19442829509708,
+        "postal": 25572
+    },
+    "003": {
+        "name": "SEULAYAT ULAKAN",
+        "lat": -0.706586776390929,
+        "lng": 100.20789557618049,
+        "postal": 25572
+    },
+    "004": {
+        "name": "SUNGAI GIMBA ULAKAN",
+        "lat": -0.692400064999957,
+        "lng": 100.21120866592504,
+        "postal": 25572
+    },
+    "005": {
+        "name": "MANGGOPOH PALAK GADANG ULAKAN",
+        "lat": -0.6923843783491603,
+        "lng": 100.18222889222227,
+        "postal": 25572
+    },
+    "006": {
+        "name": "SANDI ULAKAN",
+        "lat": -0.6831871104463804,
+        "lng": 100.19954159830357,
+        "postal": 25572
+    },
+    "007": {
+        "name": "KAMPUANG GALAPUANG ULAKAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PADANG TOBOH ULAKAN",
+        "lat": -0.6771531329999515,
+        "lng": 100.21857020538829,
+        "postal": 25572
+    }
+}

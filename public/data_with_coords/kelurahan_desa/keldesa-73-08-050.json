@@ -1,0 +1,46 @@
+{
+    "002": {
+        "name": "PURNA KARYA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LEKO PANCING",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KURU SUMANGE",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUDIRMAN",
+        "lat": -5.092632716388013,
+        "lng": 119.59576072717918,
+        "postal": 90553
+    },
+    "006": {
+        "name": "DAMAI",
+        "lat": 0.8844760325455061,
+        "lng": 97.77870300918187,
+        "postal": 22877
+    },
+    "007": {
+        "name": "ALLAERE",
+        "lat": -5.056712556305373,
+        "lng": 119.60547828357154,
+        "postal": 90553
+    },
+    "008": {
+        "name": "BORONG",
+        "lat": -5.423162166883881,
+        "lng": 120.36893142223398,
+        "postal": 92573
+    },
+    "009": {
+        "name": "TODDO PULIA",
+        "lat": null,
+        "lng": null
+    }
+}

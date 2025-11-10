@@ -1,0 +1,60 @@
+{
+    "001": {
+        "name": "ONOZALUKHU YOU",
+        "lat": 1.0461425,
+        "lng": 97.4058825,
+        "postal": 22862
+    },
+    "002": {
+        "name": "SIDUAHILI",
+        "lat": 1.0563707112222636,
+        "lng": 97.42720413788895,
+        "postal": 22862
+    },
+    "003": {
+        "name": "HILISOROMI",
+        "lat": 0.71626388527946,
+        "lng": 97.89069246673535,
+        "postal": 22865
+    },
+    "004": {
+        "name": "GUNUNG BARU",
+        "lat": -4.796026962309811,
+        "lng": 104.58423392611273,
+        "postal": 34768
+    },
+    "005": {
+        "name": "HILIWALOO II",
+        "lat": 1.0757293684084992,
+        "lng": 97.46815315309865,
+        "postal": 22862
+    },
+    "006": {
+        "name": "HILIFADOLO",
+        "lat": 0.7751171114615872,
+        "lng": 97.69308636584621,
+        "postal": 22866
+    },
+    "007": {
+        "name": "SITOLU EWALI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "HILI WAELE",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LASARA BAHILI",
+        "lat": 1.084866607758668,
+        "lng": 97.42191168634488,
+        "postal": 22862
+    },
+    "010": {
+        "name": "SITOLUBANUA FADORO",
+        "lat": 1.0766281591491167,
+        "lng": 97.38441573347212,
+        "postal": 22862
+    }
+}

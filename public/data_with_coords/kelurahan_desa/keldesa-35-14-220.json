@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "KEBON REJO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KARANG LO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "REBALAS",
+        "lat": -7.754291904873635,
+        "lng": 112.99691066736847,
+        "postal": 67184
+    },
+    "004": {
+        "name": "PLOSOSARI",
+        "lat": -7.125723082155561,
+        "lng": 110.03894272641794,
+        "postal": 51364
+    },
+    "005": {
+        "name": "GRATI TUNON",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KALIPANG",
+        "lat": -7.13350270361273,
+        "lng": 111.21550327425949,
+        "postal": 58183
+    },
+    "007": {
+        "name": "TREWUNG",
+        "lat": -7.738204805054746,
+        "lng": 112.99037993035623,
+        "postal": 67184
+    },
+    "008": {
+        "name": "KAMBINGAN REJO",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KARANG KLIWON",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KEDAWUNG KULON",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KEDAWUNG WETAN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SUMBER AGUNG",
+        "lat": -1.8627172602902344,
+        "lng": 102.355147966218,
+        "postal": 37359
+    },
+    "013": {
+        "name": "RANU KLINDUNGAN",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SUMBER DAWESARI",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "CUKUR GONDANG",
+        "lat": null,
+        "lng": null
+    }
+}

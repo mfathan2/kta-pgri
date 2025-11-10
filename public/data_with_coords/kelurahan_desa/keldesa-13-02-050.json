@@ -1,0 +1,61 @@
+{
+    "001": {
+        "name": "SUNGAI TUNU",
+        "lat": -1.837262104770789,
+        "lng": 100.83574689435426,
+        "postal": 25666
+    },
+    "002": {
+        "name": "PALANGAI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUNGAI TUNU BARAT",
+        "lat": -1.8474248726057227,
+        "lng": 100.81788525149042,
+        "postal": 25666
+    },
+    "004": {
+        "name": "SUNGAI TUNU UTARA",
+        "lat": -1.818649296857099,
+        "lng": 100.84357406038102,
+        "postal": 25666
+    },
+    "005": {
+        "name": "NYIUR MELAMBAI PELANGAI",
+        "lat": -1.8103459546691254,
+        "lng": 100.78978196951884,
+        "postal": 25666
+    },
+    "006": {
+        "name": "PELANGAI KACIAK",
+        "lat": -1.7186943999674318,
+        "lng": 100.97288977866678,
+        "postal": 25666
+    },
+    "007": {
+        "name": "PELANGAI GADANG",
+        "lat": -1.7009560473283087,
+        "lng": 100.93495828998519,
+        "postal": 25666
+    },
+    "008": {
+        "name": "KOTO VIII PELANGAI",
+        "lat": -1.784192034534433,
+        "lng": 100.80403530074145,
+        "postal": 25666
+    },
+    "009": {
+        "name": "PASIA PELANGAI",
+        "lat": -1.7772014790503725,
+        "lng": 100.77282129863032,
+        "postal": 25666
+    },
+    "010": {
+        "name": "SUNGAI LIKU PELANGAI",
+        "lat": -1.621071131559811,
+        "lng": 100.91484404011975,
+        "postal": 25666
+    }
+}

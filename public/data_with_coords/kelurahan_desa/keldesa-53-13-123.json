@@ -1,0 +1,99 @@
+{
+    "001": {
+        "name": "PONG LENGOR",
+        "lat": -8.550139578883805,
+        "lng": 120.37104070879892,
+        "postal": 86522
+    },
+    "002": {
+        "name": "DIMPONG",
+        "lat": -8.527251343059278,
+        "lng": 120.36394452672461,
+        "postal": 86522
+    },
+    "003": {
+        "name": "TENGKU LESE",
+        "lat": -8.545448990553764,
+        "lng": 120.38690011828471,
+        "postal": 86522
+    },
+    "004": {
+        "name": "GOLO LANGKOK",
+        "lat": -8.55544582981134,
+        "lng": 120.41546127585536,
+        "postal": 86522
+    },
+    "005": {
+        "name": "COMPANG DARI",
+        "lat": -8.541767056616237,
+        "lng": 120.40256014625585,
+        "postal": 86522
+    },
+    "006": {
+        "name": "LIANG BUA",
+        "lat": -8.53886181858582,
+        "lng": 120.43848783204359,
+        "postal": 86522
+    },
+    "007": {
+        "name": "BANGKA AJANG",
+        "lat": -8.524632609819166,
+        "lng": 120.42672655882684,
+        "postal": 86522
+    },
+    "008": {
+        "name": "BUAR",
+        "lat": -8.529022683218443,
+        "lng": 120.38383454036412,
+        "postal": 86522
+    },
+    "009": {
+        "name": "BENTENG TUBI",
+        "lat": -8.52013251999995,
+        "lng": 120.40782170811973,
+        "postal": 86522
+    },
+    "010": {
+        "name": "MANONG",
+        "lat": -8.503357012426537,
+        "lng": 120.42059051754732,
+        "postal": 86522
+    },
+    "011": {
+        "name": "BANGKA RUANG",
+        "lat": -8.497623024249547,
+        "lng": 120.38239253037023,
+        "postal": 86522
+    },
+    "012": {
+        "name": "WAE MANTANG",
+        "lat": -8.468951519533695,
+        "lng": 120.39953416272645,
+        "postal": 86522
+    },
+    "013": {
+        "name": "DESA PERSIAPAN BANGKA PUTUK",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "DESA PERSIAPAN CUNCA LEGA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "DESA PERSIAPAN GOLO WANGKO",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "DESA PERSIAPAN COMPANG NTALA",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "DESA PERSIAPAN MBAU LANGKE",
+        "lat": null,
+        "lng": null
+    }
+}

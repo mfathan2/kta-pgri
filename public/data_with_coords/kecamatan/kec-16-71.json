@@ -1,0 +1,92 @@
+{
+    "010": {
+        "name": "ILIR BARAT DUA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "GANDUS",
+        "lat": -3.000381358898503,
+        "lng": 104.68720968877543
+    },
+    "020": {
+        "name": "SEBERANG ULU SATU",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "KERTAPATI",
+        "lat": -3.031109681746433,
+        "lng": 104.75610963620426
+    },
+    "022": {
+        "name": "JAKABARING",
+        "lat": -3.004555953598216,
+        "lng": 104.76967918600295
+    },
+    "030": {
+        "name": "SEBERANG ULU DUA",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "PLAJU",
+        "lat": -3.001590820363591,
+        "lng": 104.80953874771129
+    },
+    "040": {
+        "name": "ILIR BARAT SATU",
+        "lat": null,
+        "lng": null
+    },
+    "041": {
+        "name": "BUKITKECIL",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "ILIR TIMUR SATU",
+        "lat": null,
+        "lng": null
+    },
+    "051": {
+        "name": "KEMUNING",
+        "lat": -1.0029822182198609,
+        "lng": 102.72369500272319
+    },
+    "060": {
+        "name": "ILIR TIMUR DUA",
+        "lat": null,
+        "lng": null
+    },
+    "061": {
+        "name": "KALIDONI",
+        "lat": -2.942913587499954,
+        "lng": 104.78107492773896
+    },
+    "062": {
+        "name": "ILIR TIMUR TIGA",
+        "lat": -2.9484267593877083,
+        "lng": 104.76597948467348
+    },
+    "070": {
+        "name": "SAKO",
+        "lat": -2.9238607878210656,
+        "lng": 104.76307851301175
+    },
+    "071": {
+        "name": "SEMATANGBORANG",
+        "lat": null,
+        "lng": null
+    },
+    "080": {
+        "name": "SUKARAMI",
+        "lat": -2.8912538571148962,
+        "lng": 104.69447214924428
+    },
+    "081": {
+        "name": "ALANG-ALANG LEBAR",
+        "lat": -2.9209361493387953,
+        "lng": 104.68572036755374
+    }
+}

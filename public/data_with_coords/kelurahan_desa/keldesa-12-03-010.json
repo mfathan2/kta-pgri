@@ -1,0 +1,124 @@
+{
+    "056": {
+        "name": "SORIK",
+        "lat": 1.2078717554375484,
+        "lng": 99.33712772882821,
+        "postal": 22773
+    },
+    "057": {
+        "name": "PADANG KAHOMBU",
+        "lat": 1.2105369310460246,
+        "lng": 99.32185956245982,
+        "postal": 22773
+    },
+    "058": {
+        "name": "HUTA PADANG",
+        "lat": 1.233299746347414,
+        "lng": 99.39377987129477,
+        "postal": 22773
+    },
+    "059": {
+        "name": "SORI MADINGIN PP",
+        "lat": null,
+        "lng": null
+    },
+    "061": {
+        "name": "HURASE",
+        "lat": 1.2443029607632041,
+        "lng": 99.38955581798255,
+        "postal": 22773
+    },
+    "069": {
+        "name": "SIGULANG LOSUNG",
+        "lat": 1.254903270193597,
+        "lng": 99.39563298039792,
+        "postal": 22773
+    },
+    "075": {
+        "name": "PASAR LAMA",
+        "lat": 3.547410963602095,
+        "lng": 96.99774556938581,
+        "postal": 23761
+    },
+    "076": {
+        "name": "SIGALANGAN",
+        "lat": 1.2494342216324004,
+        "lng": 99.3313028713383,
+        "postal": 22773
+    },
+    "079": {
+        "name": "JANJI MANAON",
+        "lat": 1.2177657249333833,
+        "lng": 99.20740305086674,
+        "postal": 22773
+    },
+    "081": {
+        "name": "BARGOT TOPONG",
+        "lat": 1.2743338884843516,
+        "lng": 99.36628463079823,
+        "postal": 22773
+    },
+    "083": {
+        "name": "SIDADI II",
+        "lat": 1.2251455637778261,
+        "lng": 99.19972298516672,
+        "postal": 22773
+    },
+    "084": {
+        "name": "SIDADI I",
+        "lat": 1.246845979750047,
+        "lng": 99.18116888905561,
+        "postal": 22773
+    },
+    "099": {
+        "name": "AEK NAULI",
+        "lat": 1.3091706626213235,
+        "lng": 99.36353025700858,
+        "postal": 22773
+    },
+    "114": {
+        "name": "BENTENG HURABA",
+        "lat": 1.2271070643524278,
+        "lng": 99.3288768605572,
+        "postal": 22773
+    },
+    "115": {
+        "name": "KELURAHAN PINTU PADANG I",
+        "lat": null,
+        "lng": null
+    },
+    "116": {
+        "name": "KELURAHAN PINTU PADANG II",
+        "lat": null,
+        "lng": null
+    },
+    "117": {
+        "name": "BANGUN PURBA",
+        "lat": 1.2650546529931996,
+        "lng": 99.38210960168495,
+        "postal": 22773
+    },
+    "118": {
+        "name": "SITAMPA",
+        "lat": null,
+        "lng": null
+    },
+    "120": {
+        "name": "SIBULELE MUARA",
+        "lat": 1.2951780192852467,
+        "lng": 99.41826112131052,
+        "postal": 22773
+    },
+    "121": {
+        "name": "AEK GUNUNG",
+        "lat": 1.2994960444754582,
+        "lng": 99.37076484513119,
+        "postal": 22773
+    },
+    "126": {
+        "name": "TAHALAK UJUNG GADING",
+        "lat": 1.2689385481055513,
+        "lng": 99.32116390211932,
+        "postal": 22773
+    }
+}

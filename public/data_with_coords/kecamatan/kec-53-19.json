@@ -1,0 +1,62 @@
+{
+    "010": {
+        "name": "BORONG",
+        "lat": -8.818275966045881,
+        "lng": 120.62511287831717
+    },
+    "011": {
+        "name": "RANA MESE",
+        "lat": -8.785454350121503,
+        "lng": 120.5445849155139
+    },
+    "020": {
+        "name": "KOTA KOMBA",
+        "lat": -8.842092954271505,
+        "lng": 120.78136510753457
+    },
+    "021": {
+        "name": "KOTA KOMBA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "ELAR",
+        "lat": -8.529819651417347,
+        "lng": 120.7739072311711
+    },
+    "031": {
+        "name": "ELAR SELATAN",
+        "lat": -8.524245263378514,
+        "lng": 120.845806237885
+    },
+    "040": {
+        "name": "SAMBI RAMPAS",
+        "lat": -8.352369340098182,
+        "lng": 120.73893217234978
+    },
+    "041": {
+        "name": "CONGKAR",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "LAMBA LEDA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "051": {
+        "name": "LAMBA LEDA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "LAMBA LEDA",
+        "lat": -8.45777388067657,
+        "lng": 120.57729446290554
+    },
+    "061": {
+        "name": "LAMBA LEDA UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

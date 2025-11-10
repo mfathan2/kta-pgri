@@ -1,0 +1,100 @@
+{
+    "001": {
+        "name": "KOTABARU RETEH",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SEBERANG PEBENAAN",
+        "lat": -0.7077788189280575,
+        "lng": 103.0161135921242,
+        "postal": 29275
+    },
+    "003": {
+        "name": "PEBENAAN",
+        "lat": -0.6746471784456055,
+        "lng": 103.01519174753805,
+        "postal": 29275
+    },
+    "004": {
+        "name": "NUSANTARA JAYA",
+        "lat": -0.712529103679953,
+        "lng": 102.94925834204008,
+        "postal": 29275
+    },
+    "005": {
+        "name": "KEMBANG MEKAR SARI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KOTABARU SEBERIDA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PASAR KEMBANG",
+        "lat": -0.7994007755175998,
+        "lng": 102.89446942706994,
+        "postal": 29275
+    },
+    "008": {
+        "name": "KUALA KERITANG",
+        "lat": -0.7590744727741465,
+        "lng": 102.84109072051616,
+        "postal": 29275
+    },
+    "009": {
+        "name": "KUALA LEMANG",
+        "lat": -0.728249024024284,
+        "lng": 102.82546336158154,
+        "postal": 29275
+    },
+    "010": {
+        "name": "TELUK KELASA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PENGALIHAN",
+        "lat": -0.5151402934999536,
+        "lng": 103.08979683721435,
+        "postal": 29272
+    },
+    "012": {
+        "name": "PANCUR",
+        "lat": -0.6448171496666172,
+        "lng": 102.71538582387505,
+        "postal": 29275
+    },
+    "013": {
+        "name": "SENCALANG",
+        "lat": -0.6667623524527829,
+        "lng": 102.69744214001895,
+        "postal": 29275
+    },
+    "014": {
+        "name": "KAYU RAJA",
+        "lat": -0.7959467481359804,
+        "lng": 102.90951672669867,
+        "postal": 29275
+    },
+    "015": {
+        "name": "LINTAS UTARA",
+        "lat": -0.6456358487142427,
+        "lng": 102.92586645604769,
+        "postal": 29275
+    },
+    "016": {
+        "name": "NYIUR PERMAI",
+        "lat": -0.7229966148831147,
+        "lng": 102.82247156996213,
+        "postal": 29275
+    },
+    "017": {
+        "name": "PETALONGAN",
+        "lat": -0.38879410218343585,
+        "lng": 102.3186267682844,
+        "postal": 29358
+    }
+}

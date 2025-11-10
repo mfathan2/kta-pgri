@@ -1,0 +1,66 @@
+{
+    "001": {
+        "name": "LUMBAN SIALAMAN",
+        "lat": 2.265816982236198,
+        "lng": 98.9301065287493,
+        "postal": 22477
+    },
+    "002": {
+        "name": "PARANGINAN SELATAN",
+        "lat": 2.292854118025227,
+        "lng": 98.9462917951403,
+        "postal": 22477
+    },
+    "003": {
+        "name": "LUMBAN BARAT",
+        "lat": 2.281082125863793,
+        "lng": 98.9257154883601,
+        "postal": 22477
+    },
+    "004": {
+        "name": "LOBU TOLONG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SIHONONGAN",
+        "lat": 2.304920236511913,
+        "lng": 98.93087811926102,
+        "postal": 22477
+    },
+    "006": {
+        "name": "PARANGINAN UTARA",
+        "lat": 2.304085539504902,
+        "lng": 98.91664001153399,
+        "postal": 22477
+    },
+    "007": {
+        "name": "PEARUNG",
+        "lat": 2.3137253806607645,
+        "lng": 98.8801515279393,
+        "postal": 22477
+    },
+    "008": {
+        "name": "SIBORUTORUP",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LUMBAN SIANTURI",
+        "lat": 2.264992585407162,
+        "lng": 98.94117203416604,
+        "postal": 22477
+    },
+    "010": {
+        "name": "LOBUTOLONG HABINSARAN",
+        "lat": 2.278017565397608,
+        "lng": 98.91434826660492,
+        "postal": 22477
+    },
+    "011": {
+        "name": "PEARUNG SILALI",
+        "lat": 2.3087742670335074,
+        "lng": 98.89501861082164,
+        "postal": 22477
+    }
+}

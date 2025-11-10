@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "NAGORI SIHALPE",
+        "lat": 2.8753897119333827,
+        "lng": 98.6458699909501,
+        "postal": 21177
+    },
+    "002": {
+        "name": "PURBA HORISON",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PURBA PASIR",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "HARANGGAOL",
+        "lat": 2.876780548564565,
+        "lng": 98.67660506475004,
+        "postal": 21177
+    },
+    "005": {
+        "name": "NAGORI PURBA",
+        "lat": 2.8770325073600485,
+        "lng": 98.60581836842006,
+        "postal": 21177
+    }
+}

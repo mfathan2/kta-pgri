@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "BLUURAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TLAMBAH",
+        "lat": -7.040740598913529,
+        "lng": 113.37422724811898,
+        "postal": 69254
+    },
+    "003": {
+        "name": "GUNUNG KESAN",
+        "lat": -7.013772973046458,
+        "lng": 113.34489815921509,
+        "postal": 69254
+    },
+    "004": {
+        "name": "KARANG PENANG ONJUR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BULMATET",
+        "lat": -7.010349764358873,
+        "lng": 113.40630102053979,
+        "postal": 69254
+    },
+    "006": {
+        "name": "POREH",
+        "lat": -6.996452723786573,
+        "lng": 113.41340903933481,
+        "postal": 69254
+    },
+    "007": {
+        "name": "KARANG PENANG OLOH",
+        "lat": null,
+        "lng": null
+    }
+}

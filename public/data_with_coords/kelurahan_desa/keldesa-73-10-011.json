@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "BULO-BULO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "GATTARENG",
+        "lat": -5.4650512896180645,
+        "lng": 120.08063279931976,
+        "postal": 92561
+    },
+    "003": {
+        "name": "PUJANANTING",
+        "lat": -4.715654069663151,
+        "lng": 119.685453202093,
+        "postal": 90760
+    },
+    "004": {
+        "name": "JANGAN-JANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PATTAPPA",
+        "lat": -4.623145515344217,
+        "lng": 119.72688890408614,
+        "postal": 90760
+    },
+    "006": {
+        "name": "BACU-BACU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MATTAPPAWALIE",
+        "lat": -4.574954298847654,
+        "lng": 119.66656051173004,
+        "postal": 90760
+    }
+}

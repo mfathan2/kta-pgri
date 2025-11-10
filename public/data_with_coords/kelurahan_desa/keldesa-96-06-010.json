@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "MBUGULO",
+        "lat": -3.7232258138615886,
+        "lng": 136.70349274742455,
+        "postal": 98785
+    },
+    "002": {
+        "name": "MOGALO",
+        "lat": -3.683262931749951,
+        "lng": 136.67202989180646,
+        "postal": 98785
+    },
+    "003": {
+        "name": "ISANDOGA",
+        "lat": -3.7009527992214277,
+        "lng": 136.64449158989268,
+        "postal": 98785
+    },
+    "004": {
+        "name": "DEBASIGA I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "JAE",
+        "lat": -3.7195126264178184,
+        "lng": 136.67822704615563,
+        "postal": 98785
+    },
+    "006": {
+        "name": "SABISA",
+        "lat": -3.6167324072211926,
+        "lng": 136.57003127833636,
+        "postal": 98785
+    },
+    "007": {
+        "name": "DEBASIGA II",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "DUBASIGA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "HULAGUPA",
+        "lat": null,
+        "lng": null
+    }
+}

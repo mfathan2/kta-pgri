@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "BUNGLAI TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "NEGARA KEMAKMURAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TANJUNG HARAPAN",
+        "lat": 3.451790900717997,
+        "lng": 97.06414216141886,
+        "postal": 23754
+    },
+    "004": {
+        "name": "LUBUK RUKAM",
+        "lat": -3.923669539307063,
+        "lng": 104.31239381020272,
+        "postal": 32191
+    },
+    "005": {
+        "name": "GEDUNG MAKRIPAT",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BERINGIN JAYA",
+        "lat": 0.910857193462733,
+        "lng": 99.5090794216941,
+        "postal": 22979
+    },
+    "007": {
+        "name": "IBUL JAYA",
+        "lat": -4.654202264210477,
+        "lng": 104.70285821867932,
+        "postal": 34561
+    },
+    "008": {
+        "name": "TULUNG BUYUT",
+        "lat": -4.6059761627652795,
+        "lng": 104.69534875030007,
+        "postal": 34561
+    },
+    "009": {
+        "name": "GEDUNG RAJA",
+        "lat": -4.645219354028853,
+        "lng": 104.68708428584196,
+        "postal": 34561
+    },
+    "010": {
+        "name": "GEDUNG NEGARA",
+        "lat": -4.638255889390349,
+        "lng": 104.64872621343243,
+        "postal": 34561
+    }
+}

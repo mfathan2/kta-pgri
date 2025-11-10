@@ -1,0 +1,97 @@
+{
+    "001": {
+        "name": "TANJUNG PULO",
+        "lat": 3.142068456231756,
+        "lng": 98.29490112336593,
+        "postal": 22156
+    },
+    "002": {
+        "name": "TANJUNG MBELANG",
+        "lat": 3.1365904697934743,
+        "lng": 98.303689748662,
+        "postal": 22156
+    },
+    "003": {
+        "name": "NARI GUNUNG DUA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "JANDI MERIAH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUKA TENDEL",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TANJUNG MERAWA",
+        "lat": 3.129359750520882,
+        "lng": 98.35524020237506,
+        "postal": 22156
+    },
+    "007": {
+        "name": "TIGANDERKET",
+        "lat": 3.136656510072119,
+        "lng": 98.35683361047754,
+        "postal": 22156
+    },
+    "008": {
+        "name": "PERBAJI",
+        "lat": 3.134831394342153,
+        "lng": 98.37178509508777,
+        "postal": 22156
+    },
+    "009": {
+        "name": "TEMBURUN",
+        "lat": 3.1405827895156735,
+        "lng": 98.36333799714072,
+        "postal": 22156
+    },
+    "010": {
+        "name": "MARDINGDING",
+        "lat": 3.232240832629966,
+        "lng": 98.00880330099223,
+        "postal": 22165
+    },
+    "011": {
+        "name": "KUTA MBARU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SUSUK",
+        "lat": 3.1528357670143357,
+        "lng": 98.33422956207632,
+        "postal": 22156
+    },
+    "013": {
+        "name": "GUNUNG MERLAWAN",
+        "lat": 3.1544269404362204,
+        "lng": 98.32799425882982,
+        "postal": 22156
+    },
+    "014": {
+        "name": "NARI GUNUNG SATU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "KUTA GALUH",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PENAMPEN",
+        "lat": 3.1406578400317935,
+        "lng": 98.59840158211118,
+        "postal": 22172
+    },
+    "017": {
+        "name": "KUTA KEPAR",
+        "lat": null,
+        "lng": null
+    }
+}

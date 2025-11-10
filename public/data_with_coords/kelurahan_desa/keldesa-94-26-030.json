@@ -1,0 +1,85 @@
+{
+    "001": {
+        "name": "MATADI",
+        "lat": -4.113132353951129,
+        "lng": 136.0422679924788,
+        "postal": 98883
+    },
+    "002": {
+        "name": "DIMBA",
+        "lat": -4.053370301649076,
+        "lng": 123.22024248546788,
+        "postal": 93397
+    },
+    "003": {
+        "name": "MPOMINATADI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MAIYAPO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "OYETADI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MAOLAGI",
+        "lat": -3.2406699824798597,
+        "lng": 136.48353850423177,
+        "postal": 98784
+    },
+    "007": {
+        "name": "MBAINDOTADI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NABUYA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DAPIYAGA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "WALAMPA BUTU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "DIDIWOI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MENIUPI",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MALEWOYA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "TUNGGAMBA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "EBAWAIDA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "DABOTO",
+        "lat": null,
+        "lng": null
+    }
+}

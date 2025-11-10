@@ -1,0 +1,43 @@
+{
+    "001": {
+        "name": "RANTAU BARU",
+        "lat": 0.30761340382983166,
+        "lng": 101.81013643572346,
+        "postal": 28381
+    },
+    "002": {
+        "name": "KUALA TERUSAN",
+        "lat": 0.3372878260795465,
+        "lng": 101.86837759161091,
+        "postal": 28381
+    },
+    "003": {
+        "name": "PANGKALAN KERINCI KOTA",
+        "lat": 0.3937422137087849,
+        "lng": 101.85309816802922,
+        "postal": 28381
+    },
+    "005": {
+        "name": "MEKAR JAYA",
+        "lat": 3.4635589561930855,
+        "lng": 98.47051250709025,
+        "postal": 20771
+    },
+    "006": {
+        "name": "MAKMUR",
+        "lat": 4.603789088437551,
+        "lng": 96.69286222837505,
+        "postal": 24562
+    },
+    "007": {
+        "name": "PANGKALAN KERINCI BARAT",
+        "lat": 0.38646927001497233,
+        "lng": 101.82755670458712,
+        "postal": 28381
+    },
+    "008": {
+        "name": "PANGKALAN KERINCI TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

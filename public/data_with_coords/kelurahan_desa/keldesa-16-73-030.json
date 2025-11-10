@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "TANJUNG AGUNG",
+        "lat": -1.5217430019360152,
+        "lng": 102.03321920425837,
+        "postal": 37216
+    },
+    "002": {
+        "name": "ULU RURAH",
+        "lat": -4.028727214806439,
+        "lng": 103.27192917348216,
+        "postal": 31526
+    },
+    "003": {
+        "name": "TUMBAK ULAS",
+        "lat": -4.031339519847781,
+        "lng": 103.25496453094026,
+        "postal": 31526
+    },
+    "004": {
+        "name": "BASEMAH SERASAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TEBAT GIRI INDAH",
+        "lat": -4.02565493096547,
+        "lng": 103.24858132407597,
+        "postal": 31526
+    },
+    "006": {
+        "name": "SIDOREJO",
+        "lat": 2.3741619900727757,
+        "lng": 97.97487353210914,
+        "postal": 24793
+    },
+    "007": {
+        "name": "NENDAGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "GUNUNG DEMPO",
+        "lat": -4.041850831542242,
+        "lng": 103.14992651822564,
+        "postal": 31529
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "PERDAMAIAN",
+        "lat": 4.282017288767725,
+        "lng": 98.06268278137378,
+        "postal": 24475
+    },
+    "002": {
+        "name": "SUNGAI GEDANG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUNGAI BENTENG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BUKIT MURAU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PASAR SINGKUT",
+        "lat": -2.496203545071379,
+        "lng": 102.6857384767858,
+        "postal": 37483
+    },
+    "006": {
+        "name": "BUKIT TIGO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PAYO LEBAR",
+        "lat": -2.49031677772722,
+        "lng": 102.74578454966675,
+        "postal": 37483
+    },
+    "019": {
+        "name": "SIMPANG NIBUNG",
+        "lat": -2.555988377009759,
+        "lng": 102.73802306195108,
+        "postal": 37483
+    },
+    "020": {
+        "name": "SILIWANGI",
+        "lat": -2.5179248040908586,
+        "lng": 102.74149241427276,
+        "postal": 37483
+    },
+    "021": {
+        "name": "SENDANG SARI",
+        "lat": 2.9786595273889365,
+        "lng": 99.61496388509266,
+        "postal": 21218
+    },
+    "022": {
+        "name": "ARGO SARI",
+        "lat": -2.5488909936666166,
+        "lng": 102.67752603788894,
+        "postal": 37483
+    },
+    "023": {
+        "name": "BUKIT BUMI RAYA",
+        "lat": -2.5434331757691813,
+        "lng": 102.65123498797442,
+        "postal": 37483
+    },
+    "024": {
+        "name": "BUKIT TALANG MAS",
+        "lat": -2.502882864453288,
+        "lng": 102.6524456013467,
+        "postal": 37483
+    }
+}

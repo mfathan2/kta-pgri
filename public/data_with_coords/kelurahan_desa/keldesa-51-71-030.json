@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "PADANGSAMBIAN KLOD",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PEMECUTAN KLOD",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "DAUH PURI KAUH",
+        "lat": -8.677713202466615,
+        "lng": 115.20342430707703,
+        "postal": 80113
+    },
+    "004": {
+        "name": "DAUH PURI KLOD",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "DAUH PURI",
+        "lat": -8.664586844977052,
+        "lng": 115.21647690951153,
+        "postal": 80113
+    },
+    "006": {
+        "name": "DAUH PURI KANGIN",
+        "lat": -8.6587223184931,
+        "lng": 115.21489655273977,
+        "postal": 80112
+    },
+    "007": {
+        "name": "PEMECUTAN",
+        "lat": -8.65723179872188,
+        "lng": 115.2046024555187,
+        "postal": 80119
+    },
+    "008": {
+        "name": "TEGAL HARUM",
+        "lat": -8.666496250773392,
+        "lng": 115.1939153918516,
+        "postal": 80119
+    },
+    "009": {
+        "name": "TEGAL KERTHA",
+        "lat": -8.657304806476938,
+        "lng": 115.19557241769036,
+        "postal": 80119
+    },
+    "010": {
+        "name": "PADANGSAMBIAN",
+        "lat": -8.657286208532518,
+        "lng": 115.18926572576746,
+        "postal": 80117
+    },
+    "011": {
+        "name": "PADANGSAMBIAN KAJA",
+        "lat": null,
+        "lng": null
+    }
+}

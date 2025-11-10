@@ -1,0 +1,80 @@
+{
+    "001": {
+        "name": "BINAMZAIN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PIRABANAK",
+        "lat": -5.246451176334038,
+        "lng": 139.4464563356994,
+        "postal": 99791
+    },
+    "003": {
+        "name": "WOUTU BRAZA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PATIPPI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WOUTU KOLOF",
+        "lat": -5.207846698233264,
+        "lng": 139.53973138645347,
+        "postal": 99791
+    },
+    "006": {
+        "name": "SIPANAP",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PEPERA",
+        "lat": -3.700941374586904,
+        "lng": 137.95576641578268,
+        "postal": 98915
+    },
+    "008": {
+        "name": "ULAKIN",
+        "lat": -5.261823902087268,
+        "lng": 139.62420624098854,
+        "postal": 99791
+    },
+    "009": {
+        "name": "WAIJENS",
+        "lat": -5.123934434410166,
+        "lng": 139.42951105034368,
+        "postal": 99792
+    },
+    "010": {
+        "name": "BUTUKATNAU",
+        "lat": -5.097284158775374,
+        "lng": 139.5515774867922,
+        "postal": 99791
+    },
+    "011": {
+        "name": "AUBAN",
+        "lat": -5.132831318451402,
+        "lng": 139.6196971803322,
+        "postal": 99791
+    },
+    "016": {
+        "name": "BUMU",
+        "lat": -5.055967912865206,
+        "lng": 139.36957622735505,
+        "postal": 99792
+    },
+    "019": {
+        "name": "KAPAYAP I",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "KAPAYAP II",
+        "lat": null,
+        "lng": null
+    }
+}

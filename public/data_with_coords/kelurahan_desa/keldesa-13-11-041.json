@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "BANAI",
+        "lat": 4.318461647714334,
+        "lng": 98.07745546207151,
+        "postal": 24476
+    },
+    "002": {
+        "name": "LUBUK KARAK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SILAGO",
+        "lat": -0.99310661423166,
+        "lng": 101.2846977583354,
+        "postal": 27683
+    },
+    "004": {
+        "name": "KOTO NAN IV DIBAWUAH",
+        "lat": null,
+        "lng": null
+    }
+}

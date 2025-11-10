@@ -1,0 +1,61 @@
+{
+    "001": {
+        "name": "TANJUNG PARAPAT",
+        "lat": 3.226181,
+        "lng": 99.2266235,
+        "postal": 21257
+    },
+    "002": {
+        "name": "LAUT TADOR",
+        "lat": 3.2935359838435816,
+        "lng": 99.233845749381,
+        "postal": 20998
+    },
+    "003": {
+        "name": "PERKEBUNAN TANJUNG KASAU",
+        "lat": 3.3140365,
+        "lng": 99.2855521,
+        "postal": 21257
+    },
+    "004": {
+        "name": "TANJUNG KASAU",
+        "lat": 3.2855735,
+        "lng": 99.2895441,
+        "postal": 21257
+    },
+    "005": {
+        "name": "TANJUNG SERI",
+        "lat": 3.3221275,
+        "lng": 99.3045624,
+        "postal": 21257
+    },
+    "006": {
+        "name": "SEI SIMUJUR",
+        "lat": 3.3659964,
+        "lng": 99.3108596,
+        "postal": 21257
+    },
+    "007": {
+        "name": "PELANGGIRAN LAUT TADOR",
+        "lat": 3.2843585,
+        "lng": 99.2559279,
+        "postal": 21257
+    },
+    "008": {
+        "name": "DWI SRI",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MEKAR SARI",
+        "lat": 3.502718508309138,
+        "lng": 98.67923664777584,
+        "postal": 20355
+    },
+    "010": {
+        "name": "KANDANGAN",
+        "lat": 3.1039503932564574,
+        "lng": 99.25663722478211,
+        "postal": 21186
+    }
+}

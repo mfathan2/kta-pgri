@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "TANJUNGPINANG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KEMBOJA",
+        "lat": 0.928904867613113,
+        "lng": 104.45019710731407,
+        "postal": 29112
+    },
+    "003": {
+        "name": "KAMPUNG BARU",
+        "lat": 3.1645054430909556,
+        "lng": 97.29635509045461,
+        "postal": 23755
+    },
+    "004": {
+        "name": "BUKIT CERMIN",
+        "lat": 0.9205602456739628,
+        "lng": 104.449613037174,
+        "postal": 29111
+    }
+}

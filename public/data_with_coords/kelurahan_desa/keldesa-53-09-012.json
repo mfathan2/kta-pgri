@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "RIANGBARING",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "LEWOAWANG",
+        "lat": -8.579226704503418,
+        "lng": 122.79386609924475,
+        "postal": 86254
+    },
+    "003": {
+        "name": "LEWOTOBI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NURABELEN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NOBO",
+        "lat": -8.383175234527728,
+        "lng": 123.28866288287044,
+        "postal": 86253
+    },
+    "006": {
+        "name": "RIANG RITA",
+        "lat": -8.555360938419003,
+        "lng": 122.82030326683802,
+        "postal": 86254
+    },
+    "007": {
+        "name": "DULIPALI",
+        "lat": -8.500873347280807,
+        "lng": 122.7580098035532,
+        "postal": 86254
+    }
+}

@@ -1,0 +1,97 @@
+{
+    "021": {
+        "name": "PANTAI TIMUR BAGIAN BARAT",
+        "lat": -2.0098729426133466,
+        "lng": 138.94436855913858
+    },
+    "022": {
+        "name": "PANTAI TIMUR",
+        "lat": -2.148834798199949,
+        "lng": 139.3423605843024
+    },
+    "024": {
+        "name": "SUNGAI BIRI",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "VEEN",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "BONGGO",
+        "lat": -2.299513057047646,
+        "lng": 139.6173081829478
+    },
+    "032": {
+        "name": "BONGGO TIMUR",
+        "lat": -2.347305164014379,
+        "lng": 139.63809406192678
+    },
+    "033": {
+        "name": "BONGGO BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "TOR ATAS",
+        "lat": -2.3604712613198813,
+        "lng": 138.6928722246746
+    },
+    "041": {
+        "name": "ISMARI",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "SARMI",
+        "lat": -1.8669646133955553,
+        "lng": 138.7647180044836
+    },
+    "051": {
+        "name": "SARMI TIMUR",
+        "lat": -1.9896101486437026,
+        "lng": 138.89685052082342
+    },
+    "052": {
+        "name": "SARMI SELATAN",
+        "lat": -1.8923937889999536,
+        "lng": 138.6332728560513
+    },
+    "053": {
+        "name": "SOBEY",
+        "lat": null,
+        "lng": null
+    },
+    "054": {
+        "name": "MUARA TOR",
+        "lat": null,
+        "lng": null
+    },
+    "055": {
+        "name": "VERKAM",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "PANTAI BARAT",
+        "lat": -1.823605008227775,
+        "lng": 138.59779827677826
+    },
+    "061": {
+        "name": "APAWER HULU",
+        "lat": -2.040477510163383,
+        "lng": 138.54615669791204
+    },
+    "062": {
+        "name": "APAWER HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "063": {
+        "name": "APAWER TENGAH",
+        "lat": null,
+        "lng": null
+    }
+}

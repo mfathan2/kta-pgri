@@ -1,0 +1,52 @@
+{
+    "01": {
+        "name": "KAB. PASER",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. KUTAI BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. KUTAI KARTANEGARA",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. KUTAI TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. BERAU",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. PENAJAM PASER UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. MAHAKAM ULU",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA BALIKPAPAN",
+        "lat": -1.2251283492618017,
+        "lng": 116.9438184087552
+    },
+    "72": {
+        "name": "KOTA SAMARINDA",
+        "lat": -0.5708076027641579,
+        "lng": 117.1814102127245
+    },
+    "74": {
+        "name": "KOTA BONTANG",
+        "lat": 0.13409981698572818,
+        "lng": 117.50954089538908
+    }
+}

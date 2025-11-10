@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "SEI MUSAM",
+        "lat": 3.6185301508811905,
+        "lng": 98.01183692346918,
+        "postal": 20852
+    },
+    "002": {
+        "name": "NAMU SIALANG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SEI SERDANG",
+        "lat": 3.7244968625260495,
+        "lng": 98.15271078726003,
+        "postal": 20852
+    },
+    "004": {
+        "name": "SEI BAMBAN",
+        "lat": 3.7460949315083676,
+        "lng": 98.2448786551146,
+        "postal": 20852
+    },
+    "005": {
+        "name": "BATANG SERANGAN",
+        "lat": 3.78257910343248,
+        "lng": 98.14862614920277,
+        "postal": 20852
+    },
+    "006": {
+        "name": "KUALA MUSAM",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KARYA JADI",
+        "lat": 3.7289317492308185,
+        "lng": 98.21850539747697,
+        "postal": 20852
+    },
+    "008": {
+        "name": "PALUH PAKEH BABUSALAM",
+        "lat": null,
+        "lng": null
+    }
+}

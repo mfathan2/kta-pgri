@@ -1,0 +1,95 @@
+{
+    "001": {
+        "name": "PEMATANG KERASAAN",
+        "lat": 3.0785474020607944,
+        "lng": 99.30135486590194,
+        "postal": 21184
+    },
+    "002": {
+        "name": "PEMATANG KERASAAN REJO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MARIHAT BANDAR",
+        "lat": 3.114677742793597,
+        "lng": 99.3162071565162,
+        "postal": 21162
+    },
+    "004": {
+        "name": "TIMBAAN",
+        "lat": 3.1363375806799416,
+        "lng": 99.32777231588088,
+        "postal": 21184
+    },
+    "005": {
+        "name": "NAGORI BANDAR",
+        "lat": 3.1425790666405913,
+        "lng": 99.32316257264607,
+        "postal": 21184
+    },
+    "006": {
+        "name": "BANDAR RAKYAT",
+        "lat": 3.136355521261412,
+        "lng": 99.30456247312509,
+        "postal": 21184
+    },
+    "007": {
+        "name": "BANDAR PULO",
+        "lat": 3.1629340760411417,
+        "lng": 99.2690782195035,
+        "postal": 21184
+    },
+    "008": {
+        "name": "BANDAR JAWA",
+        "lat": 3.1458976912787344,
+        "lng": 99.30031429332792,
+        "postal": 21184
+    },
+    "009": {
+        "name": "PERDAGANGAN I",
+        "lat": 3.1623712541333817,
+        "lng": 99.33387025577335,
+        "postal": 21184
+    },
+    "010": {
+        "name": "BAH LIAS",
+        "lat": 3.178219959178548,
+        "lng": 99.31414476032465,
+        "postal": 21184
+    },
+    "011": {
+        "name": "PERDAGANGAN II",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PERLANAAN",
+        "lat": 3.1776109591057424,
+        "lng": 99.36889708368297,
+        "postal": 21184
+    },
+    "013": {
+        "name": "SIDO TANI",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SUGARANG BAYU",
+        "lat": 3.2244545777390203,
+        "lng": 99.33913363595596,
+        "postal": 21184
+    },
+    "015": {
+        "name": "PERDAGANGAN III",
+        "lat": 3.165093274073218,
+        "lng": 99.32008469071555,
+        "postal": 21184
+    },
+    "016": {
+        "name": "LANDBOUW",
+        "lat": 3.125242241166716,
+        "lng": 99.32299055248494,
+        "postal": 21184
+    }
+}

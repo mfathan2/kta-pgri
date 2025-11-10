@@ -1,0 +1,69 @@
+{
+    "001": {
+        "name": "RAMBAIAN",
+        "lat": -0.22368284298407806,
+        "lng": 103.01134760693657,
+        "postal": 29253
+    },
+    "002": {
+        "name": "SUNGAI EMPAT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TELUK TUASAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUNGAI ILIRAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TELUK SUNGKA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TELUK PANTAIAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TELUK PINANG",
+        "lat": -6.681198274571857,
+        "lng": 106.85012087037457,
+        "postal": 16720
+    },
+    "008": {
+        "name": "KUALA GAUNG",
+        "lat": -0.13383753980302127,
+        "lng": 103.45736746699255,
+        "postal": 29253
+    },
+    "009": {
+        "name": "KELUMPANG",
+        "lat": -0.16125876451975293,
+        "lng": 103.16915944038129,
+        "postal": 29253
+    },
+    "010": {
+        "name": "IDAMAN",
+        "lat": -0.16451308975902776,
+        "lng": 103.17920826930376,
+        "postal": 29253
+    },
+    "011": {
+        "name": "HARAPAN MAKMUR",
+        "lat": 3.9550955096810814,
+        "lng": 98.2214922176639,
+        "postal": 20776
+    },
+    "012": {
+        "name": "TANJUNG HARAPAN",
+        "lat": 3.451790900717997,
+        "lng": 97.06414216141886,
+        "postal": 23754
+    }
+}

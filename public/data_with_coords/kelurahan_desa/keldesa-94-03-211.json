@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "YONGSU SAPARI",
+        "lat": -2.4302601920631903,
+        "lng": 140.46978633626304,
+        "postal": 99350
+    },
+    "002": {
+        "name": "YONGSU DOSOYO",
+        "lat": -2.433963392613432,
+        "lng": 140.51364666209386,
+        "postal": 99350
+    },
+    "003": {
+        "name": "ORMUWARI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NECHEIBE (NEHIBA \/ NACHA TAWA)",
+        "lat": null,
+        "lng": null
+    }
+}

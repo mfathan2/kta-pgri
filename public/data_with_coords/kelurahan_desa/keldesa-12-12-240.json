@@ -1,0 +1,114 @@
+{
+    "001": {
+        "name": "TANDAM HULU DUA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KAMPUNG TANDAM HULU SATU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PAYA BAKUNG",
+        "lat": 3.6371795691787923,
+        "lng": 98.55363926567634,
+        "postal": 20374
+    },
+    "004": {
+        "name": "KLAMBIR LIMA KAMPUNG",
+        "lat": 3.644365457157191,
+        "lng": 98.59212072360005,
+        "postal": 20374
+    },
+    "005": {
+        "name": "KLAMBIR LIMA KEBON",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KLUMPANG KEBON",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KLUMPANG KAMPUNG",
+        "lat": 3.6778880182383458,
+        "lng": 98.59317683680432,
+        "postal": 20374
+    },
+    "008": {
+        "name": "SIALANG MUDA",
+        "lat": 3.7243756043500413,
+        "lng": 98.56798477420007,
+        "postal": 20374
+    },
+    "009": {
+        "name": "BULU CINA",
+        "lat": 3.703698878143797,
+        "lng": 98.57394083219381,
+        "postal": 20374
+    },
+    "010": {
+        "name": "TANDAM HILIR SATU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TANDAM HILIR DUA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KOTA DATAR",
+        "lat": 3.7600073632460167,
+        "lng": 98.55238993715318,
+        "postal": 20374
+    },
+    "013": {
+        "name": "KOTA RANTANG",
+        "lat": 3.730291479909138,
+        "lng": 98.58310170027283,
+        "postal": 20374
+    },
+    "014": {
+        "name": "KAMPUNG LAMA",
+        "lat": 4.01659664361282,
+        "lng": 98.18608812937029,
+        "postal": 20859
+    },
+    "015": {
+        "name": "KLAMBIR",
+        "lat": 3.690735136548325,
+        "lng": 98.59283046824488,
+        "postal": 20374
+    },
+    "016": {
+        "name": "KAMPUNG SELEMAK",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "HAMPARAN PERAK",
+        "lat": 3.7292559291494163,
+        "lng": 98.6351175135329,
+        "postal": 20374
+    },
+    "018": {
+        "name": "SUNGAI BAHARU",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "PALUH MANAN",
+        "lat": 3.7655273605394415,
+        "lng": 98.59037896384854,
+        "postal": 20374
+    },
+    "020": {
+        "name": "PALUH KURAU",
+        "lat": 3.8303508345685726,
+        "lng": 98.66879136480425,
+        "postal": 20374
+    }
+}

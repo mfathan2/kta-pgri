@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "PAJINTAN",
+        "lat": 0.8859117254381049,
+        "lng": 109.04427569981107,
+        "postal": 79251
+    },
+    "002": {
+        "name": "SANGGAU KULOR",
+        "lat": 0.871587957672654,
+        "lng": 109.01588940175957,
+        "postal": 79251
+    },
+    "003": {
+        "name": "BAGAK SAHWA",
+        "lat": 0.9013719037893958,
+        "lng": 109.09956308872063,
+        "postal": 79251
+    },
+    "004": {
+        "name": "NYARUNGKOP",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MAYASOPA",
+        "lat": null,
+        "lng": null
+    }
+}

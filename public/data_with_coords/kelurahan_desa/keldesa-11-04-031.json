@@ -1,0 +1,134 @@
+{
+    "001": {
+        "name": "MAHA SINGKIL",
+        "lat": 3.4030401552000495,
+        "lng": 97.87152512433337,
+        "postal": 24671
+    },
+    "002": {
+        "name": "TENEMBAK BINTANG",
+        "lat": 3.413240954964332,
+        "lng": 97.8643870044822,
+        "postal": 24671
+    },
+    "003": {
+        "name": "ALUR BULUH",
+        "lat": 3.3931423171163293,
+        "lng": 97.85758013516283,
+        "postal": 24671
+    },
+    "004": {
+        "name": "TUALANG BARU",
+        "lat": 3.39976479051025,
+        "lng": 97.86481031291841,
+        "postal": 24671
+    },
+    "005": {
+        "name": "KUTA LENGAT PAGAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KUTA LENGAT SELIAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KUTA LINGGA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "REMA",
+        "lat": 3.41427823079457,
+        "lng": 97.88379666983566,
+        "postal": 24671
+    },
+    "009": {
+        "name": "LAWE DUA GAB",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KERUKUNAN",
+        "lat": 3.426527639025692,
+        "lng": 97.87611739728212,
+        "postal": 24671
+    },
+    "012": {
+        "name": "RIKIT BUR",
+        "lat": 3.4428890101875496,
+        "lng": 97.88507284856256,
+        "postal": 24671
+    },
+    "013": {
+        "name": "AMALIAH",
+        "lat": 3.4182980084000443,
+        "lng": 97.89008561326673,
+        "postal": 24671
+    },
+    "014": {
+        "name": "GUMPANG",
+        "lat": 3.425590352578994,
+        "lng": 97.8671496752632,
+        "postal": 24671
+    },
+    "015": {
+        "name": "PEJUANG",
+        "lat": 3.4269601457872825,
+        "lng": 97.89198577497878,
+        "postal": 24671
+    },
+    "016": {
+        "name": "SEBUDI JAYA",
+        "lat": 3.432879346390291,
+        "lng": 97.88327212329276,
+        "postal": 24671
+    },
+    "017": {
+        "name": "BAMBEL BARU",
+        "lat": 3.3967605370000507,
+        "lng": 97.84877927738101,
+        "postal": 24671
+    },
+    "018": {
+        "name": "DARUSSALAM",
+        "lat": 3.422525591913091,
+        "lng": 97.88902446095659,
+        "postal": 24671
+    },
+    "019": {
+        "name": "KUTE GEKHAT",
+        "lat": 3.416501643285762,
+        "lng": 97.87026094342863,
+        "postal": 24671
+    },
+    "020": {
+        "name": "MBAK SAKO",
+        "lat": 3.408719317482803,
+        "lng": 97.85961010124144,
+        "postal": 24671
+    },
+    "021": {
+        "name": "PAYE RAMBUNG",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DARUL IMAMI",
+        "lat": 3.42825716137504,
+        "lng": 97.86515792831256,
+        "postal": 24671
+    },
+    "023": {
+        "name": "RIKIT BUR II",
+        "lat": 3.4317619093137672,
+        "lng": 97.87786961462753,
+        "postal": 24671
+    },
+    "024": {
+        "name": "EMPAT LIMA",
+        "lat": null,
+        "lng": null
+    }
+}

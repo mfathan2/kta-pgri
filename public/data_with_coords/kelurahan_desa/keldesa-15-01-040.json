@@ -1,0 +1,78 @@
+{
+    "001": {
+        "name": "SANGGARAN AGUNG",
+        "lat": -2.123664501484426,
+        "lng": 101.52619625822366,
+        "postal": 37172
+    },
+    "002": {
+        "name": "TALANG KEMULUN",
+        "lat": -2.0650616221086495,
+        "lng": 101.58861184084789,
+        "postal": 37172
+    },
+    "003": {
+        "name": "KOTOBARU SANGGARAN AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PENDUNG TALANG GENTING",
+        "lat": -2.0621951824999507,
+        "lng": 101.56710101658005,
+        "postal": 37172
+    },
+    "005": {
+        "name": "KOTO TENGAH",
+        "lat": -2.030690420685266,
+        "lng": 101.56907561123083,
+        "postal": 37172
+    },
+    "006": {
+        "name": "SELEMAN",
+        "lat": -2.1068138374642396,
+        "lng": 101.49675739570243,
+        "postal": 37172
+    },
+    "007": {
+        "name": "TEBING TINGGI",
+        "lat": 4.139607226460826,
+        "lng": 97.97171750761771,
+        "postal": 24477
+    },
+    "008": {
+        "name": "TANJUNG TANAH",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SIMPANG EMPAT",
+        "lat": 3.085637090762546,
+        "lng": 97.32954849956253,
+        "postal": 23771
+    },
+    "012": {
+        "name": "CUPAK",
+        "lat": -0.8842980581910508,
+        "lng": 100.6612542076885,
+        "postal": 27365
+    },
+    "015": {
+        "name": "PASAR SORE SELEMAN",
+        "lat": -2.1108768790384147,
+        "lng": 101.49531587965392,
+        "postal": 37172
+    },
+    "016": {
+        "name": "DUSUN BARU TANJUNG TANAH",
+        "lat": -2.1066372038973853,
+        "lng": 101.48192792269235,
+        "postal": 37172
+    },
+    "017": {
+        "name": "TANJUNG HARAPAN",
+        "lat": 3.451790900717997,
+        "lng": 97.06414216141886,
+        "postal": 23754
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "BATUMARTA I",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BATUMARTA II",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BATTU WINANGUN",
+        "lat": -4.191586946096301,
+        "lng": 104.31763551050841,
+        "postal": 32152
+    },
+    "004": {
+        "name": "LEKIS REJO",
+        "lat": -4.08427308206404,
+        "lng": 104.30849831719132,
+        "postal": 32152
+    },
+    "005": {
+        "name": "LUBUK BANJAR",
+        "lat": -4.055477066252148,
+        "lng": 104.3296276090536,
+        "postal": 32152
+    },
+    "006": {
+        "name": "BATU RADEN",
+        "lat": -4.154365951378652,
+        "lng": 104.3140931027634,
+        "postal": 32152
+    },
+    "007": {
+        "name": "MARTA JAYA",
+        "lat": -4.116763729523938,
+        "lng": 104.31188422465314,
+        "postal": 32152
+    }
+}

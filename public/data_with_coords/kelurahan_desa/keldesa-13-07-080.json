@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "KOTO TINGGI",
+        "lat": -0.6324239202190733,
+        "lng": 100.23731325967336,
+        "postal": 25583
+    },
+    "002": {
+        "name": "PADANG TAROK",
+        "lat": -0.6177052105949536,
+        "lng": 101.19388312784504,
+        "postal": 27572
+    },
+    "003": {
+        "name": "SIMARASOK",
+        "lat": -0.2561303249616744,
+        "lng": 100.490780085622,
+        "postal": 26192
+    },
+    "004": {
+        "name": "TABEK PANJANG",
+        "lat": -0.26214920264767944,
+        "lng": 100.46453277496981,
+        "postal": 26192
+    },
+    "005": {
+        "name": "SALO",
+        "lat": -0.2476671447168743,
+        "lng": 100.44765529929852,
+        "postal": 26192
+    },
+    "006": {
+        "name": "KOTO BARU",
+        "lat": -0.8435143763044394,
+        "lng": 100.64556442457376,
+        "postal": 27361
+    },
+    "007": {
+        "name": "NAGARI PERSIAPAN KOTO GADANG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NAGARI PERSIAPAN SUNGAI CUBADAK",
+        "lat": null,
+        "lng": null
+    }
+}

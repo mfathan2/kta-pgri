@@ -1,0 +1,76 @@
+{
+    "013": {
+        "name": "SUKAMAJU",
+        "lat": 3.016928893387501,
+        "lng": 98.4498435455794,
+        "postal": 22170
+    },
+    "019": {
+        "name": "SITOLU OMPU",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "SIOPAT BAHAL",
+        "lat": 1.7954953963881757,
+        "lng": 99.090623642863,
+        "postal": 22465
+    },
+    "021": {
+        "name": "PASAR SARULLA",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "NAHORNOP MARSADA",
+        "lat": 1.7815036404152533,
+        "lng": 99.12375774897664,
+        "postal": 22465
+    },
+    "023": {
+        "name": "SETIA",
+        "lat": 1.7803250472311414,
+        "lng": 99.13169483272695,
+        "postal": 22465
+    },
+    "025": {
+        "name": "PARSAORAN SAMOSIR",
+        "lat": 1.7938343894096866,
+        "lng": 99.1218972349519,
+        "postal": 22465
+    },
+    "026": {
+        "name": "PARDOMUAN NAINGGOLAN",
+        "lat": 1.810137359148857,
+        "lng": 99.10686520195846,
+        "postal": 22465
+    },
+    "027": {
+        "name": "PARSAORAN NAINGGOLAN",
+        "lat": 1.7835716402952306,
+        "lng": 99.10496803320484,
+        "postal": 22465
+    },
+    "028": {
+        "name": "PARDAMEAN NAINGGOLAN",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "SIGURUNG GURUNG",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "SILANGKITANG",
+        "lat": 1.8312404122879273,
+        "lng": 99.09613361956367,
+        "postal": 22465
+    },
+    "031": {
+        "name": "TORDOLOK NAULI",
+        "lat": 1.8244674577415254,
+        "lng": 99.12418958013927,
+        "postal": 22465
+    }
+}

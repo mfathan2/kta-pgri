@@ -1,0 +1,87 @@
+{
+    "010": {
+        "name": "SOSOPAN",
+        "lat": 1.1195482474401661,
+        "lng": 99.61562456558687
+    },
+    "020": {
+        "name": "ULU BARUMUN",
+        "lat": 1.0826646782748102,
+        "lng": 99.70741541624926
+    },
+    "030": {
+        "name": "BARUMUN",
+        "lat": 1.052613741870104,
+        "lng": 99.7340500629153
+    },
+    "031": {
+        "name": "BARUMUN SELATAN",
+        "lat": 0.9750975523308755,
+        "lng": 99.72199658353388
+    },
+    "032": {
+        "name": "BARUMUN BARU",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "LUBUK BARUMUN",
+        "lat": 1.0723399004767935,
+        "lng": 99.73984615290702
+    },
+    "050": {
+        "name": "SOSA",
+        "lat": 1.0159861147250489,
+        "lng": 99.87867276180003
+    },
+    "051": {
+        "name": "ULU SOSA",
+        "lat": null,
+        "lng": null
+    },
+    "052": {
+        "name": "SOSA JULU",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "BATANG LUBU SUTAM",
+        "lat": 0.9390977729203381,
+        "lng": 99.97778240352183
+    },
+    "070": {
+        "name": "HUTA RAJA TINGGI",
+        "lat": 0.91871462945031,
+        "lng": 100.06687975308385
+    },
+    "071": {
+        "name": "SOSA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "080": {
+        "name": "HURISTAK",
+        "lat": 1.4481245408918229,
+        "lng": 99.81815884768402
+    },
+    "090": {
+        "name": "BARUMUN TENGAH",
+        "lat": 1.4144967793942074,
+        "lng": 99.82311347924092
+    },
+    "091": {
+        "name": "AEK NABARA BARUMUN",
+        "lat": 1.2847070741050826,
+        "lng": 99.79635476879051
+    },
+    "092": {
+        "name": "SIHAPAS BARUMUN",
+        "lat": 1.3257697117008669,
+        "lng": 99.63123551577044
+    },
+    "093": {
+        "name": "BARUMUN BARAT",
+        "lat": null,
+        "lng": null
+    }
+}

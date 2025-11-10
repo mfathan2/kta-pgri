@@ -1,0 +1,112 @@
+{
+    "001": {
+        "name": "AIR BATU",
+        "lat": -1.7077621765628666,
+        "lng": 102.34201588364905,
+        "postal": 37358
+    },
+    "002": {
+        "name": "SUKAMORO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUKAJADI",
+        "lat": 3.1195556539000497,
+        "lng": 99.62019842996254,
+        "postal": 21264
+    },
+    "004": {
+        "name": "PANGKALAN BENTENG",
+        "lat": -2.865041151258738,
+        "lng": 104.68015533380985,
+        "postal": 30961
+    },
+    "005": {
+        "name": "GASING",
+        "lat": -2.841649362463541,
+        "lng": 104.71439361580254,
+        "postal": 30961
+    },
+    "006": {
+        "name": "KENTEN",
+        "lat": -2.9031808249800832,
+        "lng": 104.7662434476888,
+        "postal": 30961
+    },
+    "009": {
+        "name": "SUNGAI RENGIT",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "TALANG BULUH",
+        "lat": -2.4788774988688647,
+        "lng": 103.62173782192235,
+        "postal": 30755
+    },
+    "020": {
+        "name": "TANAH MAS",
+        "lat": -2.925827197564839,
+        "lng": 104.66178375540464,
+        "postal": 30961
+    },
+    "021": {
+        "name": "KENTEN LAUT",
+        "lat": -2.858460662600857,
+        "lng": 104.82484367116268,
+        "postal": 30961
+    },
+    "022": {
+        "name": "TALANG KERAMAT",
+        "lat": -2.8766989530128266,
+        "lng": 104.74526250017179,
+        "postal": 30961
+    },
+    "023": {
+        "name": "SUNGAI RENGIT MURNI",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "DESA PERSIAPAN KENTEN JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "AIR BATU JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "Rawa Maju",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "Sukajadi Timur",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "Sei Sedapat",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "Azhar Permai",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "Tanah Mas Indah",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "Keramat Jaya",
+        "lat": 4.749506174109937,
+        "lng": 96.92285759974727,
+        "postal": 24582
+    }
+}

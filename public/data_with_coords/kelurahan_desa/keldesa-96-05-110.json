@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "MIYOKEPI",
+        "lat": -3.697100225170685,
+        "lng": 136.45914580351223,
+        "postal": 98736
+    },
+    "002": {
+        "name": "WIYAUGI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "OBAYA DIMI",
+        "lat": -3.6045181395243455,
+        "lng": 136.37748509434158,
+        "postal": 98736
+    },
+    "004": {
+        "name": "EYAPOUDA",
+        "lat": -3.6008724744911804,
+        "lng": 136.41107965554397,
+        "postal": 98736
+    },
+    "005": {
+        "name": "JIGITOPA TIMUR",
+        "lat": -3.701254052743542,
+        "lng": 136.4730681278975,
+        "postal": 98735
+    },
+    "006": {
+        "name": "WEGEMA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DOKONEIDA",
+        "lat": -3.6345298437254416,
+        "lng": 136.38662071983336,
+        "postal": 98737
+    },
+    "008": {
+        "name": "NDEOTADI",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BAYABIRU",
+        "lat": -3.65629661405613,
+        "lng": 136.52014122639332,
+        "postal": 98735
+    },
+    "010": {
+        "name": "DAUWODIDE",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "NOMOUWODIDE",
+        "lat": -3.644467910899953,
+        "lng": 136.50595711881678,
+        "postal": 98735
+    }
+}

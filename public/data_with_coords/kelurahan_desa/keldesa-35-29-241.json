@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "SAOBI",
+        "lat": -6.988877852949952,
+        "lng": 115.45432051095204,
+        "postal": 69490
+    },
+    "002": {
+        "name": "KANGAYAN",
+        "lat": -6.934520631847631,
+        "lng": 115.53369185679489,
+        "postal": 69490
+    },
+    "003": {
+        "name": "TOERJEK",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "CANGKRAMAAN",
+        "lat": -6.9046857252484,
+        "lng": 115.43712331714285,
+        "postal": 69490
+    },
+    "005": {
+        "name": "TEMBAYANGAN",
+        "lat": -6.920126600657488,
+        "lng": 115.41341623873191,
+        "postal": 69490
+    },
+    "006": {
+        "name": "BATUPUTIH",
+        "lat": -6.8976868584183055,
+        "lng": 115.38292943446608,
+        "postal": 69490
+    },
+    "007": {
+        "name": "DAANDUNG",
+        "lat": -6.8524818463243475,
+        "lng": 115.35643132953896,
+        "postal": 69490
+    },
+    "008": {
+        "name": "TIMUR JANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "JUKONG JUKONG",
+        "lat": null,
+        "lng": null
+    }
+}

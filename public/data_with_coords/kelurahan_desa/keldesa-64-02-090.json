@@ -1,0 +1,64 @@
+{
+    "011": {
+        "name": "ANAH",
+        "lat": -0.05005892662827229,
+        "lng": 115.63168971615933,
+        "postal": 75766
+    },
+    "013": {
+        "name": "MUARA LEBAN",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "LONGIRAM SEBERANG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "LONG IRAM ILIR",
+        "lat": -0.030848607105218962,
+        "lng": 115.62868682400011,
+        "postal": 75766
+    },
+    "016": {
+        "name": "LONG IRAM KOTA",
+        "lat": -0.011085681066618254,
+        "lng": 115.63706776203338,
+        "postal": 75766
+    },
+    "017": {
+        "name": "LONG IRAM BAYAN",
+        "lat": -0.01160804424237464,
+        "lng": 115.61179009072731,
+        "postal": 75766
+    },
+    "018": {
+        "name": "SUKO MULYO",
+        "lat": -0.8948762642856088,
+        "lng": 116.9130344281202,
+        "postal": 76147
+    },
+    "019": {
+        "name": "LONG DALIQ",
+        "lat": 0.030615182234986625,
+        "lng": 115.62349973421694,
+        "postal": 75766
+    },
+    "020": {
+        "name": "KELIWAY",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "UJOH HALANG",
+        "lat": 0.06989977496577827,
+        "lng": 115.52002773266214,
+        "postal": 75766
+    },
+    "022": {
+        "name": "KALIAN LUAR",
+        "lat": null,
+        "lng": null
+    }
+}

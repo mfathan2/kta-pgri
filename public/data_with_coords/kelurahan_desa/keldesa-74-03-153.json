@@ -1,0 +1,78 @@
+{
+    "001": {
+        "name": "KARANDU",
+        "lat": -3.892051824771486,
+        "lng": 122.17972201719299,
+        "postal": 93462
+    },
+    "002": {
+        "name": "NARIO INDAH",
+        "lat": -3.881196462634734,
+        "lng": 122.15744057806546,
+        "postal": 93462
+    },
+    "003": {
+        "name": "KORUMBA",
+        "lat": -3.876026116974313,
+        "lng": 122.17190565567947,
+        "postal": 93462
+    },
+    "004": {
+        "name": "ANALAHUMBUTI",
+        "lat": -3.849628135428765,
+        "lng": 122.14919625307554,
+        "postal": 93462
+    },
+    "005": {
+        "name": "ANGGOTOA",
+        "lat": -3.8323589041428074,
+        "lng": 122.12440906432658,
+        "postal": 93462
+    },
+    "006": {
+        "name": "KUKULURI",
+        "lat": -3.8171417148888427,
+        "lng": 122.12632462950377,
+        "postal": 93462
+    },
+    "007": {
+        "name": "MANGGIALO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LAWUKA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "WOWA NARIO",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "WOWA PORESA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "ANA OSU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TONGANGGURA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "ULU LAMOKUNI",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "LALO ATO",
+        "lat": null,
+        "lng": null
+    }
+}

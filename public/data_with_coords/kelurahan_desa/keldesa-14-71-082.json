@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "AGROWISATA",
+        "lat": 0.6091861774161538,
+        "lng": 101.37226715603367,
+        "postal": 28264
+    },
+    "002": {
+        "name": "RUMBAI BUKIT",
+        "lat": 0.6186167215763175,
+        "lng": 101.41165328262151,
+        "postal": 28264
+    },
+    "003": {
+        "name": "MAHARANI",
+        "lat": 0.6238888031926384,
+        "lng": 101.38394987751118,
+        "postal": 28264
+    },
+    "004": {
+        "name": "RANTAU PANJANG",
+        "lat": 4.617811518216269,
+        "lng": 97.9370482882771,
+        "postal": 24451
+    },
+    "005": {
+        "name": "MUARA FAJAR BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MUARA FAJAR TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

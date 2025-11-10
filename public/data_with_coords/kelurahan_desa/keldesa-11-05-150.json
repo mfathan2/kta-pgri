@@ -1,0 +1,183 @@
+{
+    "001": {
+        "name": "ALUE SIWAH SERDANG",
+        "lat": 4.901646334711857,
+        "lng": 97.6464173231268,
+        "postal": 24467
+    },
+    "002": {
+        "name": "GAMPONG LHEE",
+        "lat": 4.95754354129447,
+        "lng": 97.6415613947563,
+        "postal": 24467
+    },
+    "003": {
+        "name": "BEURANDANG",
+        "lat": 4.982233033071477,
+        "lng": 97.6315127801429,
+        "postal": 24467
+    },
+    "005": {
+        "name": "SEUNEUBOK RAMBONG",
+        "lat": 4.9802955400252555,
+        "lng": 97.6095377678656,
+        "postal": 24459
+    },
+    "006": {
+        "name": "GAMPUNG JALAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BUKET MEURAK",
+        "lat": 4.9907464,
+        "lng": 97.655251,
+        "postal": 24467
+    },
+    "009": {
+        "name": "SEUNEUBOK DALAM",
+        "lat": 4.986972891478771,
+        "lng": 97.66380789233519,
+        "postal": 24467
+    },
+    "010": {
+        "name": "KAMPUNG MESJID",
+        "lat": 2.577574113765479,
+        "lng": 100.03488831892601,
+        "postal": 21474
+    },
+    "011": {
+        "name": "PAYA ENJEE",
+        "lat": 5.000488460443233,
+        "lng": 97.67515730170466,
+        "postal": 24467
+    },
+    "012": {
+        "name": "SEULEUMAK MUDA",
+        "lat": 4.990896087061589,
+        "lng": 97.67422119519239,
+        "postal": 24467
+    },
+    "013": {
+        "name": "COT ASAN",
+        "lat": 5.007516714074515,
+        "lng": 97.67284193036176,
+        "postal": 24467
+    },
+    "014": {
+        "name": "BUKET PANYANG",
+        "lat": 4.997324462418849,
+        "lng": 97.61424891305992,
+        "postal": 24459
+    },
+    "023": {
+        "name": "BUKET PANJOU",
+        "lat": 4.999033210107192,
+        "lng": 97.66712306194651,
+        "postal": 24467
+    },
+    "024": {
+        "name": "MATANG PANYANG",
+        "lat": 5.0241414668092075,
+        "lng": 97.66273426483974,
+        "postal": 24467
+    },
+    "025": {
+        "name": "MEUNASAH HAGU",
+        "lat": 5.013163666083391,
+        "lng": 97.67339894625003,
+        "postal": 24467
+    },
+    "026": {
+        "name": "MATANG KUNYET",
+        "lat": 5.021497049460044,
+        "lng": 97.69434768818344,
+        "postal": 24467
+    },
+    "027": {
+        "name": "MATANG NEUHEUN",
+        "lat": 5.011115099089089,
+        "lng": 97.68432148485618,
+        "postal": 24467
+    },
+    "028": {
+        "name": "TEUPIN PUKAT",
+        "lat": 5.034296402715899,
+        "lng": 97.67883472832796,
+        "postal": 24467
+    },
+    "029": {
+        "name": "PULO-U",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "MATANG SEULEUMAK",
+        "lat": 5.016510129472273,
+        "lng": 97.68108917091675,
+        "postal": 24467
+    },
+    "031": {
+        "name": "BANTAYAN",
+        "lat": 5.022245834081298,
+        "lng": 97.6565920530626,
+        "postal": 24467
+    },
+    "032": {
+        "name": "BLANG PANJOU",
+        "lat": 5.022042401393985,
+        "lng": 97.64342319406065,
+        "postal": 24467
+    },
+    "034": {
+        "name": "SEUMATANG ARON",
+        "lat": 5.027802947045504,
+        "lng": 97.64328908681827,
+        "postal": 24467
+    },
+    "035": {
+        "name": "MEUDANG ARA",
+        "lat": 4.921455211902823,
+        "lng": 97.76217540134725,
+        "postal": 24468
+    },
+    "036": {
+        "name": "MEUNASAH TEUNGOH",
+        "lat": 5.0354101963030775,
+        "lng": 97.6412625338637,
+        "postal": 24467
+    },
+    "037": {
+        "name": "KAMPUNG KEUDE BAGOK DUA",
+        "lat": null,
+        "lng": null
+    },
+    "038": {
+        "name": "KAMPUNG KEUDE BAGOK SA",
+        "lat": null,
+        "lng": null
+    },
+    "039": {
+        "name": "KUALA BAGOK",
+        "lat": 5.048054304864197,
+        "lng": 97.669854532785,
+        "postal": 24467
+    },
+    "040": {
+        "name": "ASAN TANJUNG",
+        "lat": null,
+        "lng": null
+    },
+    "041": {
+        "name": "BAROH BUGENG",
+        "lat": 5.050764489623625,
+        "lng": 97.6566596867108,
+        "postal": 24467
+    },
+    "042": {
+        "name": "PEULAWI",
+        "lat": 5.050296808109779,
+        "lng": 97.65277730196075,
+        "postal": 24467
+    }
+}

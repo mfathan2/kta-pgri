@@ -1,0 +1,45 @@
+{
+    "001": {
+        "name": "KOYA BARAT",
+        "lat": -2.7064966755797464,
+        "lng": 140.79797658182002,
+        "postal": 99312
+    },
+    "002": {
+        "name": "HOLTEKAM",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SKOW YAMBE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KOYA TIMUR",
+        "lat": -2.690244189270113,
+        "lng": 140.85185070944365,
+        "postal": 99314
+    },
+    "005": {
+        "name": "SKOW MABO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SKOW SAE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KOYA TENGAH",
+        "lat": -2.6454438605499546,
+        "lng": 140.81781981612508,
+        "postal": 99313
+    },
+    "008": {
+        "name": "KAMPUNG MOSSO",
+        "lat": null,
+        "lng": null
+    }
+}

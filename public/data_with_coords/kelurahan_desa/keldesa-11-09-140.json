@@ -1,0 +1,363 @@
+{
+    "001": {
+        "name": "SEUNADEU KUNYET",
+        "lat": 5.299868755163556,
+        "lng": 95.86663867830342,
+        "postal": 24161
+    },
+    "002": {
+        "name": "BLANG GUNCI KUNYET",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KAMBUEK NICAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KAMBUEK PAYAPI KUNYET",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BARO KUNYET",
+        "lat": 5.332934996473731,
+        "lng": 95.86534433173692,
+        "postal": 24161
+    },
+    "006": {
+        "name": "HAGU KUNYET",
+        "lat": 5.336669183185757,
+        "lng": 95.87504372052861,
+        "postal": 24161
+    },
+    "007": {
+        "name": "PIALA KUNYET",
+        "lat": 5.341690491565261,
+        "lng": 95.86718522998557,
+        "postal": 24161
+    },
+    "008": {
+        "name": "MESJID KUNYET",
+        "lat": 5.333053106285761,
+        "lng": 95.85751524831751,
+        "postal": 24161
+    },
+    "009": {
+        "name": "DAYAH TANOH KUNYET",
+        "lat": 5.3182431579145515,
+        "lng": 95.853196862653,
+        "postal": 24161
+    },
+    "010": {
+        "name": "COT KUNYET",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BLANG GEULEUDIENG",
+        "lat": 5.312917059757782,
+        "lng": 95.81156426478023,
+        "postal": 24161
+    },
+    "012": {
+        "name": "MESJID GEULEUDIENG",
+        "lat": 5.349732842857186,
+        "lng": 95.85467094158737,
+        "postal": 24161
+    },
+    "013": {
+        "name": "PERLAK PEUDAYA",
+        "lat": 5.356184713722273,
+        "lng": 95.85462306055562,
+        "postal": 24161
+    },
+    "014": {
+        "name": "DAYAH BAROH KUNYET",
+        "lat": 5.339741554833381,
+        "lng": 95.85887980805563,
+        "postal": 24161
+    },
+    "015": {
+        "name": "BUNI REULING PEUDAYA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "BULOH PEUDAYA",
+        "lat": 5.358210082727316,
+        "lng": 95.8602158758637,
+        "postal": 24161
+    },
+    "017": {
+        "name": "MESJID PEUDAYA",
+        "lat": 5.359962887769278,
+        "lng": 95.86227651436273,
+        "postal": 24161
+    },
+    "018": {
+        "name": "CUT PEUDAYA",
+        "lat": 5.3602895457850925,
+        "lng": 95.86685655324304,
+        "postal": 24161
+    },
+    "019": {
+        "name": "TUNONG PEUDAYA",
+        "lat": 5.362338093200051,
+        "lng": 95.8731735353201,
+        "postal": 24161
+    },
+    "020": {
+        "name": "SEUKEUN PEUDAYA",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "TUHA PEUDAYA",
+        "lat": 5.360151860448323,
+        "lng": 95.85663423479313,
+        "postal": 24161
+    },
+    "022": {
+        "name": "GEULUMPANG GLD",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "KREET PALOH",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "CAPA PALOH",
+        "lat": 5.357602712878832,
+        "lng": 95.83776031948489,
+        "postal": 24161
+    },
+    "025": {
+        "name": "JURONG ANOE",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "TEUGOH PEUDAYA",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "DAYAH PEUDAYA",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "CUT PALOH",
+        "lat": 5.368795,
+        "lng": 95.8312044,
+        "postal": 24161
+    },
+    "029": {
+        "name": "PANTE CERMEN",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "MEUKE GOGO",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "RAYA GOGO",
+        "lat": 5.369245116603497,
+        "lng": 95.85621858153455,
+        "postal": 24161
+    },
+    "032": {
+        "name": "BULOH GOGO",
+        "lat": 5.371846254846203,
+        "lng": 95.86062987300008,
+        "postal": 24161
+    },
+    "033": {
+        "name": "KUMBANG GOGO",
+        "lat": 5.369729602450045,
+        "lng": 95.87016552237505,
+        "postal": 24161
+    },
+    "034": {
+        "name": "TUHA GOGO",
+        "lat": 5.365650077750046,
+        "lng": 95.8799295238864,
+        "postal": 24161
+    },
+    "035": {
+        "name": "GLEE GOGO",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "PALOH JEURAT BEURABO",
+        "lat": 5.375693575272773,
+        "lng": 95.88605901460234,
+        "postal": 24161
+    },
+    "037": {
+        "name": "ADANG BEURABO",
+        "lat": 5.3830119054533805,
+        "lng": 95.88125441354671,
+        "postal": 24161
+    },
+    "038": {
+        "name": "SEULEUNGGING BEURABO",
+        "lat": null,
+        "lng": null
+    },
+    "039": {
+        "name": "MEUKE BEURABO",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "MESJID BEURABO",
+        "lat": 5.380497260311527,
+        "lng": 95.87186231480332,
+        "postal": 24161
+    },
+    "041": {
+        "name": "MESJID GOGO",
+        "lat": 5.376012462717999,
+        "lng": 95.86287298864106,
+        "postal": 24161
+    },
+    "042": {
+        "name": "ARON BUNOT GOGO",
+        "lat": 5.375648499200052,
+        "lng": 95.855394049477,
+        "postal": 24161
+    },
+    "043": {
+        "name": "TEUNGOH DRIEN GOGO",
+        "lat": 5.37188554654326,
+        "lng": 95.85365710988896,
+        "postal": 24161
+    },
+    "044": {
+        "name": "PASAR PALOH",
+        "lat": 5.372368548000047,
+        "lng": 95.8468426705273,
+        "postal": 24161
+    },
+    "045": {
+        "name": "SIRON PALOH",
+        "lat": 5.3672043760345325,
+        "lng": 95.83955441587938,
+        "postal": 24161
+    },
+    "046": {
+        "name": "BALEE  PALOH",
+        "lat": 5.362655053857189,
+        "lng": 95.8372279751978,
+        "postal": 24161
+    },
+    "047": {
+        "name": "SUYO PALOH",
+        "lat": 5.365149251525297,
+        "lng": 95.83582551196969,
+        "postal": 24161
+    },
+    "048": {
+        "name": "GAMPONG COT PALOH",
+        "lat": null,
+        "lng": null
+    },
+    "049": {
+        "name": "PULO HAGU TANJUNG",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "TRIENG PALOH",
+        "lat": 5.37256039650005,
+        "lng": 95.83922879295594,
+        "postal": 24161
+    },
+    "051": {
+        "name": "LEUHOB PALOH",
+        "lat": 5.376742009187549,
+        "lng": 95.84403312000003,
+        "postal": 24161
+    },
+    "052": {
+        "name": "PANTE CRUNG TANJONG",
+        "lat": 5.384484747720638,
+        "lng": 95.84742933536769,
+        "postal": 24161
+    },
+    "053": {
+        "name": "GRONG GRONG GOGO",
+        "lat": null,
+        "lng": null
+    },
+    "054": {
+        "name": "SEUKEUM BROK  BEURABO",
+        "lat": null,
+        "lng": null
+    },
+    "055": {
+        "name": "BARO BEURABO",
+        "lat": 5.3922664914153495,
+        "lng": 95.8709506616066,
+        "postal": 24161
+    },
+    "056": {
+        "name": "MEURIYA TANJONG",
+        "lat": 5.393761558036781,
+        "lng": 95.86573413940827,
+        "postal": 24161
+    },
+    "057": {
+        "name": "KHANG TANJONG",
+        "lat": 5.394880099115653,
+        "lng": 95.85554937164164,
+        "postal": 24161
+    },
+    "058": {
+        "name": "LEUN TANJONG",
+        "lat": 5.396762213868463,
+        "lng": 95.84242566001441,
+        "postal": 24161
+    },
+    "059": {
+        "name": "COT KETAPANG TANJONG",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "SIRON TANJONG",
+        "lat": 5.358153838181046,
+        "lng": 95.7788214673915,
+        "postal": 24161
+    },
+    "061": {
+        "name": "MESJID TANJONG",
+        "lat": 5.399923074414006,
+        "lng": 95.80818034979075,
+        "postal": 24161
+    },
+    "062": {
+        "name": "KEUPULA TANJONG",
+        "lat": null,
+        "lng": null
+    },
+    "063": {
+        "name": "JOK TANJONG",
+        "lat": 5.420023155142197,
+        "lng": 95.82559446490168,
+        "postal": 24161
+    },
+    "064": {
+        "name": "TUNONG TANJONG",
+        "lat": null,
+        "lng": null
+    }
+}

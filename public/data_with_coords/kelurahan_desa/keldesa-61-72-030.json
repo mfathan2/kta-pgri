@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "SEI GARAM HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "NARAM",
+        "lat": 0.9387610986196154,
+        "lng": 109.00568301183698,
+        "postal": 79151
+    },
+    "003": {
+        "name": "SEI BULAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SEI RASAU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SETAPUK KECIL",
+        "lat": 0.9706402235854154,
+        "lng": 109.00219301868296,
+        "postal": 79151
+    },
+    "006": {
+        "name": "SETAPUK BESAR",
+        "lat": 0.9821729136709751,
+        "lng": 109.03881893516305,
+        "postal": 79151
+    },
+    "007": {
+        "name": "SEMELAGI KECIL",
+        "lat": 0.9947755872077628,
+        "lng": 109.02571042171805,
+        "postal": 79151
+    }
+}

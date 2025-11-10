@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "SUREN",
+        "lat": -7.750545724094693,
+        "lng": 109.89627336592105,
+        "postal": 54212
+    },
+    "002": {
+        "name": "SUMBER SALAK",
+        "lat": -7.95577550580039,
+        "lng": 113.7607048155856,
+        "postal": 68250
+    },
+    "003": {
+        "name": "SUMBER BULUS",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUMBER LESUNG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LEMBENGAN",
+        "lat": -8.152953711708125,
+        "lng": 113.8376741734279,
+        "postal": 68196
+    },
+    "006": {
+        "name": "SUMBER ANGET",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LEDOKOMBO",
+        "lat": -8.122712043489466,
+        "lng": 113.86679464047562,
+        "postal": 68196
+    },
+    "008": {
+        "name": "SLATENG",
+        "lat": -8.122693045115946,
+        "lng": 113.93757001105703,
+        "postal": 68196
+    },
+    "009": {
+        "name": "SUKOGIDRI",
+        "lat": -8.103461246914726,
+        "lng": 113.86031799794415,
+        "postal": 68196
+    },
+    "010": {
+        "name": "KARANG PAITON",
+        "lat": null,
+        "lng": null
+    }
+}

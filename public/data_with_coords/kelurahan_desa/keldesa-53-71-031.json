@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "BAKUNASE",
+        "lat": -10.18928336347706,
+        "lng": 123.5871582025279,
+        "postal": 85116
+    },
+    "002": {
+        "name": "BAKUNASE II",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "AIR NONA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NAIKOTEN I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NAIKOTEN II",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KUANINO",
+        "lat": -10.171731423660537,
+        "lng": 123.59323767462783,
+        "postal": 85119
+    },
+    "007": {
+        "name": "NUNLEU",
+        "lat": -9.880980377520194,
+        "lng": 124.63174903515618,
+        "postal": 85573
+    },
+    "008": {
+        "name": "FONTEIN",
+        "lat": -10.168359667180559,
+        "lng": 123.58303551900349,
+        "postal": 85112
+    }
+}

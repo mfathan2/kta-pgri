@@ -1,0 +1,57 @@
+{
+    "010": {
+        "name": "PANCA LAUTANG",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "TELLULIMPO E",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "WATANG PULU",
+        "lat": -3.915210475728245,
+        "lng": 119.72005838878286
+    },
+    "040": {
+        "name": "BARANTI",
+        "lat": -3.843879183113589,
+        "lng": 119.78905919570462
+    },
+    "050": {
+        "name": "PANCA RIJANG",
+        "lat": -3.8451777015265014,
+        "lng": 119.8145712105443
+    },
+    "051": {
+        "name": "KULO",
+        "lat": -3.7973947724737047,
+        "lng": 119.81506776280793
+    },
+    "060": {
+        "name": "MARITENGNGAE",
+        "lat": -3.9259840257916188,
+        "lng": 119.79679820445841
+    },
+    "061": {
+        "name": "WATANG SIDENRENG",
+        "lat": null,
+        "lng": null
+    },
+    "070": {
+        "name": "PITU RIAWA",
+        "lat": -3.9245589708389783,
+        "lng": 119.9388085533854
+    },
+    "080": {
+        "name": "DUAPITUE",
+        "lat": null,
+        "lng": null
+    },
+    "081": {
+        "name": "PITU RIASE",
+        "lat": null,
+        "lng": null
+    }
+}

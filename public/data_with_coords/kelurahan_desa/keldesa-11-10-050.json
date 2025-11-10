@@ -1,0 +1,211 @@
+{
+    "001": {
+        "name": "KRUENG SIMPO",
+        "lat": 5.050761370065839,
+        "lng": 96.70775463956582,
+        "postal": 24250
+    },
+    "002": {
+        "name": "TEUPIN MANE",
+        "lat": 5.110262444369615,
+        "lng": 96.68918619292286,
+        "postal": 24250
+    },
+    "003": {
+        "name": "BEUNYOT",
+        "lat": 5.12374307974232,
+        "lng": 96.71063003419077,
+        "postal": 24250
+    },
+    "004": {
+        "name": "PANTE BARO",
+        "lat": 5.132420682818225,
+        "lng": 96.72594451640005,
+        "postal": 24250
+    },
+    "005": {
+        "name": "MANE MEUJINGKI",
+        "lat": 5.1504888884085025,
+        "lng": 96.73666399643663,
+        "postal": 24250
+    },
+    "006": {
+        "name": "ABEUK BUDI",
+        "lat": 5.144584892196768,
+        "lng": 96.72801749813122,
+        "postal": 24250
+    },
+    "007": {
+        "name": "BLANG KEUTUMBA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SEUNEUBOK PEURADEN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PAYA CUT",
+        "lat": 5.188150302479776,
+        "lng": 96.79325327045947,
+        "postal": 24267
+    },
+    "010": {
+        "name": "ALUE UNOE",
+        "lat": 5.163771973500047,
+        "lng": 96.68961600350949,
+        "postal": 24250
+    },
+    "011": {
+        "name": "BATEE RAYA",
+        "lat": 5.153509309378426,
+        "lng": 96.68268493529737,
+        "postal": 24250
+    },
+    "012": {
+        "name": "JULI MEE TEUNGOH",
+        "lat": 5.162032978724189,
+        "lng": 96.7089578532759,
+        "postal": 24250
+    },
+    "013": {
+        "name": "SEUNEUBOK GUNCI",
+        "lat": 5.154350161750046,
+        "lng": 96.71898327195458,
+        "postal": 24250
+    },
+    "014": {
+        "name": "GEULUMPANG MEUJIM JIM",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "JULI TAMBO TANJONG",
+        "lat": 5.178523188265354,
+        "lng": 96.69723874848987,
+        "postal": 24250
+    },
+    "017": {
+        "name": "JULI SEUTUY",
+        "lat": 5.186470447847272,
+        "lng": 96.70266932238891,
+        "postal": 24250
+    },
+    "018": {
+        "name": "JULI COT MESJID",
+        "lat": 5.188354563574513,
+        "lng": 96.70755342408519,
+        "postal": 24250
+    },
+    "019": {
+        "name": "SUKA TANI",
+        "lat": 5.210494817360066,
+        "lng": 95.73727871587293,
+        "postal": 23917
+    },
+    "020": {
+        "name": "JULI KEUDE DUA",
+        "lat": 5.171744075500045,
+        "lng": 96.69959571952863,
+        "postal": 24250
+    },
+    "021": {
+        "name": "SIMPANG JAYA",
+        "lat": 5.104550072998545,
+        "lng": 96.66883633475676,
+        "postal": 24250
+    },
+    "022": {
+        "name": "ALUE RAMBONG",
+        "lat": 4.772143190385215,
+        "lng": 97.8534726856706,
+        "postal": 24453
+    },
+    "023": {
+        "name": "BUKET MULIA",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "JULI MEUNASAH TEUNGOH",
+        "lat": 5.153755099979641,
+        "lng": 96.70792299055108,
+        "postal": 24250
+    },
+    "025": {
+        "name": "JULI TGK DILAMPOH",
+        "lat": 5.160118887416712,
+        "lng": 96.70140522629175,
+        "postal": 24250
+    },
+    "026": {
+        "name": "JULI SEUPENG",
+        "lat": 5.1639063588136045,
+        "lng": 96.70202668261028,
+        "postal": 24250
+    },
+    "027": {
+        "name": "JULI MEUNASAH TAMBO",
+        "lat": 5.1805196856211015,
+        "lng": 96.69515675806322,
+        "postal": 24250
+    },
+    "028": {
+        "name": "PASEH",
+        "lat": 5.178035992446857,
+        "lng": 96.71170985134049,
+        "postal": 24250
+    },
+    "029": {
+        "name": "JULI PAYA RU",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "JULI COT MEURAK",
+        "lat": 5.192102914804398,
+        "lng": 96.70360671904352,
+        "postal": 24250
+    },
+    "031": {
+        "name": "RANTO PANYANG",
+        "lat": 4.343135505490245,
+        "lng": 96.02777060443141,
+        "postal": 23654
+    },
+    "032": {
+        "name": "SEUNEUBOK DALAM",
+        "lat": 4.986972891478771,
+        "lng": 97.66380789233519,
+        "postal": 24467
+    },
+    "033": {
+        "name": "BALEE PANAH",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "SIMPANG MULIA",
+        "lat": 5.123683892421098,
+        "lng": 96.66092691341304,
+        "postal": 24250
+    },
+    "035": {
+        "name": "JULI MEUNASAH JOK",
+        "lat": 5.179621052114338,
+        "lng": 96.7045221881715,
+        "postal": 24250
+    },
+    "036": {
+        "name": "JULI URUK ANOE",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "PANTE PEUSANGAN",
+        "lat": 5.055121176958092,
+        "lng": 96.62222511887418,
+        "postal": 24250
+    }
+}

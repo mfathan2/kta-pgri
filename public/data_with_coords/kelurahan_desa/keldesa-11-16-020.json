@@ -1,0 +1,118 @@
+{
+    "001": {
+        "name": "KEUDE PANGA",
+        "lat": 4.520207717872855,
+        "lng": 95.73111678343646,
+        "postal": 23653
+    },
+    "002": {
+        "name": "TUWI KAREUNG PANGA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KUTA TUHA",
+        "lat": 3.7368087287347422,
+        "lng": 96.83699255069395,
+        "postal": 23764
+    },
+    "004": {
+        "name": "LADANG BARO",
+        "lat": 3.4413895529571907,
+        "lng": 97.08531607894287,
+        "postal": 23754
+    },
+    "005": {
+        "name": "BABAH CEUPAN",
+        "lat": 4.568430688602615,
+        "lng": 95.74401591755134,
+        "postal": 23653
+    },
+    "006": {
+        "name": "GAMPONG HARAPAN",
+        "lat": 4.55970855351989,
+        "lng": 95.73130684285718,
+        "postal": 23653
+    },
+    "007": {
+        "name": "TUWI KAYEE",
+        "lat": 4.553534048860045,
+        "lng": 95.75424952462008,
+        "postal": 23653
+    },
+    "008": {
+        "name": "PANTON KABU",
+        "lat": 4.558966396893666,
+        "lng": 95.75400213980859,
+        "postal": 23653
+    },
+    "009": {
+        "name": "ALUE TEUNGOH",
+        "lat": 4.560794830526366,
+        "lng": 95.75016301821057,
+        "postal": 23653
+    },
+    "010": {
+        "name": "PANTON KRUENG",
+        "lat": 4.591244773754145,
+        "lng": 95.72772129672136,
+        "postal": 23653
+    },
+    "011": {
+        "name": "ALUE PANDE",
+        "lat": 4.582947722500046,
+        "lng": 95.71073888137252,
+        "postal": 23653
+    },
+    "012": {
+        "name": "BATEE MEUTUDONG",
+        "lat": 4.629574098402606,
+        "lng": 95.72417886930994,
+        "postal": 23653
+    },
+    "013": {
+        "name": "GLEPUTOH",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "ALUE RAYA",
+        "lat": 4.6149497934197985,
+        "lng": 97.98822212015554,
+        "postal": 24451
+    },
+    "015": {
+        "name": "ALUE ABET",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "GUNONG MANTOK",
+        "lat": 4.612562375686275,
+        "lng": 95.7744160668496,
+        "postal": 23653
+    },
+    "017": {
+        "name": "TUWI EMPEUK",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "GUNONG MEULINTEUNG",
+        "lat": 4.625455290175797,
+        "lng": 95.81940738439545,
+        "postal": 23653
+    },
+    "019": {
+        "name": "GUNONG BULOH",
+        "lat": 4.532363024013471,
+        "lng": 96.0311956043792,
+        "postal": 23685
+    },
+    "020": {
+        "name": "ALUE PIET",
+        "lat": 4.5671828409815305,
+        "lng": 95.6876647950139,
+        "postal": 23653
+    }
+}

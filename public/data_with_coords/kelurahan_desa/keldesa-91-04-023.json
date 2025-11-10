@@ -1,0 +1,39 @@
+{
+    "001": {
+        "name": "SARA",
+        "lat": -2.832687754313611,
+        "lng": 133.72413222763237,
+        "postal": 98134
+    },
+    "002": {
+        "name": "WARGANUSA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WARGA NUSA II",
+        "lat": -2.8504231540143015,
+        "lng": 133.6623264906692,
+        "postal": 98134
+    },
+    "004": {
+        "name": "TUGERAMA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "IRARUTU I \/ SUGA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "FURERE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KAWAF",
+        "lat": null,
+        "lng": null
+    }
+}

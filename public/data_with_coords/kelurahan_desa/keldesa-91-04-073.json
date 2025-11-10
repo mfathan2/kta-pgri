@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "WERIAGAR",
+        "lat": -2.1559898681798826,
+        "lng": 132.86947270258773,
+        "postal": 98157
+    },
+    "002": {
+        "name": "MOGOTIRA",
+        "lat": -2.2388694621907033,
+        "lng": 132.87717093742998,
+        "postal": 98157
+    },
+    "003": {
+        "name": "WERIAGAR BARU",
+        "lat": -2.0730569818074795,
+        "lng": 132.89948100480737,
+        "postal": 98157
+    },
+    "004": {
+        "name": "WERIAGAR UTARA",
+        "lat": -2.013808633168813,
+        "lng": 132.86353038062302,
+        "postal": 98157
+    },
+    "005": {
+        "name": "TUANAKIN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "WERIAGAR SELATAN",
+        "lat": null,
+        "lng": null
+    }
+}

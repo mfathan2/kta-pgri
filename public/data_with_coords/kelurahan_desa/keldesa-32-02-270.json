@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "WALANGSARI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PALASARI GIRANG",
+        "lat": -6.815262646199811,
+        "lng": 106.6628049847096,
+        "postal": 43354
+    },
+    "003": {
+        "name": "KALAPANUNGGAL",
+        "lat": -6.835285432696874,
+        "lng": 106.65626657790236,
+        "postal": 43354
+    },
+    "004": {
+        "name": "KADUNUNGGAL",
+        "lat": -6.84608710098837,
+        "lng": 106.6783648303865,
+        "postal": 43354
+    },
+    "005": {
+        "name": "MAKASARI",
+        "lat": -6.827087703078201,
+        "lng": 106.68003903234323,
+        "postal": 43354
+    },
+    "006": {
+        "name": "GUNUNG ENDUT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PULOSARI",
+        "lat": -6.788671615510455,
+        "lng": 106.65455572954971,
+        "postal": 43354
+    }
+}

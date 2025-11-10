@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "BINTARA JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BINTARA",
+        "lat": -6.227298496015774,
+        "lng": 106.95672253706968,
+        "postal": 17134
+    },
+    "003": {
+        "name": "KRANJI",
+        "lat": -6.229100159011382,
+        "lng": 106.9761237525773,
+        "postal": 17135
+    },
+    "005": {
+        "name": "KOTA BARU",
+        "lat": 5.565916089297496,
+        "lng": 95.34405865389799,
+        "postal": 23125
+    },
+    "008": {
+        "name": "JAKA SAMPURNA",
+        "lat": null,
+        "lng": null
+    }
+}

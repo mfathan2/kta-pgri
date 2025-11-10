@@ -1,0 +1,101 @@
+{
+    "001": {
+        "name": "RANTAU PANJANG",
+        "lat": 4.617811518216269,
+        "lng": 97.9370482882771,
+        "postal": 24451
+    },
+    "002": {
+        "name": "MANUNCANG",
+        "lat": 0.9319882505066359,
+        "lng": 99.11767863497803,
+        "postal": 22989
+    },
+    "003": {
+        "name": "LUBUK KAPUNDUNG",
+        "lat": 0.972541612357334,
+        "lng": 99.2150209046648,
+        "postal": 22989
+    },
+    "004": {
+        "name": "HUTAIMBARU",
+        "lat": 0.8390057822653535,
+        "lng": 99.69978931189394,
+        "postal": 22912
+    },
+    "005": {
+        "name": "PANUNGGULAN",
+        "lat": 0.8836651275765801,
+        "lng": 99.15819181655104,
+        "postal": 22989
+    },
+    "006": {
+        "name": "TABUYUNG",
+        "lat": 0.8562043483573745,
+        "lng": 99.00725194317327,
+        "postal": 22989
+    },
+    "007": {
+        "name": "PASAR SINGKUANG II",
+        "lat": 1.0457070704757445,
+        "lng": 99.03904680751855,
+        "postal": 22989
+    },
+    "008": {
+        "name": "PASAR SINGKUANG I",
+        "lat": 1.137129215444494,
+        "lng": 99.03867717339955,
+        "postal": 22989
+    },
+    "009": {
+        "name": "SIKAPAS",
+        "lat": 1.197019192169062,
+        "lng": 98.96601730011632,
+        "postal": 22989
+    },
+    "010": {
+        "name": "BATU MUNDOM",
+        "lat": 1.2977588869613645,
+        "lng": 98.97697471248091,
+        "postal": 22989
+    },
+    "011": {
+        "name": "TAGILANG JULU",
+        "lat": 0.8790463475900475,
+        "lng": 99.19836999323007,
+        "postal": 22989
+    },
+    "012": {
+        "name": "SALI BARU",
+        "lat": 0.7399024276601787,
+        "lng": 99.16827092185626,
+        "postal": 22989
+    },
+    "013": {
+        "name": "SUKA MAKMUR",
+        "lat": 3.3930206211136817,
+        "lng": 97.90436666972732,
+        "postal": 24678
+    },
+    "014": {
+        "name": "LUBUK KAPUNDUNG II",
+        "lat": 1.0109213944721047,
+        "lng": 99.11950763193009,
+        "postal": 22989
+    },
+    "015": {
+        "name": "UPT TABUYUNG",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "UPT SINGKUANG II",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "UPT SINGKUANG I",
+        "lat": null,
+        "lng": null
+    }
+}

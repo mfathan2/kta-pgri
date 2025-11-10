@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "UJUNG SARIBU",
+        "lat": 2.908571828457331,
+        "lng": 98.55361191769849,
+        "postal": 21167
+    },
+    "002": {
+        "name": "SILIMAKUTA BARAT",
+        "lat": 2.929929339022486,
+        "lng": 98.56098106402573,
+        "postal": 21167
+    },
+    "003": {
+        "name": "SIBORAS",
+        "lat": 2.977161911010548,
+        "lng": 98.57806016357485,
+        "postal": 21167
+    },
+    "004": {
+        "name": "UJUNG MARIAH",
+        "lat": 2.8922805785069006,
+        "lng": 98.58231161893157,
+        "postal": 21167
+    },
+    "005": {
+        "name": "MARDINDING",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "NAGA SARIBU",
+        "lat": 2.9532566748657225,
+        "lng": 98.5643775096344,
+        "postal": 21167
+    },
+    "007": {
+        "name": "SARIBUJANDI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NAGA MARIAH",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BANDAR SARIBU",
+        "lat": 2.941266755678309,
+        "lng": 98.57261157367836,
+        "postal": 21167
+    },
+    "010": {
+        "name": "NAGA BOSAR",
+        "lat": 2.9763147022177603,
+        "lng": 98.55988098288942,
+        "postal": 21167
+    }
+}

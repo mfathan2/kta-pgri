@@ -1,0 +1,72 @@
+{
+    "001": {
+        "name": "GAYA BARU ENAM",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "RAWA BETIK",
+        "lat": -4.744710816385575,
+        "lng": 105.67393117713725,
+        "postal": 34158
+    },
+    "011": {
+        "name": "GAYA BARU EMPAT",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "GAYA BARU TUJUH",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SUMBER KATON",
+        "lat": -4.702723257347779,
+        "lng": 105.60021243259425,
+        "postal": 34158
+    },
+    "014": {
+        "name": "SRI KATON",
+        "lat": -2.713860096166622,
+        "lng": 105.00940194966672,
+        "postal": 30973
+    },
+    "015": {
+        "name": "GAYA BARU DUA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "GAYA BARU TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "KENANGA SARI",
+        "lat": -4.642952172081589,
+        "lng": 105.67829935524495,
+        "postal": 34158
+    },
+    "019": {
+        "name": "SRI MULYA JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "GAYA BARU SATU",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "GAYA BARU DELAPAN",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "MATARAM ILIR",
+        "lat": -4.631473155200894,
+        "lng": 105.61623839160988,
+        "postal": 34158
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "DOANG DOANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "DEWAKANG",
+        "lat": -5.405812324110766,
+        "lng": 118.43047377979458,
+        "postal": 90672
+    },
+    "003": {
+        "name": "MARASENDE",
+        "lat": -5.125398158604033,
+        "lng": 118.14854150063269,
+        "postal": 90672
+    },
+    "004": {
+        "name": "KANYURANG",
+        "lat": -5.270896437184192,
+        "lng": 117.89121863472366,
+        "postal": 90672
+    },
+    "005": {
+        "name": "KALU-KALUKUANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SABARU",
+        "lat": -2.3659351311016468,
+        "lng": 113.96523341225426,
+        "postal": 73113
+    },
+    "007": {
+        "name": "PAMMANTAUAN MASALIMA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,112 @@
+{
+    "001": {
+        "name": "BATU JONG JONG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "LAU DAMAK",
+        "lat": 3.457781482549725,
+        "lng": 98.17915383636118,
+        "postal": 20774
+    },
+    "003": {
+        "name": "TIMBANG LAWAN",
+        "lat": 3.5130833233328946,
+        "lng": 98.17740583795451,
+        "postal": 20774
+    },
+    "004": {
+        "name": "SAMPE RAYA",
+        "lat": 3.585108942701028,
+        "lng": 98.12973691616178,
+        "postal": 20774
+    },
+    "005": {
+        "name": "BUKIT LAWANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PERKEBUNAN BUNGARA",
+        "lat": 3.5464988151222188,
+        "lng": 98.21150248752265,
+        "postal": 20774
+    },
+    "007": {
+        "name": "PEKAN BAHOROK",
+        "lat": 3.4951073475479593,
+        "lng": 98.18192343378632,
+        "postal": 20774
+    },
+    "008": {
+        "name": "EMPUS",
+        "lat": 3.501550212188726,
+        "lng": 98.19109801932314,
+        "postal": 20774
+    },
+    "009": {
+        "name": "PERKEBUNAN TURANGI",
+        "lat": 3.482035778870908,
+        "lng": 98.21774282441065,
+        "postal": 20774
+    },
+    "010": {
+        "name": "SIMPANG PULAU RAMBUNG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SEMATAR",
+        "lat": 3.5296677797726796,
+        "lng": 98.21444819909935,
+        "postal": 20774
+    },
+    "012": {
+        "name": "PERKEBUNAN PULAU RAMBUNG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SUKA RAKYAT",
+        "lat": 4.28052415366084,
+        "lng": 98.14493245730839,
+        "postal": 24474
+    },
+    "014": {
+        "name": "TANJUNG LENGGANG",
+        "lat": 3.5429419028694618,
+        "lng": 98.25039939503563,
+        "postal": 20774
+    },
+    "017": {
+        "name": "PERKEBUNAN SEI MUSAM",
+        "lat": 3.5840702049789197,
+        "lng": 98.20934045601419,
+        "postal": 20774
+    },
+    "018": {
+        "name": "SEI MUSAM KENDIT",
+        "lat": 3.598669230158275,
+        "lng": 98.16128366766463,
+        "postal": 20774
+    },
+    "020": {
+        "name": "TIMBANG JAYA",
+        "lat": 3.530313253142908,
+        "lng": 98.12961569789617,
+        "postal": 20774
+    },
+    "021": {
+        "name": "MUSAM PEMBANGUNAN",
+        "lat": 3.5961180955114966,
+        "lng": 98.19329775605345,
+        "postal": 20774
+    },
+    "023": {
+        "name": "UJUNG BANDAR",
+        "lat": 3.415141362364366,
+        "lng": 98.18365293965077,
+        "postal": 20774
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "POTOWAYBURU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "YAPAKOPA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "AINDUA",
+        "lat": -4.399076858868291,
+        "lng": 135.31192890401258,
+        "postal": 99974
+    },
+    "004": {
+        "name": "TAPORMAI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "UMAR",
+        "lat": -4.28607421712288,
+        "lng": 135.41068706659544,
+        "postal": 99974
+    }
+}

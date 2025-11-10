@@ -1,0 +1,73 @@
+{
+    "001": {
+        "name": "TANJUNG MULIA",
+        "lat": 4.362736438323126,
+        "lng": 98.18298968212315,
+        "postal": 24470
+    },
+    "002": {
+        "name": "SEI MENTARAM",
+        "lat": 3.1326624,
+        "lng": 99.6438105,
+        "postal": 21253
+    },
+    "003": {
+        "name": "PEMATANG RAMBAI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BAGAN BARU",
+        "lat": 3.165761,
+        "lng": 99.706878,
+        "postal": 21253
+    },
+    "005": {
+        "name": "UJUNG KUBU",
+        "lat": 3.184729,
+        "lng": 99.65401,
+        "postal": 21253
+    },
+    "006": {
+        "name": "LIMA LARAS",
+        "lat": 3.1970359,
+        "lng": 99.5800864,
+        "postal": 21253
+    },
+    "007": {
+        "name": "SENTANG",
+        "lat": 2.949715516688217,
+        "lng": 99.6510816578603,
+        "postal": 21224
+    },
+    "008": {
+        "name": "JATI MULIA",
+        "lat": 3.171082,
+        "lng": 99.5921083,
+        "postal": 21253
+    },
+    "009": {
+        "name": "TALI AIR PERMAI",
+        "lat": 3.179664,
+        "lng": 99.6482712,
+        "postal": 21253
+    },
+    "010": {
+        "name": "KAPAL MERAH",
+        "lat": 3.1795741,
+        "lng": 99.6204678,
+        "postal": 21253
+    },
+    "011": {
+        "name": "BANDAR SONO",
+        "lat": 3.1892357,
+        "lng": 99.5483967,
+        "postal": 21253
+    },
+    "012": {
+        "name": "MEKAR LARAS",
+        "lat": 3.2026952,
+        "lng": 99.6076637,
+        "postal": 21253
+    }
+}

@@ -1,0 +1,144 @@
+{
+    "001": {
+        "name": "KEMANTAN HILIR",
+        "lat": -2.068827517836318,
+        "lng": 101.46206929474552,
+        "postal": 37167
+    },
+    "002": {
+        "name": "KOTO TEBAT",
+        "lat": -2.05753046407287,
+        "lng": 101.46478702556256,
+        "postal": 37167
+    },
+    "003": {
+        "name": "PONDOK SUNGAI ABU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUNGAI ABU",
+        "lat": -1.1960603180870595,
+        "lng": 101.00113968909412,
+        "postal": 27372
+    },
+    "005": {
+        "name": "PUNGUT HILIR",
+        "lat": -2.002843045021229,
+        "lng": 101.52900198082988,
+        "postal": 37167
+    },
+    "006": {
+        "name": "PUNGUT TENGAH",
+        "lat": -1.9742487374266193,
+        "lng": 101.5018892953734,
+        "postal": 37167
+    },
+    "007": {
+        "name": "PUNGUT MUDIK",
+        "lat": -1.966944656562454,
+        "lng": 101.46127017785425,
+        "postal": 37167
+    },
+    "008": {
+        "name": "DESA BARU SEI TUTUNG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SUNGAI TUTUNG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUNGAI MEDANG",
+        "lat": -3.3902264323502087,
+        "lng": 104.21463746724376,
+        "postal": 31145
+    },
+    "013": {
+        "name": "AIR HANGAT",
+        "lat": -2.0042526191866203,
+        "lng": 101.40164654325339,
+        "postal": 37167
+    },
+    "014": {
+        "name": "KEMANTAN TINGGI",
+        "lat": -1.9902878659193093,
+        "lng": 101.39653576643556,
+        "postal": 37167
+    },
+    "015": {
+        "name": "KEMANTAN AGUNG",
+        "lat": -1.9929218600666219,
+        "lng": 101.40081653313338,
+        "postal": 37167
+    },
+    "016": {
+        "name": "KEMANTAN KEBALAI",
+        "lat": -1.9956121591110627,
+        "lng": 101.3907728877902,
+        "postal": 37167
+    },
+    "017": {
+        "name": "KEMANTAN DARAT",
+        "lat": -1.9878891963616554,
+        "lng": 101.39488596172346,
+        "postal": 37167
+    },
+    "018": {
+        "name": "SUNGAI DERAS",
+        "lat": 0.4104572058545955,
+        "lng": 111.35036687434554,
+        "postal": 78652
+    },
+    "019": {
+        "name": "SIMPANG EMPAT SUNGAI TUTUNG",
+        "lat": -2.022037070774945,
+        "lng": 101.41473190257506,
+        "postal": 37167
+    },
+    "020": {
+        "name": "KEMANTAN MUDIK",
+        "lat": -1.9802796810552283,
+        "lng": 101.3914871502814,
+        "postal": 37167
+    },
+    "021": {
+        "name": "BARU SUNGAI DERAS",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "AIR PANAS SUNGAI ABU",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "BARU SUNGAI ABU",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "TAMAN JERNIH SUNGAI TUTUNG",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "BARU SUNGAI MEDANG",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "BARU AIR HANGAT",
+        "lat": -2.0051133816511184,
+        "lng": 101.4076279873489,
+        "postal": 37167
+    },
+    "027": {
+        "name": "KEMANTAN RAYA",
+        "lat": -1.9996804366961547,
+        "lng": 101.38963459375317,
+        "postal": 37167
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "SULAEMAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUKAMENAK",
+        "lat": -6.9706415180887,
+        "lng": 107.58399859931406,
+        "postal": 40227
+    },
+    "003": {
+        "name": "SAYATI",
+        "lat": -6.96973684412642,
+        "lng": 107.57527069925287,
+        "postal": 40228
+    },
+    "004": {
+        "name": "MARGAHAYU SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MARGAHAYU TENGAH",
+        "lat": -6.960941825565779,
+        "lng": 107.57281242869752,
+        "postal": 40225
+    }
+}

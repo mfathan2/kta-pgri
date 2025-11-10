@@ -1,0 +1,67 @@
+{
+    "01": {
+        "name": "KAB. TANAH LAUT",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. KOTABARU",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. BANJAR",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. BARITO KUALA",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. TAPIN",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. HULU SUNGAI SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. HULU SUNGAI TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. HULU SUNGAI UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. TABALONG",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. TANAH BUMBU",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. BALANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA BANJARMASIN",
+        "lat": -3.368711090018738,
+        "lng": 114.53873753323461
+    },
+    "72": {
+        "name": "KOTA BANJARBARU",
+        "lat": -3.4560233877753532,
+        "lng": 114.74812387964705
+    }
+}

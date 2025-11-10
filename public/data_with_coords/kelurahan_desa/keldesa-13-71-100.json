@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "PISANG",
+        "lat": 3.6566087328551187,
+        "lng": 97.11703512411165,
+        "postal": 23761
+    },
+    "002": {
+        "name": "BINUANG KAMPUNG DALAM",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PIAI TANGAH",
+        "lat": -0.9449669721949397,
+        "lng": 100.42268134792764,
+        "postal": 25162
+    },
+    "004": {
+        "name": "CUPAK TANGAH",
+        "lat": -0.9377894141332871,
+        "lng": 100.42962680137497,
+        "postal": 25162
+    },
+    "005": {
+        "name": "KAPALA KOTO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KOTO LUAR",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "LAMBUNG BUKIT",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "LIMAU MANIS SELATAN",
+        "lat": -0.935791952934849,
+        "lng": 100.47342828917967,
+        "postal": 25163
+    },
+    "015": {
+        "name": "LIMAU MANIS",
+        "lat": 3.5124678546272667,
+        "lng": 98.77494667014793,
+        "postal": 20362
+    }
+}

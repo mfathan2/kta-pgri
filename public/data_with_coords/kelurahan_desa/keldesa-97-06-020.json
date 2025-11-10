@@ -1,0 +1,291 @@
+{
+    "001": {
+        "name": "KULET",
+        "lat": -3.998858760176159,
+        "lng": 139.2910864021851,
+        "postal": 0
+    },
+    "002": {
+        "name": "YAREMA",
+        "lat": -3.86575330946099,
+        "lng": 139.31165821223385,
+        "postal": 99084
+    },
+    "003": {
+        "name": "APALAPSILI",
+        "lat": -3.8868226254309888,
+        "lng": 139.3157483267587,
+        "postal": 99084
+    },
+    "004": {
+        "name": "HUBURI\/HUBLIKI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "ASILIKMA",
+        "lat": -3.935002407024644,
+        "lng": 139.322488713284,
+        "postal": 99084
+    },
+    "006": {
+        "name": "TIKANO",
+        "lat": -3.9533810805696286,
+        "lng": 139.3207956490452,
+        "postal": 99084
+    },
+    "007": {
+        "name": "NASINEMA",
+        "lat": -3.943575650137208,
+        "lng": 139.30317920580396,
+        "postal": 99084
+    },
+    "008": {
+        "name": "EAL",
+        "lat": -3.96511061064908,
+        "lng": 139.23706819237592,
+        "postal": 99084
+    },
+    "009": {
+        "name": "HUKALOPUNU",
+        "lat": -3.979552005073637,
+        "lng": 139.2957047362107,
+        "postal": 99084
+    },
+    "010": {
+        "name": "ALIMUHUK",
+        "lat": -4.032992370139196,
+        "lng": 139.24149209263925,
+        "postal": 99084
+    },
+    "011": {
+        "name": "PONG",
+        "lat": -3.9325299099752598,
+        "lng": 139.33760394432105,
+        "postal": 99084
+    },
+    "012": {
+        "name": "MOLIYINGGI",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SOBIKAMBUT",
+        "lat": -3.922086257232511,
+        "lng": 139.3344959749861,
+        "postal": 99084
+    },
+    "014": {
+        "name": "WIRALESILI",
+        "lat": -3.9267114970335104,
+        "lng": 139.335718467584,
+        "postal": 99084
+    },
+    "015": {
+        "name": "NOHONIL",
+        "lat": -3.9128062621363147,
+        "lng": 139.33355701343189,
+        "postal": 99084
+    },
+    "016": {
+        "name": "FALUKWALILO",
+        "lat": -3.939886289506201,
+        "lng": 139.30832771863138,
+        "postal": 99084
+    },
+    "017": {
+        "name": "BENYAM",
+        "lat": -3.882364883907847,
+        "lng": 139.30702913635528,
+        "postal": 99084
+    },
+    "018": {
+        "name": "TEMBUR",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "SABUALO",
+        "lat": -3.9103178461327768,
+        "lng": 139.26344100186438,
+        "postal": 99084
+    },
+    "020": {
+        "name": "NANUKHORUK",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "KENGGENBUN",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "SIEN",
+        "lat": -6.664941195405782,
+        "lng": 139.74629128594987,
+        "postal": 99854
+    },
+    "023": {
+        "name": "KINHE",
+        "lat": -3.871752538481435,
+        "lng": 139.29859954915744,
+        "postal": 99084
+    },
+    "024": {
+        "name": "HUMALEM",
+        "lat": -3.8832599175327376,
+        "lng": 139.29147856744277,
+        "postal": 99084
+    },
+    "025": {
+        "name": "PIPISIM",
+        "lat": -3.8847414991272253,
+        "lng": 139.29738378057277,
+        "postal": 99084
+    },
+    "026": {
+        "name": "MAKRIK",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "LAMBUKMO",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "HOLUOGALMA",
+        "lat": -3.9432972302124534,
+        "lng": 139.3339024269501,
+        "postal": 99084
+    },
+    "029": {
+        "name": "SUWEWILI",
+        "lat": -3.889693915050585,
+        "lng": 139.32028241251908,
+        "postal": 99084
+    },
+    "030": {
+        "name": "YOHUL",
+        "lat": -3.845826107130148,
+        "lng": 139.38564112404848,
+        "postal": 99084
+    },
+    "031": {
+        "name": "LILINSALUK",
+        "lat": -3.899254265457401,
+        "lng": 139.3036824557339,
+        "postal": 99084
+    },
+    "032": {
+        "name": "NATOKSILI",
+        "lat": -3.8856332624788257,
+        "lng": 139.3221327256198,
+        "postal": 99084
+    },
+    "033": {
+        "name": "HINONGKOAMBUT",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "WIYUKWILIK",
+        "lat": -3.883490924394688,
+        "lng": 139.31400970992115,
+        "postal": 99084
+    },
+    "035": {
+        "name": "FARI",
+        "lat": -3.891712549699953,
+        "lng": 139.31559396715008,
+        "postal": 99084
+    },
+    "036": {
+        "name": "WASALALO",
+        "lat": -3.929180390872878,
+        "lng": 139.29372523952506,
+        "postal": 99084
+    },
+    "037": {
+        "name": "SUERELIHIM",
+        "lat": null,
+        "lng": null
+    },
+    "038": {
+        "name": "HAROHON NAMIK \/ OROHON",
+        "lat": null,
+        "lng": null
+    },
+    "039": {
+        "name": "HABALO",
+        "lat": -3.864628281930984,
+        "lng": 139.3162890362038,
+        "postal": 99084
+    },
+    "040": {
+        "name": "SABIKALEM",
+        "lat": null,
+        "lng": null
+    },
+    "041": {
+        "name": "WANAMALO",
+        "lat": -3.8974916569922593,
+        "lng": 139.2917814291462,
+        "postal": 99084
+    },
+    "042": {
+        "name": "KUNDIKELE",
+        "lat": -3.904637570005801,
+        "lng": 139.32329250738022,
+        "postal": 99084
+    },
+    "043": {
+        "name": "KELAMPURIM",
+        "lat": -3.902897440515741,
+        "lng": 139.3185038512106,
+        "postal": 99084
+    },
+    "044": {
+        "name": "KILAD",
+        "lat": null,
+        "lng": null
+    },
+    "045": {
+        "name": "FILIHAYEK",
+        "lat": null,
+        "lng": null
+    },
+    "046": {
+        "name": "BABTEKMA",
+        "lat": null,
+        "lng": null
+    },
+    "047": {
+        "name": "HIGLIN \/ ASILIGMA",
+        "lat": null,
+        "lng": null
+    },
+    "048": {
+        "name": "HEREK \/ ILIREK",
+        "lat": null,
+        "lng": null
+    },
+    "049": {
+        "name": "FORAKALO \/ NASINEMA",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "HOLUKALEM",
+        "lat": -3.892906140356117,
+        "lng": 139.3121174254658,
+        "postal": 99084
+    },
+    "051": {
+        "name": "YEPTEK",
+        "lat": -3.884393547134097,
+        "lng": 139.30506599132934,
+        "postal": 99084
+    }
+}

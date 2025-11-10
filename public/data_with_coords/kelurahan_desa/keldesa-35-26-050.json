@@ -1,0 +1,109 @@
+{
+    "001": {
+        "name": "GIGIR",
+        "lat": -7.151987496848372,
+        "lng": 113.00063370146214,
+        "postal": 69174
+    },
+    "002": {
+        "name": "KO OLAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PANGERAN GEDUNGAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PANJALINAN",
+        "lat": -7.159687196617443,
+        "lng": 113.06162475057505,
+        "postal": 69174
+    },
+    "005": {
+        "name": "ROSEP",
+        "lat": -7.140435796006361,
+        "lng": 113.0483944299295,
+        "postal": 69174
+    },
+    "006": {
+        "name": "KAMPAO",
+        "lat": -7.1487785282399505,
+        "lng": 113.02798701649151,
+        "postal": 69174
+    },
+    "007": {
+        "name": "LOMBANG LAOK",
+        "lat": -7.135509335641096,
+        "lng": 113.03319865145937,
+        "postal": 69174
+    },
+    "008": {
+        "name": "LOMBANG DAYA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KARPOTE",
+        "lat": -7.120011792533876,
+        "lng": 113.02875276508105,
+        "postal": 69174
+    },
+    "010": {
+        "name": "BLEGAOLOH",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KARANG GAYAM",
+        "lat": -7.119721577768164,
+        "lng": 113.08330389663921,
+        "postal": 69174
+    },
+    "012": {
+        "name": "LOMAER",
+        "lat": -7.1110899491158,
+        "lng": 113.10572977124137,
+        "postal": 69174
+    },
+    "013": {
+        "name": "BATES",
+        "lat": -7.089949733704367,
+        "lng": 113.10308452351828,
+        "postal": 69174
+    },
+    "014": {
+        "name": "KARANG PANASAN",
+        "lat": -7.103257030733957,
+        "lng": 113.07637783240747,
+        "postal": 69174
+    },
+    "015": {
+        "name": "KARANGNANGKA",
+        "lat": -7.664855907948675,
+        "lng": 109.31409607333339,
+        "postal": 53280
+    },
+    "016": {
+        "name": "BLEGA",
+        "lat": -7.141525883339066,
+        "lng": 113.07356707760108,
+        "postal": 69174
+    },
+    "017": {
+        "name": "NYOR MANIS",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "ALASRAJA",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "KAJAN",
+        "lat": null,
+        "lng": null
+    }
+}

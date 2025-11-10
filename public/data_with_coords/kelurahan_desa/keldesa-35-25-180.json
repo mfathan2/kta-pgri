@@ -1,0 +1,75 @@
+{
+    "001": {
+        "name": "TELUK JATIDAWANG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "GELAM",
+        "lat": -7.486748487419315,
+        "lng": 112.71094585426341,
+        "postal": 61271
+    },
+    "003": {
+        "name": "SUKAONENG",
+        "lat": -5.755695329038282,
+        "lng": 112.62061781134844,
+        "postal": 61182
+    },
+    "004": {
+        "name": "KELOMPANGGUBUG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUKALELA",
+        "lat": -5.745654398568882,
+        "lng": 112.63011413604863,
+        "postal": 61182
+    },
+    "006": {
+        "name": "PEKALONGAN",
+        "lat": -3.528134791144402,
+        "lng": 102.51870142815011,
+        "postal": 39370
+    },
+    "007": {
+        "name": "TAMBAK",
+        "lat": -0.30112298505742213,
+        "lng": 102.60711466302303,
+        "postal": 29335
+    },
+    "008": {
+        "name": "GREJEG",
+        "lat": -5.7533142574864415,
+        "lng": 112.66448884897304,
+        "postal": 61182
+    },
+    "009": {
+        "name": "TANJUNGORI",
+        "lat": -5.72631751653284,
+        "lng": 112.67502167456283,
+        "postal": 61182
+    },
+    "010": {
+        "name": "PAROMAAN",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "DIPONGGO",
+        "lat": -5.733217439460128,
+        "lng": 112.70891702822595,
+        "postal": 61182
+    },
+    "012": {
+        "name": "KEPUH TELUK",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "KEPUH LEGUNDI",
+        "lat": null,
+        "lng": null
+    }
+}

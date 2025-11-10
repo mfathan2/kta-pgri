@@ -1,0 +1,252 @@
+{
+    "001": {
+        "name": "JEUMPA SIKUREUNG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BLANG POROH",
+        "lat": 3.572220573775276,
+        "lng": 96.96617517490375,
+        "postal": 23757
+    },
+    "003": {
+        "name": "LHOK KULAM",
+        "lat": 5.1476612342439525,
+        "lng": 96.52081892124394,
+        "postal": 24263
+    },
+    "010": {
+        "name": "SAMPO AJAD",
+        "lat": 5.158745704838373,
+        "lng": 96.52432307009586,
+        "postal": 24263
+    },
+    "011": {
+        "name": "ULEE BLANG",
+        "lat": 5.0559210462551105,
+        "lng": 97.62596973477334,
+        "postal": 24459
+    },
+    "012": {
+        "name": "ALUE SEUTUI",
+        "lat": 5.1455343366429025,
+        "lng": 96.50781564475005,
+        "postal": 24263
+    },
+    "013": {
+        "name": "BLANG NEUBOK",
+        "lat": 5.150339953785763,
+        "lng": 96.49794212364293,
+        "postal": 24263
+    },
+    "014": {
+        "name": "MEUNASAH ALUE",
+        "lat": 5.139013683271617,
+        "lng": 96.97206751883404,
+        "postal": 24378
+    },
+    "015": {
+        "name": "MEUNASAH TUNONG LUENG",
+        "lat": 5.160219062818228,
+        "lng": 96.48549119961372,
+        "postal": 24263
+    },
+    "016": {
+        "name": "LHEUE SIMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "LHEUE BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "MEUNASAH DAYAH",
+        "lat": 5.207748072164228,
+        "lng": 95.9650781100896,
+        "postal": 24174
+    },
+    "019": {
+        "name": "MEUNASAH KEUPULA",
+        "lat": 5.164569809769277,
+        "lng": 96.48846592476927,
+        "postal": 24263
+    },
+    "020": {
+        "name": "ULEE GAJAH",
+        "lat": 5.159052071760052,
+        "lng": 96.50070162780007,
+        "postal": 24263
+    },
+    "021": {
+        "name": "UTEUN PUPALEH",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DARUL AMAN",
+        "lat": 3.3865622733333773,
+        "lng": 97.9056433258334,
+        "postal": 24676
+    },
+    "023": {
+        "name": "LAMPOH OE",
+        "lat": 5.1783269586071885,
+        "lng": 96.49552413303579,
+        "postal": 24263
+    },
+    "024": {
+        "name": "PULO RANGKILEH",
+        "lat": 5.1668105729143345,
+        "lng": 96.51050732645722,
+        "postal": 24263
+    },
+    "025": {
+        "name": "TUFAH",
+        "lat": 5.170682493380642,
+        "lng": 96.51953559838815,
+        "postal": 24263
+    },
+    "030": {
+        "name": "TANJONG BUNGONG",
+        "lat": 4.2449904305838775,
+        "lng": 96.17063849547615,
+        "postal": 23681
+    },
+    "031": {
+        "name": "DAYAH BARO",
+        "lat": 5.3231104152115,
+        "lng": 95.91524610504855,
+        "postal": 24162
+    },
+    "032": {
+        "name": "ULEE RABO",
+        "lat": 5.18403062821433,
+        "lng": 96.49879063239294,
+        "postal": 24263
+    },
+    "033": {
+        "name": "LUENG TEUNGOH",
+        "lat": 5.175808392422729,
+        "lng": 96.50346380500002,
+        "postal": 24263
+    },
+    "034": {
+        "name": "MEUNASAH TAMBO",
+        "lat": 5.1739140128469865,
+        "lng": 96.49130992902052,
+        "postal": 24263
+    },
+    "035": {
+        "name": "MEUNASAH KEUTAPANG",
+        "lat": 4.936752055602091,
+        "lng": 97.70065470054769,
+        "postal": 24455
+    },
+    "036": {
+        "name": "COT GEULUMPANG TUNONG",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "COT GEULUMPANG BAROH",
+        "lat": null,
+        "lng": null
+    },
+    "038": {
+        "name": "KEUDE JEUNIEB",
+        "lat": 5.189816726857186,
+        "lng": 96.49211763114292,
+        "postal": 24263
+    },
+    "039": {
+        "name": "JANGGOT SEUNGKO",
+        "lat": 5.185107569068543,
+        "lng": 96.49013363854802,
+        "postal": 24263
+    },
+    "040": {
+        "name": "BLANG ME TIMU",
+        "lat": 5.192595888823579,
+        "lng": 96.50551587340203,
+        "postal": 24263
+    },
+    "041": {
+        "name": "MATANG NIBONG",
+        "lat": 5.1176234228095705,
+        "lng": 97.48609035147626,
+        "postal": 24462
+    },
+    "042": {
+        "name": "BLANG MEE BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "043": {
+        "name": "MATANG TEUNGOH",
+        "lat": 4.957602143965956,
+        "lng": 97.37090298246598,
+        "postal": 24352
+    },
+    "044": {
+        "name": "MATANG BANGKA",
+        "lat": 5.2020778548571895,
+        "lng": 96.49159420005955,
+        "postal": 24263
+    },
+    "045": {
+        "name": "BLANG LANCANG",
+        "lat": 5.195362134691538,
+        "lng": 96.49937653347885,
+        "postal": 24263
+    },
+    "046": {
+        "name": "LANCANG",
+        "lat": 5.31647018612908,
+        "lng": 96.04877287414843,
+        "postal": 24182
+    },
+    "047": {
+        "name": "TEUPIN KEUPULA",
+        "lat": null,
+        "lng": null
+    },
+    "057": {
+        "name": "MEUNASAH LUENG",
+        "lat": 5.195954535128253,
+        "lng": 96.35382922866673,
+        "postal": 24264
+    },
+    "058": {
+        "name": "ALUE LAMSABA",
+        "lat": 4.958308880070859,
+        "lng": 96.46020974129074,
+        "postal": 24263
+    },
+    "059": {
+        "name": "DAYAH BLANG RALEU",
+        "lat": 5.1866199502750465,
+        "lng": 96.49321304552507,
+        "postal": 24263
+    },
+    "060": {
+        "name": "MEUNASAH BLANG",
+        "lat": 4.999977962824949,
+        "lng": 97.72425240424133,
+        "postal": 24455
+    },
+    "061": {
+        "name": "PAYA BILI",
+        "lat": 5.064204630869616,
+        "lng": 97.21006361713046,
+        "postal": 24372
+    },
+    "062": {
+        "name": "MEUNASAH KOTA",
+        "lat": 5.19002466374079,
+        "lng": 96.4944673742223,
+        "postal": 24263
+    }
+}

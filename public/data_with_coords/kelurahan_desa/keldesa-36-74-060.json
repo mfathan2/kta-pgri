@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "PERIGI BARU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PONDOK KACANG BARAT",
+        "lat": -6.248807231190167,
+        "lng": 106.68307651601896,
+        "postal": 15226
+    },
+    "003": {
+        "name": "PONDOK KACANG TIMUR",
+        "lat": -6.254388816424346,
+        "lng": 106.69450457624883,
+        "postal": 15226
+    },
+    "004": {
+        "name": "PERIGI",
+        "lat": -3.382492645739329,
+        "lng": 104.85735732220854,
+        "postal": 30618
+    },
+    "005": {
+        "name": "PONDOK PUCUNG",
+        "lat": -6.21455397841492,
+        "lng": 106.70303811350341,
+        "postal": 15158
+    },
+    "006": {
+        "name": "PONDOK JAYA",
+        "lat": -6.43881227191454,
+        "lng": 106.81190932972721,
+        "postal": 16438
+    },
+    "007": {
+        "name": "PONDOK AREN",
+        "lat": -6.261017459756594,
+        "lng": 106.71271947507968,
+        "postal": 15224
+    },
+    "008": {
+        "name": "JURANG MANGGU BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "JURANG MANGGU TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PONDOK KARYA",
+        "lat": -6.265375367030777,
+        "lng": 106.74216490053772,
+        "postal": 15225
+    },
+    "011": {
+        "name": "PONDOK BETUNG",
+        "lat": -6.260386144633675,
+        "lng": 106.75105785965906,
+        "postal": 15221
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "001": {
+        "name": "LESUNG BAKTI JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MEKAR SARI JAYA",
+        "lat": -4.355739072244399,
+        "lng": 105.17927106948896,
+        "postal": 34787
+    },
+    "003": {
+        "name": "PAGAR JAYA",
+        "lat": -5.781510929531201,
+        "lng": 105.22205970500006,
+        "postal": 35454
+    },
+    "004": {
+        "name": "SUMBER REJO",
+        "lat": 3.1953914,
+        "lng": 99.4747513,
+        "postal": 21255
+    },
+    "005": {
+        "name": "GUNUNG SARI",
+        "lat": -0.012861058272677766,
+        "lng": 101.34983569031823,
+        "postal": 28471
+    },
+    "006": {
+        "name": "KIBANG BUDI JAYA",
+        "lat": -4.332079922990431,
+        "lng": 105.18297680363338,
+        "postal": 34787
+    },
+    "007": {
+        "name": "KIBANG YEKTI JAYA",
+        "lat": -4.303328669828986,
+        "lng": 105.13238494515488,
+        "postal": 34787
+    },
+    "008": {
+        "name": "KIBANG TRI JAYA",
+        "lat": -4.30014452741367,
+        "lng": 105.16524598017035,
+        "postal": 34787
+    },
+    "009": {
+        "name": "GILANG TUNGGAL MAKARTA",
+        "lat": -4.3927273754387715,
+        "lng": 105.20943641589031,
+        "postal": 34787
+    },
+    "010": {
+        "name": "KIBANG MULYA JAYA",
+        "lat": -4.324194956773536,
+        "lng": 105.1329440315661,
+        "postal": 34787
+    }
+}

@@ -1,0 +1,77 @@
+{
+    "01": {
+        "name": "KAB. LAMPUNG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. TANGGAMUS",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. LAMPUNG SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. LAMPUNG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. LAMPUNG TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. LAMPUNG UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. WAY KANAN",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. TULANG BAWANG",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. PESAWARAN",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. PRINGSEWU",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. MESUJI",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. TULANG BAWANG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. PESISIR BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA BANDAR LAMPUNG",
+        "lat": -5.384621561206578,
+        "lng": 105.2614960748286
+    },
+    "72": {
+        "name": "KOTA METRO",
+        "lat": -5.123444430794433,
+        "lng": 105.30293838844486
+    }
+}

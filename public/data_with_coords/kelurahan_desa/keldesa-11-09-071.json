@@ -1,0 +1,120 @@
+{
+    "001": {
+        "name": "MANYANG",
+        "lat": 5.320920858740305,
+        "lng": 96.01806644461044,
+        "postal": 24182
+    },
+    "002": {
+        "name": "MEUNASAH SAGOE",
+        "lat": 5.187876080237838,
+        "lng": 97.34404321827044,
+        "postal": 24393
+    },
+    "003": {
+        "name": "PULO IBOIH",
+        "lat": 5.270075280981529,
+        "lng": 96.02984764216673,
+        "postal": 24180
+    },
+    "004": {
+        "name": "JURONG BARO",
+        "lat": 5.272101695776518,
+        "lng": 96.02198751115301,
+        "postal": 24180
+    },
+    "005": {
+        "name": "GEUNTENG",
+        "lat": 5.272086684083386,
+        "lng": 96.0165824172084,
+        "postal": 24180
+    },
+    "006": {
+        "name": "SUKON PAKU",
+        "lat": 5.2772824952941635,
+        "lng": 96.02084799776476,
+        "postal": 24180
+    },
+    "007": {
+        "name": "BLANG BAROH",
+        "lat": 5.27663840286543,
+        "lng": 96.02688930169235,
+        "postal": 24180
+    },
+    "008": {
+        "name": "MEUNASAH SANGGET",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MEUNASAH BUNGONG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MEUNASAH SEUKEE",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PULO PANJOU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SEUREUKUI\/CEBREK",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MEUNASAH DABOIH",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BALE GANTUNG",
+        "lat": 5.285444676314865,
+        "lng": 96.03174546222229,
+        "postal": 24180
+    },
+    "015": {
+        "name": "ME TEUMPEUN",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "U BUNGKOK",
+        "lat": 5.286150646238854,
+        "lng": 96.02629104616419,
+        "postal": 24180
+    },
+    "017": {
+        "name": "KUMBANG UNOE",
+        "lat": 5.291017036600051,
+        "lng": 96.02747174336004,
+        "postal": 24180
+    },
+    "018": {
+        "name": "GLUMPANG BUNGKOK",
+        "lat": 5.286550954114334,
+        "lng": 96.03874852257148,
+        "postal": 24180
+    },
+    "019": {
+        "name": "MEUNASAH KUMBANG",
+        "lat": 5.125092875368472,
+        "lng": 97.07510594673693,
+        "postal": 24371
+    },
+    "020": {
+        "name": "MEUNASAH UKEE",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "PALONG",
+        "lat": 5.2932762355021055,
+        "lng": 96.05416357529636,
+        "postal": 24180
+    }
+}

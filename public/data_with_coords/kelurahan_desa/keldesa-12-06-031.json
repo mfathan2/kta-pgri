@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "TANGGA BATU BARAT",
+        "lat": 2.285452895460925,
+        "lng": 99.00590790181691,
+        "postal": 22312
+    },
+    "002": {
+        "name": "TANGGA BATU TIMUR",
+        "lat": 2.28913698740971,
+        "lng": 99.01753021013083,
+        "postal": 22312
+    },
+    "003": {
+        "name": "GURGUR  AEK RAJA",
+        "lat": 2.3088351880977664,
+        "lng": 99.02019127706643,
+        "postal": 22312
+    },
+    "004": {
+        "name": "LINTONG NIHUTA",
+        "lat": 2.339513552528645,
+        "lng": 99.0244225185663,
+        "postal": 22312
+    },
+    "005": {
+        "name": "TARA BUNGA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "M E A T",
+        "lat": null,
+        "lng": null
+    }
+}

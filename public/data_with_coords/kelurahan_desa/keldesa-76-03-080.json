@@ -1,0 +1,72 @@
+{
+    "001": {
+        "name": "MAMBI",
+        "lat": -2.949180534094399,
+        "lng": 119.1694960493722,
+        "postal": 91370
+    },
+    "002": {
+        "name": "TALIPPUKI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "RANTEBULAHAN",
+        "lat": -2.9767813331090958,
+        "lng": 119.17876389554588,
+        "postal": 91370
+    },
+    "006": {
+        "name": "SONDONG LAJUK",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SALUBANUA",
+        "lat": -3.0363994385373436,
+        "lng": 119.0993242122442,
+        "postal": 91370
+    },
+    "011": {
+        "name": "TAPALINNA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PAMMOSEANG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SALUMAKAK",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BUJUNGMANURUNG",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SENDANA",
+        "lat": -0.14593002341591813,
+        "lng": 120.03013750406306,
+        "postal": 94464
+    },
+    "027": {
+        "name": "INDO BANUA",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "SALUALO",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "SALUDURIAN",
+        "lat": -2.973813883740765,
+        "lng": 119.16207298186085,
+        "postal": 91370
+    }
+}

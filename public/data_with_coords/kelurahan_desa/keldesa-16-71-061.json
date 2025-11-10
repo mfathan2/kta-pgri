@@ -1,0 +1,28 @@
+{
+    "001": {
+        "name": "SUNGAILAIS",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUNGAISELINCAH",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUNGAISELAYUR",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KALIDONI",
+        "lat": -2.955586112541617,
+        "lng": 104.79373752821435,
+        "postal": 30119
+    },
+    "005": {
+        "name": "BUKITSANGKAL",
+        "lat": null,
+        "lng": null
+    }
+}

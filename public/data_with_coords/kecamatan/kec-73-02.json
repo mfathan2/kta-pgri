@@ -1,0 +1,52 @@
+{
+    "010": {
+        "name": "GANTARANG",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "UJUNG BULU",
+        "lat": -5.554135888384565,
+        "lng": 120.18219829998085
+    },
+    "021": {
+        "name": "UJUNG LOE",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "BONTO BAHARI",
+        "lat": -5.5590337962038765,
+        "lng": 120.38127795778243
+    },
+    "040": {
+        "name": "BONTOTIRO",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "HERO LANGE-LANGE",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "KAJANG",
+        "lat": -5.339261916373807,
+        "lng": 120.36706065681777
+    },
+    "070": {
+        "name": "BULUKUMPA",
+        "lat": -5.341737188049782,
+        "lng": 120.12583109618737
+    },
+    "080": {
+        "name": "RILAU ALE",
+        "lat": null,
+        "lng": null
+    },
+    "090": {
+        "name": "KINDANG",
+        "lat": -5.380312626493849,
+        "lng": 120.00802794767029
+    }
+}

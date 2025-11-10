@@ -1,0 +1,41 @@
+{
+    "002": {
+        "name": "UJUNG PULO CUT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "UJUNG PULO RAYEUK",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PASI SEUBADEH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LADANG RIMBA",
+        "lat": 2.911157614552083,
+        "lng": 97.54603936941636,
+        "postal": 23777
+    },
+    "006": {
+        "name": "SIMPANG",
+        "lat": 2.9246455519507855,
+        "lng": 97.56863788429557,
+        "postal": 23777
+    },
+    "007": {
+        "name": "SAWAH TINGKEUM",
+        "lat": 2.901592259994539,
+        "lng": 97.57173717429211,
+        "postal": 23777
+    },
+    "008": {
+        "name": "SEULEUKAT",
+        "lat": 2.9041017060732193,
+        "lng": 97.5888318924634,
+        "postal": 23777
+    }
+}

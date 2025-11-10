@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "PANDUMAN",
+        "lat": 3.189779888185745,
+        "lng": 98.94673638329438,
+        "postal": 21156
+    },
+    "002": {
+        "name": "JELBUK",
+        "lat": -8.081242380720084,
+        "lng": 113.76250739200015,
+        "postal": 68192
+    },
+    "003": {
+        "name": "SUKOWIRYO",
+        "lat": -8.087282591116278,
+        "lng": 113.77789037416883,
+        "postal": 68192
+    },
+    "004": {
+        "name": "SUGER KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUKO JEMBER",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SUCO PANGEPOK",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "URONGO",
+        "lat": 1.2405770285536182,
+        "lng": 124.88481793105359,
+        "postal": 95619
+    },
+    "002": {
+        "name": "PELELOAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TOUNSARU",
+        "lat": 1.2663973653609515,
+        "lng": 124.88562022560163,
+        "postal": 95619
+    },
+    "004": {
+        "name": "KOYA",
+        "lat": 1.2922435358830273,
+        "lng": 124.89292962751071,
+        "postal": 95618
+    },
+    "005": {
+        "name": "TATAARAN SATU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TATAARAN PATAR",
+        "lat": 1.2726453873516956,
+        "lng": 124.87535449484075,
+        "postal": 95619
+    },
+    "007": {
+        "name": "TATAARAN DUA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MAESA UNIMA",
+        "lat": 1.2661881859639752,
+        "lng": 124.87437451415045,
+        "postal": 95618
+    }
+}

@@ -1,0 +1,87 @@
+{
+    "010": {
+        "name": "BATANG ANAI",
+        "lat": -0.7742525181095418,
+        "lng": 100.27485014983917
+    },
+    "020": {
+        "name": "LUBUAK ALUANG",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "SINTUAK TOBOH GADANG",
+        "lat": -0.6634454010689181,
+        "lng": 100.26879386874147
+    },
+    "030": {
+        "name": "ULAKAN TAPAKIH",
+        "lat": -0.7107652524897478,
+        "lng": 100.22096474004768
+    },
+    "040": {
+        "name": "NAN SABARIS",
+        "lat": -0.6445508046118947,
+        "lng": 100.20936469855982
+    },
+    "050": {
+        "name": "2 X 11 ANAM LINGKUANG",
+        "lat": null,
+        "lng": null
+    },
+    "051": {
+        "name": "ANAM LINGKUANG",
+        "lat": null,
+        "lng": null
+    },
+    "052": {
+        "name": "2 X 11 KAYU TANAM",
+        "lat": -0.5450058444247098,
+        "lng": 100.3164512965097
+    },
+    "060": {
+        "name": "VII KOTO",
+        "lat": -1.0959776289696883,
+        "lng": 101.8625663516223
+    },
+    "061": {
+        "name": "VII KOTO PATAMUAN",
+        "lat": null,
+        "lng": null
+    },
+    "062": {
+        "name": "VII KOTO PADANG SAGO",
+        "lat": null,
+        "lng": null
+    },
+    "070": {
+        "name": "V KOTO",
+        "lat": -2.400690020733962,
+        "lng": 101.25686178001015
+    },
+    "071": {
+        "name": "V KOTO TIMUR",
+        "lat": -0.5191335344842571,
+        "lng": 100.16763881799555
+    },
+    "080": {
+        "name": "SUNGAI LIMAU",
+        "lat": -0.5078015565675195,
+        "lng": 100.0834733309874
+    },
+    "081": {
+        "name": "BATANG GASAN",
+        "lat": -0.4550673729300603,
+        "lng": 100.00575583642474
+    },
+    "090": {
+        "name": "SUNGAI GARINGGIANG",
+        "lat": null,
+        "lng": null
+    },
+    "100": {
+        "name": "IV KOTO AUA MALINTANG",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "TEMBAGAPURA",
+        "lat": -4.136202201058661,
+        "lng": 137.12756618627205,
+        "postal": 99967
+    },
+    "002": {
+        "name": "WAA",
+        "lat": -4.165269273454495,
+        "lng": 137.03872935334638,
+        "postal": 99967
+    },
+    "003": {
+        "name": "ARWANDOP",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TSINGA",
+        "lat": -4.189834347670207,
+        "lng": 137.14811185215783,
+        "postal": 99967
+    },
+    "006": {
+        "name": "JAGAMIN",
+        "lat": -4.2915281391868,
+        "lng": 137.13706065558924,
+        "postal": 99967
+    },
+    "007": {
+        "name": "OPITAWAK",
+        "lat": -4.20496764951494,
+        "lng": 137.05452479015062,
+        "postal": 99967
+    },
+    "008": {
+        "name": "DOLININGOKNGIN",
+        "lat": -4.414943089071811,
+        "lng": 137.28082727907315,
+        "postal": 99967
+    },
+    "009": {
+        "name": "BANIGOGOM",
+        "lat": -4.437641755523707,
+        "lng": 137.1232928407779,
+        "postal": 99967
+    },
+    "010": {
+        "name": "BANTI II",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "AINGONGIN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BALUNI",
+        "lat": -4.285308110649264,
+        "lng": 136.9129722038837,
+        "postal": 99967
+    },
+    "013": {
+        "name": "NOSELANOP",
+        "lat": -4.329592490169327,
+        "lng": 136.79281406460447,
+        "postal": 99967
+    },
+    "014": {
+        "name": "JONGKKOGOMA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "MINIPOGOM",
+        "lat": null,
+        "lng": null
+    }
+}

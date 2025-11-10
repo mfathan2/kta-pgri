@@ -1,0 +1,128 @@
+{
+    "001": {
+        "name": "LALONG",
+        "lat": -8.576501276747358,
+        "lng": 120.43228163496188,
+        "postal": 86594
+    },
+    "002": {
+        "name": "BANGKA KENDA",
+        "lat": -8.570997788094814,
+        "lng": 120.46312479808334,
+        "postal": 86594
+    },
+    "003": {
+        "name": "NDEHES",
+        "lat": -8.565928331644464,
+        "lng": 120.48997818854208,
+        "postal": 86594
+    },
+    "004": {
+        "name": "BANGKA JONG",
+        "lat": -8.584934028352379,
+        "lng": 120.49343198363162,
+        "postal": 86594
+    },
+    "005": {
+        "name": "WAE RII",
+        "lat": -8.621188723934326,
+        "lng": 120.50214826473751,
+        "postal": 86594
+    },
+    "006": {
+        "name": "LONGKO",
+        "lat": -8.600053990758575,
+        "lng": 120.51096567093104,
+        "postal": 86594
+    },
+    "007": {
+        "name": "RANAKA",
+        "lat": -8.613542095487706,
+        "lng": 120.51837804899789,
+        "postal": 86594
+    },
+    "008": {
+        "name": "GOLO MENDO",
+        "lat": -8.587315787687649,
+        "lng": 120.50982903480767,
+        "postal": 86594
+    },
+    "009": {
+        "name": "GOLO CADOR",
+        "lat": -8.567924277545156,
+        "lng": 120.4992030085639,
+        "postal": 86594
+    },
+    "010": {
+        "name": "COMPANG NDEHES",
+        "lat": -8.553192535091858,
+        "lng": 120.50371110208769,
+        "postal": 86594
+    },
+    "011": {
+        "name": "POCO",
+        "lat": -8.545286554993423,
+        "lng": 120.48500429624191,
+        "postal": 86594
+    },
+    "012": {
+        "name": "SATAR NGKELING",
+        "lat": -8.554715463946092,
+        "lng": 120.47492656426935,
+        "postal": 86594
+    },
+    "013": {
+        "name": "GOLO WUA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "GOLO WATU",
+        "lat": -8.556755136351907,
+        "lng": 120.44119055464805,
+        "postal": 86594
+    },
+    "015": {
+        "name": "RANGGI",
+        "lat": -8.543316647757335,
+        "lng": 120.4432848736731,
+        "postal": 86594
+    },
+    "016": {
+        "name": "WAE MULU",
+        "lat": -8.533275052862829,
+        "lng": 120.4569392300285,
+        "postal": 86594
+    },
+    "017": {
+        "name": "BENTENG POCO",
+        "lat": -8.537579860097225,
+        "lng": 120.49188000126861,
+        "postal": 86594
+    },
+    "018": {
+        "name": "DESA PERSIAPAN BANGKA WADE",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "DESA PERSIAPAN GOLO LING",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "DESA PERSIAPAN COMPANG KAWEANG",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "DESA PERSIAPAN COMPANG RUA",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DESA PERSIAPAN BANGKA NDERU",
+        "lat": null,
+        "lng": null
+    }
+}

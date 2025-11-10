@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "UJUNG MATTAJANG",
+        "lat": -2.6601377345710615,
+        "lng": 120.38043880680222,
+        "postal": 92917
+    },
+    "002": {
+        "name": "MANGALLE",
+        "lat": -2.6780555373332855,
+        "lng": 120.4056164493391,
+        "postal": 92917
+    },
+    "003": {
+        "name": "SUMBER WANGI",
+        "lat": -3.3772203973888426,
+        "lng": 115.87120352675008,
+        "postal": 72211
+    },
+    "004": {
+        "name": "SUMBER HARUM",
+        "lat": -2.3849415,
+        "lng": 103.6841075,
+        "postal": 30756
+    },
+    "005": {
+        "name": "HASANAH",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MEKAR JAYA",
+        "lat": 3.4635589561930855,
+        "lng": 98.47051250709025,
+        "postal": 20771
+    },
+    "007": {
+        "name": "CENDANA PUTIH",
+        "lat": -2.641744381411932,
+        "lng": 120.41292341139392,
+        "postal": 92917
+    },
+    "008": {
+        "name": "CENDANA PUTIH SATU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KAPIDI",
+        "lat": -2.6427066212313126,
+        "lng": 120.37903099092551,
+        "postal": 92917
+    },
+    "010": {
+        "name": "CENDANA PUTIH DUA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TARRA TALLU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BENTENG",
+        "lat": 4.404301171000049,
+        "lng": 97.99001605525456,
+        "postal": 24452
+    },
+    "013": {
+        "name": "URASO",
+        "lat": -3.087290087354497,
+        "lng": 120.0474961958,
+        "postal": 91992
+    },
+    "014": {
+        "name": "HARAPAN",
+        "lat": 2.9369745094153465,
+        "lng": 98.20665233040266,
+        "postal": 22253
+    },
+    "015": {
+        "name": "MAPPEDECENG",
+        "lat": -2.539435457515551,
+        "lng": 120.36670772271755,
+        "postal": 92917
+    }
+}

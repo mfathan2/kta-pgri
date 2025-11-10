@@ -1,0 +1,122 @@
+{
+    "001": {
+        "name": "UJUNG PADANG ASAHAN",
+        "lat": 3.1433644683247217,
+        "lng": 97.3091245699351,
+        "postal": 23755
+    },
+    "002": {
+        "name": "PULO IE II",
+        "lat": 3.1478874305412257,
+        "lng": 97.32507798477648,
+        "postal": 23755
+    },
+    "003": {
+        "name": "IE MIRAH",
+        "lat": 3.151377722620416,
+        "lng": 97.32088933569446,
+        "postal": 23755
+    },
+    "004": {
+        "name": "UJUNG PADANG RASIAN",
+        "lat": 3.1556205889121367,
+        "lng": 97.30551780914291,
+        "postal": 23755
+    },
+    "005": {
+        "name": "PASI RASIAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TEUPIN GAJAH",
+        "lat": 3.1675308181361723,
+        "lng": 97.28373025695815,
+        "postal": 23755
+    },
+    "007": {
+        "name": "KAMPUNG BARO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KRUENG KELEE",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LHOK SIALANG RAYEUK",
+        "lat": 3.168997081509135,
+        "lng": 97.32089834001826,
+        "postal": 23755
+    },
+    "010": {
+        "name": "LHOK SIALANG CUT",
+        "lat": 3.1749796946796605,
+        "lng": 97.31166222550496,
+        "postal": 23755
+    },
+    "011": {
+        "name": "PAYATEUK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SILOLO",
+        "lat": 3.200682060833382,
+        "lng": 97.30110208719056,
+        "postal": 23755
+    },
+    "013": {
+        "name": "KAMPUNG BARU",
+        "lat": 3.1645054430909556,
+        "lng": 97.29635509045461,
+        "postal": 23755
+    },
+    "014": {
+        "name": "SI NEUBOK",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "LADANG TUHA",
+        "lat": 3.4927753705568056,
+        "lng": 97.04567430576765,
+        "postal": 23754
+    },
+    "016": {
+        "name": "PANTON BILI",
+        "lat": 3.2066455110000542,
+        "lng": 97.29085644550005,
+        "postal": 23755
+    },
+    "017": {
+        "name": "LADANG TEUNGOH",
+        "lat": 3.2113108526970193,
+        "lng": 97.28312391093944,
+        "postal": 23755
+    },
+    "018": {
+        "name": "PUCUK KRUENG",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "MATA IE",
+        "lat": 3.209771232367393,
+        "lng": 97.26872577029596,
+        "postal": 23755
+    },
+    "020": {
+        "name": "UJUNG BATU",
+        "lat": 3.557677029188284,
+        "lng": 96.99826783904712,
+        "postal": 23761
+    },
+    "021": {
+        "name": "PANTE RAJA",
+        "lat": 3.193796418231835,
+        "lng": 97.27503072476824,
+        "postal": 23755
+    }
+}

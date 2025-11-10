@@ -1,0 +1,69 @@
+{
+    "001": {
+        "name": "SOSOLAT",
+        "lat": 1.1533780298146121,
+        "lng": 128.64454508574235,
+        "postal": 97864
+    },
+    "002": {
+        "name": "LOLASITA",
+        "lat": 1.2304607796720655,
+        "lng": 128.58856262993106,
+        "postal": 97864
+    },
+    "003": {
+        "name": "DOROSAGO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "WASILEO",
+        "lat": 1.3983955024404735,
+        "lng": 128.69786773278474,
+        "postal": 97864
+    },
+    "005": {
+        "name": "PATLIAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PUMLANGA",
+        "lat": 1.4599930498566989,
+        "lng": 128.65407328243234,
+        "postal": 97864
+    },
+    "007": {
+        "name": "JARA JARA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "UPT PATLIAN SP I",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "UPT PATLIAN SP II",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LILI",
+        "lat": 1.2742828688174244,
+        "lng": 128.56853846864126,
+        "postal": 97864
+    },
+    "011": {
+        "name": "DOROMOI",
+        "lat": 1.3131087789900364,
+        "lng": 128.6031934178275,
+        "postal": 97864
+    },
+    "012": {
+        "name": "PATLEAN JAYA",
+        "lat": 1.5323478351494464,
+        "lng": 128.68091450887704,
+        "postal": 97864
+    }
+}

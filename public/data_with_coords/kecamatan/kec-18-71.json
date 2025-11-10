@@ -1,0 +1,102 @@
+{
+    "010": {
+        "name": "TELUK BETUNG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TELUKBETUNG TIMUR",
+        "lat": -5.455808125659218,
+        "lng": 105.26109393850376
+    },
+    "020": {
+        "name": "TELUK BETUNG SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "BUMI WARAS",
+        "lat": -5.445136842439012,
+        "lng": 105.2903128495609
+    },
+    "030": {
+        "name": "PANJANG",
+        "lat": -5.478858130869955,
+        "lng": 105.32345371791008
+    },
+    "040": {
+        "name": "TANJUNG KARANG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "041": {
+        "name": "KEDAMAIAN",
+        "lat": -5.411542913119209,
+        "lng": 105.27443782445417
+    },
+    "050": {
+        "name": "TELUK BETUNG UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "TANJUNG KARANG PUSAT",
+        "lat": null,
+        "lng": null
+    },
+    "061": {
+        "name": "ENGGAL",
+        "lat": -5.418950312474954,
+        "lng": 105.26051980424998
+    },
+    "070": {
+        "name": "TANJUNG KARANG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "071": {
+        "name": "KEMILING",
+        "lat": -5.391360892107429,
+        "lng": 105.21333795046735
+    },
+    "072": {
+        "name": "LANGKAPURA",
+        "lat": -5.3852186379763,
+        "lng": 105.22619643919933
+    },
+    "080": {
+        "name": "KEDATON",
+        "lat": -5.384621561206578,
+        "lng": 105.2614960748286
+    },
+    "081": {
+        "name": "RAJABASA",
+        "lat": -5.36476912668935,
+        "lng": 105.23424499478799
+    },
+    "082": {
+        "name": "TANJUNG SENANG",
+        "lat": -5.364473313999954,
+        "lng": 105.27820155753471
+    },
+    "083": {
+        "name": "LABUHAN RATU",
+        "lat": -5.132016252557723,
+        "lng": 105.67046671520328
+    },
+    "090": {
+        "name": "SUKARAME",
+        "lat": -5.389527726202889,
+        "lng": 105.2934436681859
+    },
+    "091": {
+        "name": "SUKABUMI",
+        "lat": -5.40159145821017,
+        "lng": 105.30832207433
+    },
+    "092": {
+        "name": "WAY HALIM",
+        "lat": -5.378337598429747,
+        "lng": 105.28027276735243
+    }
+}

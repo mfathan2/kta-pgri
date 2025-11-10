@@ -1,0 +1,241 @@
+{
+    "001": {
+        "name": "GLE MEUNDONG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "IE RHOB BABAH LUENG",
+        "lat": 5.158359546904806,
+        "lng": 96.37919722569056,
+        "postal": 24253
+    },
+    "003": {
+        "name": "LHOK TANOH",
+        "lat": 5.152587951307742,
+        "lng": 96.40497759383085,
+        "postal": 24253
+    },
+    "004": {
+        "name": "KRUENG MEUSEUGOB",
+        "lat": 5.026104390938645,
+        "lng": 96.4053133480099,
+        "postal": 24253
+    },
+    "005": {
+        "name": "PAKU",
+        "lat": 5.154569916325975,
+        "lng": 96.4379349605889,
+        "postal": 24253
+    },
+    "006": {
+        "name": "BLANG TAMBUE",
+        "lat": 5.194221492789522,
+        "lng": 96.42242727317551,
+        "postal": 24253
+    },
+    "007": {
+        "name": "MEUNASAH MAMPLAM",
+        "lat": 5.180618580750047,
+        "lng": 96.40903476065796,
+        "postal": 24253
+    },
+    "008": {
+        "name": "PULO DAPONG",
+        "lat": 5.189003856250054,
+        "lng": 96.41331544008341,
+        "postal": 24253
+    },
+    "009": {
+        "name": "COT TRIENG",
+        "lat": 5.1785238308333845,
+        "lng": 96.40091281029174,
+        "postal": 24253
+    },
+    "010": {
+        "name": "IE RHOB TIMU",
+        "lat": 5.165329966763205,
+        "lng": 96.38798260406145,
+        "postal": 24253
+    },
+    "011": {
+        "name": "IE RHOB BARAT",
+        "lat": 5.181582,
+        "lng": 96.3934105,
+        "postal": 24253
+    },
+    "012": {
+        "name": "MEUNASAH DAYAH",
+        "lat": 5.207748072164228,
+        "lng": 95.9650781100896,
+        "postal": 24174
+    },
+    "013": {
+        "name": "PULO DRIEN",
+        "lat": 5.246122469720053,
+        "lng": 95.96091164616007,
+        "postal": 24175
+    },
+    "014": {
+        "name": "IE RHOB GEULUMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "CEUREUCOK",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "ARONGAN",
+        "lat": 4.294095849347874,
+        "lng": 95.95765678006528,
+        "postal": 23652
+    },
+    "017": {
+        "name": "BALEE",
+        "lat": 4.187688970677571,
+        "lng": 96.22689086370781,
+        "postal": 23615
+    },
+    "018": {
+        "name": "BLANG MANE BARAT",
+        "lat": 5.1915223487037485,
+        "lng": 96.38977677340746,
+        "postal": 24253
+    },
+    "019": {
+        "name": "BLANG MANE DUA MEUNASAH",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "JURONG BINJE",
+        "lat": 5.225581891459731,
+        "lng": 96.31595233333871,
+        "postal": 24186
+    },
+    "021": {
+        "name": "MEUNASAH MESJID",
+        "lat": 5.298657976321477,
+        "lng": 96.01981295571434,
+        "postal": 24182
+    },
+    "022": {
+        "name": "BLANG TEUMULEK",
+        "lat": 5.1969828352043494,
+        "lng": 96.41284981256987,
+        "postal": 24253
+    },
+    "023": {
+        "name": "BLANG KUTA DUA MEUNASAH",
+        "lat": 5.205291378946282,
+        "lng": 96.40704674616134,
+        "postal": 24253
+    },
+    "024": {
+        "name": "BLANG KUTA COH",
+        "lat": 5.199704392083376,
+        "lng": 96.40073942033338,
+        "postal": 24253
+    },
+    "025": {
+        "name": "RHEUM TIMU",
+        "lat": 5.203560589127707,
+        "lng": 96.39816891600005,
+        "postal": 24253
+    },
+    "026": {
+        "name": "RHEUM BARAT",
+        "lat": 5.200735038000052,
+        "lng": 96.39017606127594,
+        "postal": 24253
+    },
+    "027": {
+        "name": "RHEUM BAROH",
+        "lat": 5.208566604245949,
+        "lng": 96.4014125993525,
+        "postal": 24253
+    },
+    "028": {
+        "name": "LANCANG",
+        "lat": 5.31647018612908,
+        "lng": 96.04877287414843,
+        "postal": 24182
+    },
+    "029": {
+        "name": "KEUDE TAMBUE",
+        "lat": 5.201461329385233,
+        "lng": 96.44711863460006,
+        "postal": 24253
+    },
+    "030": {
+        "name": "MEUNASAH ASAN",
+        "lat": 5.212734005931785,
+        "lng": 97.51140538865043,
+        "postal": 24462
+    },
+    "031": {
+        "name": "PEUNEULET TUNONG",
+        "lat": 5.209999165935115,
+        "lng": 96.44595096714292,
+        "postal": 24253
+    },
+    "032": {
+        "name": "CUREE TUNONG",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "CUREE BAROH",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "PEUNELET BAROH",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "ULEE KAREUNG",
+        "lat": 5.428610738888937,
+        "lng": 95.44335397164816,
+        "postal": 23363
+    },
+    "036": {
+        "name": "ALUE LEUHOB",
+        "lat": 4.942595191736534,
+        "lng": 97.42821804729056,
+        "postal": 24352
+    },
+    "037": {
+        "name": "BLANG PANYANG",
+        "lat": 3.822235988556048,
+        "lng": 96.79405881197604,
+        "postal": 23766
+    },
+    "038": {
+        "name": "CALOK",
+        "lat": 5.205453799863294,
+        "lng": 96.58783829555564,
+        "postal": 24262
+    },
+    "039": {
+        "name": "MEUNASAH BARAT",
+        "lat": 5.193386912411815,
+        "lng": 96.37855845747065,
+        "postal": 24253
+    },
+    "040": {
+        "name": "TAMBUE BARAT",
+        "lat": 5.207042084659141,
+        "lng": 96.41934537354551,
+        "postal": 24253
+    },
+    "041": {
+        "name": "LHOK MANE",
+        "lat": 5.219727981956573,
+        "lng": 96.47249073772184,
+        "postal": 24253
+    }
+}

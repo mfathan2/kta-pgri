@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "LAHORIO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KAFOO-FOO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KONTUKOWUNA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BAHUTARA",
+        "lat": -4.939542907719951,
+        "lng": 122.47892967438675,
+        "postal": 93660
+    },
+    "005": {
+        "name": "KILAMBIBITO",
+        "lat": -4.934129276833288,
+        "lng": 122.4815803573501,
+        "postal": 93660
+    },
+    "006": {
+        "name": "LEMBO",
+        "lat": -5.121589926974092,
+        "lng": 119.42537463961213,
+        "postal": 90213
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "SIDOREJO",
+        "lat": 2.3741619900727757,
+        "lng": 97.97487353210914,
+        "postal": 24793
+    },
+    "002": {
+        "name": "TAPAK LEBAR",
+        "lat": -3.284499498076223,
+        "lng": 102.85066574981364,
+        "postal": 31611
+    },
+    "003": {
+        "name": "ULAK LEBAR",
+        "lat": -4.1777906934189994,
+        "lng": 103.71001112035246,
+        "postal": 32157
+    },
+    "004": {
+        "name": "BANDUNG KANAN",
+        "lat": -3.297689355193829,
+        "lng": 102.85806702230619,
+        "postal": 31611
+    },
+    "005": {
+        "name": "KEPUTERAAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LUBUK LINGGAU ULU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LUBUK LINGGAU ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PASAR PERMIRI",
+        "lat": -3.2953017054339147,
+        "lng": 102.8618545800441,
+        "postal": 31611
+    }
+}

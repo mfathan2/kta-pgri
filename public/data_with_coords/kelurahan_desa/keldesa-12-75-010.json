@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "BARU LADANG BAMBU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SIDOMULYO",
+        "lat": 3.676814801186715,
+        "lng": 98.49351254370673,
+        "postal": 20761
+    },
+    "003": {
+        "name": "LAU CIH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NAMU GAJAH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEMENANGAN TANI",
+        "lat": 3.518153754812636,
+        "lng": 98.61229131624523,
+        "postal": 20136
+    },
+    "006": {
+        "name": "SIMALINGKAR B",
+        "lat": 3.5011274098910725,
+        "lng": 98.64771426034886,
+        "postal": 20135
+    },
+    "007": {
+        "name": "SIMPANG SELAYANG",
+        "lat": 3.528745345932708,
+        "lng": 98.61844122445639,
+        "postal": 20135
+    },
+    "008": {
+        "name": "TANJUNG SELAMAT",
+        "lat": 3.8467549454263805,
+        "lng": 98.33305664265839,
+        "postal": 20850
+    },
+    "009": {
+        "name": "M A N G G A",
+        "lat": null,
+        "lng": null
+    }
+}

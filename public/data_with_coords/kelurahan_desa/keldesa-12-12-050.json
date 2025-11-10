@@ -1,0 +1,146 @@
+{
+    "001": {
+        "name": "BINTANG MERIAH",
+        "lat": 3.1345327119444955,
+        "lng": 98.28791894339828,
+        "postal": 22155
+    },
+    "002": {
+        "name": "SUGAU",
+        "lat": 3.4120037385075115,
+        "lng": 98.60149905319409,
+        "postal": 20353
+    },
+    "003": {
+        "name": "TIANG LAYAR",
+        "lat": 3.4244390842710732,
+        "lng": 98.59973844087854,
+        "postal": 20353
+    },
+    "004": {
+        "name": "SALAM TANI",
+        "lat": 3.4505247835195307,
+        "lng": 98.58048773329878,
+        "postal": 20353
+    },
+    "005": {
+        "name": "NAMO RIAM",
+        "lat": 3.436825014458062,
+        "lng": 98.59901993025194,
+        "postal": 20353
+    },
+    "006": {
+        "name": "DURIN SIMBELANG A",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DURIN TUNGGAL",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PERTAMPILEN",
+        "lat": 3.4571457073044014,
+        "lng": 98.59968840139138,
+        "postal": 20353
+    },
+    "009": {
+        "name": "HULU",
+        "lat": 3.2606948498113706,
+        "lng": 97.18258226947175,
+        "postal": 23714
+    },
+    "010": {
+        "name": "NAMO SIMPUR",
+        "lat": 3.4696273314324837,
+        "lng": 98.6063783952433,
+        "postal": 20353
+    },
+    "011": {
+        "name": "NAMO BINTANG",
+        "lat": 3.4859554732807525,
+        "lng": 98.61109725633338,
+        "postal": 20353
+    },
+    "012": {
+        "name": "SIMALINGKAR A",
+        "lat": 3.5035790038611623,
+        "lng": 98.62864954498156,
+        "postal": 20353
+    },
+    "013": {
+        "name": "PERUMNAS SIMALINGKAR",
+        "lat": 3.5133531445822395,
+        "lng": 98.62784498500692,
+        "postal": 20353
+    },
+    "014": {
+        "name": "B A R U",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "L A M A",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "KAMPUNG TENGAH",
+        "lat": 3.821825616792638,
+        "lng": 96.78622034278024,
+        "postal": 23766
+    },
+    "017": {
+        "name": "NAMORIH",
+        "lat": 3.4792691682776424,
+        "lng": 98.58618686604686,
+        "postal": 20353
+    },
+    "018": {
+        "name": "DURIAN JANGAK",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "TUNTUNGAN II",
+        "lat": 3.4939650197857595,
+        "lng": 98.57816766414291,
+        "postal": 20353
+    },
+    "020": {
+        "name": "TUNTUNGAN I",
+        "lat": 3.4875359526531065,
+        "lng": 98.57164241148986,
+        "postal": 20353
+    },
+    "021": {
+        "name": "GUNUNG TINGGI",
+        "lat": 3.561172769121114,
+        "lng": 98.32793263439619,
+        "postal": 20775
+    },
+    "022": {
+        "name": "SEI GELUGUR",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "SUKA RAYA",
+        "lat": 3.5514432209600453,
+        "lng": 98.54869180914005,
+        "postal": 20353
+    },
+    "024": {
+        "name": "TANJUNG ANOM",
+        "lat": 3.5253333375568663,
+        "lng": 98.58069993464777,
+        "postal": 20353
+    },
+    "025": {
+        "name": "SEMBAHE BARU",
+        "lat": 3.5059334746957034,
+        "lng": 98.58981558339137,
+        "postal": 20353
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "001": {
+        "name": "MERANTAU",
+        "lat": -3.428444903046489,
+        "lng": 102.86576194683668,
+        "postal": 39184
+    },
+    "002": {
+        "name": "PERIANG",
+        "lat": -3.383398048464835,
+        "lng": 102.88880885672235,
+        "postal": 39184
+    },
+    "003": {
+        "name": "BALAI BUTAR",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LUBUK BELIMBING I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SARI PULAU",
+        "lat": -3.4226260827878323,
+        "lng": 102.92328262096974,
+        "postal": 39184
+    },
+    "006": {
+        "name": "SUKA MERINDU",
+        "lat": -4.066583597499949,
+        "lng": 103.92871567944452,
+        "postal": 32156
+    },
+    "007": {
+        "name": "LUBUK BELIMBING II",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LUBUK BINGIN BARU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LUBUK TUNJUNG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUKA KARYA",
+        "lat": 2.476971431799547,
+        "lng": 96.36727730314776,
+        "postal": 23891
+    }
+}

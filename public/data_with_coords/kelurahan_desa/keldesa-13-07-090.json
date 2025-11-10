@@ -1,0 +1,55 @@
+{
+    "001": {
+        "name": "GADUT",
+        "lat": -0.2638723244188525,
+        "lng": 100.3743619489223,
+        "postal": 26153
+    },
+    "002": {
+        "name": "KAPAU",
+        "lat": -0.27282186773870615,
+        "lng": 100.40354350858654,
+        "postal": 26153
+    },
+    "003": {
+        "name": "KOTO TANGAH",
+        "lat": -0.4601320337024311,
+        "lng": 100.66807511939679,
+        "postal": 27280
+    },
+    "004": {
+        "name": "NAGARI PERSIAPAN GADUT BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NAGARI PERSIAPAN GADUT TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "NAGARI PERSIAPAN ARO KANDIKIA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "NAGARI PERSIAPAN KOTO TANGAH SIDANG KOTO LAWEH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NAGARI PERSIAPAN KOTO TANGAH KOTO MALINTANG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "NAGARI PERSIAPAN KOTO TANGAH TUJUAH NAGARI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "NAGARI PERSIAPAN KOTO TANGAH LAMO",
+        "lat": null,
+        "lng": null
+    }
+}

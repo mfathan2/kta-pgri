@@ -1,0 +1,71 @@
+{
+    "001": {
+        "name": "BONTOSUNGGU",
+        "lat": -6.178734531947325,
+        "lng": 120.43526038938822,
+        "postal": 92811
+    },
+    "002": {
+        "name": "BONTOJAI",
+        "lat": -5.655861120084372,
+        "lng": 119.65778806911693,
+        "postal": 92350
+    },
+    "003": {
+        "name": "BORONGTALA",
+        "lat": -5.676216351038415,
+        "lng": 119.67443388721796,
+        "postal": 92350
+    },
+    "004": {
+        "name": "TURATEA TIMUR",
+        "lat": -5.6572630965764255,
+        "lng": 119.69578036963527,
+        "postal": 92350
+    },
+    "005": {
+        "name": "TURATEA",
+        "lat": -5.649162127761197,
+        "lng": 119.67653944637723,
+        "postal": 92350
+    },
+    "006": {
+        "name": "BONTOTANGNGA",
+        "lat": -6.193434688765317,
+        "lng": 120.4893808936983,
+        "postal": 92811
+    },
+    "007": {
+        "name": "MANJANGLOE",
+        "lat": -5.642374387197631,
+        "lng": 119.70061218979077,
+        "postal": 92350
+    },
+    "008": {
+        "name": "KARELAYU",
+        "lat": -5.6206773787176,
+        "lng": 119.69472025259218,
+        "postal": 92350
+    },
+    "012": {
+        "name": "TAMAN ROYA",
+        "lat": -5.6285515720720705,
+        "lng": 119.66465568454335,
+        "postal": 92350
+    },
+    "013": {
+        "name": "TONROKASSI TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "TONROKASSI",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "TONROKASSI BARAT",
+        "lat": null,
+        "lng": null
+    }
+}

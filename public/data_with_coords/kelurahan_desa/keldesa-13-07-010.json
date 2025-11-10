@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "TIKU SELATAN",
+        "lat": -0.39814495636853353,
+        "lng": 99.92943021051666,
+        "postal": 26473
+    },
+    "002": {
+        "name": "TIKU UTARA",
+        "lat": -0.38832680029762806,
+        "lng": 99.97640341409307,
+        "postal": 26473
+    },
+    "003": {
+        "name": "TIKU LIMO JORONG",
+        "lat": -0.25002419650672375,
+        "lng": 99.82962649659014,
+        "postal": 26473
+    },
+    "004": {
+        "name": "NAGARI PERSIAPAN DURIAN KAPEH DARUSSALAM",
+        "lat": null,
+        "lng": null
+    }
+}

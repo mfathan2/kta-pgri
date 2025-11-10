@@ -1,0 +1,29 @@
+{
+    "002": {
+        "name": "BENUA MELAYU LAUT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BENUA MELAYU DARAT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PARIT TOKAYA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "AKCAYA",
+        "lat": 0.08442404197252411,
+        "lng": 111.53109784693577,
+        "postal": 78611
+    },
+    "006": {
+        "name": "KOTA BARU",
+        "lat": 5.565916089297496,
+        "lng": 95.34405865389799,
+        "postal": 23125
+    }
+}

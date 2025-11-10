@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "MUNCAN",
+        "lat": -8.42792132478239,
+        "lng": 115.44953234093474,
+        "postal": 80862
+    },
+    "002": {
+        "name": "MONGGAS",
+        "lat": -8.65896770926662,
+        "lng": 116.33103038460008,
+        "postal": 83553
+    },
+    "003": {
+        "name": "DARMAJI",
+        "lat": -8.675039126971457,
+        "lng": 116.34610618266794,
+        "postal": 83553
+    },
+    "004": {
+        "name": "DASAN BARU",
+        "lat": -8.658685759508524,
+        "lng": 116.1176539244458,
+        "postal": 83362
+    },
+    "005": {
+        "name": "KOPANG REMBIGA",
+        "lat": -8.6404764,
+        "lng": 116.358219,
+        "postal": 83553
+    },
+    "006": {
+        "name": "MONTONG GAMANG",
+        "lat": -8.645384628270698,
+        "lng": 116.37164675483409,
+        "postal": 83553
+    },
+    "007": {
+        "name": "LENDANG ARA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BEBUAQ",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "WAJA GESENG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SEMPARU",
+        "lat": -8.657770693999955,
+        "lng": 116.33779910103397,
+        "postal": 83553
+    },
+    "011": {
+        "name": "AIK BUAL",
+        "lat": -8.475778925521922,
+        "lng": 116.39146573567747,
+        "postal": 83553
+    },
+    "012": {
+        "name": "BERINDING",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PAJANGAN",
+        "lat": -7.076292049881259,
+        "lng": 112.31912231116334,
+        "postal": 62253
+    }
+}

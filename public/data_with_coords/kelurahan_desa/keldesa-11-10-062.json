@@ -1,0 +1,116 @@
+{
+    "001": {
+        "name": "COT TRIENG",
+        "lat": 5.1785238308333845,
+        "lng": 96.40091281029174,
+        "postal": 24253
+    },
+    "002": {
+        "name": "LHOK AWE AWE",
+        "lat": 5.220736557462734,
+        "lng": 96.69763955238813,
+        "postal": 24260
+    },
+    "003": {
+        "name": "COT UNOE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "COT BATEE",
+        "lat": 5.224298526815267,
+        "lng": 96.71142542428267,
+        "postal": 24260
+    },
+    "005": {
+        "name": "COT KUTA",
+        "lat": 5.219450890818228,
+        "lng": 96.72040230330306,
+        "postal": 24260
+    },
+    "006": {
+        "name": "COT GLUMPANG",
+        "lat": 5.3851800944063,
+        "lng": 95.9142253026016,
+        "postal": 24151
+    },
+    "007": {
+        "name": "GLUMPANG BAROH",
+        "lat": 5.22127322343907,
+        "lng": 96.72833257800005,
+        "postal": 24260
+    },
+    "008": {
+        "name": "LANCOK PANTE ARA",
+        "lat": 5.227631493244495,
+        "lng": 96.73391694000006,
+        "postal": 24260
+    },
+    "009": {
+        "name": "BALEE KUYUN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KAREUNG",
+        "lat": 5.280851350490701,
+        "lng": 95.21998846151645,
+        "postal": 23354
+    },
+    "011": {
+        "name": "LANCOK LANCOK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "COT USIBAK",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "KUALA RAJA",
+        "lat": 5.241755428648046,
+        "lng": 96.72444948865603,
+        "postal": 24260
+    },
+    "014": {
+        "name": "UJONG BLANG MESJID",
+        "lat": 5.239294865058872,
+        "lng": 96.71129672585302,
+        "postal": 24260
+    },
+    "015": {
+        "name": "WEU JANGKA",
+        "lat": 5.235160878795962,
+        "lng": 96.71384122318372,
+        "postal": 24260
+    },
+    "016": {
+        "name": "COT LAGASAWA",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "UJONG BLANG",
+        "lat": 5.5415029,
+        "lng": 95.4347565,
+        "postal": 23372
+    },
+    "018": {
+        "name": "KUTA BARO",
+        "lat": 3.4597078955192773,
+        "lng": 97.06067062065394,
+        "postal": 23754
+    },
+    "019": {
+        "name": "KRUENG JULI TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "KRUENG JULI BARAT",
+        "lat": 5.23103185813674,
+        "lng": 96.6925180749497,
+        "postal": 24260
+    }
+}

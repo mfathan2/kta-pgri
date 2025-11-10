@@ -1,0 +1,69 @@
+{
+    "001": {
+        "name": "WAAN",
+        "lat": -8.307559515815758,
+        "lng": 137.92232934387727,
+        "postal": 99643
+    },
+    "002": {
+        "name": "WAN WAI BOB",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "AFKAB MAKMUR",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "ANDAITO",
+        "lat": -7.426837445502913,
+        "lng": 140.5235011798222,
+        "postal": 99634
+    },
+    "005": {
+        "name": "ELANGGOL JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SED AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SIGABEL",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MUTING",
+        "lat": -7.309489262073435,
+        "lng": 140.58308838084048,
+        "postal": 99634
+    },
+    "009": {
+        "name": "SELAUW",
+        "lat": -7.262105060956314,
+        "lng": 140.2795741765284,
+        "postal": 99634
+    },
+    "010": {
+        "name": "KOLAM",
+        "lat": 3.644459796769928,
+        "lng": 98.78436312743327,
+        "postal": 20371
+    },
+    "011": {
+        "name": "BOHA",
+        "lat": -7.315145231163922,
+        "lng": 140.40490894067207,
+        "postal": 99634
+    },
+    "012": {
+        "name": "PACHAS",
+        "lat": -7.218747358170745,
+        "lng": 140.43032189372343,
+        "postal": 99634
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "PULAU KOPUNG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KAMPUNG BARU SENTAJO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KOTO SENTAJO",
+        "lat": -0.481313712140447,
+        "lng": 101.59205364401662,
+        "postal": 29567
+    },
+    "004": {
+        "name": "MUARO SENTAJO",
+        "lat": -0.490356593052583,
+        "lng": 101.5795780871404,
+        "postal": 29567
+    },
+    "005": {
+        "name": "PULAU KOMANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BERINGIN JAYA",
+        "lat": 0.910857193462733,
+        "lng": 99.5090794216941,
+        "postal": 22979
+    },
+    "007": {
+        "name": "JALUR PATAH",
+        "lat": -0.3968733595637801,
+        "lng": 101.59907384722347,
+        "postal": 29567
+    },
+    "008": {
+        "name": "TERATAK AIR HITAM",
+        "lat": -0.41216503689280837,
+        "lng": 101.57435010877386,
+        "postal": 29567
+    },
+    "009": {
+        "name": "PARIT TERATAK AIR HITAM",
+        "lat": -0.42935458792302794,
+        "lng": 101.57323264958978,
+        "postal": 29567
+    },
+    "010": {
+        "name": "SEBERANG TERATAK AIR HITAM",
+        "lat": -0.4405547896144112,
+        "lng": 101.56018583858439,
+        "postal": 29567
+    },
+    "011": {
+        "name": "GERINGGING BARU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MARSAWA",
+        "lat": -0.3935294449838244,
+        "lng": 101.53160203342749,
+        "postal": 29567
+    },
+    "013": {
+        "name": "LANGSAT HULU",
+        "lat": -0.36158799732318603,
+        "lng": 101.52679715944453,
+        "postal": 29567
+    },
+    "014": {
+        "name": "MUARA LANGSAT",
+        "lat": -0.316102014692258,
+        "lng": 101.52833019477627,
+        "postal": 29567
+    },
+    "015": {
+        "name": "GERINGGING JAYA",
+        "lat": -0.4177308909503682,
+        "lng": 101.52888638054553,
+        "postal": 29567
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "001": {
+        "name": "SUNUA",
+        "lat": -0.6528787006550324,
+        "lng": 100.17611209303747,
+        "postal": 25571
+    },
+    "002": {
+        "name": "PADANG BINTUNGAN",
+        "lat": -0.6613514180939104,
+        "lng": 100.20407500072488,
+        "postal": 25571
+    },
+    "003": {
+        "name": "PAUAH KAMBA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KAPALO KOTO",
+        "lat": -0.6445508046118947,
+        "lng": 100.20936469855982,
+        "postal": 25571
+    },
+    "005": {
+        "name": "KURAI TAJI",
+        "lat": -0.6323997728751231,
+        "lng": 100.17659158140597,
+        "postal": 25571
+    },
+    "006": {
+        "name": "SUNUA BARAT",
+        "lat": -0.6677813024135653,
+        "lng": 100.15717565511528,
+        "postal": 25571
+    },
+    "007": {
+        "name": "SUNUA TENGAH",
+        "lat": -0.6559670792044962,
+        "lng": 100.16635095598235,
+        "postal": 25571
+    },
+    "008": {
+        "name": "PADANG KANDANG PULAU AIE PADANG BINTUNGAN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KURAI TAJI TIMUR",
+        "lat": -0.6416423733009278,
+        "lng": 100.20107541450491,
+        "postal": 25571
+    }
+}

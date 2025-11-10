@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "SIBONGKARAS",
+        "lat": 2.4209679729346862,
+        "lng": 98.27259968177133,
+        "postal": 22272
+    },
+    "002": {
+        "name": "KUTA TINGGI",
+        "lat": 3.516636574626714,
+        "lng": 97.80927136885337,
+        "postal": 24666
+    },
+    "003": {
+        "name": "PENANGGALEN BINANGA BOANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SALAK I",
+        "lat": 2.5490153849893726,
+        "lng": 98.32099273560864,
+        "postal": 22272
+    },
+    "005": {
+        "name": "SALAK II",
+        "lat": 2.557124898352988,
+        "lng": 98.32439744447065,
+        "postal": 22272
+    },
+    "006": {
+        "name": "BOANG MANALU",
+        "lat": null,
+        "lng": null
+    }
+}

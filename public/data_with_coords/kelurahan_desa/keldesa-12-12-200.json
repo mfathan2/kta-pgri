@@ -1,0 +1,153 @@
+{
+    "001": {
+        "name": "MEDAN SINEMBAH",
+        "lat": 3.4921807626506505,
+        "lng": 98.75623090509043,
+        "postal": 20362
+    },
+    "002": {
+        "name": "BANDAR LABUHAN",
+        "lat": 3.49525065114521,
+        "lng": 98.77416915666134,
+        "postal": 20362
+    },
+    "003": {
+        "name": "BANGUN REJO",
+        "lat": 3.493670426162331,
+        "lng": 98.79064272989486,
+        "postal": 20362
+    },
+    "004": {
+        "name": "AEK PANCUR",
+        "lat": 3.4604031431667157,
+        "lng": 98.78073029134852,
+        "postal": 20362
+    },
+    "005": {
+        "name": "NAGA TIMBUL",
+        "lat": 3.0975990258235746,
+        "lng": 97.96341428123533,
+        "postal": 24677
+    },
+    "006": {
+        "name": "LENGAU SERPANG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SEI MERAH",
+        "lat": 3.5191072654363214,
+        "lng": 98.81632844437752,
+        "postal": 20362
+    },
+    "008": {
+        "name": "DAGANG KERAWAN",
+        "lat": 3.512213070046201,
+        "lng": 98.79107282783082,
+        "postal": 20362
+    },
+    "009": {
+        "name": "TANJUNG MORAWA PEKAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TANJUNG MORAWA A",
+        "lat": 3.519120439801465,
+        "lng": 98.78590364253905,
+        "postal": 20362
+    },
+    "011": {
+        "name": "LIMAU MANIS",
+        "lat": 3.5124678546272667,
+        "lng": 98.77494667014793,
+        "postal": 20362
+    },
+    "012": {
+        "name": "UJUNG SERDANG",
+        "lat": 3.522583899062548,
+        "lng": 98.74373157208183,
+        "postal": 20362
+    },
+    "013": {
+        "name": "BANGUN SARI",
+        "lat": 2.6251173529231218,
+        "lng": 97.904157191995,
+        "postal": 24782
+    },
+    "014": {
+        "name": "BANGUN SARI BARU",
+        "lat": 3.549322514383166,
+        "lng": 98.77513427950653,
+        "postal": 20362
+    },
+    "015": {
+        "name": "BUNTU BEDIMBAR",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "TELAGA SARI",
+        "lat": 3.554109349827917,
+        "lng": 98.78994068716403,
+        "postal": 20362
+    },
+    "017": {
+        "name": "DAGANG KELAMBIR",
+        "lat": 3.541607347234832,
+        "lng": 98.79738880125223,
+        "postal": 20362
+    },
+    "018": {
+        "name": "TANJUNG MORAWA B",
+        "lat": 3.5330817587989896,
+        "lng": 98.81199352744976,
+        "postal": 20362
+    },
+    "019": {
+        "name": "TANJUNG BARU",
+        "lat": 3.5436308422545952,
+        "lng": 98.82337653420913,
+        "postal": 20362
+    },
+    "020": {
+        "name": "PUNDEN REJO",
+        "lat": 3.5385044341055765,
+        "lng": 98.83566309647247,
+        "postal": 20362
+    },
+    "021": {
+        "name": "TANJUNG MULIA",
+        "lat": 4.362736438323126,
+        "lng": 98.18298968212315,
+        "postal": 24470
+    },
+    "022": {
+        "name": "PERDAMAIAN",
+        "lat": 4.282017288767725,
+        "lng": 98.06268278137378,
+        "postal": 24475
+    },
+    "023": {
+        "name": "WONO SARI",
+        "lat": 4.239706031148988,
+        "lng": 97.91273050697878,
+        "postal": 24479
+    },
+    "024": {
+        "name": "DALU 10 A",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "DALU 10 B",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "PENARA KEBUN",
+        "lat": 3.597415344940523,
+        "lng": 98.84393571240244,
+        "postal": 20362
+    }
+}

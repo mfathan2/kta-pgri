@@ -1,0 +1,39 @@
+{
+    "001": {
+        "name": "DESA BARU",
+        "lat": 0.38543324806333945,
+        "lng": 99.3886736902026,
+        "postal": 26366
+    },
+    "002": {
+        "name": "BATAHAN",
+        "lat": 0.5252629635968933,
+        "lng": 99.67205182384684,
+        "postal": 22994
+    },
+    "003": {
+        "name": "DESA BARU BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BATAHAN UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BATAHAN TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BATAHAN BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BATAHAN SELATAN",
+        "lat": null,
+        "lng": null
+    }
+}

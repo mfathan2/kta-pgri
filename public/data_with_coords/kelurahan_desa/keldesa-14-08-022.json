@@ -1,0 +1,40 @@
+{
+    "001": {
+        "name": "PARIT I API API",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TEMIANG",
+        "lat": 1.4070154919264006,
+        "lng": 101.88665689246798,
+        "postal": 28762
+    },
+    "003": {
+        "name": "API API",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TENGGAYUN",
+        "lat": 1.5334537426912267,
+        "lng": 101.91034559680614,
+        "postal": 28762
+    },
+    "005": {
+        "name": "SEPAHAT",
+        "lat": 1.5944737109920817,
+        "lng": 101.83523107431662,
+        "postal": 28762
+    },
+    "006": {
+        "name": "BUKIT KERIKIL",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TANJUNG LEBAN",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "PULUIK PULUIK",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KOTO RANAH",
+        "lat": -1.1012452238010277,
+        "lng": 100.59031613848389,
+        "postal": 25653
+    },
+    "003": {
+        "name": "MUARO AIE",
+        "lat": -1.1491558487825644,
+        "lng": 100.63136147697828,
+        "postal": 25653
+    },
+    "004": {
+        "name": "PANCUANG TABA",
+        "lat": -1.170630206558775,
+        "lng": 100.67941653872064,
+        "postal": 25653
+    },
+    "005": {
+        "name": "PULUIK PULUIK SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LIMAU GADANG PANCUNG TABA",
+        "lat": -1.1197630179872926,
+        "lng": 100.7221988651393,
+        "postal": 25653
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "001": {
+        "name": "SRIWIJAYA",
+        "lat": 4.279354991619517,
+        "lng": 98.05928064781422,
+        "postal": 24475
+    },
+    "002": {
+        "name": "KOTA KUALASIMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PERDAMAIAN",
+        "lat": 4.282017288767725,
+        "lng": 98.06268278137378,
+        "postal": 24475
+    },
+    "004": {
+        "name": "BUKIT TEMPURUNG",
+        "lat": 4.285455499648355,
+        "lng": 98.06552480760182,
+        "postal": 24475
+    },
+    "005": {
+        "name": "KOTA LINTANG",
+        "lat": 4.290068556869868,
+        "lng": 98.06140289356807,
+        "postal": 24475
+    }
+}

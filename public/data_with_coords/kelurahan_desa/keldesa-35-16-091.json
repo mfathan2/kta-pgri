@@ -1,0 +1,69 @@
+{
+    "001": {
+        "name": "JABON",
+        "lat": -8.163276921978676,
+        "lng": 111.95929821197878,
+        "postal": 66281
+    },
+    "002": {
+        "name": "GAYAMAN",
+        "lat": -7.49593102646103,
+        "lng": 112.46824502562873,
+        "postal": 61364
+    },
+    "003": {
+        "name": "GEBANG MALANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUMBER JATI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEPUH ANYAR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LENGKONG",
+        "lat": 4.471436956450497,
+        "lng": 97.93474481458566,
+        "postal": 24415
+    },
+    "007": {
+        "name": "SADAR TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NGARJO",
+        "lat": -7.487428013342631,
+        "lng": 112.48746102829597,
+        "postal": 61364
+    },
+    "009": {
+        "name": "WUNUT",
+        "lat": -7.811071081956753,
+        "lng": 109.93667445188898,
+        "postal": 54172
+    },
+    "010": {
+        "name": "JUMENENG",
+        "lat": -7.478977507520423,
+        "lng": 112.50220260834506,
+        "postal": 61364
+    },
+    "011": {
+        "name": "KWEDEN KEMBAR",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KWATU",
+        "lat": -7.472365439909782,
+        "lng": 112.51834453829517,
+        "postal": 61364
+    }
+}

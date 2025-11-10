@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "TEKAIKU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MEKENDETUN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BLATATATIN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KOKOWAHOR",
+        "lat": -8.670065502840977,
+        "lng": 122.2705896310667,
+        "postal": 86180
+    },
+    "015": {
+        "name": "WATUMILOK",
+        "lat": -8.646198215567185,
+        "lng": 122.27910098930673,
+        "postal": 86180
+    },
+    "016": {
+        "name": "TANADUEN",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "WATULIWUNG",
+        "lat": -8.65604591882981,
+        "lng": 122.25552323414594,
+        "postal": 86180
+    },
+    "018": {
+        "name": "HABI",
+        "lat": -8.65854956536883,
+        "lng": 122.2486530059885,
+        "postal": 86180
+    },
+    "019": {
+        "name": "LANGIR",
+        "lat": 3.2947240876505424,
+        "lng": 106.27207792804313,
+        "postal": 29796
+    }
+}

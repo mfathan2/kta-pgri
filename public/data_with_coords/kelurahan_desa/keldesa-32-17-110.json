@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "CIWARUGA",
+        "lat": -6.863212578605896,
+        "lng": 107.57910367549079,
+        "postal": 40559
+    },
+    "002": {
+        "name": "CIHIDEUNG",
+        "lat": -6.823804797851126,
+        "lng": 107.5923301168826,
+        "postal": 40559
+    },
+    "003": {
+        "name": "CIGUGUR GIRANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SARIWANGI",
+        "lat": -7.324454545071603,
+        "lng": 108.07820187744862,
+        "postal": 46465
+    },
+    "005": {
+        "name": "CIHANJUANG",
+        "lat": -6.958385755281434,
+        "lng": 107.81822554300753,
+        "postal": 45364
+    },
+    "006": {
+        "name": "CIHANJUANG RAHAYU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KARYAWANGI",
+        "lat": -7.454555072696494,
+        "lng": 108.27539484892677,
+        "postal": 46192
+    }
+}

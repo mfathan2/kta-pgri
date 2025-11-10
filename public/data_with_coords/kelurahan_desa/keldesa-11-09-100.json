@@ -1,0 +1,162 @@
+{
+    "001": {
+        "name": "PULO SEJAHTRA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KRUENG MEURIAM",
+        "lat": 4.904426001034463,
+        "lng": 95.95729083052424,
+        "postal": 24166
+    },
+    "003": {
+        "name": "PEUNALOM II",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PEUNALOM I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PULO BARO",
+        "lat": 5.009230528728445,
+        "lng": 95.92397500375317,
+        "postal": 24166
+    },
+    "006": {
+        "name": "KEUDE TANGSE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PULO MESJID I",
+        "lat": 5.028085805222269,
+        "lng": 95.91734326161915,
+        "postal": 24166
+    },
+    "008": {
+        "name": "PULO MESJID II",
+        "lat": 5.021235771028349,
+        "lng": 95.91972261929247,
+        "postal": 24166
+    },
+    "009": {
+        "name": "BLANG JEURAT",
+        "lat": 5.016969609138936,
+        "lng": 95.93245715318062,
+        "postal": 24166
+    },
+    "010": {
+        "name": "LAYAN",
+        "lat": 5.001738064307062,
+        "lng": 95.93640181142109,
+        "postal": 24166
+    },
+    "011": {
+        "name": "BLANG DALAM",
+        "lat": 4.30376214424581,
+        "lng": 96.2206469150594,
+        "postal": 23681
+    },
+    "012": {
+        "name": "RANTO PANYANG",
+        "lat": 4.343135505490245,
+        "lng": 96.02777060443141,
+        "postal": 23654
+    },
+    "013": {
+        "name": "BLANG TEUNGOH",
+        "lat": 3.4701436561348813,
+        "lng": 97.07595316333716,
+        "postal": 23754
+    },
+    "014": {
+        "name": "BLANG BUNGONG",
+        "lat": 5.037214101676876,
+        "lng": 95.93428456127447,
+        "postal": 24166
+    },
+    "015": {
+        "name": "BLANG DHOD",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PAYA GUCI",
+        "lat": 5.068398757280655,
+        "lng": 95.96512506370925,
+        "postal": 24166
+    },
+    "017": {
+        "name": "ULEE GUNONG",
+        "lat": 5.0795810350377835,
+        "lng": 95.95638571743403,
+        "postal": 24166
+    },
+    "018": {
+        "name": "KEUBON NILAM",
+        "lat": 5.084093320329457,
+        "lng": 95.9263869813059,
+        "postal": 24166
+    },
+    "019": {
+        "name": "PULO SEUNONG",
+        "lat": 5.053370445803739,
+        "lng": 95.88556586939495,
+        "postal": 24166
+    },
+    "020": {
+        "name": "PULO KAWA",
+        "lat": 4.981875521982543,
+        "lng": 95.87022111997604,
+        "postal": 24166
+    },
+    "021": {
+        "name": "NEUBOK BADEUK",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "BLANG MALO",
+        "lat": 5.073428428035958,
+        "lng": 95.82907106233884,
+        "postal": 24166
+    },
+    "023": {
+        "name": "KRUENG SEUKEUK",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "BEUNGGA",
+        "lat": 5.121954342850728,
+        "lng": 95.88708517506794,
+        "postal": 24166
+    },
+    "025": {
+        "name": "PULO IEE",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "ALUE CALONG",
+        "lat": 5.15342981068483,
+        "lng": 95.87482529713407,
+        "postal": 24166
+    },
+    "027": {
+        "name": "LHOK KEUTAPANG",
+        "lat": 3.262586873247416,
+        "lng": 97.17006810764745,
+        "postal": 23718
+    },
+    "029": {
+        "name": "BLANG PANDAK",
+        "lat": 5.039442667927491,
+        "lng": 96.06570924321083,
+        "postal": 24166
+    }
+}

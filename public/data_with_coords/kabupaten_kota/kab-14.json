@@ -1,0 +1,62 @@
+{
+    "01": {
+        "name": "KAB. KUANTAN SINGINGI",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. INDRAGIRI HULU",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. INDRAGIRI HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. PELALAWAN",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. SIAK",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. KAMPAR",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. ROKAN HULU",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. BENGKALIS",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. ROKAN HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. KEPULAUAN MERANTI",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA PEKANBARU",
+        "lat": 0.5154178924800477,
+        "lng": 101.44491457704007
+    },
+    "73": {
+        "name": "KOTA DUMAI",
+        "lat": 1.6852164223712853,
+        "lng": 101.42763543631447
+    }
+}

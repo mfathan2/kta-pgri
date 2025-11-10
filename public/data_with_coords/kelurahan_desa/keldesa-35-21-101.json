@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "JATIREJO",
+        "lat": -7.780988167126081,
+        "lng": 110.08761821062474,
+        "postal": 54175
+    },
+    "002": {
+        "name": "CANGAKAN",
+        "lat": -7.5947323914202105,
+        "lng": 110.93583779514675,
+        "postal": 57712
+    },
+    "003": {
+        "name": "KARANG MALANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KASREMAN",
+        "lat": -6.7184407867838285,
+        "lng": 111.41806369571223,
+        "postal": 59219
+    },
+    "005": {
+        "name": "LEGO KULON",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TAWUN",
+        "lat": -7.397639600226641,
+        "lng": 111.48764313814635,
+        "postal": 63281
+    },
+    "007": {
+        "name": "KIYONTEN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "GUNUNGSARI",
+        "lat": -5.40788745388603,
+        "lng": 105.25869323018993,
+        "postal": 35111
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "CINERE",
+        "lat": -6.337293215986273,
+        "lng": 106.7826169186931,
+        "postal": 16514
+    },
+    "002": {
+        "name": "GANDUL",
+        "lat": -6.340780894058423,
+        "lng": 106.79396903696446,
+        "postal": 16512
+    },
+    "003": {
+        "name": "PANGKALANJATI BARU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PANGKALANJATI",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "001": {
+        "name": "BLANG RIKUI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PANTON BEUNOT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "DAYA COT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "DAYA KAMPONG BARO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "DAYA BAROH",
+        "lat": 5.204103294323579,
+        "lng": 95.935382333853,
+        "postal": 24174
+    },
+    "006": {
+        "name": "DAYA TEUNGOH",
+        "lat": 5.2028202992857615,
+        "lng": 95.93223763225718,
+        "postal": 24174
+    },
+    "007": {
+        "name": "PULO KEUNARI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PULO GLUMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PEUNADOK",
+        "lat": 5.184173314885764,
+        "lng": 95.97926078394296,
+        "postal": 24174
+    },
+    "010": {
+        "name": "PULO TAMBO",
+        "lat": 5.2088133928409555,
+        "lng": 95.94103952381829,
+        "postal": 24174
+    },
+    "011": {
+        "name": "MNS. MANCANG",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MNS. PANAH",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PULO MESJID",
+        "lat": 5.200824685356526,
+        "lng": 95.97995398102319,
+        "postal": 24174
+    },
+    "014": {
+        "name": "TRIENG CUDO TUNONG",
+        "lat": 5.214284477294784,
+        "lng": 95.97594591085273,
+        "postal": 24174
+    },
+    "015": {
+        "name": "MAMPREE",
+        "lat": 5.1967961184444915,
+        "lng": 95.99484504554557,
+        "postal": 24174
+    },
+    "016": {
+        "name": "TRIENG CUDO BAROH",
+        "lat": 5.221783192397483,
+        "lng": 95.98530452921158,
+        "postal": 24174
+    },
+    "017": {
+        "name": "RABO",
+        "lat": 5.349772919191227,
+        "lng": 95.56769589742656,
+        "postal": 23951
+    },
+    "018": {
+        "name": "PULO SIBLAH",
+        "lat": 5.215726725837888,
+        "lng": 95.95876419356759,
+        "postal": 24174
+    },
+    "019": {
+        "name": "LHOK IGEUH",
+        "lat": 5.226419038181154,
+        "lng": 95.95845610562998,
+        "postal": 24174
+    }
+}

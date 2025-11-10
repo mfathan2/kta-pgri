@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "PULAU BURUNG",
+        "lat": -3.3672600466481004,
+        "lng": 116.0622831138704,
+        "postal": 72213
+    },
+    "002": {
+        "name": "BANGUN HARJO JAYA",
+        "lat": 0.3809191944857551,
+        "lng": 103.35297922751434,
+        "postal": 29256
+    },
+    "003": {
+        "name": "RINGIN JAYA",
+        "lat": 0.32676575666671887,
+        "lng": 103.34476230242862,
+        "postal": 29256
+    },
+    "004": {
+        "name": "MAYANG SARI JAYA",
+        "lat": 0.345583507684257,
+        "lng": 103.39831406552636,
+        "postal": 29256
+    },
+    "005": {
+        "name": "BUKIT SARI INTAN JAYA",
+        "lat": 0.365277149928614,
+        "lng": 103.36981037385722,
+        "postal": 29256
+    },
+    "006": {
+        "name": "MANUNGGAL JAYA",
+        "lat": 0.3739896540588695,
+        "lng": 103.42542115805888,
+        "postal": 29256
+    },
+    "007": {
+        "name": "TELUK NIBUNG",
+        "lat": 2.346045180500048,
+        "lng": 97.3889789989513,
+        "postal": 24791
+    },
+    "008": {
+        "name": "SUNGAI DANAI",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SRI DANAI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SAPTA JAYA",
+        "lat": 0.3446161903043948,
+        "lng": 103.33211584543484,
+        "postal": 29256
+    },
+    "011": {
+        "name": "KERAMAT JAYA",
+        "lat": 4.749506174109937,
+        "lng": 96.92285759974727,
+        "postal": 24582
+    },
+    "012": {
+        "name": "SUKA JAYA",
+        "lat": 3.3438274594828052,
+        "lng": 97.91337846836208,
+        "postal": 24676
+    },
+    "014": {
+        "name": "BINANGUN JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SUKOHARJO JAYA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "SAMINYAMAU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "POSI POSI RAO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LEO LEO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "ARU BURUNG",
+        "lat": 2.362594614693232,
+        "lng": 128.17873680050005,
+        "postal": 97770
+    },
+    "005": {
+        "name": "LOU MADORO",
+        "lat": 2.399926177621226,
+        "lng": 128.16230382380013,
+        "postal": 97770
+    }
+}

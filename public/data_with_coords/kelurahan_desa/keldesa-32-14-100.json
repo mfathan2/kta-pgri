@@ -1,0 +1,58 @@
+{
+    "005": {
+        "name": "SINDANGKASIH",
+        "lat": -7.306297863183695,
+        "lng": 108.24486014022621,
+        "postal": 46268
+    },
+    "006": {
+        "name": "NAGERI KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "NAGERI TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "CIPAISAN",
+        "lat": -6.5479612698571,
+        "lng": 107.43649653655008,
+        "postal": 41113
+    },
+    "009": {
+        "name": "NAGERI KALER",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TEGALMUNJUL",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "CITALANG",
+        "lat": -6.542870314768845,
+        "lng": 107.46605254049801,
+        "postal": 41111
+    },
+    "012": {
+        "name": "MUNJULJAYA",
+        "lat": -6.531857406570013,
+        "lng": 107.46840584474855,
+        "postal": 41117
+    },
+    "013": {
+        "name": "CISEUREUH",
+        "lat": -6.521501395445235,
+        "lng": 107.46740804546228,
+        "postal": 41118
+    },
+    "016": {
+        "name": "PURWAMEKAR",
+        "lat": -6.5361371786320275,
+        "lng": 107.43391660532083,
+        "postal": 41119
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "010": {
+        "name": "SANGKUB",
+        "lat": 0.8680092214822812,
+        "lng": 123.64849999829961
+    },
+    "020": {
+        "name": "BINTAUNA",
+        "lat": 0.8808649950000503,
+        "lng": 123.55001206513647
+    },
+    "030": {
+        "name": "BOLANG ITANG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "BOLANG ITANG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "KAIDIPANG",
+        "lat": 0.959359774931081,
+        "lng": 123.2518015696552
+    },
+    "060": {
+        "name": "PINOGALUMAN",
+        "lat": 0.9239481823176745,
+        "lng": 123.198076093658
+    }
+}

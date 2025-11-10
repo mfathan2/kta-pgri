@@ -1,0 +1,93 @@
+{
+    "001": {
+        "name": "MOSSO DUA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MOSSO",
+        "lat": -3.46012590371266,
+        "lng": 119.05247595725143,
+        "postal": 91354
+    },
+    "003": {
+        "name": "PUTTADA",
+        "lat": -3.360775069884954,
+        "lng": 118.88106578118763,
+        "postal": 91452
+    },
+    "004": {
+        "name": "SENDANA",
+        "lat": -0.14593002341591813,
+        "lng": 120.03013750406306,
+        "postal": 94464
+    },
+    "005": {
+        "name": "TALLUM BANUA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PUNDAU",
+        "lat": -3.332211360490426,
+        "lng": 118.88300495146689,
+        "postal": 91452
+    },
+    "012": {
+        "name": "BUKIT SAMANG",
+        "lat": -3.3978659851771043,
+        "lng": 118.88095043461543,
+        "postal": 91452
+    },
+    "013": {
+        "name": "LIMBUA",
+        "lat": -3.371806394904391,
+        "lng": 118.85413926643686,
+        "postal": 91452
+    },
+    "014": {
+        "name": "LALATEDONG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PAMINGGALAN",
+        "lat": -3.3639774326922556,
+        "lng": 118.91354931220404,
+        "postal": 91452
+    },
+    "016": {
+        "name": "TOTOLISI SENDANA",
+        "lat": -3.3263644903148517,
+        "lng": 118.84437817871498,
+        "postal": 91452
+    },
+    "017": {
+        "name": "BANUA SENDANA",
+        "lat": -3.3061897304314076,
+        "lng": 118.86251508974608,
+        "postal": 91452
+    },
+    "018": {
+        "name": "TALLU BANUA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "LIMBORO RAMBU-RAMBU",
+        "lat": -3.2934113011361954,
+        "lng": 118.9153856945528,
+        "postal": 91452
+    },
+    "020": {
+        "name": "LEPPANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "BINANGA",
+        "lat": 2.650835140740049,
+        "lng": 97.84366157626677,
+        "postal": 24779
+    }
+}

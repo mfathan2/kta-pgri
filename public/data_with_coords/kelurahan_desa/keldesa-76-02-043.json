@@ -1,0 +1,41 @@
+{
+    "002": {
+        "name": "PATAMPANUA",
+        "lat": -4.209356210938388,
+        "lng": 119.84804841365388,
+        "postal": 90852
+    },
+    "003": {
+        "name": "MATAKALI",
+        "lat": -3.382505410814014,
+        "lng": 119.27970123090346,
+        "postal": 91352
+    },
+    "004": {
+        "name": "TONRO LIMA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "INDUMAKKOMBONG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BARUMBUNG",
+        "lat": -3.3580500048228688,
+        "lng": 119.28052600609078,
+        "postal": 91352
+    },
+    "007": {
+        "name": "PASIANG",
+        "lat": -3.364316136168708,
+        "lng": 119.30224373762962,
+        "postal": 91352
+    },
+    "008": {
+        "name": "BUNGA BUNGA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,64 @@
+{
+    "003": {
+        "name": "PA BUNDUKANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "CANREGO",
+        "lat": -5.469123757785664,
+        "lng": 119.45914588666548,
+        "postal": 92252
+    },
+    "006": {
+        "name": "BONTOKADATTO",
+        "lat": -5.470192345008704,
+        "lng": 119.48764806889501,
+        "postal": 92252
+    },
+    "007": {
+        "name": "BULUKUNYI",
+        "lat": -5.4481219433430965,
+        "lng": 119.4813623942746,
+        "postal": 92252
+    },
+    "008": {
+        "name": "CAKURA",
+        "lat": -5.429510147581252,
+        "lng": 119.53429512152245,
+        "postal": 92252
+    },
+    "009": {
+        "name": "LANTANG",
+        "lat": -5.406875198733378,
+        "lng": 119.52635171574543,
+        "postal": 92252
+    },
+    "010": {
+        "name": "MONCONGKOMBA",
+        "lat": -5.405913099060999,
+        "lng": 119.49617608096516,
+        "postal": 92252
+    },
+    "011": {
+        "name": "PATTE NE",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "RAJAYA",
+        "lat": -5.486408005269053,
+        "lng": 119.49993466682521,
+        "postal": 92252
+    },
+    "013": {
+        "name": "SU RULANGI",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KALE LANTANG",
+        "lat": null,
+        "lng": null
+    }
+}

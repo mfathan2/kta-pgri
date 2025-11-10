@@ -1,0 +1,71 @@
+{
+    "001": {
+        "name": "SUMBER WARU",
+        "lat": -7.919770654899376,
+        "lng": 113.72621832952264,
+        "postal": 68251
+    },
+    "002": {
+        "name": "BAJUR",
+        "lat": -7.006982588117554,
+        "lng": 113.59733572106113,
+        "postal": 69353
+    },
+    "003": {
+        "name": "RAGANG",
+        "lat": -6.99184790628241,
+        "lng": 113.5935585602772,
+        "postal": 69353
+    },
+    "004": {
+        "name": "TAMPOJUNG TENGGINA",
+        "lat": -6.99427155593146,
+        "lng": 113.57049253870781,
+        "postal": 69353
+    },
+    "005": {
+        "name": "TAMPOJUNG TENGAH",
+        "lat": -6.995968947514701,
+        "lng": 113.55929274401615,
+        "postal": 69353
+    },
+    "006": {
+        "name": "TAMPOJUNG GUWA",
+        "lat": -6.995589172483617,
+        "lng": 113.55388349072227,
+        "postal": 69353
+    },
+    "007": {
+        "name": "TAMPOJUNG PREGI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SANA LAOK",
+        "lat": -6.969684149337204,
+        "lng": 113.57160811226562,
+        "postal": 69353
+    },
+    "009": {
+        "name": "WARU TIMUR",
+        "lat": -6.954872323903969,
+        "lng": 113.56695862793124,
+        "postal": 69353
+    },
+    "010": {
+        "name": "WARU BARAT",
+        "lat": -6.940777122873842,
+        "lng": 113.55564169654009,
+        "postal": 69353
+    },
+    "011": {
+        "name": "TLONTOARES",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TEGANGSER LAOK",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "01": {
+        "name": "KAB. KEPULAUAN TANIMBAR",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. MALUKU TENGGARA",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. MALUKU TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. BURU",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. KEPULAUAN ARU",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. SERAM BAGIAN BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. SERAM BAGIAN TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. MALUKU BARAT DAYA",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. BURU SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA AMBON",
+        "lat": -3.7114247778933978,
+        "lng": 128.1578052525165
+    },
+    "72": {
+        "name": "KOTA TUAL",
+        "lat": -5.591204001183984,
+        "lng": 132.75951902405563
+    }
+}

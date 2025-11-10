@@ -1,0 +1,111 @@
+{
+    "001": {
+        "name": "NANGA SIYAI",
+        "lat": -0.4600003148809036,
+        "lng": 112.16023218942863,
+        "postal": 79682
+    },
+    "002": {
+        "name": "LAMAN MUMBUNG",
+        "lat": -0.45811626429624847,
+        "lng": 112.26854381388888,
+        "postal": 79682
+    },
+    "003": {
+        "name": "MAWANG MENTATAI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MELONA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MENUKUNG KOTA",
+        "lat": -0.4090393980693972,
+        "lng": 112.2348319386459,
+        "postal": 79682
+    },
+    "006": {
+        "name": "NANGA ELLA HULU",
+        "lat": -0.3772764483181335,
+        "lng": 112.16475650813639,
+        "postal": 79682
+    },
+    "007": {
+        "name": "TANJUNG BERINGIN",
+        "lat": 3.065279819935946,
+        "lng": 98.37001184606422,
+        "postal": 22161
+    },
+    "008": {
+        "name": "LANDAU LEBAN",
+        "lat": -0.34250360068197,
+        "lng": 112.24300698616463,
+        "postal": 79682
+    },
+    "009": {
+        "name": "SUNGAI SAMPUK",
+        "lat": -0.3431511772062979,
+        "lng": 112.34489425847627,
+        "postal": 79682
+    },
+    "010": {
+        "name": "BELABAN ELLA",
+        "lat": -0.6307255686172066,
+        "lng": 112.27074401939745,
+        "postal": 79682
+    },
+    "011": {
+        "name": "SUNGAI SAMPAK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "NUSA PORING",
+        "lat": -0.5596759190477458,
+        "lng": 112.38410187951115,
+        "postal": 79682
+    },
+    "013": {
+        "name": "BATU ONAP",
+        "lat": -0.42814953539995504,
+        "lng": 112.3817193397167,
+        "postal": 79682
+    },
+    "014": {
+        "name": "BATU BADAK",
+        "lat": -5.392708753532519,
+        "lng": 105.60285112016295,
+        "postal": 34383
+    },
+    "015": {
+        "name": "LIHAI",
+        "lat": -0.40306605254049427,
+        "lng": 112.20372799459462,
+        "postal": 79682
+    },
+    "016": {
+        "name": "NANGA KERUAB",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "PELAIK KERUAB",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "OYAH",
+        "lat": -0.3841799237984027,
+        "lng": 112.25132875384114,
+        "postal": 79682
+    },
+    "019": {
+        "name": "BATAS NANGKA",
+        "lat": -0.30895596042587825,
+        "lng": 112.34086611998156,
+        "postal": 79682
+    }
+}

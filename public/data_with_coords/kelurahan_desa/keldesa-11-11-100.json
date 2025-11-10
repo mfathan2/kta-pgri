@@ -1,0 +1,334 @@
+{
+    "001": {
+        "name": "CINTA MAKMUR",
+        "lat": 3.294830264128248,
+        "lng": 97.96011758556412,
+        "postal": 24673
+    },
+    "002": {
+        "name": "BABUSSALAM",
+        "lat": 5.020704271893994,
+        "lng": 97.44268219102133,
+        "postal": 24392
+    },
+    "003": {
+        "name": "BUKET DARA BARO",
+        "lat": 5.067343603130488,
+        "lng": 97.43198269142033,
+        "postal": 24392
+    },
+    "004": {
+        "name": "MATANG BARO",
+        "lat": 5.069554155512378,
+        "lng": 97.39190783804926,
+        "postal": 24392
+    },
+    "005": {
+        "name": "UJONG DAMA",
+        "lat": 5.0538635690256895,
+        "lng": 97.43419799634763,
+        "postal": 24392
+    },
+    "006": {
+        "name": "BUKET MON SUKON",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MATANG BEURINGEN",
+        "lat": 5.078860572474405,
+        "lng": 97.41071382243598,
+        "postal": 24392
+    },
+    "009": {
+        "name": "MATANG PINEUNG",
+        "lat": 5.00286587384039,
+        "lng": 97.70832553473957,
+        "postal": 24455
+    },
+    "010": {
+        "name": "CEUMPEDAK",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MATANG REUDEUP",
+        "lat": 5.086777480763685,
+        "lng": 97.41267562200001,
+        "postal": 24392
+    },
+    "012": {
+        "name": "BUKET LUENG BATA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MATANG MANYAM",
+        "lat": 5.095259130982607,
+        "lng": 97.41766519772094,
+        "postal": 24392
+    },
+    "014": {
+        "name": "COT MANYANG",
+        "lat": 5.0944648545900515,
+        "lng": 97.41370814432008,
+        "postal": 24392
+    },
+    "015": {
+        "name": "KEUDE MEUNYE IV",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "MATANG ULIM",
+        "lat": 5.088828854261952,
+        "lng": 97.40369136795246,
+        "postal": 24392
+    },
+    "017": {
+        "name": "MATANG LINYA",
+        "lat": 5.10133459845719,
+        "lng": 97.40567528854294,
+        "postal": 24392
+    },
+    "023": {
+        "name": "ALUE IE TAREK",
+        "lat": 5.107142264387547,
+        "lng": 97.40883425206255,
+        "postal": 24392
+    },
+    "024": {
+        "name": "GEULUMPANG BUNGKOK",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "ARONGAN LISE",
+        "lat": 5.101655851764755,
+        "lng": 97.4180442187006,
+        "postal": 24392
+    },
+    "026": {
+        "name": "GLUMPANG PAYONG",
+        "lat": 5.099618858807741,
+        "lng": 97.43016855255776,
+        "postal": 24392
+    },
+    "027": {
+        "name": "ALUE RAMBONG",
+        "lat": 4.772143190385215,
+        "lng": 97.8534726856706,
+        "postal": 24453
+    },
+    "028": {
+        "name": "GEULUMPANG SAMLAKOE",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "MATANG RAWA",
+        "lat": 5.114305239131195,
+        "lng": 97.408557831082,
+        "postal": 24392
+    },
+    "030": {
+        "name": "MATANG LAWANG",
+        "lat": 5.10605291719545,
+        "lng": 97.39500645280465,
+        "postal": 24392
+    },
+    "032": {
+        "name": "COT ARA",
+        "lat": 5.336893984450048,
+        "lng": 95.98681326165004,
+        "postal": 24181
+    },
+    "033": {
+        "name": "ALUE DAMA",
+        "lat": 5.126063174453541,
+        "lng": 97.43427851794189,
+        "postal": 24392
+    },
+    "034": {
+        "name": "ALUE BILI GEULUMPANG",
+        "lat": 5.130392099299191,
+        "lng": 97.41854256349583,
+        "postal": 24392
+    },
+    "035": {
+        "name": "PUCOK ALUE",
+        "lat": 5.128113995577633,
+        "lng": 97.40890712549998,
+        "postal": 24392
+    },
+    "036": {
+        "name": "MATANG KAREUNG",
+        "lat": 5.115389970194496,
+        "lng": 97.40047606763896,
+        "postal": 24392
+    },
+    "037": {
+        "name": "COT ULAYA",
+        "lat": 5.11407392019648,
+        "lng": 97.38629310731255,
+        "postal": 24392
+    },
+    "040": {
+        "name": "KEUDE PANTEU BREUH",
+        "lat": 5.12907937880005,
+        "lng": 97.44334363792007,
+        "postal": 24392
+    },
+    "041": {
+        "name": "RAMBONG DALAM",
+        "lat": 5.115746573083662,
+        "lng": 97.44149881436792,
+        "postal": 24392
+    },
+    "042": {
+        "name": "ALUE BILI RAYEUK",
+        "lat": 5.131437310471203,
+        "lng": 97.42891015648082,
+        "postal": 24392
+    },
+    "043": {
+        "name": "MEUNASAH ALUE IE PUTEH",
+        "lat": 5.132287515486957,
+        "lng": 97.4071311715864,
+        "postal": 24392
+    },
+    "044": {
+        "name": "KEUDE ALUE IE PUTEH",
+        "lat": 5.133429778538501,
+        "lng": 97.40807184923082,
+        "postal": 24392
+    },
+    "045": {
+        "name": "MATANG KUMBANG",
+        "lat": 5.076075970619093,
+        "lng": 97.55969189712393,
+        "postal": 24465
+    },
+    "057": {
+        "name": "COT MANE",
+        "lat": 5.1361458292610935,
+        "lng": 97.38535642510047,
+        "postal": 24392
+    },
+    "058": {
+        "name": "COT KUMBANG",
+        "lat": 4.2814810169624575,
+        "lng": 95.96043450284219,
+        "postal": 23652
+    },
+    "059": {
+        "name": "LHOK SEUTUY",
+        "lat": 5.138107842773629,
+        "lng": 97.41941396217936,
+        "postal": 24392
+    },
+    "060": {
+        "name": "MEUNASAH BUJOK",
+        "lat": 5.133999870937548,
+        "lng": 97.44584080579175,
+        "postal": 24392
+    },
+    "061": {
+        "name": "ALUE JAMOK",
+        "lat": 5.141593790380048,
+        "lng": 97.43453884945005,
+        "postal": 24392
+    },
+    "062": {
+        "name": "MEUDANG ARA",
+        "lat": 4.921455211902823,
+        "lng": 97.76217540134725,
+        "postal": 24468
+    },
+    "063": {
+        "name": "ALUE KEUTAPANG",
+        "lat": 5.138591388158585,
+        "lng": 97.447888380183,
+        "postal": 24392
+    },
+    "064": {
+        "name": "MEUNASAH GEUDONG",
+        "lat": 5.149071695664383,
+        "lng": 97.44712980547554,
+        "postal": 24392
+    },
+    "065": {
+        "name": "KRUENG LINGKA TIMU",
+        "lat": 5.148876984082401,
+        "lng": 97.43457353512946,
+        "postal": 24392
+    },
+    "066": {
+        "name": "KRUENG LINGKA BARAT",
+        "lat": 5.158059989397708,
+        "lng": 97.42689627132174,
+        "postal": 24392
+    },
+    "067": {
+        "name": "ALUE ANOU TIMU",
+        "lat": null,
+        "lng": null
+    },
+    "068": {
+        "name": "ALUE ANOU BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "069": {
+        "name": "ALUE SERDANG",
+        "lat": 5.146518394059484,
+        "lng": 97.3799061049743,
+        "postal": 24392
+    },
+    "070": {
+        "name": "MATANG RAYA BARAT",
+        "lat": 5.165309310605555,
+        "lng": 97.36783888393583,
+        "postal": 24392
+    },
+    "074": {
+        "name": "PULO SEUKE",
+        "lat": null,
+        "lng": null
+    },
+    "075": {
+        "name": "ALUE GEUDONG",
+        "lat": 5.165691375284769,
+        "lng": 97.40919557622927,
+        "postal": 24392
+    },
+    "076": {
+        "name": "MATANG KEULAYU",
+        "lat": null,
+        "lng": null
+    },
+    "077": {
+        "name": "MATANG RAYA TIMU",
+        "lat": 5.158836605225402,
+        "lng": 97.387079188479,
+        "postal": 24392
+    },
+    "078": {
+        "name": "ALUE BUYA",
+        "lat": 5.170966166653698,
+        "lng": 97.38564406431719,
+        "postal": 24392
+    },
+    "079": {
+        "name": "MATANG CUT",
+        "lat": 5.1751262514213945,
+        "lng": 97.37789418149445,
+        "postal": 24392
+    },
+    "080": {
+        "name": "TANJONG GLUMPANG",
+        "lat": 5.176344389973265,
+        "lng": 97.36329355126796,
+        "postal": 24392
+    }
+}

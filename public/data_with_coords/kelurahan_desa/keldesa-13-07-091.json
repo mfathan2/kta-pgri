@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "MAGEK",
+        "lat": -0.24559343041520582,
+        "lng": 100.43367036117317,
+        "postal": 26152
+    },
+    "002": {
+        "name": "KAMANG HILIA",
+        "lat": -0.2224713914280662,
+        "lng": 100.43457065453356,
+        "postal": 26152
+    },
+    "003": {
+        "name": "KAMANG MUDIAK",
+        "lat": -0.20251397324909945,
+        "lng": 100.40282076534135,
+        "postal": 26152
+    },
+    "004": {
+        "name": "NAGARI PERSIAPAN KAMANG TANGAH ANAM SUKU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NAGARI PERSIAPAN PAUH KAMANG MUDIAK",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "WONOSARI",
+        "lat": 4.724284312925972,
+        "lng": 96.94548514690376,
+        "postal": 24582
+    },
+    "002": {
+        "name": "PASAR PRABUMULIH",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MANGGA BESAR",
+        "lat": -3.4241580711655963,
+        "lng": 104.24023472827609,
+        "postal": 31125
+    },
+    "004": {
+        "name": "ANAK PETAI",
+        "lat": -3.4153284335636593,
+        "lng": 104.21302768039774,
+        "postal": 31121
+    },
+    "005": {
+        "name": "PASAR II PRABUMULIH",
+        "lat": null,
+        "lng": null
+    }
+}

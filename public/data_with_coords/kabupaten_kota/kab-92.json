@@ -1,0 +1,32 @@
+{
+    "01": {
+        "name": "KAB. RAJA AMPAT",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. SORONG",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. SORONG SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. MAYBRAT",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. TAMBRAUW",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA SORONG",
+        "lat": -0.8768153633941125,
+        "lng": 131.28279768533952
+    }
+}

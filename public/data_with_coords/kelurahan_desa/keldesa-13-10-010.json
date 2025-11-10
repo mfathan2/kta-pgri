@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "LUBUK GADANG",
+        "lat": -1.5555271317256152,
+        "lng": 101.25435706840969,
+        "postal": 27778
+    },
+    "002": {
+        "name": "LUBUK GADANG TIMUR",
+        "lat": -1.5642601471952806,
+        "lng": 101.28695156829886,
+        "postal": 27778
+    },
+    "003": {
+        "name": "LUBUK GADANG SELATAN",
+        "lat": -1.6099463841234551,
+        "lng": 101.22425568601675,
+        "postal": 27778
+    },
+    "004": {
+        "name": "LUBUK GADANG UTARA",
+        "lat": -1.514041717472301,
+        "lng": 101.30009847479316,
+        "postal": 27778
+    },
+    "005": {
+        "name": "LUBUK GADANG TENGGARA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LUBUK GADANG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LUBUK GADANG BARAT DAYA",
+        "lat": null,
+        "lng": null
+    }
+}

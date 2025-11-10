@@ -1,0 +1,71 @@
+{
+    "001": {
+        "name": "PANSUR NAPITU",
+        "lat": 1.9689883183586985,
+        "lng": 99.01995169310132,
+        "postal": 22419
+    },
+    "002": {
+        "name": "LOBUHOLE",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SITOMPUL",
+        "lat": 1.9871023171316273,
+        "lng": 99.00205838626322,
+        "postal": 22418
+    },
+    "004": {
+        "name": "SANGKARAN",
+        "lat": 1.9965820103662484,
+        "lng": 98.99879013429583,
+        "postal": 22418
+    },
+    "005": {
+        "name": "ENDA PORTIBI",
+        "lat": 2.0279818175946436,
+        "lng": 99.00391840611718,
+        "postal": 22417
+    },
+    "006": {
+        "name": "SI RAJA HUTAGALUNG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LUMBAN SIAGIAN JAE",
+        "lat": 2.001692230576975,
+        "lng": 98.99918069834621,
+        "postal": 22417
+    },
+    "008": {
+        "name": "LUMBAN SIAGIAN JULU",
+        "lat": 2.00188117330856,
+        "lng": 98.99487562585108,
+        "postal": 22417
+    },
+    "009": {
+        "name": "SIMORANGKIR HABINSARAN",
+        "lat": 2.0088066409634626,
+        "lng": 98.99893100351228,
+        "postal": 22417
+    },
+    "010": {
+        "name": "SIMORANGKIR JULU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SIMANAMPANG",
+        "lat": 2.04943687392862,
+        "lng": 99.0341152430068,
+        "postal": 22417
+    },
+    "012": {
+        "name": "SIDAGAL",
+        "lat": 2.0128747992323306,
+        "lng": 99.08381740017454,
+        "postal": 22417
+    }
+}

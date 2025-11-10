@@ -1,0 +1,130 @@
+{
+    "009": {
+        "name": "PA' MATUNG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PA' PUTUK",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "CINGLAT",
+        "lat": 3.800137559857823,
+        "lng": 115.76347947053783,
+        "postal": 77456
+    },
+    "020": {
+        "name": "PA' PADI",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "LIANG BIADUNG",
+        "lat": 3.8657807812857605,
+        "lng": 115.80703972841133,
+        "postal": 77456
+    },
+    "022": {
+        "name": "WA' LAYA",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "LONG MATUNG",
+        "lat": 3.89980266509654,
+        "lng": 115.71944864338602,
+        "postal": 77456
+    },
+    "024": {
+        "name": "LONG RUPAN",
+        "lat": 3.8667340770741156,
+        "lng": 115.72404343422225,
+        "postal": 77456
+    },
+    "025": {
+        "name": "LONG KATUNG",
+        "lat": 3.9149991360000476,
+        "lng": 115.69457301801566,
+        "postal": 77456
+    },
+    "028": {
+        "name": "PA' TERUTUN",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "LONG BAWAN",
+        "lat": 3.9071152449687956,
+        "lng": 115.70274177076568,
+        "postal": 77456
+    },
+    "033": {
+        "name": "PA' RUPAI",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "BUDUK TUMU",
+        "lat": 3.9290651123729323,
+        "lng": 115.64167920105093,
+        "postal": 77456
+    },
+    "035": {
+        "name": "LONG NAWANG",
+        "lat": 1.819128456348679,
+        "lng": 114.90193679904871,
+        "postal": 77572
+    },
+    "040": {
+        "name": "BUDUK KINANGAN",
+        "lat": 3.9437675035155784,
+        "lng": 115.62947594485722,
+        "postal": 77456
+    },
+    "041": {
+        "name": "WA' YANUD",
+        "lat": null,
+        "lng": null
+    },
+    "053": {
+        "name": "PA' SIRE",
+        "lat": null,
+        "lng": null
+    },
+    "057": {
+        "name": "PA' NADO",
+        "lat": null,
+        "lng": null
+    },
+    "058": {
+        "name": "LIANG TUER",
+        "lat": 3.9115065034167156,
+        "lng": 115.62477986366673,
+        "postal": 77456
+    },
+    "059": {
+        "name": "PA' API",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "BA SIKOR",
+        "lat": 3.9321352200256916,
+        "lng": 115.61192344127353,
+        "postal": 77456
+    },
+    "061": {
+        "name": "LONG BERAYANG",
+        "lat": 3.920397656428621,
+        "lng": 115.6421548443507,
+        "postal": 77456
+    },
+    "063": {
+        "name": "LIANG BUTAN",
+        "lat": 3.9025652693125483,
+        "lng": 115.69231800185946,
+        "postal": 77456
+    }
+}

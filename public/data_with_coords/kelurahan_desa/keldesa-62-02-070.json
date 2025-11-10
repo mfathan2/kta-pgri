@@ -1,0 +1,43 @@
+{
+    "001": {
+        "name": "PONDOK DAMAR",
+        "lat": -2.5737716719621155,
+        "lng": 112.53430125084871,
+        "postal": 74361
+    },
+    "002": {
+        "name": "NATAI BARU",
+        "lat": -2.5641554417277015,
+        "lng": 111.6816648643404,
+        "postal": 74117
+    },
+    "003": {
+        "name": "BAGENDANG TENGAH",
+        "lat": -2.700854501104835,
+        "lng": 112.83551293597027,
+        "postal": 74361
+    },
+    "004": {
+        "name": "BAGENDANG HILIR",
+        "lat": -2.794777919589201,
+        "lng": 112.85388412816135,
+        "postal": 74361
+    },
+    "005": {
+        "name": "BAGENDANG HULU",
+        "lat": -2.68123246708157,
+        "lng": 112.89348323211873,
+        "postal": 74361
+    },
+    "006": {
+        "name": "SUMBER MAKMUR",
+        "lat": 3.88184945285719,
+        "lng": 96.50562281193417,
+        "postal": 23662
+    },
+    "007": {
+        "name": "BAGENDANG HILIR PERMAI",
+        "lat": null,
+        "lng": null
+    }
+}

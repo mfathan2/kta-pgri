@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "SANA TENGAH",
+        "lat": -6.9633366282497855,
+        "lng": 113.6117266604944,
+        "postal": 69356
+    },
+    "002": {
+        "name": "SANA DAJA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "DEMPO BARAT",
+        "lat": -6.921557315264005,
+        "lng": 113.59705703833158,
+        "postal": 69356
+    },
+    "004": {
+        "name": "DEMPO TIMUR",
+        "lat": -6.931165997122227,
+        "lng": 113.63530768044447,
+        "postal": 69356
+    },
+    "005": {
+        "name": "BINDANG",
+        "lat": -6.904257684765942,
+        "lng": 113.63500863929373,
+        "postal": 69356
+    },
+    "006": {
+        "name": "BATUKERBUY",
+        "lat": -6.897909822909958,
+        "lng": 113.59648138726166,
+        "postal": 69356
+    },
+    "007": {
+        "name": "TLONTORAJA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TAGANGSER DAJA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SOTABAR",
+        "lat": -6.899262519938007,
+        "lng": 113.53527935990562,
+        "postal": 69356
+    }
+}

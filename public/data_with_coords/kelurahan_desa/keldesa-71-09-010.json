@@ -1,0 +1,89 @@
+{
+    "001": {
+        "name": "RATATOTOK TIMUR",
+        "lat": 0.8507770645651791,
+        "lng": 124.70869811745895,
+        "postal": 95999
+    },
+    "002": {
+        "name": "RATATOTOK DUA",
+        "lat": 0.8861999096500487,
+        "lng": 124.66746782882866,
+        "postal": 95999
+    },
+    "003": {
+        "name": "RATATOTOK SATU",
+        "lat": 0.8902128456048818,
+        "lng": 124.6954866862259,
+        "postal": 95999
+    },
+    "004": {
+        "name": "RATATOTOK SELATAN",
+        "lat": 0.8928539137801882,
+        "lng": 124.67548051131212,
+        "postal": 95999
+    },
+    "005": {
+        "name": "SOYOWAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MOREAH",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MOREAH SATU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BASAAN",
+        "lat": 0.904185883511413,
+        "lng": 124.74463732797734,
+        "postal": 95999
+    },
+    "009": {
+        "name": "BASAAN SATU",
+        "lat": 0.9035524370040733,
+        "lng": 124.75175857603226,
+        "postal": 95999
+    },
+    "010": {
+        "name": "RATATOTOK MUARA",
+        "lat": 0.8698954427679065,
+        "lng": 124.7092809267858,
+        "postal": 95999
+    },
+    "011": {
+        "name": "RATATOTOK TENGAH",
+        "lat": 0.9024190923242656,
+        "lng": 124.66675957953919,
+        "postal": 95999
+    },
+    "012": {
+        "name": "RATATOTOK",
+        "lat": 0.870604029643459,
+        "lng": 124.68651269760849,
+        "postal": 95999
+    },
+    "013": {
+        "name": "RATATOTOK UTARA",
+        "lat": 0.9011005989752866,
+        "lng": 124.71556226735045,
+        "postal": 95999
+    },
+    "014": {
+        "name": "RATATOTOK TENGGARA",
+        "lat": 0.8947688512431646,
+        "lng": 124.67490988384866,
+        "postal": 95999
+    },
+    "015": {
+        "name": "BASAAN DUA",
+        "lat": 0.8979758244069461,
+        "lng": 124.73338436273046,
+        "postal": 95999
+    }
+}

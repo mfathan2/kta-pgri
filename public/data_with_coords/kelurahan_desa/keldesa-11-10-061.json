@@ -1,0 +1,132 @@
+{
+    "001": {
+        "name": "COT PEUTEK",
+        "lat": 5.168013502935535,
+        "lng": 96.73037870585492,
+        "postal": 24252
+    },
+    "002": {
+        "name": "COT JRAT",
+        "lat": 5.181551624753892,
+        "lng": 96.73115352744621,
+        "postal": 24252
+    },
+    "003": {
+        "name": "UTEUN REUTOH",
+        "lat": 5.195742781957037,
+        "lng": 96.73508558300004,
+        "postal": 24252
+    },
+    "004": {
+        "name": "BUKET TEUKUEH",
+        "lat": 5.1967197036304835,
+        "lng": 96.7262430828696,
+        "postal": 24252
+    },
+    "005": {
+        "name": "BLANG REULIENG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BLANG TINGKEUM",
+        "lat": 5.500464145346989,
+        "lng": 95.58430740357649,
+        "postal": 23951
+    },
+    "007": {
+        "name": "GEULANGGANG GAMPONG",
+        "lat": 5.1972073530899365,
+        "lng": 96.71090539244945,
+        "postal": 24252
+    },
+    "008": {
+        "name": "PULO ARA GEUDONG TEUNGOH",
+        "lat": 5.199117499881627,
+        "lng": 96.70546499965795,
+        "postal": 24252
+    },
+    "009": {
+        "name": "BIREUN MEUNASAH CAPA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BIREUN MEUNSAH TGK DIGADONG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BIREUN MEUNASAH DAYAH",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BIREUN MEUNASAH BLANG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BIREUN MNS REULEUT",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BANDAR BIREUEN",
+        "lat": 5.204164319728864,
+        "lng": 96.70090568177973,
+        "postal": 24252
+    },
+    "015": {
+        "name": "PULO KITON",
+        "lat": 5.208969436650841,
+        "lng": 96.70000341719056,
+        "postal": 24252
+    },
+    "016": {
+        "name": "LHOK AWE TEUNGOH",
+        "lat": 5.213185429585758,
+        "lng": 96.69781817277148,
+        "postal": 24252
+    },
+    "017": {
+        "name": "GEUDONG ALUE",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "GEUDONG GEUDONG",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "GEULANGGANG TEUNGOH",
+        "lat": 5.2049450418462015,
+        "lng": 96.7150018955693,
+        "postal": 24252
+    },
+    "020": {
+        "name": "GEULANGGANG BARO",
+        "lat": 5.141323524223988,
+        "lng": 97.297079768834,
+        "postal": 24391
+    },
+    "021": {
+        "name": "GEULANGGANG KULAM",
+        "lat": 5.213655651791709,
+        "lng": 96.7136947933334,
+        "postal": 24252
+    },
+    "022": {
+        "name": "COT GAPU",
+        "lat": 5.211156123304394,
+        "lng": 96.72678751208704,
+        "postal": 24252
+    },
+    "023": {
+        "name": "GAMPONG BARO",
+        "lat": 2.926276828809764,
+        "lng": 97.49332683634422,
+        "postal": 23773
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "001": {
+        "name": "TELUK NILAP",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUNGAI MAJO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SUNGAI PINANG",
+        "lat": -1.1499665900078497,
+        "lng": 100.3932816025411,
+        "postal": 25654
+    },
+    "004": {
+        "name": "RANTAU PANJANG KIRI",
+        "lat": 2.047960760936986,
+        "lng": 100.62695050820729,
+        "postal": 28990
+    },
+    "005": {
+        "name": "RANTAU PANJANG KIRI HILIR",
+        "lat": 2.0442923818790812,
+        "lng": 100.64829618987106,
+        "postal": 28990
+    },
+    "006": {
+        "name": "JOJOL",
+        "lat": 2.0602237393750507,
+        "lng": 100.65822779147919,
+        "postal": 28990
+    },
+    "007": {
+        "name": "SUNGAI PANJI PANJI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PULAU HALANG BELAKANG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PULAU HALANG MUKA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUNGAI MAJO PUSAKO",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PULAU HALANG HULU",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TELUK NILAP JAYA",
+        "lat": null,
+        "lng": null
+    }
+}

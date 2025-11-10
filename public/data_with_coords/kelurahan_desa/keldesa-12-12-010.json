@@ -1,0 +1,71 @@
+{
+    "001": {
+        "name": "KUTA BAYU",
+        "lat": 3.0647219347592283,
+        "lng": 98.69605698660816,
+        "postal": 20583
+    },
+    "002": {
+        "name": "GUNUNG SINEMBAH",
+        "lat": 3.1014966218688977,
+        "lng": 98.70237992378283,
+        "postal": 20583
+    },
+    "003": {
+        "name": "GUNUNG PARIBUAN",
+        "lat": 3.079459260003531,
+        "lng": 98.69596175598268,
+        "postal": 20583
+    },
+    "004": {
+        "name": "SIMEMPAR",
+        "lat": 3.0800081403415076,
+        "lng": 98.66686778002446,
+        "postal": 20583
+    },
+    "005": {
+        "name": "GUNUNG SERIBU",
+        "lat": 3.106350622804665,
+        "lng": 98.68187563854177,
+        "postal": 20583
+    },
+    "006": {
+        "name": "KUTA TENGAH",
+        "lat": 2.6240634243529906,
+        "lng": 98.0380214882484,
+        "postal": 24780
+    },
+    "007": {
+        "name": "PEKAN GUNUNG MERIAH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "GUNUNG MERIAH",
+        "lat": 3.1667786771887263,
+        "lng": 98.18299288594349,
+        "postal": 22155
+    },
+    "009": {
+        "name": "BINTANG MERIAH",
+        "lat": 3.1345327119444955,
+        "lng": 98.28791894339828,
+        "postal": 22155
+    },
+    "010": {
+        "name": "UJUNG MERIAH",
+        "lat": 3.14517652987005,
+        "lng": 98.72624033865999,
+        "postal": 20583
+    },
+    "011": {
+        "name": "MARJANJI PEMATANG",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MARJANJI TONGAH",
+        "lat": null,
+        "lng": null
+    }
+}

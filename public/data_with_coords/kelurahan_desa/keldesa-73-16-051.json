@@ -1,0 +1,64 @@
+{
+    "003": {
+        "name": "MEKKALAK",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BUNTU PEMA",
+        "lat": -3.3219637855294972,
+        "lng": 119.86522539051829,
+        "postal": 91756
+    },
+    "005": {
+        "name": "TALLUNGURA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SANGLEPONGAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PAROMBEAN",
+        "lat": -3.3108295117842252,
+        "lng": 119.98962018331942,
+        "postal": 91756
+    },
+    "008": {
+        "name": "CURIO",
+        "lat": -3.3052902451559554,
+        "lng": 119.91945713037921,
+        "postal": 91756
+    },
+    "009": {
+        "name": "PABALORAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BUNTU BARANA",
+        "lat": -3.274886361005217,
+        "lng": 119.89492180490109,
+        "postal": 91756
+    },
+    "011": {
+        "name": "SALASSA",
+        "lat": -3.3062064985622928,
+        "lng": 119.83500207074056,
+        "postal": 91756
+    },
+    "012": {
+        "name": "SUMBANG",
+        "lat": -7.377624237713265,
+        "lng": 109.27957172649838,
+        "postal": 53183
+    },
+    "013": {
+        "name": "MANDALAN",
+        "lat": -3.3088331265033673,
+        "lng": 119.86588827904559,
+        "postal": 91756
+    }
+}

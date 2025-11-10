@@ -1,0 +1,87 @@
+{
+    "007": {
+        "name": "HUTA LONTUNG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BARIBA NIAEK",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SILALI TORUAN",
+        "lat": 2.331812733595555,
+        "lng": 98.89966794349444,
+        "postal": 22476
+    },
+    "010": {
+        "name": "HUTANA GODANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "UNTE MUNGKUR",
+        "lat": 2.3410589669901936,
+        "lng": 98.91252430450254,
+        "postal": 22476
+    },
+    "012": {
+        "name": "BATU BINUMBUN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SIMATUPANG",
+        "lat": 2.3301265135877673,
+        "lng": 98.92578809799997,
+        "postal": 22476
+    },
+    "014": {
+        "name": "ARITONANG",
+        "lat": 2.3381583745633927,
+        "lng": 98.94103212140435,
+        "postal": 22476
+    },
+    "015": {
+        "name": "DOLOK MARTUMBUR",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SITANGGOR",
+        "lat": 2.3337012547290694,
+        "lng": 98.97304098689683,
+        "postal": 22476
+    },
+    "017": {
+        "name": "HUTA GINJANG",
+        "lat": 1.5252171622943866,
+        "lng": 99.25584938099998,
+        "postal": 22733
+    },
+    "018": {
+        "name": "SILANDO",
+        "lat": 2.2829969880769725,
+        "lng": 98.97393672066408,
+        "postal": 22476
+    },
+    "019": {
+        "name": "PAPANDE",
+        "lat": 2.361121529870638,
+        "lng": 98.88937322695892,
+        "postal": 22476
+    },
+    "020": {
+        "name": "SIBANDANG",
+        "lat": 2.358359602679474,
+        "lng": 98.90528136409098,
+        "postal": 22476
+    },
+    "021": {
+        "name": "SAMPURAN",
+        "lat": 2.37387742658755,
+        "lng": 98.89909196112505,
+        "postal": 22476
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "KEDUNGDAWA",
+        "lat": -6.723408769703865,
+        "lng": 108.5202892826984,
+        "postal": 45153
+    },
+    "002": {
+        "name": "BABAKANJAYA",
+        "lat": -6.806339216529369,
+        "lng": 106.75974150674617,
+        "postal": 43357
+    },
+    "003": {
+        "name": "GABUSKULON",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SEKARMULYA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEDOKANGABUS",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "RANCAMULYA",
+        "lat": -7.011808852161512,
+        "lng": 107.59101811260174,
+        "postal": 40376
+    },
+    "007": {
+        "name": "RANCAHAN",
+        "lat": -6.421680579391896,
+        "lng": 108.10129503853994,
+        "postal": 45263
+    },
+    "008": {
+        "name": "GABUSWETAN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DRUNTEN WETAN",
+        "lat": -6.387899666698959,
+        "lng": 108.05832373441265,
+        "postal": 45263
+    },
+    "010": {
+        "name": "DRUNTEN KULON",
+        "lat": -6.404004776118536,
+        "lng": 108.03957661416055,
+        "postal": 45263
+    }
+}

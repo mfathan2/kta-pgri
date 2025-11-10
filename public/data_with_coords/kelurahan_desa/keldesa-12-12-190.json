@@ -1,0 +1,166 @@
+{
+    "001": {
+        "name": "KAMPUNG PAKU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BANDAR KWALA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BARU TITI BESI",
+        "lat": 3.376455521442904,
+        "lng": 98.91633767411433,
+        "postal": 20585
+    },
+    "012": {
+        "name": "PULAU TAGOR BARU",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "GALANG BARAT",
+        "lat": 3.3869004240584895,
+        "lng": 98.89340103398708,
+        "postal": 20585
+    },
+    "014": {
+        "name": "KOTANGAN",
+        "lat": 3.4218679269833814,
+        "lng": 98.89830740040006,
+        "postal": 20585
+    },
+    "015": {
+        "name": "SUNGEI PUTIH",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PAYA KUDA",
+        "lat": 3.413222975279793,
+        "lng": 98.85601979849204,
+        "postal": 20585
+    },
+    "017": {
+        "name": "KAMPUNG KELAPA SATU",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "PISANG PALA",
+        "lat": 3.4355127840625483,
+        "lng": 98.84874560872508,
+        "postal": 20585
+    },
+    "019": {
+        "name": "PETUMBUKAN",
+        "lat": 3.4340595113774084,
+        "lng": 98.86044197569818,
+        "postal": 20585
+    },
+    "020": {
+        "name": "TANJUNG GUSTI",
+        "lat": 3.446886420603857,
+        "lng": 98.86691756922318,
+        "postal": 20585
+    },
+    "021": {
+        "name": "SUNGAI KARANG",
+        "lat": -1.0472201606817697,
+        "lng": 102.10874746804551,
+        "postal": 37562
+    },
+    "022": {
+        "name": "KAMPUNG GALANG SUKA",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "GALANG KOTA",
+        "lat": 3.4269350691610616,
+        "lng": 98.89889672531365,
+        "postal": 20585
+    },
+    "024": {
+        "name": "TIMBANG DELI",
+        "lat": 3.4385117086889347,
+        "lng": 98.9035550921482,
+        "postal": 20585
+    },
+    "025": {
+        "name": "JAHARUM A",
+        "lat": 3.452828045847506,
+        "lng": 98.88966206084183,
+        "postal": 20585
+    },
+    "026": {
+        "name": "TANAH MERAH",
+        "lat": 3.5216150308519016,
+        "lng": 97.80022231466674,
+        "postal": 24666
+    },
+    "027": {
+        "name": "PERTANGGUHAN",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "TANJUNG SIPORKIS",
+        "lat": 3.4480151291575845,
+        "lng": 98.8500347996337,
+        "postal": 20585
+    },
+    "029": {
+        "name": "BATU LOKONG",
+        "lat": 3.4611410974132313,
+        "lng": 98.83246152326603,
+        "postal": 20585
+    },
+    "030": {
+        "name": "NAGA REJO",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "PAYA ITIK",
+        "lat": 3.476327193616585,
+        "lng": 98.85203261306397,
+        "postal": 20585
+    },
+    "032": {
+        "name": "PAYA SAMPIR",
+        "lat": 3.46928098960382,
+        "lng": 98.8667694882642,
+        "postal": 20585
+    },
+    "033": {
+        "name": "KAMPUNG JOHAR BARU",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "KOTASAN",
+        "lat": 3.483139521134877,
+        "lng": 98.86289713265737,
+        "postal": 20585
+    },
+    "035": {
+        "name": "JAHARUM B",
+        "lat": 3.4741661091049867,
+        "lng": 98.8937436929692,
+        "postal": 20585
+    },
+    "036": {
+        "name": "TANAH ABANG",
+        "lat": 3.4768758498015164,
+        "lng": 98.9008324067354,
+        "postal": 20585
+    },
+    "037": {
+        "name": "KRAMAT GAJAH",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,154 @@
+{
+    "033": {
+        "name": "PIR TRANS SOSA III B",
+        "lat": 0.9843100424682125,
+        "lng": 100.09828181863675,
+        "postal": 22776
+    },
+    "054": {
+        "name": "SIBODAK SOSA JAE",
+        "lat": 1.0651273328145636,
+        "lng": 100.01432707911297,
+        "postal": 22776
+    },
+    "055": {
+        "name": "PARMAINAN",
+        "lat": 1.082221843662726,
+        "lng": 100.02218799472261,
+        "postal": 22776
+    },
+    "056": {
+        "name": "PAGARAN DOLOK SOSA JAE",
+        "lat": 1.0667878833763915,
+        "lng": 100.04232075835489,
+        "postal": 22776
+    },
+    "058": {
+        "name": "PIR TRANS SOSA III A",
+        "lat": 0.9860097976000485,
+        "lng": 100.07619922387833,
+        "postal": 22776
+    },
+    "059": {
+        "name": "ALI AGA",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "MANANTI SOSA JAE",
+        "lat": 1.0442393363462594,
+        "lng": 100.08213546223632,
+        "postal": 22776
+    },
+    "061": {
+        "name": "PIR TRAN SOSA II",
+        "lat": null,
+        "lng": null
+    },
+    "062": {
+        "name": "PIR TRANS SOSA V",
+        "lat": 0.9691806927558174,
+        "lng": 100.14517841017596,
+        "postal": 22776
+    },
+    "063": {
+        "name": "PANYABUNGAN",
+        "lat": 1.9482523231358495,
+        "lng": 99.66675721081178,
+        "postal": 22757
+    },
+    "064": {
+        "name": "TANJUNG BARINGIN",
+        "lat": 1.5313959234322703,
+        "lng": 99.91846990872644,
+        "postal": 22743
+    },
+    "065": {
+        "name": "PASAR PANYABUNGAN",
+        "lat": 1.055866292996258,
+        "lng": 100.09077151892431,
+        "postal": 22776
+    },
+    "067": {
+        "name": "UJUNG PADANG",
+        "lat": 3.0344205572867606,
+        "lng": 97.34211037546861,
+        "postal": 23772
+    },
+    "068": {
+        "name": "HUTA RAJA TINGGI",
+        "lat": null,
+        "lng": null
+    },
+    "069": {
+        "name": "PAYAOMBOR",
+        "lat": null,
+        "lng": null
+    },
+    "070": {
+        "name": "SIABU",
+        "lat": 1.026629275174935,
+        "lng": 99.52999267302702,
+        "postal": 22976
+    },
+    "071": {
+        "name": "SUNGAI KORANG",
+        "lat": 1.1695293379278557,
+        "lng": 100.12385046903833,
+        "postal": 22776
+    },
+    "072": {
+        "name": "SIGALAPUNG",
+        "lat": 1.041788498343281,
+        "lng": 100.10680419619369,
+        "postal": 22776
+    },
+    "073": {
+        "name": "UJUNG BATU III",
+        "lat": 1.1264557983643337,
+        "lng": 100.10655101306077,
+        "postal": 22776
+    },
+    "074": {
+        "name": "UJUNG BATU II",
+        "lat": 1.1994023013996125,
+        "lng": 100.07526093989419,
+        "postal": 22776
+    },
+    "075": {
+        "name": "UJUNG BATU I",
+        "lat": 1.1375320331060264,
+        "lng": 100.05649997017125,
+        "postal": 22776
+    },
+    "076": {
+        "name": "UJUNG BATU IV",
+        "lat": 1.1885864846000498,
+        "lng": 100.03875344570427,
+        "postal": 22776
+    },
+    "077": {
+        "name": "UJUNG BATU V",
+        "lat": 1.1855059505119774,
+        "lng": 99.97368687793254,
+        "postal": 22776
+    },
+    "078": {
+        "name": "LUBUK BUNUT",
+        "lat": 1.1135535020496676,
+        "lng": 99.96653799249285,
+        "postal": 22776
+    },
+    "081": {
+        "name": "PIR TRANS SOSA VI",
+        "lat": 1.010768289110715,
+        "lng": 100.14506680181897,
+        "postal": 22776
+    },
+    "098": {
+        "name": "PIR TRANS SOSA IV",
+        "lat": 0.9653104686383503,
+        "lng": 100.12530822953201,
+        "postal": 22776
+    }
+}

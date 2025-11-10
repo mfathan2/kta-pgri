@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "URANG",
+        "lat": -8.65208168949492,
+        "lng": 120.30009896774827,
+        "postal": 86521
+    },
+    "002": {
+        "name": "KETANG",
+        "lat": -8.6366115596495,
+        "lng": 120.34035946492763,
+        "postal": 86521
+    },
+    "003": {
+        "name": "BANGKA LELAK",
+        "lat": -8.627012248521446,
+        "lng": 120.33394903624811,
+        "postal": 86521
+    },
+    "004": {
+        "name": "GELONG",
+        "lat": -8.334516349632981,
+        "lng": 123.1919773560551,
+        "postal": 86261
+    },
+    "005": {
+        "name": "PONG UMPU",
+        "lat": -8.632984933402883,
+        "lng": 120.29698019788646,
+        "postal": 86521
+    },
+    "006": {
+        "name": "NDIWAR",
+        "lat": -8.624104459824867,
+        "lng": 120.29003594329967,
+        "postal": 86521
+    },
+    "007": {
+        "name": "NATI",
+        "lat": -8.598200587205083,
+        "lng": 120.31069013811293,
+        "postal": 86521
+    },
+    "008": {
+        "name": "BANGKA DESE",
+        "lat": -8.61838124920797,
+        "lng": 120.30253628980294,
+        "postal": 86521
+    },
+    "009": {
+        "name": "LENTANG",
+        "lat": -8.639421835243192,
+        "lng": 120.32549678849037,
+        "postal": 86521
+    },
+    "010": {
+        "name": "BANGKA TONGGUR",
+        "lat": -8.611787070729429,
+        "lng": 120.32457652734311,
+        "postal": 86521
+    },
+    "011": {
+        "name": "DESA PERSIAPAN REDO",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "DESA PERSIAPAN WAE NANGA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "DESA PERSIAPAN RONG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "DESA PERSIAPAN WATU WERI",
+        "lat": null,
+        "lng": null
+    }
+}

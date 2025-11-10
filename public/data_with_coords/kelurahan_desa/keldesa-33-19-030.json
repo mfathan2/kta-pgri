@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "TANJUNG KARANG",
+        "lat": 4.284716927228615,
+        "lng": 98.04939034505719,
+        "postal": 24476
+    },
+    "002": {
+        "name": "JETIS KAPUAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LORAM KULON",
+        "lat": -6.833283143468166,
+        "lng": 110.84412790716546,
+        "postal": 59344
+    },
+    "004": {
+        "name": "JATI WETAN",
+        "lat": -6.839216463549792,
+        "lng": 110.82468387698707,
+        "postal": 59346
+    },
+    "005": {
+        "name": "JATI KULON",
+        "lat": -6.830180071868221,
+        "lng": 110.82571356788334,
+        "postal": 59347
+    },
+    "006": {
+        "name": "PASURUHAN LOR",
+        "lat": -6.823060611999951,
+        "lng": 110.8166671978969,
+        "postal": 59349
+    },
+    "007": {
+        "name": "PASURUHAN KIDUL",
+        "lat": -6.822047180247064,
+        "lng": 110.81094642356584,
+        "postal": 59349
+    },
+    "008": {
+        "name": "PLOSO",
+        "lat": -7.8064514408873755,
+        "lng": 111.26374259838748,
+        "postal": 57695
+    },
+    "009": {
+        "name": "GETAS PEJATEN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LORAM WETAN",
+        "lat": -6.8302043286232275,
+        "lng": 110.85061158684233,
+        "postal": 59344
+    },
+    "011": {
+        "name": "JEPANG PAKIS",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MEGAWON",
+        "lat": -6.816829573758472,
+        "lng": 110.87422359197842,
+        "postal": 59342
+    },
+    "013": {
+        "name": "TUMPANG KRASAK",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "NGEMBAL KULON",
+        "lat": -6.811478836117791,
+        "lng": 110.8821193450741,
+        "postal": 59341
+    }
+}

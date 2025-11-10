@@ -1,0 +1,42 @@
+{
+    "011": {
+        "name": "LUBUK LINGGAU BARAT I",
+        "lat": -3.315172892905216,
+        "lng": 102.82658817578957
+    },
+    "012": {
+        "name": "LUBUK LINGGAU BARAT II",
+        "lat": -3.296094335591502,
+        "lng": 102.8530376979297
+    },
+    "021": {
+        "name": "LUBUK LINGGAU SELATAN I",
+        "lat": -3.2726440282434783,
+        "lng": 102.96031187506223
+    },
+    "022": {
+        "name": "LUBUK LINGGAU SELATAN II",
+        "lat": -3.2717823642531174,
+        "lng": 102.93260665015193
+    },
+    "031": {
+        "name": "LUBUK LINGGAU TIMUR I",
+        "lat": -3.2812649567443497,
+        "lng": 102.91317701591478
+    },
+    "032": {
+        "name": "LUBUK LINGGAU TIMUR II",
+        "lat": -3.2907675062499537,
+        "lng": 102.86983164159214
+    },
+    "041": {
+        "name": "LUBUK LINGGAU UTARA I",
+        "lat": -3.178150044502346,
+        "lng": 102.84930826077992
+    },
+    "042": {
+        "name": "LUBUK LINGGAU UTARA II",
+        "lat": -3.246039455804035,
+        "lng": 102.88727589453471
+    }
+}

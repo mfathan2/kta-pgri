@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "BOBANE INDAH",
+        "lat": 0.3171543196964746,
+        "lng": 128.61640258327236,
+        "postal": 97856
+    },
+    "002": {
+        "name": "BANEMO",
+        "lat": 0.38633938079634444,
+        "lng": 128.58437822243098,
+        "postal": 97856
+    },
+    "003": {
+        "name": "BOBANE JAYA",
+        "lat": 0.3563775521523653,
+        "lng": 128.54328211060067,
+        "postal": 97856
+    },
+    "004": {
+        "name": "MOREALA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SIBENPOPO",
+        "lat": null,
+        "lng": null
+    }
+}

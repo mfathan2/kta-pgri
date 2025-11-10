@@ -1,0 +1,90 @@
+{
+    "001": {
+        "name": "ANJIR SERAPAT BARU I",
+        "lat": -3.1934646323673044,
+        "lng": 114.48728331430618,
+        "postal": 70564
+    },
+    "002": {
+        "name": "ANJIR SERAPAT BARU",
+        "lat": -3.066169968542811,
+        "lng": 114.46298861040287,
+        "postal": 73581
+    },
+    "003": {
+        "name": "SEPAKAT BERSAMA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "ANJIR SERAPAT LAMA",
+        "lat": -3.2103133690237584,
+        "lng": 114.51640653958844,
+        "postal": 70564
+    },
+    "005": {
+        "name": "ANJIR SERAPAT MUARA",
+        "lat": -3.218634540267671,
+        "lng": 114.53740357881111,
+        "postal": 70564
+    },
+    "006": {
+        "name": "ANJIR SERAPAT MUARA I",
+        "lat": -3.226263334142029,
+        "lng": 114.52387050690173,
+        "postal": 70564
+    },
+    "007": {
+        "name": "MARABAHAN BARU",
+        "lat": -3.212188889197558,
+        "lng": 114.54890073271865,
+        "postal": 70564
+    },
+    "008": {
+        "name": "ANJIR MUARA KOTA",
+        "lat": -3.1932807006551243,
+        "lng": 114.5560829467932,
+        "postal": 70564
+    },
+    "009": {
+        "name": "PATIH MUHUR",
+        "lat": -3.166160762122504,
+        "lng": 114.55948595768636,
+        "postal": 70564
+    },
+    "010": {
+        "name": "ANJIR MUARA KOTA TENGAH",
+        "lat": -3.1764592825991436,
+        "lng": 114.5512051115831,
+        "postal": 70564
+    },
+    "011": {
+        "name": "BERINGIN JAYA",
+        "lat": 0.910857193462733,
+        "lng": 99.5090794216941,
+        "postal": 22979
+    },
+    "012": {
+        "name": "ANJIR MUARA LAMA",
+        "lat": -3.1529967016580716,
+        "lng": 114.53097209478207,
+        "postal": 70564
+    },
+    "013": {
+        "name": "SUNGAI PUNGGU BARU",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "PATIH MUHUR BARU",
+        "lat": -3.1565476507627737,
+        "lng": 114.56200573792954,
+        "postal": 70564
+    },
+    "015": {
+        "name": "SUNGAI PUNGGU",
+        "lat": -3.1361211918872773,
+        "lng": 114.57513636119725,
+        "postal": 70564
+    }
+}

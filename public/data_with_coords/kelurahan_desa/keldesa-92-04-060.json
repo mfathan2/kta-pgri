@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "AIMAU",
+        "lat": -1.3915977264541994,
+        "lng": 132.76698625359123,
+        "postal": 98274
+    },
+    "002": {
+        "name": "TIFROMEN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "AIKINGKING",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "AISASIOR",
+        "lat": -1.3855177255520201,
+        "lng": 132.85532418648828,
+        "postal": 98274
+    },
+    "005": {
+        "name": "MESYAM",
+        "lat": -1.4273653673699327,
+        "lng": 132.8530068397429,
+        "postal": 98274
+    },
+    "006": {
+        "name": "AINESRA",
+        "lat": -1.3162445338808524,
+        "lng": 132.8445538114921,
+        "postal": 98274
+    },
+    "007": {
+        "name": "FRAMNEWAY",
+        "lat": null,
+        "lng": null
+    }
+}

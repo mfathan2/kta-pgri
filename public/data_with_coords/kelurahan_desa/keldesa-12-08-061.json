@@ -1,0 +1,37 @@
+{
+    "001": {
+        "name": "PULAU MARIA",
+        "lat": 2.7799337083569884,
+        "lng": 99.62762094000858,
+        "postal": 21270
+    },
+    "002": {
+        "name": "PULAU TANJUNG",
+        "lat": 2.8447093515851534,
+        "lng": 99.66233027322346,
+        "postal": 21270
+    },
+    "003": {
+        "name": "TELUK DALAM",
+        "lat": 2.8107671764993123,
+        "lng": 99.71731082787096,
+        "postal": 21270
+    },
+    "004": {
+        "name": "PERKEBUNAN TELUK DALAM",
+        "lat": 2.8469350352850737,
+        "lng": 99.68154193422231,
+        "postal": 21270
+    },
+    "005": {
+        "name": "AEK TELUK KIRI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MEKAR TANJUNG",
+        "lat": 2.793427884924372,
+        "lng": 99.66791751095144,
+        "postal": 21270
+    }
+}

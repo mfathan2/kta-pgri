@@ -1,0 +1,60 @@
+{
+    "001": {
+        "name": "MUARA LINTANG LAMA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MUARA LINTANG BARU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TEBAT PAYANG",
+        "lat": -3.775911,
+        "lng": 102.9483824,
+        "postal": 31599
+    },
+    "004": {
+        "name": "KARANG CAYA",
+        "lat": -3.982206858761016,
+        "lng": 103.21783874292042,
+        "postal": 31350
+    },
+    "005": {
+        "name": "TANJUNG RAYA",
+        "lat": 2.624199575857191,
+        "lng": 96.22289340319017,
+        "postal": 23890
+    },
+    "006": {
+        "name": "PADANG BINDU",
+        "lat": -4.085988912388832,
+        "lng": 103.95103494494452,
+        "postal": 32156
+    },
+    "007": {
+        "name": "LINGGE",
+        "lat": -3.744437176023762,
+        "lng": 102.92025359908733,
+        "postal": 31599
+    },
+    "008": {
+        "name": "RANTAU DODOR",
+        "lat": -3.7750182221963775,
+        "lng": 102.91632410139289,
+        "postal": 31599
+    },
+    "009": {
+        "name": "KUNGKILAN",
+        "lat": -4.254448291973106,
+        "lng": 104.0985048738994,
+        "postal": 32151
+    },
+    "010": {
+        "name": "AIR KANDIS",
+        "lat": -3.7331237574949987,
+        "lng": 102.93152709032681,
+        "postal": 31599
+    }
+}

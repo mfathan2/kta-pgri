@@ -1,0 +1,149 @@
+{
+    "001": {
+        "name": "COT PUNTI",
+        "lat": 4.4601984156633145,
+        "lng": 96.04496704261231,
+        "postal": 23683
+    },
+    "002": {
+        "name": "PASI JANENG",
+        "lat": 4.45610880653082,
+        "lng": 96.05969700947696,
+        "postal": 23683
+    },
+    "003": {
+        "name": "TANGKEH",
+        "lat": 4.4358401666887906,
+        "lng": 96.06434705278816,
+        "postal": 23683
+    },
+    "004": {
+        "name": "PAYA MEUGEUNDRANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "GUNONG PANYANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SEUNEUBOK DALAM",
+        "lat": 4.986972891478771,
+        "lng": 97.66380789233519,
+        "postal": 24467
+    },
+    "007": {
+        "name": "BLANG LUAH KB",
+        "lat": 4.435208672036746,
+        "lng": 96.08434989503212,
+        "postal": 23683
+    },
+    "008": {
+        "name": "RAMBONG PINTO",
+        "lat": 4.440607399854593,
+        "lng": 96.08904118397272,
+        "postal": 23683
+    },
+    "009": {
+        "name": "ALUE SEURALEN",
+        "lat": 4.450671718010574,
+        "lng": 96.09010405589477,
+        "postal": 23683
+    },
+    "010": {
+        "name": "ALUE EMPEUK",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "RAMBONG",
+        "lat": 2.980248397591445,
+        "lng": 97.52116643445167,
+        "postal": 23778
+    },
+    "012": {
+        "name": "GAMPONG BARO WT",
+        "lat": 4.478880335220386,
+        "lng": 96.03907594798312,
+        "postal": 23683
+    },
+    "013": {
+        "name": "PASI ARA WT",
+        "lat": 4.490927120100048,
+        "lng": 96.02110354905001,
+        "postal": 23683
+    },
+    "014": {
+        "name": "KEUBEU CAPANG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PAYA BARO",
+        "lat": 4.497051611161582,
+        "lng": 96.04266790631546,
+        "postal": 23683
+    },
+    "016": {
+        "name": "ALUE BILIE",
+        "lat": 4.481138288378159,
+        "lng": 96.06916100219914,
+        "postal": 23683
+    },
+    "017": {
+        "name": "TUWI EMPEUK",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "ALUE MEUGANDA",
+        "lat": 4.447813126873464,
+        "lng": 96.1067905964558,
+        "postal": 23683
+    },
+    "019": {
+        "name": "GAMPONG BARO KB",
+        "lat": 4.4567408872358225,
+        "lng": 96.11042603204884,
+        "postal": 23683
+    },
+    "020": {
+        "name": "LUBOK PANYANG",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "SEURADEUK",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "BLANG MAKMUR",
+        "lat": 3.8013425694630105,
+        "lng": 96.75534243756802,
+        "postal": 23766
+    },
+    "023": {
+        "name": "BUKIT MEGAJAH",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "BLANG DALAM",
+        "lat": 4.30376214424581,
+        "lng": 96.2206469150594,
+        "postal": 23681
+    },
+    "025": {
+        "name": "TEUMIKET RANOM",
+        "lat": 4.478547737389236,
+        "lng": 96.11743390918384,
+        "postal": 23683
+    },
+    "026": {
+        "name": "ALUE KUYUEN",
+        "lat": null,
+        "lng": null
+    }
+}

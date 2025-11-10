@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "KEBONREJO",
+        "lat": -7.567127017247889,
+        "lng": 110.13876612307176,
+        "postal": 56162
+    },
+    "002": {
+        "name": "KALIBARU MANIS",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BANYUANYAR",
+        "lat": -7.484595994217489,
+        "lng": 110.55665876980393,
+        "postal": 57352
+    },
+    "004": {
+        "name": "KALIBARU KULON",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KALIBARU WETAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KAJARHARJO",
+        "lat": -8.240373593864073,
+        "lng": 114.01691078924871,
+        "postal": 68467
+    }
+}

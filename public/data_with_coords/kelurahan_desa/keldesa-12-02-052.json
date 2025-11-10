@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "LONGAT",
+        "lat": 2.329574355808129,
+        "lng": 99.03239087854203,
+        "postal": 22312
+    },
+    "002": {
+        "name": "SIRAMBAS",
+        "lat": 0.7992436000893319,
+        "lng": 99.51037271539288,
+        "postal": 22911
+    },
+    "003": {
+        "name": "SABAJIOR",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "HUTABARINGIN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BATANG GADIS",
+        "lat": 0.8412298357920486,
+        "lng": 99.53739637336008,
+        "postal": 22911
+    },
+    "006": {
+        "name": "BARBARAN",
+        "lat": 0.8538705350571908,
+        "lng": 99.52567835701431,
+        "postal": 22911
+    },
+    "007": {
+        "name": "HUTA TONGA BARBARAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "RUNDING",
+        "lat": 0.8445492068240823,
+        "lng": 99.48917732702586,
+        "postal": 22911
+    },
+    "009": {
+        "name": "BARBARAN JAE",
+        "lat": 0.8568520634353457,
+        "lng": 99.51901927830595,
+        "postal": 22911
+    },
+    "010": {
+        "name": "BATANG GADIS JAE",
+        "lat": 0.8544099955493423,
+        "lng": 99.53145053214088,
+        "postal": 22911
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "RANTEPUANG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MELANGKENA PADANG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PALADAN",
+        "lat": -2.990909652311014,
+        "lng": 119.3776285224885,
+        "postal": 91365
+    },
+    "004": {
+        "name": "SATANETEAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "OROBUA SELATAN",
+        "lat": -3.0075760149426842,
+        "lng": 119.40687047497525,
+        "postal": 91365
+    },
+    "006": {
+        "name": "OROBUA",
+        "lat": -2.983122214999953,
+        "lng": 119.4030039479487,
+        "postal": 91365
+    },
+    "007": {
+        "name": "OROBUA TIMUR",
+        "lat": -2.9941693402018004,
+        "lng": 119.42462685953409,
+        "postal": 91365
+    },
+    "008": {
+        "name": "LISUAN ADA",
+        "lat": -2.9881835699911075,
+        "lng": 119.42736384134187,
+        "postal": 91365
+    },
+    "013": {
+        "name": "MALIMBONG",
+        "lat": -3.0835939301821598,
+        "lng": 119.75688043462289,
+        "postal": 91861
+    },
+    "014": {
+        "name": "MARAMPAN OROBUA",
+        "lat": -2.996984018750619,
+        "lng": 119.42080912197319,
+        "postal": 91365
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "SEMPAKATA",
+        "lat": 3.538745176270048,
+        "lng": 98.63509984207012,
+        "postal": 20132
+    },
+    "002": {
+        "name": "BERINGIN",
+        "lat": 3.6440761320000434,
+        "lng": 98.86387255166673,
+        "postal": 20552
+    },
+    "003": {
+        "name": "PADANG BULAN SELAYANG II",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PADANG BULAN SELAYANG I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TANJUNG SARI",
+        "lat": 3.2253969925077417,
+        "lng": 97.91092580700004,
+        "postal": 24677
+    },
+    "006": {
+        "name": "ASAM KUMBANG",
+        "lat": 3.5600257351833484,
+        "lng": 98.61890134031754,
+        "postal": 20133
+    }
+}

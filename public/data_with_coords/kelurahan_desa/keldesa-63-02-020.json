@@ -1,0 +1,65 @@
+{
+    "008": {
+        "name": "LONTAR SELATAN",
+        "lat": -3.9840369641209703,
+        "lng": 116.06762782741413,
+        "postal": 72153
+    },
+    "009": {
+        "name": "LONTAR UTARA",
+        "lat": -3.9719510914258795,
+        "lng": 116.0622118703149,
+        "postal": 72153
+    },
+    "010": {
+        "name": "GEMURUH",
+        "lat": -1.1240674256799479,
+        "lng": 103.05943985146003,
+        "postal": 36552
+    },
+    "012": {
+        "name": "LONTAR TIMUR",
+        "lat": -3.9781614583933944,
+        "lng": 116.07355147473776,
+        "postal": 72153
+    },
+    "014": {
+        "name": "TAPIAN BALAI",
+        "lat": -3.993322670688841,
+        "lng": 116.05719988880449,
+        "postal": 72153
+    },
+    "015": {
+        "name": "SEBANTI",
+        "lat": -3.9339483392316117,
+        "lng": 116.08846397712561,
+        "postal": 72153
+    },
+    "017": {
+        "name": "SEPAGAR",
+        "lat": -3.8799627091136553,
+        "lng": 116.06707378222022,
+        "postal": 72153
+    },
+    "018": {
+        "name": "SUMBER SARI ( UPT. SEPAGAR I)",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "SUBUR MAKMUR (UPT. SEPAGAR II)",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "TERANGKIH",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "SEMARAS",
+        "lat": -3.7883892993948196,
+        "lng": 116.07771047629384,
+        "postal": 72153
+    }
+}

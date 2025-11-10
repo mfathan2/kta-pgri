@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "MULYOJATI",
+        "lat": -5.136569465102401,
+        "lng": 105.29640424179043,
+        "postal": 34125
+    },
+    "002": {
+        "name": "MULYOSARI",
+        "lat": -5.326709309051049,
+        "lng": 105.51321243737672,
+        "postal": 35360
+    },
+    "003": {
+        "name": "GANJARAGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "GANJARASRI",
+        "lat": null,
+        "lng": null
+    }
+}

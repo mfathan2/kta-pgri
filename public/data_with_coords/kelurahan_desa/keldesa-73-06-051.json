@@ -1,0 +1,48 @@
+{
+    "007": {
+        "name": "TIMBUSENG",
+        "lat": -5.3788792460055275,
+        "lng": 119.52821588515602,
+        "postal": 92221
+    },
+    "008": {
+        "name": "SUNGGUMANAI",
+        "lat": -5.196249079404274,
+        "lng": 119.52416183875636,
+        "postal": 92172
+    },
+    "009": {
+        "name": "PATTALASSANG",
+        "lat": -5.17931824783286,
+        "lng": 120.2523830409723,
+        "postal": 92671
+    },
+    "010": {
+        "name": "PALLANTIKANG",
+        "lat": -5.540825965752407,
+        "lng": 119.95288019720354,
+        "postal": 92411
+    },
+    "011": {
+        "name": "PACELLEKANG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BORONG PA LALA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "PANAIKANG",
+        "lat": -5.679040440171827,
+        "lng": 119.7179670571094,
+        "postal": 92311
+    },
+    "015": {
+        "name": "JENEMADINGING",
+        "lat": -5.173068018833643,
+        "lng": 119.52730405641812,
+        "postal": 92172
+    }
+}

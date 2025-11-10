@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "REJO BASUKI",
+        "lat": -4.939049996638969,
+        "lng": 105.32308717981854,
+        "postal": 34155
+    },
+    "002": {
+        "name": "REJO ASRI",
+        "lat": -4.955354991082055,
+        "lng": 105.37848220035087,
+        "postal": 34155
+    },
+    "003": {
+        "name": "RUKTI ENDAH",
+        "lat": -4.9491967626437265,
+        "lng": 105.39947059388705,
+        "postal": 34155
+    },
+    "004": {
+        "name": "RAMA GUNAWAN",
+        "lat": -4.9252707252581605,
+        "lng": 105.38791337753608,
+        "postal": 34155
+    },
+    "005": {
+        "name": "RAMA DEWA",
+        "lat": -4.940306016593958,
+        "lng": 105.37451575144406,
+        "postal": 34155
+    },
+    "006": {
+        "name": "RATNA KHATON",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "RAMAYANA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "RAMA INDERA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "RUKTI HARJO",
+        "lat": -4.89868283824841,
+        "lng": 105.36339671829373,
+        "postal": 34155
+    },
+    "010": {
+        "name": "RAMA MURTI",
+        "lat": -4.879924515220964,
+        "lng": 105.36839644604562,
+        "postal": 34155
+    },
+    "011": {
+        "name": "RAMA UTAMA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "RAMA NIRWANA",
+        "lat": -4.8503689510784955,
+        "lng": 105.39435629874932,
+        "postal": 34155
+    },
+    "013": {
+        "name": "BUYUT BARU",
+        "lat": -4.8374600748685825,
+        "lng": 105.38191225566345,
+        "postal": 34155
+    },
+    "014": {
+        "name": "RAMA KELANDUNGAN",
+        "lat": null,
+        "lng": null
+    }
+}

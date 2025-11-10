@@ -1,0 +1,34 @@
+{
+    "001": {
+        "name": "TANJUNG BATU BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TANJUNG BATU KOTA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUNGAI SEBESI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUNGAI UNGAR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LUBUK",
+        "lat": -1.6052212423597845,
+        "lng": 102.26379430132639,
+        "postal": 37252
+    },
+    "009": {
+        "name": "GADING SARI",
+        "lat": 0.6432096795151975,
+        "lng": 101.12022132315155,
+        "postal": 28464
+    }
+}

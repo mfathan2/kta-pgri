@@ -1,0 +1,47 @@
+{
+    "007": {
+        "name": "SAWANG BENDAR",
+        "lat": 3.6104335481441923,
+        "lng": 125.4925783107163,
+        "postal": 95812
+    },
+    "008": {
+        "name": "APENG SEMBEKA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MAHENA",
+        "lat": 3.633099318741208,
+        "lng": 125.4831703254791,
+        "postal": 95813
+    },
+    "010": {
+        "name": "SOATALOARA l",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SOATALOARA ll",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BUNGALAWANG",
+        "lat": 3.5769943188356645,
+        "lng": 125.5666569096028,
+        "postal": 95857
+    },
+    "013": {
+        "name": "MANENTE",
+        "lat": 3.6218611974140953,
+        "lng": 125.47646286978566,
+        "postal": 95811
+    },
+    "014": {
+        "name": "SANTIAGO",
+        "lat": 3.6231438734090613,
+        "lng": 125.47332877820207,
+        "postal": 95811
+    }
+}

@@ -1,0 +1,120 @@
+{
+    "001": {
+        "name": "LEWO KELENG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BEDALEWUN",
+        "lat": -8.38958798207013,
+        "lng": 123.22820757734219,
+        "postal": 86253
+    },
+    "003": {
+        "name": "NIHAONE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BUNGALAWAN",
+        "lat": -8.389682130726143,
+        "lng": 123.23629726023812,
+        "postal": 86253
+    },
+    "005": {
+        "name": "LEWOBELOLONG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LAMAWOLO",
+        "lat": -8.377700965407715,
+        "lng": 123.25255723954369,
+        "postal": 86253
+    },
+    "007": {
+        "name": "HELANLANGOWUYO",
+        "lat": -8.375465578509107,
+        "lng": 123.25785978709156,
+        "postal": 86253
+    },
+    "008": {
+        "name": "LEWOPAO",
+        "lat": -8.377382328038117,
+        "lng": 123.26409752448093,
+        "postal": 86253
+    },
+    "009": {
+        "name": "HARUBALA",
+        "lat": -8.375414056596911,
+        "lng": 123.27163869650576,
+        "postal": 86253
+    },
+    "010": {
+        "name": "NELELAMADIKEN",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BOLENG",
+        "lat": -8.382244512648304,
+        "lng": 123.29651241234073,
+        "postal": 86253
+    },
+    "012": {
+        "name": "GAYAK",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "NELEBLOLONG",
+        "lat": -8.363643088522474,
+        "lng": 123.27233664327943,
+        "postal": 86253
+    },
+    "014": {
+        "name": "NELE LAMAWANGI",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "DUABLOLONG",
+        "lat": -8.345047149219468,
+        "lng": 123.29775877866554,
+        "postal": 86253
+    },
+    "016": {
+        "name": "LAMABAYUNG",
+        "lat": -8.345972838067516,
+        "lng": 123.27123303833787,
+        "postal": 86253
+    },
+    "017": {
+        "name": "LEWAT",
+        "lat": -8.371572015970544,
+        "lng": 123.23474138238241,
+        "postal": 86253
+    },
+    "018": {
+        "name": "DOKENG",
+        "lat": -8.360064379716935,
+        "lng": 123.24621953441518,
+        "postal": 86253
+    },
+    "019": {
+        "name": "BAJUNTAA",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "NOBO",
+        "lat": -8.383175234527728,
+        "lng": 123.28866288287044,
+        "postal": 86253
+    },
+    "021": {
+        "name": "NELE LAMAWANGI II",
+        "lat": null,
+        "lng": null
+    }
+}

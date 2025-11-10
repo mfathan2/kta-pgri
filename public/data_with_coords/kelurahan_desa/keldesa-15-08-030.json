@@ -1,0 +1,92 @@
+{
+    "003": {
+        "name": "RIMBO MULYO",
+        "lat": -1.3821914225134684,
+        "lng": 102.04680614475681,
+        "postal": 37551
+    },
+    "004": {
+        "name": "SAPTA MULIA",
+        "lat": -1.3923904511055412,
+        "lng": 102.14312566990688,
+        "postal": 37551
+    },
+    "005": {
+        "name": "PEMATANG SAPAT",
+        "lat": -1.4023363359316794,
+        "lng": 102.10683852761852,
+        "postal": 37551
+    },
+    "013": {
+        "name": "TEGAL ARUM",
+        "lat": -1.3200295576911254,
+        "lng": 102.21172105827945,
+        "postal": 37551
+    },
+    "014": {
+        "name": "TIRTAKENCANA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PURWO HARJO",
+        "lat": -1.295746060245231,
+        "lng": 102.163144408434,
+        "postal": 37551
+    },
+    "016": {
+        "name": "PERINTIS",
+        "lat": 3.5967718321756896,
+        "lng": 98.68351739951702,
+        "postal": 20231
+    },
+    "017": {
+        "name": "WIROTHO AGUNG",
+        "lat": -1.3154683633461035,
+        "lng": 102.09157264946158,
+        "postal": 37551
+    },
+    "018": {
+        "name": "SARANA AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "MANDIRI AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "JAYA MULYA",
+        "lat": -4.049395607128987,
+        "lng": 104.66973768682583,
+        "postal": 32386
+    },
+    "021": {
+        "name": "TEGAL ASRI",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "PURWO DADI",
+        "lat": -5.112106379791596,
+        "lng": 105.2749614053436,
+        "postal": 34172
+    },
+    "023": {
+        "name": "PERINTIS JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "PERINTIS MAKMUR",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "MEKAR KENCANA",
+        "lat": -1.4568939902605706,
+        "lng": 122.31092412099241,
+        "postal": 94764
+    }
+}

@@ -1,0 +1,73 @@
+{
+    "001": {
+        "name": "TALANG MANDUNG",
+        "lat": -3.2369623,
+        "lng": 103.6800054,
+        "postal": 30751
+    },
+    "002": {
+        "name": "SINAR JAYA",
+        "lat": -3.1436873,
+        "lng": 103.6105832,
+        "postal": 30751
+    },
+    "003": {
+        "name": "SETIA JAYA",
+        "lat": -3.164355,
+        "lng": 103.6916434,
+        "postal": 30751
+    },
+    "004": {
+        "name": "BANGKIT RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BARU JAYA",
+        "lat": -3.1436898,
+        "lng": 103.6631139,
+        "postal": 30751
+    },
+    "006": {
+        "name": "TALANG SIMPANG",
+        "lat": -3.0507,
+        "lng": 103.3577236,
+        "postal": 30751
+    },
+    "007": {
+        "name": "JIRAK",
+        "lat": -3.1730151,
+        "lng": 103.4979908,
+        "postal": 30751
+    },
+    "008": {
+        "name": "REJO SARI",
+        "lat": -2.178023390867567,
+        "lng": 102.4816481415107,
+        "postal": 37352
+    },
+    "009": {
+        "name": "JEMBATAN GANTUNG",
+        "lat": -2.9864784,
+        "lng": 103.4649728,
+        "postal": 30751
+    },
+    "010": {
+        "name": "LAYAN",
+        "lat": 5.001738064307062,
+        "lng": 95.93640181142109,
+        "postal": 24166
+    },
+    "011": {
+        "name": "MEKARJAYA",
+        "lat": -6.531897226018379,
+        "lng": 106.66022614716587,
+        "postal": 16350
+    },
+    "012": {
+        "name": "RUKUN RAHAYU",
+        "lat": -3.1730103,
+        "lng": 103.4979907,
+        "postal": 30751
+    }
+}

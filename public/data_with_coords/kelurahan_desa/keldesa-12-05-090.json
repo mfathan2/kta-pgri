@@ -1,0 +1,153 @@
+{
+    "001": {
+        "name": "PARLOMBUAN",
+        "lat": 1.9616692967667146,
+        "lng": 99.11968119180474,
+        "postal": 22472
+    },
+    "002": {
+        "name": "LUMBAN SINAGA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PANSUR NATOLU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SILANTOM JULU",
+        "lat": 1.9090722294433229,
+        "lng": 99.2791449336142,
+        "postal": 22472
+    },
+    "005": {
+        "name": "SILANTOM TONGA",
+        "lat": 1.8733590405606004,
+        "lng": 99.32778113298184,
+        "postal": 22472
+    },
+    "006": {
+        "name": "RAHUT BOSI",
+        "lat": 1.9633847260360686,
+        "lng": 99.1942264261923,
+        "postal": 22472
+    },
+    "007": {
+        "name": "BATUNA DUA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SAMPAGUL",
+        "lat": 1.943431512550051,
+        "lng": 99.14676852430789,
+        "postal": 22472
+    },
+    "009": {
+        "name": "HARIANJA",
+        "lat": 1.9870586413682068,
+        "lng": 99.16194578530354,
+        "postal": 22472
+    },
+    "010": {
+        "name": "BATU MANUMPAK",
+        "lat": 2.2448576131059874,
+        "lng": 99.38979624431533,
+        "postal": 22383
+    },
+    "011": {
+        "name": "PARSI BARUNGAN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PAKPAHAN",
+        "lat": 2.0257111945526796,
+        "lng": 99.17349641137281,
+        "postal": 22472
+    },
+    "013": {
+        "name": "NAJUMAMBE",
+        "lat": 2.0353498976163737,
+        "lng": 99.21519198821638,
+        "postal": 22472
+    },
+    "014": {
+        "name": "PURBATUA",
+        "lat": 2.0598700745930714,
+        "lng": 99.20196786208149,
+        "postal": 22472
+    },
+    "015": {
+        "name": "LUMBAN SORMIN",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SIBINGKE",
+        "lat": 2.013900214081593,
+        "lng": 99.13981593971245,
+        "postal": 22472
+    },
+    "017": {
+        "name": "GODUNG BOROTAN",
+        "lat": 1.9876736197600458,
+        "lng": 99.1160608282501,
+        "postal": 22472
+    },
+    "018": {
+        "name": "PARRATUSAN",
+        "lat": 1.9958521621922858,
+        "lng": 99.07878387767286,
+        "postal": 22472
+    },
+    "019": {
+        "name": "SIGOTOM JULU",
+        "lat": 1.9557531077680488,
+        "lng": 99.09421624357604,
+        "postal": 22472
+    },
+    "020": {
+        "name": "PARSORMINAN I",
+        "lat": 1.9809009568205596,
+        "lng": 99.14455201844233,
+        "postal": 22472
+    },
+    "021": {
+        "name": "SILANTOM JAE",
+        "lat": 1.8574320589603321,
+        "lng": 99.32120658544905,
+        "postal": 22472
+    },
+    "022": {
+        "name": "PADANG PARSADAAN",
+        "lat": 1.8558747765513026,
+        "lng": 99.31475656303773,
+        "postal": 22472
+    },
+    "023": {
+        "name": "RAHUT BOSI ONAN",
+        "lat": 1.952938364922919,
+        "lng": 99.2096989059123,
+        "postal": 22472
+    },
+    "024": {
+        "name": "HUTARAJA",
+        "lat": 1.9317517095042502,
+        "lng": 99.12916469201683,
+        "postal": 22472
+    },
+    "025": {
+        "name": "SIGOTOM TIMUR",
+        "lat": 1.9820613163664853,
+        "lng": 99.1279159260411,
+        "postal": 22472
+    },
+    "026": {
+        "name": "SIGOTOM DOLOK NAULI",
+        "lat": 2.010173299583379,
+        "lng": 99.11089171622224,
+        "postal": 22472
+    }
+}

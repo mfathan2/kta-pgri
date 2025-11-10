@@ -1,0 +1,76 @@
+{
+    "005": {
+        "name": "TELUK NILAU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SUNGAI SERINDIT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PARIT PUDIN",
+        "lat": -0.8364793913537955,
+        "lng": 103.30930958761542,
+        "postal": 36553
+    },
+    "008": {
+        "name": "MEKAR JATI",
+        "lat": -0.7960901968616578,
+        "lng": 103.16333909219156,
+        "postal": 36553
+    },
+    "010": {
+        "name": "PARIT BILAL",
+        "lat": -0.8565528616666224,
+        "lng": 103.19172207492862,
+        "postal": 36553
+    },
+    "011": {
+        "name": "SUAK SAMIN",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PARIT SIDANG",
+        "lat": -0.8137043584530739,
+        "lng": 103.23472540853125,
+        "postal": 36553
+    },
+    "013": {
+        "name": "SUNGAI PAMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SUNGAI JERING",
+        "lat": -2.15673454142172,
+        "lng": 101.92985137615653,
+        "postal": 37361
+    },
+    "015": {
+        "name": "SUNGAI RAYA",
+        "lat": 2.79642245362655,
+        "lng": 98.31204431415668,
+        "postal": 22254
+    },
+    "016": {
+        "name": "SUNGAI BAUNG",
+        "lat": -0.41014816782427793,
+        "lng": 102.40257939514873,
+        "postal": 29351
+    },
+    "017": {
+        "name": "KARYA MAJU",
+        "lat": 3.924262883677748,
+        "lng": 98.5014513756072,
+        "postal": 20853
+    },
+    "018": {
+        "name": "PASAR SENIN",
+        "lat": -0.7927764939588565,
+        "lng": 103.1940291557124,
+        "postal": 36553
+    }
+}

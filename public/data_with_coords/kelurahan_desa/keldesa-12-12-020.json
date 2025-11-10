@@ -1,0 +1,118 @@
+{
+    "001": {
+        "name": "LIANG PEMATANG",
+        "lat": 3.1928788288182295,
+        "lng": 98.64678889482704,
+        "postal": 20582
+    },
+    "002": {
+        "name": "LIANG MUDA",
+        "lat": 3.1639837683689778,
+        "lng": 98.6806478988059,
+        "postal": 20582
+    },
+    "003": {
+        "name": "TANJUNG RAJA",
+        "lat": 3.1894585,
+        "lng": 98.680968,
+        "postal": 20582
+    },
+    "004": {
+        "name": "GUNUNG MANUMPAK B",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SIPINGGAN",
+        "lat": 3.1716906681915322,
+        "lng": 98.72295559225542,
+        "postal": 20582
+    },
+    "006": {
+        "name": "TANJUNG MUDA",
+        "lat": 3.5643367427059314,
+        "lng": 97.76120392370595,
+        "postal": 24663
+    },
+    "007": {
+        "name": "BAH BAH BUNTU",
+        "lat": 3.182129647554713,
+        "lng": 98.6749465506854,
+        "postal": 20582
+    },
+    "008": {
+        "name": "KUTA MBELIN",
+        "lat": 3.269836476109311,
+        "lng": 98.67518124411642,
+        "postal": 20582
+    },
+    "009": {
+        "name": "TANJUNG BAMPU",
+        "lat": 3.233968997401978,
+        "lng": 98.70762538086497,
+        "postal": 20582
+    },
+    "010": {
+        "name": "TANJUNG TIMUR",
+        "lat": 3.199896383381407,
+        "lng": 98.68489023109329,
+        "postal": 20582
+    },
+    "011": {
+        "name": "DURIN TINGGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "RUMAH RIH",
+        "lat": 3.2050036227846643,
+        "lng": 98.72170002174876,
+        "postal": 20582
+    },
+    "013": {
+        "name": "SIBUNGA BUNGA HILIR",
+        "lat": 3.2233165284256886,
+        "lng": 98.72127802459494,
+        "postal": 20582
+    },
+    "014": {
+        "name": "GUNUNG MANUMPAK A",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "DURIAN EMPAT MBELANG",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "TIGA JUHAR",
+        "lat": 3.257517511747622,
+        "lng": 98.71280045527185,
+        "postal": 20582
+    },
+    "017": {
+        "name": "RANGGITGIT",
+        "lat": 3.2691449120548444,
+        "lng": 98.70430173694183,
+        "postal": 20582
+    },
+    "018": {
+        "name": "RUMAH LENGO",
+        "lat": 3.2895877672117595,
+        "lng": 98.71705713164869,
+        "postal": 20582
+    },
+    "019": {
+        "name": "RUMAH SUMBUL",
+        "lat": 3.309109070037085,
+        "lng": 98.5860760684445,
+        "postal": 20357
+    },
+    "020": {
+        "name": "TANAH GARA HULU",
+        "lat": 3.2951152398200483,
+        "lng": 98.72996687858004,
+        "postal": 20582
+    }
+}

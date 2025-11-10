@@ -1,0 +1,77 @@
+{
+    "001": {
+        "name": "DELANG KEROHONG",
+        "lat": 0.705769992456779,
+        "lng": 114.47920616984938,
+        "postal": 75768
+    },
+    "002": {
+        "name": "LONG LUNUK BARU",
+        "lat": 0.8677351615326986,
+        "lng": 114.4509417813714,
+        "postal": 75768
+    },
+    "003": {
+        "name": "LONG LUNUK",
+        "lat": 0.7569493341757904,
+        "lng": 114.54674189792577,
+        "postal": 75768
+    },
+    "004": {
+        "name": "NAHA ARUQ",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LONG PAHANGAI DUA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LONG TUYOQ",
+        "lat": 1.0165622426041423,
+        "lng": 114.73782589460572,
+        "postal": 75768
+    },
+    "007": {
+        "name": "LIU MULANG",
+        "lat": 0.8985775360976089,
+        "lng": 114.78631285199803,
+        "postal": 75768
+    },
+    "008": {
+        "name": "LONG PAHANGAI SATU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DATAH NAHA",
+        "lat": 0.8385366609284285,
+        "lng": 114.62428123850786,
+        "postal": 75768
+    },
+    "010": {
+        "name": "LONG ISUN",
+        "lat": 1.000007131341382,
+        "lng": 114.57919730652318,
+        "postal": 75768
+    },
+    "011": {
+        "name": "LIRUNG UBING",
+        "lat": 0.8310813040045855,
+        "lng": 114.60636134298954,
+        "postal": 75768
+    },
+    "012": {
+        "name": "LONG PAKAQ",
+        "lat": 0.719547728495984,
+        "lng": 114.42091793763102,
+        "postal": 75768
+    },
+    "013": {
+        "name": "LONG PAKAQ BARU",
+        "lat": 0.8241568273841889,
+        "lng": 114.44508394113703,
+        "postal": 75768
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "SIMATAHARI",
+        "lat": 1.8092439405323555,
+        "lng": 100.0438148730493,
+        "postal": 21464
+    },
+    "002": {
+        "name": "PASIR TUNTUNG",
+        "lat": 1.834903892084531,
+        "lng": 100.0953861472845,
+        "postal": 21464
+    },
+    "003": {
+        "name": "MAMPANG",
+        "lat": 1.822979571328719,
+        "lng": 100.03083088196968,
+        "postal": 21464
+    },
+    "004": {
+        "name": "HADUNDUNG",
+        "lat": 1.8331462492485575,
+        "lng": 100.04628228337377,
+        "postal": 21464
+    },
+    "005": {
+        "name": "PERKEBUNAN NORMARK",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SOSOPAN",
+        "lat": 1.5029045559383178,
+        "lng": 99.61082154353706,
+        "postal": 22754
+    },
+    "007": {
+        "name": "PERKEBUNAN NAGODANG",
+        "lat": 1.9180435264697024,
+        "lng": 100.04374793774872,
+        "postal": 21464
+    },
+    "008": {
+        "name": "KOTA PINANG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PERKEBUNAN SEI RUMBIA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SISUMUT",
+        "lat": 1.9631705949093945,
+        "lng": 100.11415745536279,
+        "postal": 21464
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "002": {
+        "name": "TENGKERANG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "REJOSARI",
+        "lat": -0.3088285807082845,
+        "lng": 102.31263464941672,
+        "postal": 29353
+    },
+    "004": {
+        "name": "BENCAH LESUNG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SIALANG SAKTI",
+        "lat": 0.701657859196476,
+        "lng": 101.89360687526789,
+        "postal": 28671
+    },
+    "010": {
+        "name": "TUAH NEGERI",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MELEBUNG",
+        "lat": 0.5674541973064536,
+        "lng": 101.5858738404819,
+        "postal": 28285
+    },
+    "012": {
+        "name": "INDUSTRI TENAYAN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BAMBU KUNING",
+        "lat": null,
+        "lng": null
+    }
+}

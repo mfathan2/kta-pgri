@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "PAWEKAMA",
+        "lat": -4.213695141450934,
+        "lng": 138.91966183522553,
+        "postal": 99512
+    },
+    "002": {
+        "name": "YAGARA",
+        "lat": -4.143089187984267,
+        "lng": 138.89760214503147,
+        "postal": 99512
+    },
+    "003": {
+        "name": "ASOJELIPELE",
+        "lat": -4.134976044752398,
+        "lng": 138.92075209402608,
+        "postal": 99512
+    },
+    "004": {
+        "name": "LANITAPO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WALESI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PAPENAS",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TULIMA",
+        "lat": -4.231294962888853,
+        "lng": 138.8446804036667,
+        "postal": 99512
+    }
+}

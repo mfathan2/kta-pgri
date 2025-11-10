@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "BONANI DOLOK",
+        "lat": 1.771482112208698,
+        "lng": 99.04946717106618,
+        "postal": 22464
+    },
+    "002": {
+        "name": "SELAMAT",
+        "lat": 4.0327314735897115,
+        "lng": 97.89293542212015,
+        "postal": 24477
+    },
+    "003": {
+        "name": "PURBATUA",
+        "lat": 2.0598700745930714,
+        "lng": 99.20196786208149,
+        "postal": 22472
+    },
+    "004": {
+        "name": "PARDOMUAN JANJI ANGKOLA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PARSAORAN JANJI ANGKOLA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "JANJI NAULI",
+        "lat": 1.7221707986378825,
+        "lng": 99.07808793409738,
+        "postal": 22464
+    },
+    "007": {
+        "name": "SITOLU BAHAL",
+        "lat": 1.7120655472575337,
+        "lng": 99.11708626214381,
+        "postal": 22464
+    },
+    "008": {
+        "name": "ROBEAN",
+        "lat": 1.7044502623353104,
+        "lng": 99.12434472749136,
+        "postal": 22464
+    },
+    "009": {
+        "name": "HUTA NAGODANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SIDUA BAHAL",
+        "lat": 1.6716297998194034,
+        "lng": 99.13703661874845,
+        "postal": 22464
+    },
+    "011": {
+        "name": "SIBULAN BULAN",
+        "lat": 1.6740539978000484,
+        "lng": 99.15474853747865,
+        "postal": 22464
+    }
+}

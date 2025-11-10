@@ -1,0 +1,93 @@
+{
+    "001": {
+        "name": "SILENDUK",
+        "lat": 3.032658036057328,
+        "lng": 99.12214366438184,
+        "postal": 21155
+    },
+    "002": {
+        "name": "BAH TOBU",
+        "lat": 3.0738161973889393,
+        "lng": 99.14301838018697,
+        "postal": 21155
+    },
+    "003": {
+        "name": "BANDAR SELAMAT",
+        "lat": 3.114300317623941,
+        "lng": 99.1612162673894,
+        "postal": 21155
+    },
+    "004": {
+        "name": "DOLOK MERANGIR SATU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "DOLOK MERANGIR DUA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SERBELAWAN",
+        "lat": 3.1193881964750454,
+        "lng": 99.14301220695003,
+        "postal": 21155
+    },
+    "007": {
+        "name": "DOLOK ILIR SATU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "DOLOK MAINU",
+        "lat": 3.153057529354212,
+        "lng": 99.15883497218756,
+        "postal": 21155
+    },
+    "009": {
+        "name": "BAHUNG KAHEAN",
+        "lat": 3.179310288019654,
+        "lng": 99.19846429174515,
+        "postal": 21155
+    },
+    "010": {
+        "name": "DOLOK ILIR DUA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KAHEAN",
+        "lat": 3.0221827980316935,
+        "lng": 99.1017568238608,
+        "postal": 21155
+    },
+    "012": {
+        "name": "DOLOG TENERA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "DOLOK KATARAN",
+        "lat": 3.0887196123421536,
+        "lng": 99.12214628626324,
+        "postal": 21155
+    },
+    "014": {
+        "name": "PADANG MAINU",
+        "lat": 3.1666580736640513,
+        "lng": 99.14542565426406,
+        "postal": 21155
+    },
+    "015": {
+        "name": "BAHUNG HULUAN",
+        "lat": 3.164239269320359,
+        "lng": 99.19458970464072,
+        "postal": 21155
+    },
+    "016": {
+        "name": "AMAN SARI",
+        "lat": 3.142363838153889,
+        "lng": 99.14895828807698,
+        "postal": 21155
+    }
+}

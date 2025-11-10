@@ -1,0 +1,58 @@
+{
+    "006": {
+        "name": "PADANG KALUA",
+        "lat": -3.0557833091203714,
+        "lng": 120.22854492188759,
+        "postal": 91991
+    },
+    "007": {
+        "name": "WIWITAN",
+        "lat": -2.823973255839574,
+        "lng": 120.16073611579249,
+        "postal": 91952
+    },
+    "008": {
+        "name": "LAMASI",
+        "lat": -2.8233803318928135,
+        "lng": 120.17973542460727,
+        "postal": 91952
+    },
+    "013": {
+        "name": "SALU JAMBU",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "AWO GADING",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SETIAREJO",
+        "lat": -2.8103772005630603,
+        "lng": 120.19485763950497,
+        "postal": 91952
+    },
+    "016": {
+        "name": "SE PON",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "PONGSAMELUNG",
+        "lat": -2.7880600819824095,
+        "lng": 120.17137356032461,
+        "postal": 91952
+    },
+    "018": {
+        "name": "TO PONGO",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "WIWITAN TIMUR",
+        "lat": -2.821551329467488,
+        "lng": 120.16947536250657,
+        "postal": 91952
+    }
+}

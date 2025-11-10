@@ -1,0 +1,49 @@
+{
+    "004": {
+        "name": "DABE",
+        "lat": -2.034032063231835,
+        "lng": 139.08570967137973,
+        "postal": 99371
+    },
+    "005": {
+        "name": "NENGKE",
+        "lat": -2.0055098748823084,
+        "lng": 139.13606568172946,
+        "postal": 99371
+    },
+    "006": {
+        "name": "TAKAR I \/ VINYABOR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DABE II",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TAKAR II \/ FITO",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "NENGKE II \/ NENGKE BARU",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "ARTIBE",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "BURTIN \/ ASSYAF",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "TAKAR III \/ KWENTOR",
+        "lat": null,
+        "lng": null
+    }
+}

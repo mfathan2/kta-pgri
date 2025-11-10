@@ -1,0 +1,24 @@
+{
+    "003": {
+        "name": "TAKALAR KOTA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PATANI",
+        "lat": -5.447832459373998,
+        "lng": 119.42035450665651,
+        "postal": 92232
+    },
+    "005": {
+        "name": "SOREANG",
+        "lat": -7.034857810253444,
+        "lng": 107.52917000199162,
+        "postal": 40911
+    },
+    "006": {
+        "name": "PA BATANGAN",
+        "lat": null,
+        "lng": null
+    }
+}

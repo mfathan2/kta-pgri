@@ -1,0 +1,93 @@
+{
+    "020": {
+        "name": "PULAU KIJANG",
+        "lat": -0.4398231018823048,
+        "lng": 101.74413241710927,
+        "postal": 29561
+    },
+    "021": {
+        "name": "BANUARAN",
+        "lat": -0.4396947234999535,
+        "lng": 101.73818918455005,
+        "postal": 29561
+    },
+    "022": {
+        "name": "KOTO TUO",
+        "lat": -0.697520658391893,
+        "lng": 100.91783141654582,
+        "postal": 27561
+    },
+    "023": {
+        "name": "PASAR USANG BASERAH",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "PULAU MADINAH",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "KAMPUNG TENGAH",
+        "lat": 3.821825616792638,
+        "lng": 96.78622034278024,
+        "postal": 23766
+    },
+    "026": {
+        "name": "KEPALA PULAU",
+        "lat": -0.4333456302457154,
+        "lng": 101.70904864387296,
+        "postal": 29561
+    },
+    "035": {
+        "name": "KAMPUNG MEDAN",
+        "lat": -0.4276325569999525,
+        "lng": 101.71695707910848,
+        "postal": 29561
+    },
+    "036": {
+        "name": "PASAR BARU BASERAH",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "SIMPANG TANAH LAPANG",
+        "lat": -0.43435500607312344,
+        "lng": 101.7325735510976,
+        "postal": 29561
+    },
+    "038": {
+        "name": "KAMPUNG MADURA",
+        "lat": -0.43435711806891725,
+        "lng": 101.74235771081612,
+        "postal": 29561
+    },
+    "039": {
+        "name": "RAWANG BONTO",
+        "lat": -0.40745997688884317,
+        "lng": 101.72913861261121,
+        "postal": 29561
+    },
+    "040": {
+        "name": "DUSUN TUO",
+        "lat": -0.4077574508024192,
+        "lng": 101.76121985396306,
+        "postal": 29561
+    },
+    "041": {
+        "name": "GUNUNG MELINTANG",
+        "lat": null,
+        "lng": null
+    },
+    "042": {
+        "name": "TERATAK BARU",
+        "lat": -0.36916981358465306,
+        "lng": 101.77388491837712,
+        "postal": 29561
+    },
+    "043": {
+        "name": "SIMPANG PULAU BERALO",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "SIPANGE",
+        "lat": 1.6506091113867993,
+        "lng": 98.87358107850434,
+        "postal": 22617
+    },
+    "002": {
+        "name": "HUTANABOLON",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SIGIRING GIRING",
+        "lat": 1.6667101535810522,
+        "lng": 98.89318064498336,
+        "postal": 22617
+    },
+    "004": {
+        "name": "SAIT KALANGAN II",
+        "lat": 1.673982830083748,
+        "lng": 98.92459996445821,
+        "postal": 22618
+    },
+    "005": {
+        "name": "AEK BONTAR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TAPIAN NAULI\/SAURMANGGITA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BONALUMBAN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TUKKA",
+        "lat": 1.7046829,
+        "lng": 98.9177394,
+        "postal": 22617
+    },
+    "009": {
+        "name": "AEK TOLANG INDUK",
+        "lat": 1.6834126244538927,
+        "lng": 98.84638464363084,
+        "postal": 22617
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "001": {
+        "name": "TOMAGIPURA",
+        "lat": -3.6291664639999515,
+        "lng": 138.42255679190083,
+        "postal": 99023
+    },
+    "002": {
+        "name": "BIUK",
+        "lat": -3.637663333341725,
+        "lng": 138.457603648633,
+        "postal": 99023
+    },
+    "003": {
+        "name": "GUBURINI",
+        "lat": -3.654378547912996,
+        "lng": 138.46038027466673,
+        "postal": 99023
+    },
+    "004": {
+        "name": "GALUGUK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WONABU",
+        "lat": -3.6345995818157406,
+        "lng": 138.44177534001975,
+        "postal": 99023
+    },
+    "006": {
+        "name": "YUGUMABUR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "YILUK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BINIME",
+        "lat": -3.6298510528064023,
+        "lng": 138.00225135458075,
+        "postal": 98925
+    },
+    "009": {
+        "name": "YIOGOBAK",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PURUGI",
+        "lat": -3.635142016628036,
+        "lng": 138.35265486369465,
+        "postal": 99044
+    },
+    "011": {
+        "name": "TOMAGI",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,117 @@
+{
+    "01": {
+        "name": "KAB. SIMEULUE",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. ACEH SINGKIL",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. ACEH SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. ACEH TENGGARA",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. ACEH TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. ACEH TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. ACEH BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. ACEH BESAR",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. PIDIE",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. BIREUEN",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. ACEH UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. ACEH BARAT DAYA",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. GAYO LUES",
+        "lat": null,
+        "lng": null
+    },
+    "14": {
+        "name": "KAB. ACEH TAMIANG",
+        "lat": null,
+        "lng": null
+    },
+    "15": {
+        "name": "KAB. NAGAN RAYA",
+        "lat": null,
+        "lng": null
+    },
+    "16": {
+        "name": "KAB. ACEH JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "17": {
+        "name": "KAB. BENER MERIAH",
+        "lat": null,
+        "lng": null
+    },
+    "18": {
+        "name": "KAB. PIDIE JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA BANDA ACEH",
+        "lat": 5.5525349717305446,
+        "lng": 95.31763577047177
+    },
+    "72": {
+        "name": "KOTA SABANG",
+        "lat": 5.865615286644343,
+        "lng": 95.24999764431765
+    },
+    "73": {
+        "name": "KOTA LANGSA",
+        "lat": 4.4401288762059306,
+        "lng": 97.99132139733831
+    },
+    "74": {
+        "name": "KOTA LHOKSEUMAWE",
+        "lat": 5.133706574228359,
+        "lng": 97.1546289475891
+    },
+    "75": {
+        "name": "KOTA SUBULUSSALAM",
+        "lat": 2.641949214991501,
+        "lng": 98.00867480588043
+    }
+}

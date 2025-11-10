@@ -1,0 +1,28 @@
+{
+    "001": {
+        "name": "PURWO BINANGUN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "CANDI BINANGUN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "HARJO BINANGUN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PAKEM BINANGUN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "HARGO BINANGUN",
+        "lat": -4.054439105628817,
+        "lng": 102.7194633333197,
+        "postal": 38886
+    }
+}

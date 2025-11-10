@@ -1,0 +1,72 @@
+{
+    "001": {
+        "name": "LONG PASIA",
+        "lat": 3.579849171351899,
+        "lng": 115.71004281537047,
+        "postal": 77454
+    },
+    "002": {
+        "name": "LIANG LUNUK",
+        "lat": 3.588744469393987,
+        "lng": 115.72765083415156,
+        "postal": 77454
+    },
+    "003": {
+        "name": "PA' IBANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PA' AMAI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PA' KABER",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PA' TERA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PA' SING",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LONG BUDUNG",
+        "lat": 3.6561391207864893,
+        "lng": 115.68474974248821,
+        "postal": 77454
+    },
+    "009": {
+        "name": "PA' DALAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PA' URANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "LONG BIRAR",
+        "lat": 3.5743318961373034,
+        "lng": 115.73373616780394,
+        "postal": 77454
+    },
+    "012": {
+        "name": "PA' UPAN",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "LONG PUPUNG",
+        "lat": 3.616910236396966,
+        "lng": 115.60617529984214,
+        "postal": 77454
+    }
+}

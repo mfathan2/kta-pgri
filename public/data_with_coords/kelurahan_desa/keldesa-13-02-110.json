@@ -1,0 +1,136 @@
+{
+    "001": {
+        "name": "KAPUH",
+        "lat": -1.2734561783914993,
+        "lng": 100.48338256933599,
+        "postal": 25654
+    },
+    "002": {
+        "name": "AMPANG PULAI",
+        "lat": -1.2618611894074743,
+        "lng": 100.44193459327437,
+        "postal": 25654
+    },
+    "003": {
+        "name": "NANGGALO",
+        "lat": -1.2445444734047137,
+        "lng": 100.47405943260178,
+        "postal": 25654
+    },
+    "004": {
+        "name": "BATU HAMPAR",
+        "lat": 1.7149249,
+        "lng": 101.0800584,
+        "postal": 28986
+    },
+    "005": {
+        "name": "DUKU",
+        "lat": -1.2159064947359615,
+        "lng": 100.49951519716315,
+        "postal": 25654
+    },
+    "006": {
+        "name": "BARUNG BARUNG BALANTAI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "SUNGAI PINANG",
+        "lat": -1.1499665900078497,
+        "lng": 100.3932816025411,
+        "postal": 25654
+    },
+    "008": {
+        "name": "SIGUNTUR",
+        "lat": -1.0769480712917803,
+        "lng": 100.45032747410781,
+        "postal": 25654
+    },
+    "009": {
+        "name": "TARATAK SUNGAI LUNDANG",
+        "lat": -1.0511417900078057,
+        "lng": 100.52801564937569,
+        "postal": 25654
+    },
+    "010": {
+        "name": "KAPUH UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MANDEH",
+        "lat": -1.1970612328910857,
+        "lng": 100.43818293768227,
+        "postal": 25654
+    },
+    "012": {
+        "name": "BARUNG BARUNG BALANTAI SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "JINANG KAMPUNG PANSUR AMPANG PULAI",
+        "lat": -1.2545817897927811,
+        "lng": 100.46556550150596,
+        "postal": 25654
+    },
+    "014": {
+        "name": "PULAU KARAM AMPANG PULAI",
+        "lat": -1.263935370517704,
+        "lng": 100.46415995603857,
+        "postal": 25654
+    },
+    "015": {
+        "name": "CEROCOK ANAU AMPANG PULAI",
+        "lat": -1.2534462811225353,
+        "lng": 100.42498963370257,
+        "postal": 25654
+    },
+    "016": {
+        "name": "SUNGAI NYALO MUDIAK AIE",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "SETARA NANGGALO",
+        "lat": -1.2220735761448112,
+        "lng": 100.45007560808098,
+        "postal": 25654
+    },
+    "018": {
+        "name": "BATU HAMPAR SELATAN",
+        "lat": -1.2375732013415057,
+        "lng": 100.48127611678557,
+        "postal": 25654
+    },
+    "019": {
+        "name": "DUKU UTARA",
+        "lat": -1.1982780270874334,
+        "lng": 100.50067771132584,
+        "postal": 25654
+    },
+    "020": {
+        "name": "BARUNG-BARUNG BALANTAI TIMUR",
+        "lat": -1.1297927141932445,
+        "lng": 100.51454556805731,
+        "postal": 25654
+    },
+    "021": {
+        "name": "SIGUNTUR TUA",
+        "lat": -1.0941757757059667,
+        "lng": 100.46143849924529,
+        "postal": 25654
+    },
+    "022": {
+        "name": "KAMPUNG BARU KORONG NAN AMPEK",
+        "lat": -1.0731094749967827,
+        "lng": 100.51215229652945,
+        "postal": 25654
+    },
+    "023": {
+        "name": "BARUNG-BARUNG BALANTAI TENGAH",
+        "lat": -1.1490611951938299,
+        "lng": 100.50787112826828,
+        "postal": 25654
+    }
+}

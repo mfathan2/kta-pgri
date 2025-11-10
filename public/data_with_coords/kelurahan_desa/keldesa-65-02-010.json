@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "LONG LEJUH",
+        "lat": 2.5560760663849895,
+        "lng": 116.3661138168138,
+        "postal": 77261
+    },
+    "002": {
+        "name": "LONG PELEBAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LONG YIIN\/PELAAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LONG BUANG",
+        "lat": 2.540003463395602,
+        "lng": 116.67882469716221,
+        "postal": 77261
+    },
+    "005": {
+        "name": "LONG LIAN",
+        "lat": 2.6295459404118127,
+        "lng": 116.74349991603532,
+        "postal": 77261
+    },
+    "006": {
+        "name": "MUARA PENGEAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LONG PESO",
+        "lat": 2.7016427707312016,
+        "lng": 116.77410198390324,
+        "postal": 77261
+    },
+    "008": {
+        "name": "LONG BIA",
+        "lat": 2.7107867754274184,
+        "lng": 116.78884864590283,
+        "postal": 77261
+    },
+    "009": {
+        "name": "LEPAK ARU",
+        "lat": 2.7899584191469686,
+        "lng": 116.79486211704126,
+        "postal": 77261
+    },
+    "010": {
+        "name": "LONG LASAN",
+        "lat": 2.733997970468711,
+        "lng": 116.82193187709547,
+        "postal": 77261
+    }
+}

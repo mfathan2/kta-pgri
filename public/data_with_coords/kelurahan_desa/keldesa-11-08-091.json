@@ -1,0 +1,70 @@
+{
+    "001": {
+        "name": "LAMPERMAI",
+        "lat": 5.530481754564119,
+        "lng": 95.36356331127699,
+        "postal": 23370
+    },
+    "002": {
+        "name": "MIRUK",
+        "lat": 5.538261781675489,
+        "lng": 95.35553121692399,
+        "postal": 23370
+    },
+    "003": {
+        "name": "GLA DEYAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "GLA MEUNASAH BARO",
+        "lat": 5.538343307400043,
+        "lng": 95.36814673480005,
+        "postal": 23370
+    },
+    "005": {
+        "name": "MEUNASAH INTAN",
+        "lat": 5.5442979873139135,
+        "lng": 95.36037890913146,
+        "postal": 23370
+    },
+    "006": {
+        "name": "MEUNASAH BAET",
+        "lat": 5.5463100829804395,
+        "lng": 95.36489026392164,
+        "postal": 23370
+    },
+    "007": {
+        "name": "MEUNASAH MANYANG",
+        "lat": 5.4982625556087426,
+        "lng": 95.25160055700003,
+        "postal": 23355
+    },
+    "008": {
+        "name": "LAMGAPANG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "RUMPET",
+        "lat": 5.5514097049545965,
+        "lng": 95.36893827300008,
+        "postal": 23370
+    },
+    "010": {
+        "name": "BAK TRIENG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "LUENG IE",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MEUNASAH PAPEUN",
+        "lat": 5.5650811753096505,
+        "lng": 95.35781863384709,
+        "postal": 23370
+    }
+}

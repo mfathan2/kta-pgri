@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "ABAIMAIDA",
+        "lat": -4.005959899784567,
+        "lng": 135.90614893800006,
+        "postal": 98871
+    },
+    "002": {
+        "name": "BOMOMANI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "GAPOYA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "DIYOUDIMI",
+        "lat": -3.9971949435062175,
+        "lng": 135.8561080621805,
+        "postal": 98871
+    },
+    "005": {
+        "name": "OBAIKAGOPA",
+        "lat": -4.001276722803229,
+        "lng": 135.90114361918035,
+        "postal": 98871
+    },
+    "006": {
+        "name": "MAGODE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DAWAIKUNU",
+        "lat": -3.9823530088234786,
+        "lng": 135.91268685494126,
+        "postal": 98871
+    }
+}

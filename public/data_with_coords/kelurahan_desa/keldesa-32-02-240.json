@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "PONDOK KASO TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PASIRDOTON",
+        "lat": -6.791311909107697,
+        "lng": 106.7464866916398,
+        "postal": 43358
+    },
+    "003": {
+        "name": "PONDOK KASO TONGGOH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BABAKAN PARI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TANGKIL",
+        "lat": -1.7440602667988359,
+        "lng": 101.34059797501688,
+        "postal": 37163
+    },
+    "006": {
+        "name": "JAYABAKTI",
+        "lat": -6.787742324884962,
+        "lng": 106.73832148943936,
+        "postal": 43358
+    },
+    "007": {
+        "name": "CIDAHU",
+        "lat": -6.75468708868975,
+        "lng": 106.72255864543718,
+        "postal": 43358
+    },
+    "008": {
+        "name": "GIRIJAYA",
+        "lat": -6.933311077063012,
+        "lng": 106.72766671077244,
+        "postal": 43362
+    }
+}

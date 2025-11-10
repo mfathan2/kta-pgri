@@ -1,0 +1,77 @@
+{
+    "011": {
+        "name": "PAYUNG SEKAKI",
+        "lat": -0.859732638062455,
+        "lng": 100.77466986101567
+    },
+    "012": {
+        "name": "TUAHMADANI",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BINAWIDYA",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "BUKIT RAYA",
+        "lat": 0.46764349080580453,
+        "lng": 101.47454009843892
+    },
+    "021": {
+        "name": "MARPOYAN DAMAI",
+        "lat": 0.49143326500005063,
+        "lng": 101.4322716162778
+    },
+    "022": {
+        "name": "TENAYAN RAYA",
+        "lat": 0.49061841787981747,
+        "lng": 101.57787034798966
+    },
+    "023": {
+        "name": "KULIM",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "LIMAPULUH",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "SAIL",
+        "lat": 0.5068496543809968,
+        "lng": 101.45668400623813
+    },
+    "050": {
+        "name": "PEKANBARU KOTA",
+        "lat": 0.5141795332500522,
+        "lng": 101.44993686855007
+    },
+    "060": {
+        "name": "SUKAJADI",
+        "lat": 0.5154178924800477,
+        "lng": 101.44491457704007
+    },
+    "070": {
+        "name": "SENAPELAN",
+        "lat": 0.5308962000435268,
+        "lng": 101.43946674678264
+    },
+    "080": {
+        "name": "RUMBAI",
+        "lat": 0.6186167215763175,
+        "lng": 101.41165328262151
+    },
+    "082": {
+        "name": "RUMBAI BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "083": {
+        "name": "RUMBAI TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

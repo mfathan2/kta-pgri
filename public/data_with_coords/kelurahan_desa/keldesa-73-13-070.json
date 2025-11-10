@@ -1,0 +1,103 @@
+{
+    "001": {
+        "name": "TUA",
+        "lat": -8.411582238220378,
+        "lng": 115.18407045736022,
+        "postal": 82181
+    },
+    "002": {
+        "name": "TELLU LIMPOE",
+        "lat": -5.282107273838133,
+        "lng": 120.2416689003394,
+        "postal": 92681
+    },
+    "003": {
+        "name": "TOSORA",
+        "lat": -4.11834977708329,
+        "lng": 120.13201809299993,
+        "postal": 90991
+    },
+    "004": {
+        "name": "TAJO",
+        "lat": -4.111459335214971,
+        "lng": 120.15858015989092,
+        "postal": 90991
+    },
+    "005": {
+        "name": "CINNONG TABI",
+        "lat": -4.064663344799039,
+        "lng": 120.13936384809594,
+        "postal": 90991
+    },
+    "006": {
+        "name": "WATAN RUMPIA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TENGNGA",
+        "lat": -4.058828089394911,
+        "lng": 120.18146144282353,
+        "postal": 90991
+    },
+    "008": {
+        "name": "BOTTO TANRE",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "RUMPIA",
+        "lat": -4.023122942647012,
+        "lng": 120.1901956486707,
+        "postal": 90991
+    },
+    "010": {
+        "name": "LIMPO MAJANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PARIA",
+        "lat": 0.4599633438105744,
+        "lng": 121.10904571372643,
+        "postal": 94483
+    },
+    "012": {
+        "name": "URAIANG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MACANANG",
+        "lat": -4.535252583740286,
+        "lng": 120.31071356038674,
+        "postal": 92733
+    },
+    "014": {
+        "name": "LAERUNG",
+        "lat": -3.9838193502457155,
+        "lng": 120.17319955044917,
+        "postal": 90991
+    },
+    "015": {
+        "name": "L I U",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "BOTTO BENTENG",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "BOTTO PENNO",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "LAMIKU",
+        "lat": -4.00671849898408,
+        "lng": 120.2446195879715,
+        "postal": 90991
+    }
+}

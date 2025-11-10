@@ -1,0 +1,45 @@
+{
+    "001": {
+        "name": "WATUMBELAR",
+        "lat": -9.804281923614885,
+        "lng": 119.74282102621221,
+        "postal": 87151
+    },
+    "002": {
+        "name": "UMAMANU",
+        "lat": -9.835751137929405,
+        "lng": 119.72955962219912,
+        "postal": 87151
+    },
+    "003": {
+        "name": "KANGELI",
+        "lat": -9.705216541653297,
+        "lng": 119.79614924347523,
+        "postal": 87151
+    },
+    "004": {
+        "name": "LAI HAWU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MONDU LAMBI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BIDI PRAING",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DESA PERSIAPAN KAMBUMORU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "DESA PERSIAPAN LATA LANYIR",
+        "lat": null,
+        "lng": null
+    }
+}

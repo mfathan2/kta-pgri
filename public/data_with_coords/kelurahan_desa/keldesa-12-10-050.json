@@ -1,0 +1,106 @@
+{
+    "001": {
+        "name": "PEGAGAN JULU V",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PEGAGAN JULU IV",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PEGAGAN JULU II",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PEGAGAN JULU I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PEGAGAN JULU III",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PEGAGAN JULU VI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PEGAGAN JULU VII",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PEGAGAN JULU VIII",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PEGAGAN JULU IX",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PEGAGAN JULU X",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TANJUNG BERINGIN",
+        "lat": 3.065279819935946,
+        "lng": 98.37001184606422,
+        "postal": 22161
+    },
+    "012": {
+        "name": "DOLOK TOLONG",
+        "lat": 2.8062405,
+        "lng": 98.4773665,
+        "postal": 22284
+    },
+    "013": {
+        "name": "KUTA GUGUNG",
+        "lat": 2.703016198100048,
+        "lng": 98.44433193215464,
+        "postal": 22284
+    },
+    "014": {
+        "name": "PARGAMBIRAN",
+        "lat": 2.7204519039927235,
+        "lng": 98.47237831525645,
+        "postal": 22284
+    },
+    "015": {
+        "name": "PERJUANGAN",
+        "lat": 2.7430254515930756,
+        "lng": 98.48680335643033,
+        "postal": 22284
+    },
+    "016": {
+        "name": "SILEUH-LEUH PARSAORAN",
+        "lat": 2.7041738869048073,
+        "lng": 98.51043882826991,
+        "postal": 22284
+    },
+    "017": {
+        "name": "PANGGURUAN",
+        "lat": 2.696487503470135,
+        "lng": 98.44817695248292,
+        "postal": 22284
+    },
+    "018": {
+        "name": "TANJUNG BERINGIN I",
+        "lat": 2.774674073583379,
+        "lng": 98.49854464612504,
+        "postal": 22284
+    },
+    "019": {
+        "name": "BARISAN NAULI",
+        "lat": 2.755135344714335,
+        "lng": 98.49497738473474,
+        "postal": 22284
+    }
+}

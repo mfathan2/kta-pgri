@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "TARUANG-TARUANG",
+        "lat": -0.7925895186153361,
+        "lng": 100.75897960171798,
+        "postal": 27388
+    },
+    "002": {
+        "name": "PADANG MANTINGGI",
+        "lat": 0.5685495579601273,
+        "lng": 100.00590657972461,
+        "postal": 26355
+    },
+    "003": {
+        "name": "NAGARI TARUANG TARUANG SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NAGARI TARUANG TARUANG UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NAGARI PADANG MANTINGGI UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

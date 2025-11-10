@@ -1,0 +1,167 @@
+{
+    "001": {
+        "name": "LAMPUJA",
+        "lat": 5.557446918724185,
+        "lng": 95.38400856629318,
+        "postal": 23374
+    },
+    "002": {
+        "name": "LAM UJONG",
+        "lat": 5.562593947596203,
+        "lng": 95.38858373641676,
+        "postal": 23374
+    },
+    "003": {
+        "name": "LAM GAWEE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LAM ASAN",
+        "lat": 5.535002743782658,
+        "lng": 95.39207136014494,
+        "postal": 23372
+    },
+    "005": {
+        "name": "LAM REH",
+        "lat": 5.570186676747912,
+        "lng": 95.39795734191459,
+        "postal": 23374
+    },
+    "006": {
+        "name": "SIEM",
+        "lat": 5.575268901694921,
+        "lng": 95.40379177603346,
+        "postal": 23374
+    },
+    "007": {
+        "name": "KRUENG KALEE",
+        "lat": 3.1781717259348246,
+        "lng": 97.30543861073919,
+        "postal": 23755
+    },
+    "008": {
+        "name": "LAMBARO SUKON",
+        "lat": 5.585698676704974,
+        "lng": 95.40385106909434,
+        "postal": 23374
+    },
+    "009": {
+        "name": "LAMBIHEU LAMBARO ANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LAMBIHEU SIEM",
+        "lat": 5.5718014445806965,
+        "lng": 95.39908130677425,
+        "postal": 23374
+    },
+    "011": {
+        "name": "LAM KLAT",
+        "lat": 5.571205778250051,
+        "lng": 95.39197483621156,
+        "postal": 23374
+    },
+    "012": {
+        "name": "LAMKEUNEUNG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "LAMPUUK",
+        "lat": 5.565284741303419,
+        "lng": 95.38717864861806,
+        "postal": 23374
+    },
+    "014": {
+        "name": "LAMTIMPEUNG",
+        "lat": 5.561739502688221,
+        "lng": 95.38365104232798,
+        "postal": 23374
+    },
+    "015": {
+        "name": "LIMPOK",
+        "lat": 5.562599609584387,
+        "lng": 95.37174862982535,
+        "postal": 23374
+    },
+    "016": {
+        "name": "BARABUNG",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "TUNGKOB",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "LAM DURO",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "LAMBITRA",
+        "lat": 5.577521745397951,
+        "lng": 95.38683534135606,
+        "postal": 23374
+    },
+    "020": {
+        "name": "LIEUE",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "LAMBADA PEUKAN",
+        "lat": 5.585990408838864,
+        "lng": 95.39660659754281,
+        "postal": 23374
+    },
+    "022": {
+        "name": "BLANG",
+        "lat": 5.307617842267845,
+        "lng": 95.9113087881797,
+        "postal": 24163
+    },
+    "023": {
+        "name": "COT",
+        "lat": 5.487515949591219,
+        "lng": 95.88264931489788,
+        "postal": 24153
+    },
+    "024": {
+        "name": "ANGAN",
+        "lat": 5.602806354249431,
+        "lng": 95.41684163061107,
+        "postal": 23374
+    },
+    "026": {
+        "name": "MIRUEK TAMAN",
+        "lat": 5.593835140000048,
+        "lng": 95.39557553148269,
+        "postal": 23374
+    },
+    "027": {
+        "name": "LAMPEUDAYA",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "SULEUE",
+        "lat": 5.5875200239609875,
+        "lng": 95.38564688932814,
+        "postal": 23374
+    },
+    "029": {
+        "name": "TANJONG DEAH",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "TANJUNG SELAMAT",
+        "lat": 3.8467549454263805,
+        "lng": 98.33305664265839,
+        "postal": 20850
+    }
+}

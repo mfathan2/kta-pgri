@@ -1,0 +1,91 @@
+{
+    "001": {
+        "name": "TUMOKANG BARU",
+        "lat": 0.5837829575470681,
+        "lng": 123.83445823595243,
+        "postal": 95734
+    },
+    "002": {
+        "name": "MOPUGAD UTARA",
+        "lat": 0.6407810842333695,
+        "lng": 123.82781682741114,
+        "postal": 95734
+    },
+    "003": {
+        "name": "MOPUGAD SELATAN",
+        "lat": 0.5434261406735164,
+        "lng": 123.9572791468878,
+        "postal": 95734
+    },
+    "004": {
+        "name": "MOPUYA UTARA",
+        "lat": 0.6072621192021754,
+        "lng": 123.97839774485821,
+        "postal": 95734
+    },
+    "005": {
+        "name": "MOPUYA SELATAN",
+        "lat": 0.5660391042308194,
+        "lng": 123.99442115915392,
+        "postal": 95734
+    },
+    "006": {
+        "name": "DONDOMON",
+        "lat": 0.5432835874213952,
+        "lng": 123.98178483775285,
+        "postal": 95734
+    },
+    "014": {
+        "name": "MOPUGAD SELATAN I",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "MOPUGAD UTARA II",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "MOPUGAD UTARA I",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "TUMOKANG TIMUR",
+        "lat": 0.6313388231737661,
+        "lng": 123.81749097969234,
+        "postal": 95734
+    },
+    "018": {
+        "name": "MOPUYA UTARA I",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "MOPUYA UTARA II",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "MOPUYA SELATAN I",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "MOPUYA SELATAN II",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DONDOMON UTARA",
+        "lat": 0.5489768801333791,
+        "lng": 123.98576683290003,
+        "postal": 95734
+    },
+    "023": {
+        "name": "DONDOMON SELATAN",
+        "lat": 0.5377437475577398,
+        "lng": 123.99333776826931,
+        "postal": 95734
+    }
+}

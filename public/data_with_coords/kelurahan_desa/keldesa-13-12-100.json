@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "SASAK",
+        "lat": 0.027662925653499176,
+        "lng": 99.70872389577981,
+        "postal": 26367
+    },
+    "002": {
+        "name": "PADANG HARAPAN",
+        "lat": 2.863124317250047,
+        "lng": 97.64778181745595,
+        "postal": 23774
+    },
+    "003": {
+        "name": "RANAH PASISIE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MALIGI",
+        "lat": null,
+        "lng": null
+    }
+}

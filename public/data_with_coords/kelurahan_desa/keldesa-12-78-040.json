@@ -1,0 +1,184 @@
+{
+    "001": {
+        "name": "MIGA",
+        "lat": 1.2531884719114383,
+        "lng": 97.64011396840515,
+        "postal": 22810
+    },
+    "002": {
+        "name": "SIHAREO II",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ILIR",
+        "lat": 1.2821381993991512,
+        "lng": 97.62434678175796,
+        "postal": 22810
+    },
+    "004": {
+        "name": "SIFALAETE TABALOHO",
+        "lat": 1.2669356133949201,
+        "lng": 97.63539885515392,
+        "postal": 22810
+    },
+    "005": {
+        "name": "DAHANA",
+        "lat": 0.9592656835078618,
+        "lng": 97.94040231894853,
+        "postal": 22876
+    },
+    "006": {
+        "name": "SISOBAHILI TABALOHO",
+        "lat": 1.2747892121613382,
+        "lng": 97.62497141832266,
+        "postal": 22810
+    },
+    "007": {
+        "name": "DAHADANO GAWU GAWU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LASARA BAHILI",
+        "lat": 1.084866607758668,
+        "lng": 97.42191168634488,
+        "postal": 22862
+    },
+    "009": {
+        "name": "MUDIK",
+        "lat": 1.2823863852080444,
+        "lng": 97.613863486304,
+        "postal": 22810
+    },
+    "010": {
+        "name": "BOYO",
+        "lat": 1.2835759609294568,
+        "lng": 97.61078174715301,
+        "postal": 22810
+    },
+    "011": {
+        "name": "HILINA A",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "LELEWONU NIKOOTANO",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SIMANDRAOLO",
+        "lat": 0.8194541144727767,
+        "lng": 97.62068296167277,
+        "postal": 22864
+    },
+    "014": {
+        "name": "MADOLAOLI",
+        "lat": 1.2548424,
+        "lng": 97.5753969,
+        "postal": 22810
+    },
+    "015": {
+        "name": "SISARAHILI SISAMBALAHE",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "ONOWAEMBO",
+        "lat": 0.9905377852625449,
+        "lng": 97.48790874366254,
+        "postal": 22864
+    },
+    "017": {
+        "name": "FADORO LASARA",
+        "lat": 1.2982622923500458,
+        "lng": 97.59521553295005,
+        "postal": 22810
+    },
+    "018": {
+        "name": "TUHEMBERUA ULU",
+        "lat": 1.2955634142593035,
+        "lng": 97.6023887087408,
+        "postal": 22810
+    },
+    "019": {
+        "name": "ONOZITOLI SIFOROASI",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "PASAR GUNUNG SITOLI",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "SAOMBO",
+        "lat": 1.295391145051516,
+        "lng": 97.60838269633825,
+        "postal": 22810
+    },
+    "022": {
+        "name": "IRAONOGEBA",
+        "lat": 1.001571793721357,
+        "lng": 97.46805124585255,
+        "postal": 22812
+    },
+    "023": {
+        "name": "OMBOLATA ULU",
+        "lat": 1.3112756128173533,
+        "lng": 97.6067455227597,
+        "postal": 22810
+    },
+    "024": {
+        "name": "MOAWO",
+        "lat": 1.3972387925600458,
+        "lng": 97.20509978680003,
+        "postal": 22853
+    },
+    "025": {
+        "name": "SAEWE",
+        "lat": 1.3141637096000522,
+        "lng": 97.60058969894007,
+        "postal": 22810
+    },
+    "026": {
+        "name": "SIFALAETE ULU",
+        "lat": 1.3128583516400465,
+        "lng": 97.59353480130001,
+        "postal": 22810
+    },
+    "027": {
+        "name": "HILIMBARUZO",
+        "lat": 0.8298346046274988,
+        "lng": 97.771833362353,
+        "postal": 22873
+    },
+    "028": {
+        "name": "HILI HAO",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "SISARAHILI GAMO",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "BAWADESOLO",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "ONOZITOLI OLORA",
+        "lat": 1.3472454328154335,
+        "lng": 97.56539074503083,
+        "postal": 22810
+    },
+    "032": {
+        "name": "MADULA",
+        "lat": 1.2455037886667162,
+        "lng": 97.6258176026667,
+        "postal": 22810
+    }
+}

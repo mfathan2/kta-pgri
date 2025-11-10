@@ -1,0 +1,254 @@
+{
+    "001": {
+        "name": "SEUNEUBOK SIMPANG",
+        "lat": 4.920256283740163,
+        "lng": 97.67915549670063,
+        "postal": 24455
+    },
+    "002": {
+        "name": "ALUR LHOK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "ALUR MERBO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MEUNASAH KEUTAPANG",
+        "lat": 4.936752055602091,
+        "lng": 97.70065470054769,
+        "postal": 24455
+    },
+    "005": {
+        "name": "ALUE DALAM",
+        "lat": 4.949766532750054,
+        "lng": 97.71095143458074,
+        "postal": 24455
+    },
+    "006": {
+        "name": "DAMA POLO II",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "ALUR LUDIN II",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "JUNGKA GAJAH",
+        "lat": 4.962397914551774,
+        "lng": 97.70985133204029,
+        "postal": 24455
+    },
+    "009": {
+        "name": "BUKET RUMIA",
+        "lat": 4.957415449193594,
+        "lng": 97.70238203492747,
+        "postal": 24455
+    },
+    "010": {
+        "name": "BUKET RAYA",
+        "lat": 4.957875221705179,
+        "lng": 97.69111064362181,
+        "postal": 24455
+    },
+    "011": {
+        "name": "GASEH SAYANG",
+        "lat": 4.961254560855815,
+        "lng": 97.68337859300968,
+        "postal": 24455
+    },
+    "012": {
+        "name": "SEUNEUBOK BULOH",
+        "lat": 4.976789671048829,
+        "lng": 97.67939329684152,
+        "postal": 24455
+    },
+    "013": {
+        "name": "KAPAI BARO",
+        "lat": 4.9793296218643945,
+        "lng": 97.68824698493424,
+        "postal": 24455
+    },
+    "014": {
+        "name": "KEMUNING I",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SEUNEUBOK TUHA I",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "ALUE GADENG",
+        "lat": 4.970919632906647,
+        "lng": 97.69688534923637,
+        "postal": 24455
+    },
+    "017": {
+        "name": "TRIENG GADENG",
+        "lat": 4.968032417550896,
+        "lng": 97.70407749433903,
+        "postal": 24455
+    },
+    "018": {
+        "name": "BUKET KULAM",
+        "lat": 4.97702022068392,
+        "lng": 97.71276794487746,
+        "postal": 24455
+    },
+    "019": {
+        "name": "SEUNEUBOK TEUNGOH",
+        "lat": 4.967835345729463,
+        "lng": 97.71390350575301,
+        "postal": 24455
+    },
+    "020": {
+        "name": "DAMA PULO I",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "GAMPONG BEUNOT",
+        "lat": 4.976490491478862,
+        "lng": 97.73599256040256,
+        "postal": 24455
+    },
+    "022": {
+        "name": "TEUPIN DRUM",
+        "lat": 4.982703822194384,
+        "lng": 97.73946865983812,
+        "postal": 24455
+    },
+    "023": {
+        "name": "KUALA IDI CUT",
+        "lat": 4.9911923434118135,
+        "lng": 97.73915886925008,
+        "postal": 24455
+    },
+    "024": {
+        "name": "GAMPONG BARO",
+        "lat": 2.926276828809764,
+        "lng": 97.49332683634422,
+        "postal": 23773
+    },
+    "025": {
+        "name": "ALUR LUDIN I",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "LHOK GEULUMPANG",
+        "lat": 4.983920711321294,
+        "lng": 97.70622425752858,
+        "postal": 24455
+    },
+    "027": {
+        "name": "BLANG BUKET",
+        "lat": 4.978641979672053,
+        "lng": 97.70616669135205,
+        "postal": 24455
+    },
+    "028": {
+        "name": "SEUNEUBOK TUHA II",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "KEMUNING II",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "BUKET TUALANG",
+        "lat": 4.98685662083916,
+        "lng": 97.68404941124301,
+        "postal": 24455
+    },
+    "031": {
+        "name": "BAGOK PANAH IV",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "BAGOK PANAH III",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "KEMUNING  V",
+        "lat": null,
+        "lng": null
+    },
+    "034": {
+        "name": "KEMUNING III",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "KEMUNING IV",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "GRONG-GRONG",
+        "lat": 4.992159696262342,
+        "lng": 97.71154821252469,
+        "postal": 24455
+    },
+    "037": {
+        "name": "GAMPONG KEUDE",
+        "lat": 4.9848829743084595,
+        "lng": 97.71940410753274,
+        "postal": 24455
+    },
+    "038": {
+        "name": "PEUKAN IDI CUT",
+        "lat": 4.987282380813385,
+        "lng": 97.72092883184004,
+        "postal": 24455
+    },
+    "039": {
+        "name": "SEUNEUBOK BAROH",
+        "lat": 4.989554927889165,
+        "lng": 97.72788813343949,
+        "postal": 24455
+    },
+    "040": {
+        "name": "MEUNASAH BLANG",
+        "lat": 4.999977962824949,
+        "lng": 97.72425240424133,
+        "postal": 24455
+    },
+    "041": {
+        "name": "SEUNEUBOK ACEH",
+        "lat": 4.9941266714802275,
+        "lng": 97.7176668236565,
+        "postal": 24455
+    },
+    "042": {
+        "name": "MATANG GEUTOU",
+        "lat": null,
+        "lng": null
+    },
+    "043": {
+        "name": "MATANG PINEUNG",
+        "lat": 5.00286587384039,
+        "lng": 97.70832553473957,
+        "postal": 24455
+    },
+    "044": {
+        "name": "BAGOK PANAH I",
+        "lat": null,
+        "lng": null
+    },
+    "045": {
+        "name": "BAGOK PANAH II",
+        "lat": null,
+        "lng": null
+    }
+}

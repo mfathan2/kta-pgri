@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Status Verifikasi - PGRI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        },
+                        secondary: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.3s ease-out',
+                        'pulse-slow': 'pulse 3s infinite',
+                        'spin-slow': 'spin 8s linear infinite',
+                        'bounce-slow': 'bounce 2s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(10px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="h-full bg-gradient-to-br from-blue-50 via-white to-indigo-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 transition-colors duration-300">
+    <!-- Header -->
+    <header class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md shadow-sm border-b border-gray-200/50 dark:border-gray-700/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <img src="https://placehold.co/40x40/3b82f6/ffffff?text=PGRI" alt="Logo PGRI" class="h-10 w-10 rounded-lg">
+                    <h1 class="ml-3 text-xl font-bold text-gray-900 dark:text-white">Portal Keanggotaan PGRI</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="darkModeToggle" class="p-2 rounded-lg text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                    <div class="relative">
+                        <button class="flex items-center text-sm rounded-full focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500" id="userMenuButton">
+                            <img class="h-8 w-8 rounded-full" src="https://placehold.co/40x40/64748b/ffffff?text=U" alt="User Avatar">
+                            <span class="ml-2 text-gray-700 dark:text-gray-300 font-medium">User</span>
+                            <i class="fas fa-chevron-down ml-1 text-gray-500 dark:text-gray-400 text-xs"></i>
+                        </button>
+                        <div id="userMenu" class="hidden origin-top-right absolute right-0 mt-2 w-48 rounded-md shadow-lg bg-white dark:bg-gray-800 ring-1 ring-black ring-opacity-5 divide-y divide-gray-100 dark:divide-gray-700 z-10">
+                            <div class="py-1">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Profil</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Pengaturan</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">Keluar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex items-center justify-center p-4">
+        <div class="w-full max-w-4xl">
+            <!-- Verification Status Card -->
+            <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl overflow-hidden animate-fade-in">
+                <div class="bg-gradient-to-r from-blue-500 to-indigo-600 p-6 text-white">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h2 class="text-2xl font-bold mb-2">Verifikasi Sedang Diproses</h2>
+                            <p class="opacity-90">Data Anda sedang dalam proses verifikasi</p>
+                        </div>
+                        <div class="animate-spin-slow">
+                            <i class="fas fa-sync-alt text-4xl opacity-80"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8">
+                    <!-- Status Icon -->
+                    <div class="flex items-center justify-center mb-8">
+                        <div class="relative">
+                            <div class="bg-blue-100 dark:bg-blue-900/30 rounded-full p-8 animate-pulse-slow">
+                                <i class="fas fa-hourglass-half text-5xl text-blue-600 dark:text-blue-400"></i>
+                            </div>
+                            <div class="absolute -bottom-2 -right-2 bg-amber-500 rounded-full p-2 animate-bounce-slow">
+                                <i class="fas fa-clock text-white text-sm"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mb-8">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Terima Kasih Telah Mengajukan Keanggotaan</h3>
+                        <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+                            Data keanggotaan Anda telah diterima dan sedang dalam proses verifikasi oleh tim PGRI.
+                            Proses ini biasanya memakan waktu 3-5 hari kerja. Anda akan menerima notifikasi melalui email
+                            dan SMS setelah proses verifikasi selesai.
+                        </p>
+                    </div>
+
+                    <!-- Submission Details -->
+                    <div class="bg-gray-50 dark:bg-gray-700/50 rounded-lg p-6 mb-8">
+                        <h4 class="font-medium text-gray-900 dark:text-white mb-4 flex items-center">
+                            <i class="fas fa-info-circle mr-2 text-blue-600 dark:text-blue-400"></i>
+                            Detail Pengajuan
+                        </h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Nomor Pengajuan</p>
+                                <p class="font-medium text-gray-900 dark:text-white">PGRI-2023-0715-1234</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Tanggal Pengajuan</p>
+                                <p class="font-medium text-gray-900 dark:text-white">15 Juli 2023, 14:30 WIB</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Status Saat Ini</p>
+                                <p class="font-medium text-blue-600 dark:text-blue-400">Sedang Diverifikasi</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Estimasi Selesai</p>
+                                <p class="font-medium text-gray-900 dark:text-white">20 Juli 2023</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Verification Steps -->
+                    <div class="mb-8">
+                        <h4 class="font-medium text-gray-900 dark:text-white mb-4 text-center">Tahapan Verifikasi</h4>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col items-center">
+                                <div class="flex items-center justify-center w-10 h-10 bg-green-500 rounded-full text-white">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <span class="text-xs mt-2 text-gray-600 dark:text-gray-400">Data Diterima</span>
+                            </div>
+                            <div class="flex-1 h-1 bg-green-500 mx-2"></div>
+                            <div class="flex flex-col items-center">
+                                <div class="flex items-center justify-center w-10 h-10 bg-blue-500 rounded-full text-white animate-pulse">
+                                    <i class="fas fa-sync-alt fa-spin"></i>
+                                </div>
+                                <span class="text-xs mt-2 text-gray-600 dark:text-gray-400">Verifikasi</span>
+                            </div>
+                            <div class="flex-1 h-1 bg-gray-300 dark:bg-gray-600 mx-2"></div>
+                            <div class="flex flex-col items-center">
+                                <div class="flex items-center justify-center w-10 h-10 bg-gray-300 dark:bg-gray-600 rounded-full text-white">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <span class="text-xs mt-2 text-gray-600 dark:text-gray-400">Disetujui</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row justify-center space-y-3 sm:space-y-0 sm:space-x-4">
+                        <button class="px-6 py-2 border border-gray-300 dark:border-gray-600 rounded-lg text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 transition-colors">
+                            <i class="fas fa-download mr-2"></i>
+                            Unduh Bukti Pengajuan
+                        </button>
+                        <button class="px-6 py-2 bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white rounded-lg shadow hover:shadow-lg transition-all">
+                            <i class="fas fa-eye mr-2"></i>
+                            Lihat Detail Data
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Help Section -->
+            <div class="mt-8 bg-white dark:bg-gray-800 rounded-xl shadow-md p-6">
+                <div class="text-center">
+                    <h4 class="font-medium text-gray-900 dark:text-white mb-3">Pertanyaan Umum</h4>
+                    <div class="space-y-3 max-w-2xl mx-auto">
+                        <details class="text-left">
+                            <summary class="cursor-pointer font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400">
+                                Berapa lama proses verifikasi?
+                            </summary>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-400 pl-4">
+                                Proses verifikasi biasanya memakan waktu 3-5 hari kerja, tergantung pada kelengkapan data yang Anda berikan.
+                            </p>
+                        </details>
+                        <details class="text-left">
+                            <summary class="cursor-pointer font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400">
+                                Bagaimana cara mengecek status verifikasi?
+                            </summary>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-400 pl-4">
+                                Anda dapat mengecek status verifikasi melalui halaman ini atau melalui notifikasi yang dikirim ke email dan nomor HP Anda.
+                            </p>
+                        </details>
+                        <details class="text-left">
+                            <summary class="cursor-pointer font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400">
+                                Apa yang harus dilakukan jika data ditolak?
+                            </summary>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-400 pl-4">
+                                Jika data ditolak, Anda akan menerima informasi mengenai alasan penolakan dan dapat memperbaiki data Anda.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md border-t border-gray-200/50 dark:border-gray-700/50 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex justify-between items-center">
+                <p class="text-sm text-gray-500 dark:text-gray-400">© 2023 Persatuan Guru Indonesia (PGRI). All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode toggle
+        document.getElementById('darkModeToggle').addEventListener('click', function() {
+            document.documentElement.classList.toggle('dark');
+            localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
+        });
+
+        // Check for saved dark mode preference
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.documentElement.classList.add('dark');
+        }
+
+        // User menu toggle
+        document.getElementById('userMenuButton').addEventListener('click', function() {
+            document.getElementById('userMenu').classList.toggle('hidden');
+        });
+
+        // Close user menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const userMenu = document.getElementById('userMenu');
+            const userMenuButton = document.getElementById('userMenuButton');
+
+            if (!userMenuButton.contains(event.target) && !userMenu.contains(event.target)) {
+                userMenu.classList.add('hidden');
+            }
+        });
+
+        // Simulate real-time status update (for demo purposes)
+        setTimeout(() => {
+            const statusText = document.querySelector('.text-blue-600.dark\\:text-blue-400');
+            if (statusText) {
+                statusText.textContent = 'Verifikasi 50% Selesai';
+                statusText.classList.add('animate-pulse');
+            }
+        }, 5000);
+    </script>
+</body>
+</html>

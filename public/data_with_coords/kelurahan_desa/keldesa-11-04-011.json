@@ -1,0 +1,153 @@
+{
+    "001": {
+        "name": "PENGUHAPAN",
+        "lat": 3.2819781248065008,
+        "lng": 97.88948426161298,
+        "postal": 24675
+    },
+    "002": {
+        "name": "SALIM PIPIT",
+        "lat": 3.28602069011116,
+        "lng": 97.90999684187047,
+        "postal": 24675
+    },
+    "003": {
+        "name": "LAWE SUMUR",
+        "lat": 3.3259692870000457,
+        "lng": 97.89602794018754,
+        "postal": 24675
+    },
+    "004": {
+        "name": "UNING SIGUGUR",
+        "lat": 3.3333240425937953,
+        "lng": 97.89390426040633,
+        "postal": 24675
+    },
+    "005": {
+        "name": "KUTA LANG LANG",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LUMBAN SITIO TIO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MERANTI",
+        "lat": 3.3542073814687985,
+        "lng": 97.88246280040632,
+        "postal": 24675
+    },
+    "008": {
+        "name": "PERDAMEAN",
+        "lat": 3.5569554313919425,
+        "lng": 98.8441967086622,
+        "postal": 20362
+    },
+    "009": {
+        "name": "MUTIARA DAMAI",
+        "lat": 3.3495597011296785,
+        "lng": 97.87040038794447,
+        "postal": 24675
+    },
+    "010": {
+        "name": "LUMBAN TUA",
+        "lat": 3.3465740240351383,
+        "lng": 97.86374022508778,
+        "postal": 24675
+    },
+    "011": {
+        "name": "DOLOK NAULI",
+        "lat": 3.353234661131625,
+        "lng": 97.86555063331586,
+        "postal": 24675
+    },
+    "012": {
+        "name": "TUHI JONGKAT",
+        "lat": 3.3606700758519024,
+        "lng": 97.86622291566671,
+        "postal": 24675
+    },
+    "013": {
+        "name": "TITI MAS",
+        "lat": 3.364249122594641,
+        "lng": 97.86119096229736,
+        "postal": 24675
+    },
+    "017": {
+        "name": "LAWE MALUN",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "ALUR BANING",
+        "lat": 3.2934371951304797,
+        "lng": 97.88302818208705,
+        "postal": 24675
+    },
+    "019": {
+        "name": "SIGAI INDAH",
+        "lat": 3.3080534885690125,
+        "lng": 97.90044622356902,
+        "postal": 24675
+    },
+    "020": {
+        "name": "SUMUR ALAS",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "TUAH MESADE",
+        "lat": 3.3285911531250463,
+        "lng": 97.88735901240008,
+        "postal": 24675
+    },
+    "022": {
+        "name": "LINGGA ALAS",
+        "lat": 3.3354888813158374,
+        "lng": 97.88781241519308,
+        "postal": 24675
+    },
+    "023": {
+        "name": "RAMBUNG TUBUNG",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "SPERINDING",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "TANAH SUBUR",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "PINGGAN MBLANG",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "UKIR DELENG",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "ALAS MESIKHAT",
+        "lat": 3.3603554450923516,
+        "lng": 97.87724984453851,
+        "postal": 24675
+    },
+    "029": {
+        "name": "TITI HARAPAN",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "ALUR BARU",
+        "lat": null,
+        "lng": null
+    }
+}

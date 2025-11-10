@@ -1,0 +1,282 @@
+{
+    "001": {
+        "name": "BARIEH",
+        "lat": 5.2510511813069245,
+        "lng": 95.87881691552917,
+        "postal": 24164
+    },
+    "002": {
+        "name": "KANDANG",
+        "lat": 5.509998438986534,
+        "lng": 95.31543178987162,
+        "postal": 23352
+    },
+    "003": {
+        "name": "PALOH JEUREULA",
+        "lat": 5.241613874510685,
+        "lng": 95.90936413368088,
+        "postal": 24164
+    },
+    "004": {
+        "name": "COT CANTEK",
+        "lat": 5.2239182807188005,
+        "lng": 95.93158212778131,
+        "postal": 24164
+    },
+    "005": {
+        "name": "LHOK PANAH",
+        "lat": 5.2106343912759145,
+        "lng": 95.93104627968977,
+        "postal": 24164
+    },
+    "006": {
+        "name": "BLANG COT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BLANG KUMOT TUNONG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MURONG COT",
+        "lat": 5.230168944333384,
+        "lng": 95.94098307505132,
+        "postal": 24164
+    },
+    "009": {
+        "name": "MURONG LHOK",
+        "lat": 5.227779049129079,
+        "lng": 95.93739330232263,
+        "postal": 24164
+    },
+    "010": {
+        "name": "GAMPONG COT",
+        "lat": 4.213548108707596,
+        "lng": 96.03256187742458,
+        "postal": 23650
+    },
+    "011": {
+        "name": "RIWEUK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MANCANG",
+        "lat": 5.385659244798661,
+        "lng": 95.93132128158341,
+        "postal": 24151
+    },
+    "013": {
+        "name": "KP PISANG BUCUE",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "LINGKOK",
+        "lat": 5.24752825143483,
+        "lng": 95.93916139257976,
+        "postal": 24164
+    },
+    "015": {
+        "name": "CUMBOK LIE",
+        "lat": 5.236416812090957,
+        "lng": 95.9407429681819,
+        "postal": 24164
+    },
+    "016": {
+        "name": "BLANG KUMOT BAROH",
+        "lat": 5.225211890962311,
+        "lng": 95.95064840401889,
+        "postal": 24164
+    },
+    "017": {
+        "name": "LAM UJONG",
+        "lat": 5.562593947596203,
+        "lng": 95.38858373641676,
+        "postal": 23374
+    },
+    "018": {
+        "name": "CUMBOK NIWA",
+        "lat": 5.243288268446858,
+        "lng": 95.94402830974474,
+        "postal": 24164
+    },
+    "019": {
+        "name": "DAYAH KP PISANG",
+        "lat": 5.263285995200051,
+        "lng": 96.02315521744008,
+        "postal": 24183
+    },
+    "020": {
+        "name": "LEUPUEM MESJID",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "JURONG PANTE",
+        "lat": 5.248413741500047,
+        "lng": 95.93242208560005,
+        "postal": 24164
+    },
+    "022": {
+        "name": "BEUTONG PERLAK",
+        "lat": 5.25317643220005,
+        "lng": 95.92404862892504,
+        "postal": 24164
+    },
+    "023": {
+        "name": "BUCUE",
+        "lat": 5.263311219349256,
+        "lng": 95.92481386790482,
+        "postal": 24164
+    },
+    "024": {
+        "name": "BALUE TANOH",
+        "lat": 5.270226230946476,
+        "lng": 95.90963702584828,
+        "postal": 24164
+    },
+    "025": {
+        "name": "COT SUKON",
+        "lat": 5.274469432843585,
+        "lng": 95.90572383031979,
+        "postal": 24164
+    },
+    "026": {
+        "name": "BALUE KULU",
+        "lat": 5.275197795618468,
+        "lng": 95.91743129878951,
+        "postal": 24164
+    },
+    "027": {
+        "name": "LHOK ME",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "BEUTONG POCUT",
+        "lat": 5.259324332000048,
+        "lng": 95.92936380218758,
+        "postal": 24164
+    },
+    "029": {
+        "name": "PASAR KOTA BAKTI",
+        "lat": 5.252541976600045,
+        "lng": 95.94119314610006,
+        "postal": 24164
+    },
+    "030": {
+        "name": "GAMPONG BARO",
+        "lat": 2.926276828809764,
+        "lng": 97.49332683634422,
+        "postal": 23773
+    },
+    "031": {
+        "name": "MNS BLANG",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "MNS BALE",
+        "lat": null,
+        "lng": null
+    },
+    "033": {
+        "name": "GAMPONG JUMPA",
+        "lat": 5.261242629823581,
+        "lng": 95.93591478652948,
+        "postal": 24164
+    },
+    "034": {
+        "name": "PANTE KRUENG",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "LAMEUE MNS RAYA",
+        "lat": 5.270467966671103,
+        "lng": 95.93154866844743,
+        "postal": 24164
+    },
+    "036": {
+        "name": "DAYAH TUHA",
+        "lat": 5.402393534894786,
+        "lng": 95.90611743208778,
+        "postal": 24152
+    },
+    "037": {
+        "name": "LAMEUE MNS BARO",
+        "lat": 5.276493488790526,
+        "lng": 95.93623850496198,
+        "postal": 24164
+    },
+    "038": {
+        "name": "PULO JUMPA",
+        "lat": null,
+        "lng": null
+    },
+    "039": {
+        "name": "PULO KEUREMBOK",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "PERLAK ASAN",
+        "lat": 5.2505734810952855,
+        "lng": 95.9550318473048,
+        "postal": 24164
+    },
+    "041": {
+        "name": "PERLAK BAROH",
+        "lat": 5.25673198722777,
+        "lng": 95.9606723533763,
+        "postal": 24164
+    },
+    "042": {
+        "name": "MALI LAMKUTA",
+        "lat": 5.261468667142905,
+        "lng": 95.95699006269395,
+        "postal": 24164
+    },
+    "043": {
+        "name": "MALI UKE",
+        "lat": 5.265170607250053,
+        "lng": 95.95472432880004,
+        "postal": 24164
+    },
+    "044": {
+        "name": "MALI GUYUI",
+        "lat": 5.262302436590958,
+        "lng": 95.94930337931827,
+        "postal": 24164
+    },
+    "045": {
+        "name": "TANG KUENG",
+        "lat": null,
+        "lng": null
+    },
+    "046": {
+        "name": "LAMEU MNS LEUNG",
+        "lat": null,
+        "lng": null
+    },
+    "047": {
+        "name": "LHOK EMPEH",
+        "lat": null,
+        "lng": null
+    },
+    "048": {
+        "name": "MALI MESJID",
+        "lat": 5.2650409963614955,
+        "lng": 95.95694628097593,
+        "postal": 24164
+    },
+    "049": {
+        "name": "MALI COT",
+        "lat": 5.270285609714332,
+        "lng": 95.96327013865313,
+        "postal": 24164
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "WEDOMARTANI",
+        "lat": -7.733395759495668,
+        "lng": 110.42678242608338,
+        "postal": 55584
+    },
+    "002": {
+        "name": "UMBULMARTANI",
+        "lat": -7.684263494468467,
+        "lng": 110.42989354785959,
+        "postal": 55584
+    },
+    "003": {
+        "name": "WIDODO MARTANI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BIMO MARTANI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SINDUMARTANI",
+        "lat": -7.694321292846759,
+        "lng": 110.47349794942585,
+        "postal": 55584
+    }
+}

@@ -1,0 +1,154 @@
+{
+    "001": {
+        "name": "BUKET TIGA",
+        "lat": 4.396210304797462,
+        "lng": 97.95894875268112,
+        "postal": 24452
+    },
+    "002": {
+        "name": "BENTENG",
+        "lat": 4.404301171000049,
+        "lng": 97.99001605525456,
+        "postal": 24452
+    },
+    "003": {
+        "name": "AFD.II BUKET",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "ALUE DRIEN",
+        "lat": 4.403880623466989,
+        "lng": 97.96616674514053,
+        "postal": 24452
+    },
+    "005": {
+        "name": "ALUE CANANG",
+        "lat": 4.393167804806672,
+        "lng": 97.9353736477045,
+        "postal": 24452
+    },
+    "006": {
+        "name": "JAMBUR LABU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "ALUE BULOH",
+        "lat": 4.430543901165835,
+        "lng": 97.94606616215003,
+        "postal": 24452
+    },
+    "008": {
+        "name": "PEUTOW",
+        "lat": 4.4449176939968496,
+        "lng": 97.91124913406415,
+        "postal": 24452
+    },
+    "009": {
+        "name": "KEMUNING HULU",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "ALUE TEH",
+        "lat": 4.4700063416509925,
+        "lng": 97.85762495115571,
+        "postal": 24452
+    },
+    "011": {
+        "name": "PAYA TAMPAH",
+        "lat": 4.5438675849592345,
+        "lng": 97.88045731123687,
+        "postal": 24452
+    },
+    "012": {
+        "name": "PAYA BILI II",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PAYA RAMBONG",
+        "lat": 4.521564924116328,
+        "lng": 97.90524888313377,
+        "postal": 24452
+    },
+    "014": {
+        "name": "ALUE GADENG SATU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "BIREM RAYEUK",
+        "lat": 4.542856282772609,
+        "lng": 97.92823945455596,
+        "postal": 24452
+    },
+    "016": {
+        "name": "KEUDE BIREM",
+        "lat": 4.534473741229684,
+        "lng": 97.9455029866075,
+        "postal": 24452
+    },
+    "017": {
+        "name": "ARAMIYAH",
+        "lat": 4.562691938752989,
+        "lng": 97.93070776045302,
+        "postal": 24452
+    },
+    "018": {
+        "name": "PAYA BILI I",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "MERBAU II",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "PAYA PEULAWI",
+        "lat": 4.573987967516757,
+        "lng": 97.94569127772388,
+        "postal": 24452
+    },
+    "021": {
+        "name": "BAYEUN",
+        "lat": 4.579977355993876,
+        "lng": 97.91411442785811,
+        "postal": 24452
+    },
+    "022": {
+        "name": "ALUE GADENG",
+        "lat": 4.970919632906647,
+        "lng": 97.69688534923637,
+        "postal": 24455
+    },
+    "023": {
+        "name": "PERK. ALUE GADENG DUA",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "BUKIT SEULEMAK",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "BLANG TUALANG",
+        "lat": 4.544266888164919,
+        "lng": 97.76543674476187,
+        "postal": 24452
+    },
+    "026": {
+        "name": "ALUE SENTANG",
+        "lat": 4.555402083645399,
+        "lng": 97.86059063998265,
+        "postal": 24452
+    },
+    "027": {
+        "name": "ALUE NYAMUK",
+        "lat": null,
+        "lng": null
+    }
+}

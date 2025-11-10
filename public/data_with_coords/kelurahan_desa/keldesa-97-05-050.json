@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "TARIA",
+        "lat": -2.3640512,
+        "lng": 138.0349433,
+        "postal": 98695
+    },
+    "002": {
+        "name": "MEGABILIS",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "HOMASAM",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "HIGISYAM",
+        "lat": -3.474495198370921,
+        "lng": 138.8214885932259,
+        "postal": 99075
+    }
+}

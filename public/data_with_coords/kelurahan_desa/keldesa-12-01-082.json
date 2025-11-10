@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "SISOBAWINO I",
+        "lat": 1.0101754681852315,
+        "lng": 97.65467536351856,
+        "postal": 22871
+    },
+    "002": {
+        "name": "LEWUOMBANUA",
+        "lat": 1.0024672871450635,
+        "lng": 97.65827859815116,
+        "postal": 22871
+    },
+    "003": {
+        "name": "IODANO",
+        "lat": 1.0348369317400512,
+        "lng": 97.66682464356009,
+        "postal": 22871
+    },
+    "004": {
+        "name": "H U N O",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LEWUOGURU I",
+        "lat": 1.0483690607568052,
+        "lng": 97.6709055053244,
+        "postal": 22871
+    },
+    "006": {
+        "name": "SISARATANDRAWA",
+        "lat": 1.0308313138696146,
+        "lng": 97.68678339800005,
+        "postal": 22871
+    },
+    "007": {
+        "name": "SOMOLO-MOLO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SIFAOROASI",
+        "lat": 0.679849330954888,
+        "lng": 97.71867946415493,
+        "postal": 22866
+    },
+    "009": {
+        "name": "HILIGODU SOMOLO-MOLO",
+        "lat": 1.0486650819130976,
+        "lng": 97.7053646229566,
+        "postal": 22871
+    },
+    "010": {
+        "name": "HILIMBORODANO",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SOEWALI",
+        "lat": 1.0046664409100492,
+        "lng": 97.67435226764,
+        "postal": 22871
+    }
+}

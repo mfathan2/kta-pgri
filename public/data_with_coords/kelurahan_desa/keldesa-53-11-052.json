@@ -1,0 +1,75 @@
+{
+    "001": {
+        "name": "HOBATUWA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KEL. WATUNESO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WOLOSAMBI",
+        "lat": -8.776092566503218,
+        "lng": 121.95120921259488,
+        "postal": 86361
+    },
+    "004": {
+        "name": "LIABEKE",
+        "lat": -8.776624389085969,
+        "lng": 121.92418490835486,
+        "postal": 86361
+    },
+    "005": {
+        "name": "WOLOLELE A",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "DETUPERA",
+        "lat": -8.768606017731294,
+        "lng": 121.94704730902242,
+        "postal": 86361
+    },
+    "007": {
+        "name": "WOLOARO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "FATAMARI",
+        "lat": -8.745428172113442,
+        "lng": 121.94113929269945,
+        "postal": 86361
+    },
+    "009": {
+        "name": "TANAROGA",
+        "lat": -8.779398964462024,
+        "lng": 121.93455499359314,
+        "postal": 86361
+    },
+    "010": {
+        "name": "MBEWAWORA",
+        "lat": -8.731388529302349,
+        "lng": 121.92842520245912,
+        "postal": 86361
+    },
+    "011": {
+        "name": "RANGGATALO",
+        "lat": -8.768575482470538,
+        "lng": 121.93419689585293,
+        "postal": 86361
+    },
+    "012": {
+        "name": "NUALIMA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BU TANALAGU",
+        "lat": -8.75650030418483,
+        "lng": 121.98836177637408,
+        "postal": 86361
+    }
+}

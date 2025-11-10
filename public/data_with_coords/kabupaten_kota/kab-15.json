@@ -1,0 +1,57 @@
+{
+    "01": {
+        "name": "KAB. KERINCI",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. MERANGIN",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. SAROLANGUN",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. BATANGHARI",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. MUARO JAMBI",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. TANJUNG JABUNG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. TANJUNG JABUNG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. TEBO",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. BUNGO",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA JAMBI",
+        "lat": -1.6154868388375139,
+        "lng": 103.57772370657872
+    },
+    "72": {
+        "name": "KOTA SUNGAI PENUH",
+        "lat": -2.0590922419107813,
+        "lng": 101.3986207750765
+    }
+}

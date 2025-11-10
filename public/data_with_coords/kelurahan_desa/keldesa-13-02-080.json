@@ -1,0 +1,55 @@
+{
+    "001": {
+        "name": "IV KOTO HILIE",
+        "lat": -1.4088793123978651,
+        "lng": 100.58999217385615,
+        "postal": 25661
+    },
+    "002": {
+        "name": "IV KOTO MUDIEK",
+        "lat": -1.429035178981434,
+        "lng": 100.62995560820374,
+        "postal": 25661
+    },
+    "003": {
+        "name": "TALUK",
+        "lat": 0.6225826501402368,
+        "lng": 99.09887751399533,
+        "postal": 22987
+    },
+    "004": {
+        "name": "KOTO NAN TIGO IV KOTO HILIE",
+        "lat": -1.4829492537226407,
+        "lng": 100.60767494523118,
+        "postal": 25661
+    },
+    "005": {
+        "name": "KOTO NAN DUO IV KOTO HILIE",
+        "lat": -1.4274742942539647,
+        "lng": 100.57208408080078,
+        "postal": 25661
+    },
+    "006": {
+        "name": "SUNGAI NYALO IV KOTO MUDIEK",
+        "lat": -1.4467559768749525,
+        "lng": 100.63017452388644,
+        "postal": 25661
+    },
+    "007": {
+        "name": "TUIK IV KOTO MUDIEK",
+        "lat": -1.3907148963010272,
+        "lng": 100.6943351059355,
+        "postal": 25661
+    },
+    "008": {
+        "name": "TARATAK TEMPATIH IV KOTO MUDIEK",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "TALUK TIGO SAKATO",
+        "lat": -1.4946644640783844,
+        "lng": 100.65558697780396,
+        "postal": 25661
+    }
+}

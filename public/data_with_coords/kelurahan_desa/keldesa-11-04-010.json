@@ -1,0 +1,162 @@
+{
+    "021": {
+        "name": "MUARA BARU",
+        "lat": 3.414677003344494,
+        "lng": 97.84219696942226,
+        "postal": 24661
+    },
+    "022": {
+        "name": "PASIR BANGUN",
+        "lat": 3.4265115272105713,
+        "lng": 97.8318717421755,
+        "postal": 24661
+    },
+    "023": {
+        "name": "NGKERAN",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "LAWE KONGKIR",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "KUBU",
+        "lat": 3.4289216853200513,
+        "lng": 97.81996471598008,
+        "postal": 24661
+    },
+    "026": {
+        "name": "KUTA CINGKAM II",
+        "lat": 3.4378170937368884,
+        "lng": 97.823810352772,
+        "postal": 24661
+    },
+    "027": {
+        "name": "KUTA CINGKAM I",
+        "lat": 3.4390868466493973,
+        "lng": 97.83095310087016,
+        "postal": 24661
+    },
+    "028": {
+        "name": "LAWE SEMPILANG",
+        "lat": 3.4370720874819147,
+        "lng": 97.79834378388095,
+        "postal": 24661
+    },
+    "029": {
+        "name": "KUTA BATU II",
+        "lat": 3.453405692034138,
+        "lng": 97.81744705551141,
+        "postal": 24661
+    },
+    "030": {
+        "name": "KUTA BATU I",
+        "lat": 3.456893657411812,
+        "lng": 97.80623296247066,
+        "postal": 24661
+    },
+    "031": {
+        "name": "PRAPAT BATU NUNGGUL",
+        "lat": 3.468896532324836,
+        "lng": 97.80354670029914,
+        "postal": 24661
+    },
+    "032": {
+        "name": "PULO SEPANG",
+        "lat": 3.4730367714933816,
+        "lng": 97.80079541525339,
+        "postal": 24661
+    },
+    "034": {
+        "name": "PAYA MUNJE",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "DARUL AMIN",
+        "lat": 3.4302624766956984,
+        "lng": 97.83521379874644,
+        "postal": 24661
+    },
+    "036": {
+        "name": "LAWE LUBANG INDAH",
+        "lat": 3.4113371690319627,
+        "lng": 97.8245792204043,
+        "postal": 24661
+    },
+    "037": {
+        "name": "BATU HAMPARAN",
+        "lat": 3.4219198672426514,
+        "lng": 97.8044717046155,
+        "postal": 24661
+    },
+    "038": {
+        "name": "RIH MBELANG",
+        "lat": 3.4497899803000482,
+        "lng": 97.80160496224127,
+        "postal": 24661
+    },
+    "039": {
+        "name": "KUTE BATU BARU",
+        "lat": 3.4614321052059305,
+        "lng": 97.81228851747066,
+        "postal": 24661
+    },
+    "040": {
+        "name": "RUMAH KAMPUNG",
+        "lat": 3.4055108859455023,
+        "lng": 97.84577501841827,
+        "postal": 24661
+    },
+    "041": {
+        "name": "PASEKH PEKHMATE",
+        "lat": null,
+        "lng": null
+    },
+    "042": {
+        "name": "PASIR NUNGGUL",
+        "lat": 3.4219699148214766,
+        "lng": 97.83487937860721,
+        "postal": 24661
+    },
+    "043": {
+        "name": "LAWE KONGKIR HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "044": {
+        "name": "PULO NDADAP",
+        "lat": null,
+        "lng": null
+    },
+    "045": {
+        "name": "PINTU KHIMBE",
+        "lat": 3.4471450380674646,
+        "lng": 97.8055372118821,
+        "postal": 24661
+    },
+    "046": {
+        "name": "PULO GADUNG",
+        "lat": 3.482589793012869,
+        "lng": 97.79831238375648,
+        "postal": 24661
+    },
+    "047": {
+        "name": "CINGKAM MERANGGUN",
+        "lat": null,
+        "lng": null
+    },
+    "048": {
+        "name": "PASIR NUNANG",
+        "lat": null,
+        "lng": null
+    },
+    "049": {
+        "name": "DELENG KUKUSEN",
+        "lat": 3.401422564408209,
+        "lng": 97.818049651398,
+        "postal": 24661
+    }
+}

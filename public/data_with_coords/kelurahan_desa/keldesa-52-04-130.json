@@ -1,0 +1,64 @@
+{
+    "006": {
+        "name": "SEPAKAT",
+        "lat": 3.5262651546667154,
+        "lng": 97.81855452011114,
+        "postal": 24660
+    },
+    "007": {
+        "name": "UPT PRODE SP I",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "UPT PRODE SP II",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PLAMPANG",
+        "lat": -7.737349429754791,
+        "lng": 113.50382124483872,
+        "postal": 67291
+    },
+    "010": {
+        "name": "SEPAYUNG",
+        "lat": -8.788061752391915,
+        "lng": 117.86722276494486,
+        "postal": 84386
+    },
+    "011": {
+        "name": "TELUK SANTONG",
+        "lat": -8.721536384229724,
+        "lng": 117.88115200373127,
+        "postal": 84386
+    },
+    "012": {
+        "name": "MUER",
+        "lat": -8.81003106451812,
+        "lng": 117.69435127876874,
+        "postal": 84386
+    },
+    "015": {
+        "name": "UPT PRODE SP III",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "BRANG KOLONG",
+        "lat": -8.713036321153949,
+        "lng": 117.77023256084018,
+        "postal": 84386
+    },
+    "018": {
+        "name": "SELANTE",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "USAR",
+        "lat": -8.797947539906446,
+        "lng": 117.81609597259434,
+        "postal": 84386
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "REJO AGUNG",
+        "lat": -5.168028331609186,
+        "lng": 105.37989490172649,
+        "postal": 34381
+    },
+    "002": {
+        "name": "SEMBORO",
+        "lat": -8.19787346322007,
+        "lng": 113.440625392761,
+        "postal": 68157
+    },
+    "003": {
+        "name": "SIDOMEKAR",
+        "lat": -5.568631298366366,
+        "lng": 105.41765140879409,
+        "postal": 35452
+    },
+    "004": {
+        "name": "SIDOMULYO",
+        "lat": 3.676814801186715,
+        "lng": 98.49351254370673,
+        "postal": 20761
+    },
+    "005": {
+        "name": "PONDOK JOYO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PONDOK DALEM",
+        "lat": null,
+        "lng": null
+    }
+}

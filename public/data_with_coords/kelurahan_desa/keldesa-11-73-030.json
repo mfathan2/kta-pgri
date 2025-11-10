@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "GAMPONG TEUNGOH",
+        "lat": 2.5995608066033697,
+        "lng": 97.74837565075657,
+        "postal": 23774
+    },
+    "002": {
+        "name": "PEUKAN LANGSA",
+        "lat": 4.471220243576974,
+        "lng": 97.97016096650006,
+        "postal": 24412
+    },
+    "004": {
+        "name": "GAMPONG JAWA",
+        "lat": 4.952630784054102,
+        "lng": 97.77194777787393,
+        "postal": 24442
+    },
+    "005": {
+        "name": "PAYA BUJOK BLANG PASE",
+        "lat": 4.474985602112548,
+        "lng": 97.96615782798757,
+        "postal": 24414
+    },
+    "006": {
+        "name": "GAMPONG BLANG",
+        "lat": 5.110642832575436,
+        "lng": 97.53009762908313,
+        "postal": 24465
+    },
+    "007": {
+        "name": "ALUE BERAWE",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "GAMPONG DAULAT",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "GAMPONG MUTIA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BLANG SINIBONG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "TUALANG TEUNGOH",
+        "lat": 4.480690324178265,
+        "lng": 97.96506889672283,
+        "postal": 24414
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "TANJUNG GAGAK",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "RANTAU GEDANG",
+        "lat": 2.321120751027827,
+        "lng": 97.77770772029173,
+        "postal": 24785
+    },
+    "003": {
+        "name": "PULAU BUAYO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BATU PENYABUNG",
+        "lat": -2.262542307783731,
+        "lng": 102.50169746337845,
+        "postal": 37480
+    },
+    "005": {
+        "name": "TELUK KECIMBUNG",
+        "lat": -2.2787044411311,
+        "lng": 102.53208155485255,
+        "postal": 37480
+    },
+    "006": {
+        "name": "DUSUN DALAM",
+        "lat": -1.9682235607683718,
+        "lng": 101.35321594716842,
+        "postal": 37160
+    },
+    "007": {
+        "name": "PULAU LINTANG",
+        "lat": -2.287297821852892,
+        "lng": 102.59066388250005,
+        "postal": 37480
+    },
+    "008": {
+        "name": "PENARUN",
+        "lat": 4.453641657914978,
+        "lng": 97.07820165978454,
+        "postal": 24565
+    },
+    "009": {
+        "name": "PULAU MELAKO",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TANJUNG",
+        "lat": 4.706258147616682,
+        "lng": 96.45521814007508,
+        "postal": 24567
+    },
+    "011": {
+        "name": "LIMBUR TEMBESI",
+        "lat": -2.224266085390195,
+        "lng": 102.52239913925094,
+        "postal": 37480
+    },
+    "012": {
+        "name": "BANGUN JAYO",
+        "lat": -2.193915131519561,
+        "lng": 102.48344005681379,
+        "postal": 37480
+    },
+    "023": {
+        "name": "MUARA LATI",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "TELUK MANCUR",
+        "lat": -2.291275806791615,
+        "lng": 102.60712267616674,
+        "postal": 37480
+    },
+    "025": {
+        "name": "SUKA JADI",
+        "lat": 3.9594053951558967,
+        "lng": 96.5017975816234,
+        "postal": 23662
+    }
+}

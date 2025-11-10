@@ -1,0 +1,32 @@
+{
+    "010": {
+        "name": "KATIKUTANA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KATIKUTANA SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "UMBU RATU NGGAY BARAT",
+        "lat": -9.531027090311994,
+        "lng": 119.63772507732821
+    },
+    "030": {
+        "name": "UMBU RATU NGGAY",
+        "lat": -9.648753027601224,
+        "lng": 119.71796635487142
+    },
+    "031": {
+        "name": "UMBU RATU NGGAY TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "040": {
+        "name": "MAMBORO",
+        "lat": -9.42782365729476,
+        "lng": 119.58541470388168
+    }
+}

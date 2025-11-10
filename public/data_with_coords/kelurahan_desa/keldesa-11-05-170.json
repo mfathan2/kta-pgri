@@ -1,0 +1,144 @@
+{
+    "001": {
+        "name": "BLANG SEUNONG",
+        "lat": 4.8322352764903105,
+        "lng": 97.505690751594,
+        "postal": 24463
+    },
+    "002": {
+        "name": "PANTE LABU",
+        "lat": 4.9187003628996635,
+        "lng": 97.49952047842481,
+        "postal": 24463
+    },
+    "003": {
+        "name": "PANTE RAMBONG",
+        "lat": 4.970941587716288,
+        "lng": 97.51317509872086,
+        "postal": 24463
+    },
+    "004": {
+        "name": "ALUE IE MIRAH",
+        "lat": 4.986289536025217,
+        "lng": 97.52984235410074,
+        "postal": 24463
+    },
+    "005": {
+        "name": "SEUNEUBOK TUHA",
+        "lat": 4.954178613206618,
+        "lng": 97.73515613568556,
+        "postal": 24442
+    },
+    "006": {
+        "name": "SEUNEUBOK SABOH",
+        "lat": 5.026769995167222,
+        "lng": 97.52907931288155,
+        "postal": 24463
+    },
+    "007": {
+        "name": "BUKET KARENG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BUKET BATA",
+        "lat": 5.05816046623113,
+        "lng": 97.54968474746232,
+        "postal": 24463
+    },
+    "009": {
+        "name": "GRONG GRONG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MEUNASAH TUNONG",
+        "lat": 5.061906311507511,
+        "lng": 97.52060637453738,
+        "postal": 24463
+    },
+    "011": {
+        "name": "MATANG PEUREULAK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MEUNASAH LEUBOK",
+        "lat": 5.076408643723737,
+        "lng": 97.52040154869745,
+        "postal": 24463
+    },
+    "013": {
+        "name": "MEUNASAH TEUNGOH",
+        "lat": 5.0354101963030775,
+        "lng": 97.6412625338637,
+        "postal": 24467
+    },
+    "014": {
+        "name": "KEUDE BARO",
+        "lat": 5.070087753923128,
+        "lng": 97.52018385569237,
+        "postal": 24463
+    },
+    "015": {
+        "name": "PANTE PANAH",
+        "lat": 5.072493090476466,
+        "lng": 97.51026606848586,
+        "postal": 24463
+    },
+    "016": {
+        "name": "MATANG PUDENG",
+        "lat": 5.08842790849484,
+        "lng": 97.48797963568238,
+        "postal": 24463
+    },
+    "017": {
+        "name": "GAMPONG PUTOH DUA",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "MATANG KRUET",
+        "lat": 5.082429714224543,
+        "lng": 97.52108186569392,
+        "postal": 24463
+    },
+    "019": {
+        "name": "PAYA DEUMAM SATU",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "PAYA DEUMAM LHEE",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "PAYA DEUMAM DUA",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "PUTOH SATU",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "SUKA DAMAI",
+        "lat": 3.348383347923127,
+        "lng": 97.89660223523086,
+        "postal": 24676
+    },
+    "024": {
+        "name": "SAH RAJA",
+        "lat": 4.759974317857417,
+        "lng": 97.39960419622115,
+        "postal": 24463
+    },
+    "025": {
+        "name": "SIJUDO",
+        "lat": 4.790476321337498,
+        "lng": 97.49498401222436,
+        "postal": 24463
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "KAMPALA",
+        "lat": -5.456405251199958,
+        "lng": 119.99421489796569,
+        "postal": 92415
+    },
+    "002": {
+        "name": "BULO-BULO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KALUMPANG LOE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PALAJAU",
+        "lat": -2.5822341500428596,
+        "lng": 115.35477324226082,
+        "postal": 71352
+    },
+    "005": {
+        "name": "ARUNGKEKE",
+        "lat": -5.6602596401140355,
+        "lng": 119.83448589895917,
+        "postal": 92361
+    },
+    "006": {
+        "name": "BORONG LAMU",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "ARUNGKEKE PALLANTIKANG",
+        "lat": -5.635858944521692,
+        "lng": 119.83598395920586,
+        "postal": 92361
+    }
+}

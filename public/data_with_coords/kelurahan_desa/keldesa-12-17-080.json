@@ -1,0 +1,165 @@
+{
+    "001": {
+        "name": "RIANIATE",
+        "lat": 1.9387108712136847,
+        "lng": 98.61208884145455,
+        "postal": 22560
+    },
+    "002": {
+        "name": "PARMONANGAN",
+        "lat": 2.8247642350160067,
+        "lng": 98.99314541304616,
+        "postal": 21172
+    },
+    "003": {
+        "name": "HUTANAMORA",
+        "lat": 2.3037810345874457,
+        "lng": 99.1321948759992,
+        "postal": 22312
+    },
+    "009": {
+        "name": "PINTU SONA",
+        "lat": 2.591998866948854,
+        "lng": 98.71499762237205,
+        "postal": 22390
+    },
+    "010": {
+        "name": "HUTA TINGGI",
+        "lat": 0.7469417486198374,
+        "lng": 99.76176631173006,
+        "postal": 22912
+    },
+    "011": {
+        "name": "PARDOMUAN I",
+        "lat": 3.296801303629675,
+        "lng": 97.94184105509264,
+        "postal": 24673
+    },
+    "012": {
+        "name": "PASAR PANGURURAN",
+        "lat": 2.609468619684258,
+        "lng": 98.69713594559656,
+        "postal": 22390
+    },
+    "013": {
+        "name": "TANJUNG BUNGA",
+        "lat": 2.5949727394852795,
+        "lng": 98.67957154907594,
+        "postal": 22390
+    },
+    "014": {
+        "name": "SIOGUNG OGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PARSAORAN I",
+        "lat": 2.6157309471852335,
+        "lng": 98.69289191104947,
+        "postal": 22390
+    },
+    "016": {
+        "name": "SAITNIHUTA",
+        "lat": 2.1816314765794105,
+        "lng": 98.76844413437449,
+        "postal": 22457
+    },
+    "017": {
+        "name": "LUMBAN PINGGOL",
+        "lat": 2.615172370766941,
+        "lng": 98.70859913569613,
+        "postal": 22390
+    },
+    "018": {
+        "name": "SIANTING ANTING",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "PARLONDUT",
+        "lat": 2.6313023066089887,
+        "lng": 98.70006160034929,
+        "postal": 22390
+    },
+    "023": {
+        "name": "AEK NAULI",
+        "lat": 1.3091706626213235,
+        "lng": 99.36353025700858,
+        "postal": 22773
+    },
+    "024": {
+        "name": "PARDUGUL",
+        "lat": 2.6381739741952446,
+        "lng": 98.6988532503183,
+        "postal": 22390
+    },
+    "025": {
+        "name": "PANAMPANGAN",
+        "lat": 2.640638114738364,
+        "lng": 98.70126136398842,
+        "postal": 22390
+    },
+    "026": {
+        "name": "SITOLUHUTA",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "SINABULAN",
+        "lat": 2.642963579466231,
+        "lng": 98.71189373904352,
+        "postal": 22390
+    },
+    "028": {
+        "name": "SIOPAT SOSOR",
+        "lat": 2.680469827178357,
+        "lng": 98.69722435198726,
+        "postal": 22390
+    },
+    "029": {
+        "name": "HUTA BOLON",
+        "lat": 2.6924523024252442,
+        "lng": 98.69852274925992,
+        "postal": 22390
+    },
+    "030": {
+        "name": "SITUNGKIR",
+        "lat": 2.700195426712754,
+        "lng": 98.6973450903205,
+        "postal": 22390
+    },
+    "031": {
+        "name": "SIALANGUAN",
+        "lat": 2.707936585204272,
+        "lng": 98.69642505764799,
+        "postal": 22390
+    },
+    "032": {
+        "name": "PARHORASAN",
+        "lat": 2.6518119340549333,
+        "lng": 98.74502454026027,
+        "postal": 22390
+    },
+    "033": {
+        "name": "PARDOMUAN NAULI",
+        "lat": 1.9494193580395207,
+        "lng": 98.87414030530708,
+        "postal": 22461
+    },
+    "034": {
+        "name": "LUMBAN SUHI SUHI DOLOK",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "LUMBAN SUHI SUHI TORUAN",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "PARBABA DOLOK",
+        "lat": 2.6933808400616566,
+        "lng": 98.73343957042661,
+        "postal": 22390
+    }
+}

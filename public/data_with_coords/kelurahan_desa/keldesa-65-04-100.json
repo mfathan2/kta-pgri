@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "NUNUKAN BARAT",
+        "lat": 3.899736855893756,
+        "lng": 117.54903727138462,
+        "postal": 77482
+    },
+    "002": {
+        "name": "BINUSAN",
+        "lat": 4.050654865569598,
+        "lng": 117.62622751826746,
+        "postal": 77482
+    },
+    "003": {
+        "name": "NUNUKAN TENGAH",
+        "lat": 4.117744834640381,
+        "lng": 117.65913641805142,
+        "postal": 77482
+    },
+    "004": {
+        "name": "NUNUKAN TIMUR",
+        "lat": 4.140605597696503,
+        "lng": 117.6616688673343,
+        "postal": 77482
+    },
+    "005": {
+        "name": "NUNUKAN UTARA",
+        "lat": 4.143406378406301,
+        "lng": 117.65280067418765,
+        "postal": 77482
+    },
+    "006": {
+        "name": "UJANG FATIMAH",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BINUSAN DALAM",
+        "lat": null,
+        "lng": null
+    }
+}

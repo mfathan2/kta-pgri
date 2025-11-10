@@ -1,0 +1,167 @@
+{
+    "01": {
+        "name": "KAB. NIAS",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. MANDAILING NATAL",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. TAPANULI SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. TAPANULI TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. TAPANULI UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. TOBA",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. LABUHANBATU",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. ASAHAN",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. SIMALUNGUN",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. DAIRI",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. KARO",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. DELI SERDANG",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. LANGKAT",
+        "lat": null,
+        "lng": null
+    },
+    "14": {
+        "name": "KAB. NIAS SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "15": {
+        "name": "KAB. HUMBANG HASUNDUTAN",
+        "lat": null,
+        "lng": null
+    },
+    "16": {
+        "name": "KAB. PAKPAK BHARAT",
+        "lat": null,
+        "lng": null
+    },
+    "17": {
+        "name": "KAB. SAMOSIR",
+        "lat": null,
+        "lng": null
+    },
+    "18": {
+        "name": "KAB. SERDANG BEDAGAI",
+        "lat": null,
+        "lng": null
+    },
+    "19": {
+        "name": "KAB. BATU BARA",
+        "lat": null,
+        "lng": null
+    },
+    "20": {
+        "name": "KAB. PADANG LAWAS UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "21": {
+        "name": "KAB. PADANG LAWAS",
+        "lat": null,
+        "lng": null
+    },
+    "22": {
+        "name": "KAB. LABUHANBATU SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "23": {
+        "name": "KAB. LABUHANBATU UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "24": {
+        "name": "KAB. NIAS UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "25": {
+        "name": "KAB. NIAS BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA SIBOLGA",
+        "lat": 1.7450318140043215,
+        "lng": 98.79242639079922
+    },
+    "72": {
+        "name": "KOTA TANJUNG BALAI",
+        "lat": 2.9581235322174404,
+        "lng": 99.80120702741311
+    },
+    "73": {
+        "name": "KOTA PEMATANGSIANTAR",
+        "lat": 2.9519687739180807,
+        "lng": 99.07248009126236
+    },
+    "74": {
+        "name": "KOTA TEBING TINGGI",
+        "lat": 3.2998797097439505,
+        "lng": 99.12877192502447
+    },
+    "75": {
+        "name": "KOTA MEDAN",
+        "lat": 3.585004078276006,
+        "lng": 98.68454936738284
+    },
+    "76": {
+        "name": "KOTA BINJAI",
+        "lat": 3.6195288471674893,
+        "lng": 98.49633683580943
+    },
+    "77": {
+        "name": "KOTA PADANG SIDEMPUAN",
+        "lat": null,
+        "lng": null
+    },
+    "78": {
+        "name": "KOTA GUNUNGSITOLI",
+        "lat": 1.2874731879080912,
+        "lng": 97.61596051204603
+    }
+}

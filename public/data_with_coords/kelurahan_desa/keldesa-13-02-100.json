@@ -1,0 +1,99 @@
+{
+    "001": {
+        "name": "PASAR BARU",
+        "lat": 1.706825307500049,
+        "lng": 98.84670516284616,
+        "postal": 22616
+    },
+    "002": {
+        "name": "TALAOK",
+        "lat": -1.25840341465767,
+        "lng": 100.52529525583454,
+        "postal": 25652
+    },
+    "003": {
+        "name": "KOTO BARAPAK",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "GURUN PANJANG",
+        "lat": -1.2850822041992538,
+        "lng": 100.52454498656175,
+        "postal": 25652
+    },
+    "005": {
+        "name": "API-API PASAR BARU",
+        "lat": -1.2918701662089085,
+        "lng": 100.49244829330975,
+        "postal": 25652
+    },
+    "006": {
+        "name": "TANJUNG DURIAN PASAR BARU",
+        "lat": -1.2953696019230294,
+        "lng": 100.50864321249371,
+        "postal": 25652
+    },
+    "007": {
+        "name": "ASAM KAMBA PASAR BARU",
+        "lat": -1.2897480476325518,
+        "lng": 100.5117436240362,
+        "postal": 25652
+    },
+    "008": {
+        "name": "SAWAH LAWEH PASAR BARU",
+        "lat": -1.2769460281871814,
+        "lng": 100.5089616017359,
+        "postal": 25652
+    },
+    "009": {
+        "name": "KAPEH PANJI JAYA TALAOK",
+        "lat": -1.2608277138545536,
+        "lng": 100.51378114125123,
+        "postal": 25652
+    },
+    "010": {
+        "name": "AUR BEGALUNG TALAOK",
+        "lat": -1.2448049980807179,
+        "lng": 100.51615036577239,
+        "postal": 25652
+    },
+    "011": {
+        "name": "KAPELGAM KOTO BARAPAK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KAPUJAN KOTO BARAPAK",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "KOTO BARU KOTO BARAPAK",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KUBANG KOTO BARAPAK",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "GURUN PANJANG SELATAN",
+        "lat": -1.297684522033231,
+        "lng": 100.53571212739476,
+        "postal": 25652
+    },
+    "016": {
+        "name": "GURUN PANJANG UTARA",
+        "lat": -1.2732623804876437,
+        "lng": 100.53847059408682,
+        "postal": 25652
+    },
+    "017": {
+        "name": "GURUN PANJANG BARAT",
+        "lat": -1.294986169861842,
+        "lng": 100.52172156368803,
+        "postal": 25652
+    }
+}

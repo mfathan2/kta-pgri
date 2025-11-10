@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "KUBU",
+        "lat": 3.4289216853200513,
+        "lng": 97.81996471598008,
+        "postal": 24661
+    },
+    "002": {
+        "name": "ARUKU",
+        "lat": 1.7960287180111858,
+        "lng": 127.65896797249013,
+        "postal": 97755
+    },
+    "003": {
+        "name": "MINAGI",
+        "lat": -3.7068205,
+        "lng": 138.4910675,
+        "postal": 99030
+    },
+    "004": {
+        "name": "MENGGENAGI",
+        "lat": -3.7575870146851393,
+        "lng": 138.51196021027783,
+        "postal": 99030
+    },
+    "005": {
+        "name": "KUBUGIWA",
+        "lat": -3.694732,
+        "lng": 138.5138469,
+        "postal": 99030
+    },
+    "006": {
+        "name": "KALEWI",
+        "lat": -3.726756923231661,
+        "lng": 138.50436554629277,
+        "postal": 99030
+    },
+    "007": {
+        "name": "TIYANGUPUR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NUMBUGAWI",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "MURIK\/GENIPUR",
+        "lat": null,
+        "lng": null
+    }
+}

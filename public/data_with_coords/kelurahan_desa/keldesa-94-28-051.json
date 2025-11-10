@@ -1,0 +1,19 @@
+{
+    "001": {
+        "name": "METAWEJA",
+        "lat": -2.4101633651627443,
+        "lng": 138.30946336569775,
+        "postal": 98692
+    },
+    "002": {
+        "name": "BABIJA",
+        "lat": -2.063926,
+        "lng": 138.242976,
+        "postal": 98692
+    },
+    "003": {
+        "name": "SASAWAKWESAR",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,116 @@
+{
+    "001": {
+        "name": "GULUKMANJUNG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KAPEDI",
+        "lat": -7.100377149840385,
+        "lng": 113.73388807122879,
+        "postal": 69466
+    },
+    "003": {
+        "name": "PAKANDANGAN BARAT",
+        "lat": -7.10716236415621,
+        "lng": 113.75163500803755,
+        "postal": 69466
+    },
+    "004": {
+        "name": "PAKANDANGAN TENGAH",
+        "lat": -7.112542988395877,
+        "lng": 113.76155206011839,
+        "postal": 69466
+    },
+    "005": {
+        "name": "PAKANDANGAN SANGRA",
+        "lat": -7.110835212485247,
+        "lng": 113.77364631387869,
+        "postal": 69466
+    },
+    "006": {
+        "name": "AENGDAKE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "AENGBAJA KENEK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BLUTO",
+        "lat": -7.116119100999946,
+        "lng": 113.80890733471882,
+        "postal": 69466
+    },
+    "009": {
+        "name": "LOBUK",
+        "lat": -7.127042092375333,
+        "lng": 113.82135923792308,
+        "postal": 69466
+    },
+    "010": {
+        "name": "BUNGBUNGAN",
+        "lat": -8.4788314832895,
+        "lng": 115.3737767614799,
+        "postal": 80752
+    },
+    "011": {
+        "name": "MASARAN",
+        "lat": -7.417858437617706,
+        "lng": 109.64620994054066,
+        "postal": 53471
+    },
+    "012": {
+        "name": "PALONGAN",
+        "lat": -7.091653182095196,
+        "lng": 113.79735555916406,
+        "postal": 69466
+    },
+    "013": {
+        "name": "AENGBAJA RAJA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "KARANG CEMPAKA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SERA TIMUR",
+        "lat": -7.089071073471031,
+        "lng": 113.77725329202488,
+        "postal": 69466
+    },
+    "016": {
+        "name": "SERA TENGAH",
+        "lat": -7.090356773639299,
+        "lng": 113.77110069329518,
+        "postal": 69466
+    },
+    "017": {
+        "name": "SERA BARAT",
+        "lat": -7.090051107628669,
+        "lng": 113.76476062061396,
+        "postal": 69466
+    },
+    "018": {
+        "name": "GILANG",
+        "lat": -8.112574270368885,
+        "lng": 112.02676529544667,
+        "postal": 66292
+    },
+    "019": {
+        "name": "ERRABU",
+        "lat": -7.081794825634872,
+        "lng": 113.75679584106358,
+        "postal": 69466
+    },
+    "020": {
+        "name": "GING GING",
+        "lat": null,
+        "lng": null
+    }
+}

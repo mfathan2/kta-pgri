@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "PATAMAWAI",
+        "lat": -10.06389853904612,
+        "lng": 120.46815793133396,
+        "postal": 87170
+    },
+    "002": {
+        "name": "LA HIRU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WAIRARA",
+        "lat": -10.068991255999958,
+        "lng": 120.52511987488819,
+        "postal": 87170
+    },
+    "004": {
+        "name": "PRAI KALALA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LULUNDILU",
+        "lat": -10.104520332694332,
+        "lng": 120.49963151627604,
+        "postal": 87170
+    },
+    "006": {
+        "name": "HARAY",
+        "lat": -10.140587898592546,
+        "lng": 120.49771257231184,
+        "postal": 87170
+    },
+    "007": {
+        "name": "DESA PERSIAPAN ANDA MONUNG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "DESA PERSIAPAN KAJU",
+        "lat": null,
+        "lng": null
+    }
+}

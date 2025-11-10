@@ -1,0 +1,54 @@
+{
+    "001": {
+        "name": "YOKA\/SEBEY",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "EGIAM\/MABURUK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MURNI\/DARE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "WAYONGGA\/ROGIA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WERI\/SERIAU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PINDE\/IREGE",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KALIUNDI\/TUBY",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KURBA\/KONDALA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "YONIRA",
+        "lat": -3.4230860298288683,
+        "lng": 138.5610359536844,
+        "postal": 99053
+    },
+    "010": {
+        "name": "TABONAKME",
+        "lat": -3.462533172769649,
+        "lng": 138.52345978561834,
+        "postal": 99053
+    }
+}

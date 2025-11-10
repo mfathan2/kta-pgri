@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "MAJANGGUT II",
+        "lat": 2.5576080910000476,
+        "lng": 98.19068298170006,
+        "postal": 22271
+    },
+    "002": {
+        "name": "MAJANGGUT I",
+        "lat": 2.6090182742235806,
+        "lng": 98.30028322357654,
+        "postal": 22271
+    },
+    "003": {
+        "name": "PARDOMUAN",
+        "lat": 2.108841426785763,
+        "lng": 98.34322300624294,
+        "postal": 22566
+    },
+    "004": {
+        "name": "PARPULUNGAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KUTASAGA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KUTADAME",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KUTA MERIAH",
+        "lat": 2.677957444000047,
+        "lng": 98.31429246622123,
+        "postal": 22271
+    },
+    "008": {
+        "name": "SUKARAMAI",
+        "lat": 5.545012973310251,
+        "lng": 95.31194224747762,
+        "postal": 23243
+    },
+    "009": {
+        "name": "SURUNG MERSADA",
+        "lat": 2.666433444886407,
+        "lng": 98.26340194554547,
+        "postal": 22271
+    },
+    "010": {
+        "name": "PERDUHAPEN",
+        "lat": 2.622180336306167,
+        "lng": 98.29137238997963,
+        "postal": 22271
+    }
+}

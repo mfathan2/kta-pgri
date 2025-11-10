@@ -1,0 +1,83 @@
+{
+    "001": {
+        "name": "RURA JULU TORUAN",
+        "lat": 2.0097920480563873,
+        "lng": 98.86470624692963,
+        "postal": 22452
+    },
+    "002": {
+        "name": "RURA JULU DOLOK",
+        "lat": 2.0319500490095734,
+        "lng": 98.88957477517151,
+        "postal": 22452
+    },
+    "003": {
+        "name": "SIMANUNGKALIT",
+        "lat": 2.055776485000047,
+        "lng": 98.93547287299432,
+        "postal": 22452
+    },
+    "004": {
+        "name": "HUTAURUK",
+        "lat": 2.0342579641964753,
+        "lng": 98.94987127610122,
+        "postal": 22411
+    },
+    "005": {
+        "name": "SITUMEANG HABINSARAN",
+        "lat": 2.084989870102301,
+        "lng": 98.95046104977133,
+        "postal": 22452
+    },
+    "006": {
+        "name": "SITUMEANG HASUNDUTAN",
+        "lat": 2.0701811478074243,
+        "lng": 98.933721179705,
+        "postal": 22452
+    },
+    "007": {
+        "name": "LOBUSINGKAM",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PAGAR BATU",
+        "lat": 2.437786008027358,
+        "lng": 99.39591061154825,
+        "postal": 22383
+    },
+    "009": {
+        "name": "SIPAHUTAR",
+        "lat": 2.095886721612293,
+        "lng": 98.96026412414636,
+        "postal": 22452
+    },
+    "010": {
+        "name": "HUTA RAJA",
+        "lat": 2.137177855409885,
+        "lng": 98.9612743893608,
+        "postal": 22452
+    },
+    "011": {
+        "name": "TAPIAN NAULI",
+        "lat": 2.1260779065610245,
+        "lng": 98.95285846036109,
+        "postal": 22452
+    },
+    "012": {
+        "name": "HUTA RAJA HASUNDUTAN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "HUTA RAJA SIMANUNGKALIT",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "HUTAURUK HASUNDUTAN",
+        "lat": 2.0247570396291192,
+        "lng": 98.9415859797895,
+        "postal": 22452
+    }
+}

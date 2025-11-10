@@ -1,0 +1,63 @@
+{
+    "001": {
+        "name": "TUNONG BUGENG",
+        "lat": 5.026726115162652,
+        "lng": 97.63489148578866,
+        "postal": 24454
+    },
+    "002": {
+        "name": "GAMPONG CEMPEUDAK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BUKET TUFAH",
+        "lat": 5.008798998800054,
+        "lng": 97.63644124613339,
+        "postal": 24454
+    },
+    "004": {
+        "name": "TUNONG ULEE GAJAH",
+        "lat": 5.012004446365899,
+        "lng": 97.63465132553667,
+        "postal": 24454
+    },
+    "005": {
+        "name": "KEUDONDONG",
+        "lat": 5.0131620251765145,
+        "lng": 97.62929365874515,
+        "postal": 24454
+    },
+    "006": {
+        "name": "SEUNEUBOK PANTON",
+        "lat": 4.99983773825005,
+        "lng": 97.63566080330688,
+        "postal": 24454
+    },
+    "007": {
+        "name": "BUKET TEUMPEN",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KEUDE BLANG",
+        "lat": 4.949030898913842,
+        "lng": 97.76222081828455,
+        "postal": 24442
+    },
+    "009": {
+        "name": "PAYA KREUB",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TUNONG PAYA KREUB",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "ALUE SIWAH DUA",
+        "lat": null,
+        "lng": null
+    }
+}

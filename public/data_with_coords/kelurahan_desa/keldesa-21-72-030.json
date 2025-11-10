@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "TANJUNGPINANG KOTA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PENYENGAT",
+        "lat": 0.7832299406659451,
+        "lng": 102.46789788924934,
+        "postal": 28662
+    },
+    "003": {
+        "name": "KAMPUNG BUGIS",
+        "lat": 0.9551846328268299,
+        "lng": 104.47070040382118,
+        "postal": 29115
+    },
+    "004": {
+        "name": "SENGGARANG",
+        "lat": 0.9614345173433316,
+        "lng": 104.43108335139553,
+        "postal": 29111
+    }
+}

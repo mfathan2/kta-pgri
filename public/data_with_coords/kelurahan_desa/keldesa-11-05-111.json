@@ -1,0 +1,118 @@
+{
+    "001": {
+        "name": "BUKIT MEURIAM",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SEUNEUBOK PUNTI",
+        "lat": 4.906829131375051,
+        "lng": 97.73888823320604,
+        "postal": 24443
+    },
+    "003": {
+        "name": "ALUE BUGENG",
+        "lat": 4.708595078159952,
+        "lng": 97.93805564646306,
+        "postal": 24440
+    },
+    "004": {
+        "name": "SEUNEUBOK TEUNGOH",
+        "lat": 4.967835345729463,
+        "lng": 97.71390350575301,
+        "postal": 24455
+    },
+    "005": {
+        "name": "SEUNEUBOK TEUPIN",
+        "lat": 4.716603868118952,
+        "lng": 97.93063888484157,
+        "postal": 24440
+    },
+    "006": {
+        "name": "ALUE BU ALUE LHOK",
+        "lat": 4.71226404207148,
+        "lng": 97.90105290057146,
+        "postal": 24440
+    },
+    "007": {
+        "name": "ALUE GUREP",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "ALUE BU ALUE NIREH",
+        "lat": 4.717961255105312,
+        "lng": 97.91144336866678,
+        "postal": 24440
+    },
+    "009": {
+        "name": "SEUNEUBOK PAYA",
+        "lat": 4.729790171937549,
+        "lng": 97.90671263194798,
+        "postal": 24440
+    },
+    "010": {
+        "name": "SEUNEUBOK RAWANG",
+        "lat": 4.727245927537362,
+        "lng": 97.932520982816,
+        "postal": 24440
+    },
+    "011": {
+        "name": "ALUE THO",
+        "lat": 4.7209270010909545,
+        "lng": 97.89677523615916,
+        "postal": 24440
+    },
+    "012": {
+        "name": "SEUNEUBOK LAPANG",
+        "lat": 4.697706010628903,
+        "lng": 97.83586452439592,
+        "postal": 24440
+    },
+    "013": {
+        "name": "SEUNEUBOK JALAN",
+        "lat": 4.930542431827497,
+        "lng": 97.73444066908625,
+        "postal": 24443
+    },
+    "014": {
+        "name": "GEULANGGANG MERAK",
+        "lat": 4.418614383989296,
+        "lng": 98.07048994246246,
+        "postal": 24471
+    },
+    "015": {
+        "name": "SEUMATANG KEUDE",
+        "lat": 4.735450885227633,
+        "lng": 97.89084589286213,
+        "postal": 24440
+    },
+    "016": {
+        "name": "BABAH KRUENG",
+        "lat": 4.730906967952833,
+        "lng": 97.86807945519313,
+        "postal": 24440
+    },
+    "017": {
+        "name": "KRUT LINTANG",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "JEUNGKI",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "SEUNEUBOK DALAM",
+        "lat": 4.986972891478771,
+        "lng": 97.66380789233519,
+        "postal": 24467
+    },
+    "020": {
+        "name": "TUALANG PATENG",
+        "lat": 4.716876063561884,
+        "lng": 97.84510954673509,
+        "postal": 24440
+    }
+}

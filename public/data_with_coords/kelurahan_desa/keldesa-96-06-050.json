@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "TEMBAGE",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "JANASIGA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MBAMOGO",
+        "lat": -3.6684446,
+        "lng": 137.0762955,
+        "postal": 98782
+    },
+    "004": {
+        "name": "UNABUNDAGA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SOALI",
+        "lat": -3.6579585,
+        "lng": 137.0988254,
+        "postal": 98782
+    },
+    "006": {
+        "name": "AGISIGA",
+        "lat": -3.5935068803195414,
+        "lng": 137.04775918176986,
+        "postal": 98782
+    },
+    "007": {
+        "name": "DANGGOA",
+        "lat": -3.7185685,
+        "lng": 137.0862524,
+        "postal": 98782
+    },
+    "008": {
+        "name": "TOUSIGA",
+        "lat": -3.6150835,
+        "lng": 137.0988664,
+        "postal": 98782
+    },
+    "009": {
+        "name": "KOMBOGISIGA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "NABIA",
+        "lat": -3.584693435298609,
+        "lng": 137.00966954619147,
+        "postal": 98782
+    }
+}

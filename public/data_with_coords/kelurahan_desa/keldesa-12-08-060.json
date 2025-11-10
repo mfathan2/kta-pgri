@@ -1,0 +1,48 @@
+{
+    "006": {
+        "name": "SILOMLOM",
+        "lat": 2.860687390748709,
+        "lng": 99.74739252502147,
+        "postal": 21271
+    },
+    "007": {
+        "name": "PERKEBUNAN SUKARAJA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SIMPANG EMPAT",
+        "lat": 3.085637090762546,
+        "lng": 97.32954849956253,
+        "postal": 23771
+    },
+    "009": {
+        "name": "SEI DUA HULU",
+        "lat": 2.9142738045171326,
+        "lng": 99.80339997458093,
+        "postal": 21271
+    },
+    "010": {
+        "name": "PERKEBUNAN HESSA",
+        "lat": 2.947524012082977,
+        "lng": 99.73155117566833,
+        "postal": 21271
+    },
+    "011": {
+        "name": "SUNGAI LAMA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SIPAKU AREA",
+        "lat": 2.91679794603179,
+        "lng": 99.71380847588894,
+        "postal": 21271
+    },
+    "013": {
+        "name": "ANJUNG GANJANG",
+        "lat": 2.844090246625047,
+        "lng": 99.7085212115209,
+        "postal": 21271
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "ULAK KEMBAHANG",
+        "lat": -3.542448684499953,
+        "lng": 104.61560267621216,
+        "postal": 30868
+    },
+    "002": {
+        "name": "LUBUK KELIAT",
+        "lat": -3.50336290475605,
+        "lng": 104.59079726513416,
+        "postal": 30868
+    },
+    "003": {
+        "name": "EMBACANG",
+        "lat": -3.7225749443363068,
+        "lng": 105.14962659840933,
+        "postal": 30683
+    },
+    "004": {
+        "name": "BETUNG I",
+        "lat": -3.450564584601016,
+        "lng": 104.59106437126067,
+        "postal": 30868
+    },
+    "005": {
+        "name": "KASIH RAJA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TALANG TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KETIAU",
+        "lat": -3.4272433261428086,
+        "lng": 104.64943167812548,
+        "postal": 30868
+    },
+    "008": {
+        "name": "BETUNG II",
+        "lat": -3.4589585830944976,
+        "lng": 104.60779169030918,
+        "postal": 30868
+    },
+    "009": {
+        "name": "PAYALINGKUNG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TALANG TENGAH LAUT",
+        "lat": -3.472474162202655,
+        "lng": 104.66850242008117,
+        "postal": 30868
+    }
+}

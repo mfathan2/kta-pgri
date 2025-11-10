@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "TITI POBEN",
+        "lat": 2.816513449620737,
+        "lng": 97.78449968462076,
+        "postal": 23776
+    },
+    "002": {
+        "name": "ALUR BUJOK",
+        "lat": 2.8279112939250526,
+        "lng": 97.78312759555008,
+        "postal": 23776
+    },
+    "003": {
+        "name": "SEUNEUBOK PUNTHO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PINTO RIMBA",
+        "lat": 2.906728971833381,
+        "lng": 97.74004287211116,
+        "postal": 23776
+    },
+    "009": {
+        "name": "KRUNG LUAS",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "JAMBO DALEM",
+        "lat": 2.9450886971792927,
+        "lng": 97.78921306367926,
+        "postal": 23776
+    },
+    "011": {
+        "name": "KAPAI SEUSAK",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "UPT I SNB PUSAKA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "TANJUNG BALAI KOTA  III",
+        "lat": 2.9682084869143313,
+        "lng": 99.80012489848578,
+        "postal": 21321
+    },
+    "002": {
+        "name": "MATA HALASAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KWALA SILAU BESTARI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TANJUNG BALAI KOTA IV",
+        "lat": 2.9714568423571914,
+        "lng": 99.80090648354289,
+        "postal": 21322
+    },
+    "005": {
+        "name": "SEJAHTERA",
+        "lat": 3.2908085786765175,
+        "lng": 97.95844784679419,
+        "postal": 24673
+    }
+}

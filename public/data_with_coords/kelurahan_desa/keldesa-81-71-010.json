@@ -1,0 +1,71 @@
+{
+    "001": {
+        "name": "LATUHALAT",
+        "lat": -3.776989006628778,
+        "lng": 128.11137829025546,
+        "postal": 97118
+    },
+    "002": {
+        "name": "SEILALE",
+        "lat": -3.7724150350422856,
+        "lng": 128.10959325292606,
+        "postal": 97118
+    },
+    "003": {
+        "name": "NUSANIWE",
+        "lat": -3.7114247778933978,
+        "lng": 128.1578052525165,
+        "postal": 97117
+    },
+    "004": {
+        "name": "AMAHUSU",
+        "lat": -3.729805808747075,
+        "lng": 128.15126067512657,
+        "postal": 97117
+    },
+    "005": {
+        "name": "KEL NUSANIWE",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "KEL BENTENG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KEL WAINITU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KEL KUDAMATI",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "URIMESING",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KEL MANGGA DUA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KEL URIMESING",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KEL WAIHAONG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "KEL SILALE",
+        "lat": null,
+        "lng": null
+    }
+}

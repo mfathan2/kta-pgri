@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "BUMI AJO (SP I)",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "HASIK JAYA (SP II)",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MOSWAREN",
+        "lat": -1.4429288613062006,
+        "lng": 132.23841147146882,
+        "postal": 98212
+    },
+    "004": {
+        "name": "JOSHIRO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KAMISABE",
+        "lat": -1.4066268181190642,
+        "lng": 132.1985328695207,
+        "postal": 98212
+    },
+    "006": {
+        "name": "HARARO",
+        "lat": -1.577195640464154,
+        "lng": 132.32012568091918,
+        "postal": 98212
+    },
+    "007": {
+        "name": "TOKASS",
+        "lat": -1.492054742036185,
+        "lng": 132.28473638322464,
+        "postal": 98212
+    }
+}

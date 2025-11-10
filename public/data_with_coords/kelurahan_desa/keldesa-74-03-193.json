@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "WALANDAWE",
+        "lat": -3.189164587757604,
+        "lng": 121.73129677034433,
+        "postal": 93453
+    },
+    "002": {
+        "name": "ROUTA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TIRAWONUA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PARUDONGKA",
+        "lat": -3.0616538121951207,
+        "lng": 121.54110287892671,
+        "postal": 93453
+    },
+    "006": {
+        "name": "PUUWIWIRANO",
+        "lat": -3.20820504464597,
+        "lng": 121.67684336368148,
+        "postal": 93453
+    },
+    "007": {
+        "name": "LALOMERUI",
+        "lat": -3.1141464038793205,
+        "lng": 121.84109834704547,
+        "postal": 93453
+    },
+    "008": {
+        "name": "TANGGOLA",
+        "lat": -3.1435506103977593,
+        "lng": 121.61407984640707,
+        "postal": 93453
+    },
+    "010": {
+        "name": "UPT PARUDONGKA",
+        "lat": null,
+        "lng": null
+    }
+}

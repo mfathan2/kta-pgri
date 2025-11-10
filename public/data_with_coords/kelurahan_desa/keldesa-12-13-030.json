@@ -1,0 +1,95 @@
+{
+    "001": {
+        "name": "TELAGAH",
+        "lat": 3.290937412138737,
+        "lng": 98.40486575785762,
+        "postal": 20771
+    },
+    "002": {
+        "name": "TANJUNG GUNUNG",
+        "lat": 3.3596240653077074,
+        "lng": 98.48308565730645,
+        "postal": 20771
+    },
+    "003": {
+        "name": "PEKAN SAWAH",
+        "lat": 3.4252463511589046,
+        "lng": 98.4923171831301,
+        "postal": 20771
+    },
+    "004": {
+        "name": "BELINTENG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "RUMAH GALUH",
+        "lat": 3.371311291809899,
+        "lng": 98.4229103367604,
+        "postal": 20771
+    },
+    "006": {
+        "name": "SIMPANG KUTA BULUH",
+        "lat": 3.424535578832927,
+        "lng": 98.4374450297699,
+        "postal": 20771
+    },
+    "007": {
+        "name": "GUNUNG AMBAT",
+        "lat": 3.4518651415023758,
+        "lng": 98.43832092184154,
+        "postal": 20771
+    },
+    "008": {
+        "name": "NAMU UKUR SELATAN",
+        "lat": 3.480298981339623,
+        "lng": 98.44730986331541,
+        "postal": 20771
+    },
+    "009": {
+        "name": "NAMU UKUR UTARA",
+        "lat": 3.502850176412949,
+        "lng": 98.46733071259023,
+        "postal": 20771
+    },
+    "010": {
+        "name": "DURIAN LINGGA",
+        "lat": 3.4629954757542003,
+        "lng": 98.48820392742752,
+        "postal": 20771
+    },
+    "011": {
+        "name": "PASAR VIII NAMO TERASI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PASAR IV NAMO TERASI",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PASAR VI KWALA MENCIRIM",
+        "lat": 3.5291081692366726,
+        "lng": 98.48104024436,
+        "postal": 20771
+    },
+    "014": {
+        "name": "PURWOBINANGUN",
+        "lat": -7.643608802901664,
+        "lng": 110.39741133317854,
+        "postal": 55582
+    },
+    "015": {
+        "name": "EMPLASMEN KWALA MENCIRIM",
+        "lat": 3.550326937376717,
+        "lng": 98.49043841940106,
+        "postal": 20771
+    },
+    "016": {
+        "name": "MEKAR JAYA",
+        "lat": 3.4635589561930855,
+        "lng": 98.47051250709025,
+        "postal": 20771
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "001": {
+        "name": "JANJI MAULI MT",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "002": {
+        "name": "MUARA TAIS III",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "003": {
+        "name": "PARGUMBANGAN",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "004": {
+        "name": "PANGARIBUAN",
+        "lat": 2.0708949352756663,
+        "lng": 98.41279791027915,
+        "postal": 22651
+    },
+    "005": {
+        "name": "MUARA TAIS I",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "006": {
+        "name": "BINTUJU",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "007": {
+        "name": "HUTA HOLBUNG",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "008": {
+        "name": "MUARA TAIS II",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "009": {
+        "name": "BASILAM BARU",
+        "lat": 1.2949135,
+        "lng": 99.3308469,
+        "postal": 22773
+    },
+    "010": {
+        "name": "SIPANGKO",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "011": {
+        "name": "PASIR MATOGU",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "012": {
+        "name": "SORIMANAON",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "TATENGGER",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "014": {
+        "name": "MUARA PURBA NAULI",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    },
+    "015": {
+        "name": "HUTA TONGA",
+        "lat": 1.2821265,
+        "lng": 99.335364,
+        "postal": 22773
+    }
+}

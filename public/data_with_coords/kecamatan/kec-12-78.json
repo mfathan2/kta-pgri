@@ -1,0 +1,32 @@
+{
+    "010": {
+        "name": "GUNUNGSITOLI IDANOI",
+        "lat": 1.2034361932078392,
+        "lng": 97.65311930588317
+    },
+    "020": {
+        "name": "GUNUNGSITOLI SELATAN",
+        "lat": 1.226719188716359,
+        "lng": 97.65135928501422
+    },
+    "030": {
+        "name": "GUNUNGSITOLI BARAT",
+        "lat": 1.2575855113750478,
+        "lng": 97.6033541135179
+    },
+    "040": {
+        "name": "GUNUNG SITOLI",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "GUNUNGSITOLI ALO OA",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "GUNUNGSITOLI UTARA",
+        "lat": 1.3794520599604432,
+        "lng": 97.54652654891093
+    }
+}

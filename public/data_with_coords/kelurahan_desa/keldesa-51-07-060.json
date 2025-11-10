@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "SIBETAN",
+        "lat": -8.447783052567155,
+        "lng": 115.52881797610209,
+        "postal": 80861
+    },
+    "002": {
+        "name": "BEBANDEM",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BUNGAYA",
+        "lat": -8.45603729896847,
+        "lng": 115.57846694272183,
+        "postal": 80861
+    },
+    "004": {
+        "name": "BUNGAYA KANGIN",
+        "lat": -8.451037884662039,
+        "lng": 115.58386687917029,
+        "postal": 80861
+    },
+    "005": {
+        "name": "BUDAKELING",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BHUANA GIRI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "JUNGUTAN",
+        "lat": -8.398058609649208,
+        "lng": 115.52399108030366,
+        "postal": 80861
+    },
+    "008": {
+        "name": "MACANG",
+        "lat": -8.44535599855795,
+        "lng": 115.55011428399688,
+        "postal": 80861
+    }
+}

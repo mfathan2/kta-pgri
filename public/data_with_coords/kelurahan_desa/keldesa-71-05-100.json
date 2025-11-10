@@ -1,0 +1,104 @@
+{
+    "011": {
+        "name": "BOYONG ATAS",
+        "lat": 1.1084782042292136,
+        "lng": 124.4085132555209,
+        "postal": 95355
+    },
+    "012": {
+        "name": "PAKUURE III",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PAKUURE II",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "PAKUURE I",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "SAPA",
+        "lat": 1.160747159137796,
+        "lng": 124.39523776738415,
+        "postal": 95355
+    },
+    "016": {
+        "name": "PAKUWERU",
+        "lat": 1.1693336767632065,
+        "lng": 124.42759408056023,
+        "postal": 95355
+    },
+    "017": {
+        "name": "TENGA",
+        "lat": -8.607288703531195,
+        "lng": 118.68585639542717,
+        "postal": 84171
+    },
+    "018": {
+        "name": "RADEY",
+        "lat": 1.1476955685240096,
+        "lng": 124.44953025635783,
+        "postal": 95355
+    },
+    "019": {
+        "name": "TAWAANG",
+        "lat": 1.1605241282681191,
+        "lng": 124.46950909394594,
+        "postal": 95355
+    },
+    "024": {
+        "name": "MOLINOW",
+        "lat": 1.1846151355195276,
+        "lng": 124.45447756645896,
+        "postal": 95355
+    },
+    "025": {
+        "name": "PAKUURE TINANIAN",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "PAKUURE KINAMANG",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "PAKUURE",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "PAKUWERU UTARA",
+        "lat": 1.1896661898974845,
+        "lng": 124.42453549233768,
+        "postal": 95355
+    },
+    "029": {
+        "name": "SAPA BARAT",
+        "lat": 1.1644897925789588,
+        "lng": 124.36576550824111,
+        "postal": 95355
+    },
+    "030": {
+        "name": "SAPA TIMUR",
+        "lat": 1.1735257618097157,
+        "lng": 124.3973778504896,
+        "postal": 95355
+    },
+    "031": {
+        "name": "TAWAANG TIMUR",
+        "lat": 1.159690161968502,
+        "lng": 124.48473873474468,
+        "postal": 95355
+    },
+    "032": {
+        "name": "TAWAANG BARAT",
+        "lat": 1.1573008844822807,
+        "lng": 124.45855933455348,
+        "postal": 95355
+    }
+}

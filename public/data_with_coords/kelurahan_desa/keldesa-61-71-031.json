@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "SUNGAI BANGKONG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "DARAT SEKIP",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TENGAH",
+        "lat": 3.3280499421071945,
+        "lng": 97.1564401267715,
+        "postal": 23752
+    },
+    "004": {
+        "name": "MARIANA",
+        "lat": -2.973558115275813,
+        "lng": 104.86278920724146,
+        "postal": 30963
+    },
+    "005": {
+        "name": "SUNGAI JAWI",
+        "lat": -1.9030229980946909,
+        "lng": 110.02250757305262,
+        "postal": 78822
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "001": {
+        "name": "LUBUK BERNAI",
+        "lat": -1.1728920410462373,
+        "lng": 102.94110167510094,
+        "postal": 36550
+    },
+    "002": {
+        "name": "KAMPUNG BARU",
+        "lat": 3.1645054430909556,
+        "lng": 97.29635509045461,
+        "postal": 23755
+    },
+    "003": {
+        "name": "TANJUNG BOJO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "DUSUN KEBON",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUBAN",
+        "lat": -1.0363711847006865,
+        "lng": 102.8247170717599,
+        "postal": 36550
+    },
+    "006": {
+        "name": "SRI AGUNG",
+        "lat": -1.0406209197842677,
+        "lng": 102.92719363063733,
+        "postal": 36550
+    },
+    "007": {
+        "name": "LUBUK LAWAS",
+        "lat": -1.168925324066625,
+        "lng": 102.95410449662228,
+        "postal": 36550
+    },
+    "008": {
+        "name": "SUNGAI BADAR",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SUNGAI PENOBAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "RAWANG KEMPAS",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "RAWA MEDANG",
+        "lat": null,
+        "lng": null
+    }
+}

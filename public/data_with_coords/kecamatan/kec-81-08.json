@@ -1,0 +1,87 @@
+{
+    "010": {
+        "name": "WETAR",
+        "lat": -7.859559995883007,
+        "lng": 126.41368237771643
+    },
+    "011": {
+        "name": "WETAR BARAT",
+        "lat": -7.881892973271129,
+        "lng": 125.94155492721278
+    },
+    "012": {
+        "name": "WETAR UTARA",
+        "lat": -7.691060251914032,
+        "lng": 125.96674243601936
+    },
+    "013": {
+        "name": "WETAR TIMUR",
+        "lat": -7.643877261717978,
+        "lng": 126.63241281311936
+    },
+    "020": {
+        "name": "PP. TERSELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "KISAR UTARA",
+        "lat": -8.017122416903575,
+        "lng": 127.1938577674457
+    },
+    "022": {
+        "name": "KEPULAUAN ROMANG",
+        "lat": -7.599217710884024,
+        "lng": 127.35305232813752
+    },
+    "030": {
+        "name": "LETTI",
+        "lat": null,
+        "lng": null
+    },
+    "041": {
+        "name": "MOA LAKOR",
+        "lat": -8.150221633055502,
+        "lng": 127.80011820338895
+    },
+    "042": {
+        "name": "LAKOR",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "DAMER",
+        "lat": -7.184164856315417,
+        "lng": 128.61566513833813
+    },
+    "060": {
+        "name": "MDONA HYERA",
+        "lat": null,
+        "lng": null
+    },
+    "070": {
+        "name": "PP. BABAR",
+        "lat": null,
+        "lng": null
+    },
+    "071": {
+        "name": "PULAU WETANG",
+        "lat": -7.880271849387834,
+        "lng": 129.54642295344246
+    },
+    "080": {
+        "name": "BABAR TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "081": {
+        "name": "PULAU MASELA",
+        "lat": -8.13044522648874,
+        "lng": 129.86706454279818
+    },
+    "082": {
+        "name": "DAWELOOR DAWERA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,149 @@
+{
+    "001": {
+        "name": "PAYA DEUMAM PEUT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PAYA NADEN",
+        "lat": 5.10467155937306,
+        "lng": 97.47435050218265,
+        "postal": 24462
+    },
+    "003": {
+        "name": "TANJUNG ARA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TANJUNG MINJEI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SEUNEUBOK PIDIE",
+        "lat": 4.751457888789065,
+        "lng": 97.93119401215615,
+        "postal": 24453
+    },
+    "006": {
+        "name": "RAMBONG LOP",
+        "lat": 5.106781919333379,
+        "lng": 97.49638691961117,
+        "postal": 24462
+    },
+    "007": {
+        "name": "MATANG JROK",
+        "lat": 5.10932194715735,
+        "lng": 97.49093780504504,
+        "postal": 24462
+    },
+    "008": {
+        "name": "MATANG NIBONG",
+        "lat": 5.1176234228095705,
+        "lng": 97.48609035147626,
+        "postal": 24462
+    },
+    "009": {
+        "name": "MADAT",
+        "lat": 3.32162282246301,
+        "lng": 97.15473721429014,
+        "postal": 23752
+    },
+    "010": {
+        "name": "ABEUK GEULANTEU",
+        "lat": 5.132865074694732,
+        "lng": 97.55050495509948,
+        "postal": 24462
+    },
+    "011": {
+        "name": "MATANG KUPULA SA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "ULEE ATEUNG",
+        "lat": 5.036989486492802,
+        "lng": 97.62381634524647,
+        "postal": 24459
+    },
+    "013": {
+        "name": "BLANG ANDAM",
+        "lat": 5.125350413104398,
+        "lng": 97.48025250692184,
+        "postal": 24462
+    },
+    "014": {
+        "name": "BINTAH",
+        "lat": 5.134044910428617,
+        "lng": 97.48097868077316,
+        "postal": 24462
+    },
+    "015": {
+        "name": "BLANG AWE",
+        "lat": 5.147610238500048,
+        "lng": 97.4716440087597,
+        "postal": 24462
+    },
+    "016": {
+        "name": "PANTE MEUREUBO",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "LUENG SA",
+        "lat": 5.15402674149005,
+        "lng": 97.49161153288007,
+        "postal": 24462
+    },
+    "018": {
+        "name": "MATANG KUPULA LHEE",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "MATANG KUPULA DUA",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "BLANG UBIT",
+        "lat": 5.1324419165000466,
+        "lng": 97.50629109953708,
+        "postal": 24462
+    },
+    "021": {
+        "name": "LUENG PEUT",
+        "lat": 5.144180429675048,
+        "lng": 97.51712848706259,
+        "postal": 24462
+    },
+    "022": {
+        "name": "LUENG DUA",
+        "lat": 5.163818327478746,
+        "lng": 97.55027589671168,
+        "postal": 24462
+    },
+    "023": {
+        "name": "MATANG GURU",
+        "lat": 5.1770223944543465,
+        "lng": 97.53733896511638,
+        "postal": 24462
+    },
+    "024": {
+        "name": "PANTE BAYAM",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "MEUNASAH TIENGKEUM",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "MEUNASAH ASAN",
+        "lat": 5.212734005931785,
+        "lng": 97.51140538865043,
+        "postal": 24462
+    }
+}

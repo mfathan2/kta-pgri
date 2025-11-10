@@ -1,0 +1,67 @@
+{
+    "001": {
+        "name": "NAWA \/ SAWANAWA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "WORKWANA",
+        "lat": -2.9820906007047148,
+        "lng": 140.79426084221907,
+        "postal": 99471
+    },
+    "007": {
+        "name": "UPT PIR III \/ BAGIA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "UBIYAU",
+        "lat": -2.961597709953656,
+        "lng": 140.69953571247228,
+        "postal": 99471
+    },
+    "009": {
+        "name": "KWIMI",
+        "lat": -2.9189256918666184,
+        "lng": 140.71774053546676,
+        "postal": 99471
+    },
+    "010": {
+        "name": "UPT PIR II \/ YAMTA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "ARSO KOTA",
+        "lat": -2.863500242385453,
+        "lng": 140.82505683599177,
+        "postal": 99471
+    },
+    "012": {
+        "name": "UPT PIR I \/ YANAMAA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "UPT ARSO II \/ YUWANAIN",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "ASYAMAN",
+        "lat": -2.8685001911428083,
+        "lng": 140.74320354542866,
+        "postal": 99471
+    },
+    "021": {
+        "name": "SAWABUM",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "BATE \/ BIBIOSI",
+        "lat": null,
+        "lng": null
+    }
+}

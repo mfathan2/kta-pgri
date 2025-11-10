@@ -1,0 +1,55 @@
+{
+    "001": {
+        "name": "TEMBUNI",
+        "lat": -2.0618254088791983,
+        "lng": 133.29529773705772,
+        "postal": 98144
+    },
+    "002": {
+        "name": "ARAISUM",
+        "lat": -2.005647237712947,
+        "lng": 133.33389357308872,
+        "postal": 98144
+    },
+    "003": {
+        "name": "MOGOY BARU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BANGUN MULIA (STENKOOL I)",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MEMBERA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "CINER",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MUNTOP",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SURUW",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PANGKALAN \/ TUSSUR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BANGUN HARJO",
+        "lat": -1.5811216844437384,
+        "lng": 102.33786192194685,
+        "postal": 37252
+    }
+}

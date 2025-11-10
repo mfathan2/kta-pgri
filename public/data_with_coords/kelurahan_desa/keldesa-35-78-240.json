@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "BONGKARAN",
+        "lat": -7.2426689298656255,
+        "lng": 112.74309232205978,
+        "postal": 60161
+    },
+    "002": {
+        "name": "NYAMPLUNGAN",
+        "lat": -7.232840861067749,
+        "lng": 112.74129551708485,
+        "postal": 60162
+    },
+    "003": {
+        "name": "KREMBANGAN UTARA",
+        "lat": -7.229958153596446,
+        "lng": 112.7343417117194,
+        "postal": 60163
+    },
+    "006": {
+        "name": "TANJUNG PERAK",
+        "lat": null,
+        "lng": null
+    }
+}

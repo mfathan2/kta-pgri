@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "KOSIO",
+        "lat": 0.5158907133135601,
+        "lng": 123.99666317113515,
+        "postal": 95732
+    },
+    "002": {
+        "name": "KINOMALIGAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "IBOLIAN",
+        "lat": 0.5650522726892406,
+        "lng": 124.01541747879733,
+        "postal": 95732
+    },
+    "004": {
+        "name": "IBOLIAN I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WERDHI AGUNG",
+        "lat": 0.5408057366309974,
+        "lng": 124.03919249101794,
+        "postal": 95732
+    },
+    "006": {
+        "name": "WERDHI AGUNG TIMUR",
+        "lat": 0.5418741588108583,
+        "lng": 124.0421891308379,
+        "postal": 95732
+    },
+    "007": {
+        "name": "WERDHI AGUNG UTARA",
+        "lat": 0.5563455167143332,
+        "lng": 124.03173539633337,
+        "postal": 95732
+    },
+    "008": {
+        "name": "WERDHI AGUNG SELATAN",
+        "lat": 0.5374134469681312,
+        "lng": 124.02799479504263,
+        "postal": 95732
+    },
+    "009": {
+        "name": "KOSIO TIMUR",
+        "lat": 0.5234921651500468,
+        "lng": 124.01813359870002,
+        "postal": 95732
+    },
+    "010": {
+        "name": "KOSIO BARAT",
+        "lat": null,
+        "lng": null
+    }
+}

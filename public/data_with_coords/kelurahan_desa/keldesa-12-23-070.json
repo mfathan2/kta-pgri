@@ -1,0 +1,79 @@
+{
+    "001": {
+        "name": "KUALA BERINGIN",
+        "lat": 2.4563802423743297,
+        "lng": 99.48101989987724,
+        "postal": 21457
+    },
+    "002": {
+        "name": "PULO DOGOM",
+        "lat": 2.5530023972635227,
+        "lng": 99.5748205723234,
+        "postal": 21457
+    },
+    "003": {
+        "name": "PERKEBUNAN LONDUT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PERKEBUNAN KANOPAN ULU",
+        "lat": 2.574023664921928,
+        "lng": 99.60603553544144,
+        "postal": 21457
+    },
+    "005": {
+        "name": "PARPAUDANGAN",
+        "lat": 2.5556536345000485,
+        "lng": 99.61371737771528,
+        "postal": 21457
+    },
+    "006": {
+        "name": "AEK KANOPAN",
+        "lat": 2.5735187348451207,
+        "lng": 99.64034211080754,
+        "postal": 21457
+    },
+    "007": {
+        "name": "PERKEBUNAN MEMBANG MUDA",
+        "lat": 2.5670468146044407,
+        "lng": 99.67556627435175,
+        "postal": 21457
+    },
+    "008": {
+        "name": "PERKEBUNAN LABUHAN HAJI",
+        "lat": 2.5406797499877016,
+        "lng": 99.74967715350621,
+        "postal": 21457
+    },
+    "009": {
+        "name": "PERKEBUNAN HANNA",
+        "lat": 2.5458035801519454,
+        "lng": 99.72096906100008,
+        "postal": 21457
+    },
+    "010": {
+        "name": "AEK KANOPAN TIMUR",
+        "lat": 2.5742966902281164,
+        "lng": 99.68070937475446,
+        "postal": 21457
+    },
+    "011": {
+        "name": "SUKARAME",
+        "lat": 5.109094483402545,
+        "lng": 96.83136707622913,
+        "postal": 24357
+    },
+    "012": {
+        "name": "SUKARAME BARU",
+        "lat": 2.5905682665763177,
+        "lng": 99.764732429017,
+        "postal": 21457
+    },
+    "013": {
+        "name": "SONOMARTANI",
+        "lat": 2.5712456574559353,
+        "lng": 99.84978588258831,
+        "postal": 21457
+    }
+}

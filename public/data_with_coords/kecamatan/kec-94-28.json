@@ -1,0 +1,47 @@
+{
+    "030": {
+        "name": "WAROPEN ATAS",
+        "lat": -2.2156821743375636,
+        "lng": 136.85987790868222
+    },
+    "031": {
+        "name": "BENUKI",
+        "lat": -2.122281473985946,
+        "lng": 137.67208169226336
+    },
+    "032": {
+        "name": "SAWAI",
+        "lat": -1.9160715375765753,
+        "lng": 137.1625779464992
+    },
+    "040": {
+        "name": "MAMBERAMO ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "050": {
+        "name": "MAMBERAMO TENGAH",
+        "lat": -2.3477431552409973,
+        "lng": 137.94498893937333
+    },
+    "051": {
+        "name": "IWASO",
+        "lat": null,
+        "lng": null
+    },
+    "060": {
+        "name": "MAMBERAMO TENGAH TIMUR",
+        "lat": -2.6605368351109253,
+        "lng": 138.0591677319443
+    },
+    "070": {
+        "name": "ROFAER",
+        "lat": null,
+        "lng": null
+    },
+    "080": {
+        "name": "MAMBERAMO ULU",
+        "lat": null,
+        "lng": null
+    }
+}

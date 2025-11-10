@@ -1,0 +1,77 @@
+{
+    "001": {
+        "name": "TUMIH",
+        "lat": -3.0845823921726154,
+        "lng": 114.58742247773385,
+        "postal": 70560
+    },
+    "002": {
+        "name": "ROHAM RAYA",
+        "lat": -3.067210847934972,
+        "lng": 114.60390902068234,
+        "postal": 70560
+    },
+    "003": {
+        "name": "BELAWANG KOLAM KIRI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BABAT RAYA",
+        "lat": -3.029028630488678,
+        "lng": 114.62118690100006,
+        "postal": 70560
+    },
+    "005": {
+        "name": "BELAWANG KOLAM KANAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SIDO MULYO",
+        "lat": -2.3073288911999517,
+        "lng": 103.76855636855795,
+        "postal": 30756
+    },
+    "007": {
+        "name": "KOLAM MAKMUR",
+        "lat": -3.0264770299696484,
+        "lng": 114.58673811675395,
+        "postal": 70560
+    },
+    "008": {
+        "name": "SIMPANG JAYA",
+        "lat": 5.104550072998545,
+        "lng": 96.66883633475676,
+        "postal": 24250
+    },
+    "009": {
+        "name": "WARINGIN KENCANA",
+        "lat": -3.048740731330986,
+        "lng": 114.54583756175867,
+        "postal": 70560
+    },
+    "010": {
+        "name": "PINANG HABANG",
+        "lat": -3.034257643553146,
+        "lng": 114.54843072618615,
+        "postal": 70560
+    },
+    "011": {
+        "name": "SURYA KANTA",
+        "lat": -3.0048386852557676,
+        "lng": 114.53819076094584,
+        "postal": 70560
+    },
+    "012": {
+        "name": "SUMBER RAHAYU",
+        "lat": -3.579724504425485,
+        "lng": 104.09259834727666,
+        "postal": 31175
+    },
+    "013": {
+        "name": "DWI PASARI",
+        "lat": null,
+        "lng": null
+    }
+}

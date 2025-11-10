@@ -1,0 +1,33 @@
+{
+    "001": {
+        "name": "WAMESA II \/ IDOR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "YENSEI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WAMESA I \/ YAKATI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MAMURANU",
+        "lat": -2.2420074551525193,
+        "lng": 133.8534928475587,
+        "postal": 98146
+    },
+    "005": {
+        "name": "WASARI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "ANAKASI",
+        "lat": null,
+        "lng": null
+    }
+}

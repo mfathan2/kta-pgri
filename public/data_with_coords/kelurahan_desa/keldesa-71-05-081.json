@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "MALOLA I",
+        "lat": 1.0724621853483645,
+        "lng": 124.46073074012367,
+        "postal": 95956
+    },
+    "002": {
+        "name": "MALOLA",
+        "lat": 1.0578673329298143,
+        "lng": 124.46300091664887,
+        "postal": 95956
+    },
+    "003": {
+        "name": "MAKASILI",
+        "lat": 1.0899735081250475,
+        "lng": 124.46939180315879,
+        "postal": 95956
+    },
+    "004": {
+        "name": "KUMELEMBUAI ATAS",
+        "lat": 1.082530497455932,
+        "lng": 124.47522665820597,
+        "postal": 95956
+    },
+    "005": {
+        "name": "KUMELEMBUAI",
+        "lat": 1.0863070973311293,
+        "lng": 124.49089023728037,
+        "postal": 95956
+    },
+    "006": {
+        "name": "KUMELEMBUAI I",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KUMELEMBUAI II",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "LOLOMBULAN MAKASILI",
+        "lat": 1.0991537867296048,
+        "lng": 124.46923098891203,
+        "postal": 95956
+    }
+}

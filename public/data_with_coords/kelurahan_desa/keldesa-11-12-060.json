@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "GUNUNG SAMARINDA",
+        "lat": 3.952021566274816,
+        "lng": 96.64507207851055,
+        "postal": 23767
+    },
+    "002": {
+        "name": "IE MERAH",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PANTEE RAKYAT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PANTEE CERMIN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "ALUE JERJAK",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BLANG DALAM",
+        "lat": 4.30376214424581,
+        "lng": 96.2206469150594,
+        "postal": 23681
+    },
+    "007": {
+        "name": "ALUE PEUNAWA",
+        "lat": 3.8359720718093975,
+        "lng": 96.74768015783759,
+        "postal": 23767
+    },
+    "008": {
+        "name": "SIMPANG GADENG",
+        "lat": 3.8074656696107017,
+        "lng": 96.66803418057793,
+        "postal": 23767
+    },
+    "009": {
+        "name": "TELADAN JAYA",
+        "lat": 3.7829646754407706,
+        "lng": 96.63715820550011,
+        "postal": 23767
+    },
+    "010": {
+        "name": "BLANG RAJA",
+        "lat": 3.8916473437838315,
+        "lng": 96.67469368131087,
+        "postal": 23767
+    },
+    "011": {
+        "name": "RUKOEN DAMEE",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "LHOK GAYO",
+        "lat": 3.863000741003085,
+        "lng": 96.61316232855972,
+        "postal": 23767
+    },
+    "013": {
+        "name": "ALUE DAWAH",
+        "lat": 4.06528102491671,
+        "lng": 96.78513192554173,
+        "postal": 23767
+    },
+    "014": {
+        "name": "COT SEUMANTOK",
+        "lat": 3.7863921081622074,
+        "lng": 96.69351609821629,
+        "postal": 23767
+    }
+}

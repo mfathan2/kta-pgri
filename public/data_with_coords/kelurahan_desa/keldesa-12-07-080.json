@@ -1,0 +1,60 @@
+{
+    "001": {
+        "name": "SIBARGOT",
+        "lat": 1.9964095547546605,
+        "lng": 99.71724436346803,
+        "postal": 21411
+    },
+    "002": {
+        "name": "BANDAR KUMBUL",
+        "lat": 2.0633073493304823,
+        "lng": 99.7678985449478,
+        "postal": 21411
+    },
+    "003": {
+        "name": "TANJUNG MEDAN",
+        "lat": 1.0886540861979375,
+        "lng": 99.3557629945066,
+        "postal": 22775
+    },
+    "004": {
+        "name": "JANJI",
+        "lat": 2.1083240851101097,
+        "lng": 99.75961627188364,
+        "postal": 21411
+    },
+    "005": {
+        "name": "AFDELING I RANTAUPRAPAT",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "AEK BURU SELATAN",
+        "lat": 2.097731067087545,
+        "lng": 99.74843773682508,
+        "postal": 21411
+    },
+    "007": {
+        "name": "AFDELING II RANTAUPRAPAT",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KAMPUNG BARU",
+        "lat": 3.1645054430909556,
+        "lng": 97.29635509045461,
+        "postal": 23755
+    },
+    "009": {
+        "name": "TEBING LINGGAHARA",
+        "lat": 2.1049527760321363,
+        "lng": 99.89617654906432,
+        "postal": 21411
+    },
+    "010": {
+        "name": "TEBING LINGGAHARA BARU",
+        "lat": 2.1444885492491172,
+        "lng": 99.90776787648328,
+        "postal": 21411
+    }
+}

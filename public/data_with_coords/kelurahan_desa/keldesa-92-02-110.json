@@ -1,0 +1,87 @@
+{
+    "001": {
+        "name": "KLASIGI",
+        "lat": -0.8289505,
+        "lng": 131.5659845,
+        "postal": 98452
+    },
+    "002": {
+        "name": "KLASMIGIK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MALAGASIH",
+        "lat": -0.8425022624797743,
+        "lng": 131.4165424416488,
+        "postal": 98452
+    },
+    "004": {
+        "name": "BATU LOBANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BATU LOBANG PANTAI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TELUK DORE",
+        "lat": -0.7596367513933967,
+        "lng": 131.4878643121902,
+        "postal": 98452
+    },
+    "007": {
+        "name": "MAKBON",
+        "lat": -0.738484704415104,
+        "lng": 131.53473213769894,
+        "postal": 98452
+    },
+    "008": {
+        "name": "KLAGULUS",
+        "lat": -0.8258168859615223,
+        "lng": 131.4959050207393,
+        "postal": 98452
+    },
+    "009": {
+        "name": "BAINGKETE",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KUADAS",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MIBI",
+        "lat": -0.8084313087061612,
+        "lng": 131.58197866723987,
+        "postal": 98452
+    },
+    "012": {
+        "name": "MALAUMKARTA",
+        "lat": -0.7847140241542776,
+        "lng": 131.60332789797522,
+        "postal": 98452
+    },
+    "013": {
+        "name": "SUATOLO",
+        "lat": -0.7671294881655908,
+        "lng": 131.60025466726233,
+        "postal": 98452
+    },
+    "014": {
+        "name": "SAWATUK",
+        "lat": -0.7572055905543322,
+        "lng": 131.6123850669095,
+        "postal": 98452
+    },
+    "015": {
+        "name": "ASBAKEN",
+        "lat": -0.745840715855763,
+        "lng": 131.7010118893951,
+        "postal": 98452
+    }
+}

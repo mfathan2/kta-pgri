@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "LUBUK KELUMPANG",
+        "lat": -3.547921841576419,
+        "lng": 103.08139194280004,
+        "postal": 31457
+    },
+    "002": {
+        "name": "SAWAH",
+        "lat": 0.3916752920244379,
+        "lng": 101.10250595087813,
+        "postal": 28469
+    },
+    "003": {
+        "name": "TANJUNG NING SIMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TANJUNG NING JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TANJUNG NING LAMA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TANJUNG NING TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KEBON",
+        "lat": -3.4888214018055104,
+        "lng": 103.0449137981251,
+        "postal": 31457
+    },
+    "008": {
+        "name": "SUKA KAYA",
+        "lat": -3.48089043737773,
+        "lng": 103.03292668908897,
+        "postal": 31457
+    },
+    "009": {
+        "name": "TABA",
+        "lat": -3.4704896101258784,
+        "lng": 103.03042486428154,
+        "postal": 31457
+    },
+    "010": {
+        "name": "MUARA SALING",
+        "lat": -3.4294556532746787,
+        "lng": 103.02999286216489,
+        "postal": 31457
+    }
+}

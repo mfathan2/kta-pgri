@@ -1,0 +1,57 @@
+{
+    "010": {
+        "name": "KUTA PANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BLANG JERANGO",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "BLANGKEJEREN",
+        "lat": 3.9946805087488184,
+        "lng": 97.34060204692614
+    },
+    "021": {
+        "name": "PUTRI BETUNG",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "DABUN GELANG",
+        "lat": 4.012943633677291,
+        "lng": 97.40375753457141
+    },
+    "023": {
+        "name": "BLANG PEGAYON",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "PINING",
+        "lat": 4.125236997840513,
+        "lng": 97.63734082943762
+    },
+    "040": {
+        "name": "RIKIT GAIB",
+        "lat": 4.10484780080958,
+        "lng": 97.25590368995245
+    },
+    "041": {
+        "name": "PANTAN CUACA",
+        "lat": 4.099377625283594,
+        "lng": 97.22473554773427
+    },
+    "050": {
+        "name": "TERANGUN",
+        "lat": 4.06887084572469,
+        "lng": 97.06176701252183
+    },
+    "051": {
+        "name": "TRIPE JAYA",
+        "lat": null,
+        "lng": null
+    }
+}

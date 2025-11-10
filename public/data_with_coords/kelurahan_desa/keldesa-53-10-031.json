@@ -1,0 +1,53 @@
+{
+    "007": {
+        "name": "WOLOMOTONG",
+        "lat": -8.703791346181337,
+        "lng": 122.34995661026022,
+        "postal": 86170
+    },
+    "008": {
+        "name": "KLOANGPOPOT",
+        "lat": -8.714100045693367,
+        "lng": 122.34923108901445,
+        "postal": 86170
+    },
+    "009": {
+        "name": "WATUMERAK",
+        "lat": -8.701437510629882,
+        "lng": 122.38192694299217,
+        "postal": 86170
+    },
+    "010": {
+        "name": "WOGALIRIT",
+        "lat": -8.702756917724095,
+        "lng": 122.39025829731048,
+        "postal": 86170
+    },
+    "011": {
+        "name": "WAIHAWA",
+        "lat": -8.743569716854871,
+        "lng": 122.3693180445752,
+        "postal": 86170
+    },
+    "012": {
+        "name": "NEN BURA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "WOLONTERANG",
+        "lat": -8.73103910940795,
+        "lng": 122.35738391210003,
+        "postal": 86170
+    },
+    "017": {
+        "name": "PELIBALER",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "MAHE TANAH",
+        "lat": null,
+        "lng": null
+    }
+}

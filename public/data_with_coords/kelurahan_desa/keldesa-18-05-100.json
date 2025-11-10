@@ -1,0 +1,73 @@
+{
+    "001": {
+        "name": "FAJAR MATARAM",
+        "lat": -4.8485514106785255,
+        "lng": 105.31017486757943,
+        "postal": 34164
+    },
+    "002": {
+        "name": "QURNIA MATARAM",
+        "lat": -4.8283219981178185,
+        "lng": 105.31397108513409,
+        "postal": 34164
+    },
+    "003": {
+        "name": "REJOSARI MATARAM",
+        "lat": -4.849907940562864,
+        "lng": 105.33104669949896,
+        "postal": 34164
+    },
+    "004": {
+        "name": "SUMBER AGUNG MATARAM",
+        "lat": -4.819296814125169,
+        "lng": 105.3610803745222,
+        "postal": 34164
+    },
+    "005": {
+        "name": "UTAMA JAYA MATARAM",
+        "lat": -4.8219020495775595,
+        "lng": 105.33377852901026,
+        "postal": 34164
+    },
+    "006": {
+        "name": "TRIMULYO MATARAM",
+        "lat": -4.805946695056646,
+        "lng": 105.32254309168948,
+        "postal": 34164
+    },
+    "007": {
+        "name": "WIRATA AGUNG MATARAM",
+        "lat": -4.78355738623061,
+        "lng": 105.34280170614336,
+        "postal": 34164
+    },
+    "008": {
+        "name": "VARIA AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SUBING KARYA",
+        "lat": -4.791766864404988,
+        "lng": 105.4067611718651,
+        "postal": 34164
+    },
+    "010": {
+        "name": "BUMI SETIA MATARAM",
+        "lat": -4.771162690004948,
+        "lng": 105.37699398140003,
+        "postal": 34164
+    },
+    "011": {
+        "name": "DHARMA AGUNG MATARAM",
+        "lat": -4.752364260218786,
+        "lng": 105.34741251415373,
+        "postal": 34164
+    },
+    "013": {
+        "name": "BANJAR AGUNG MATARAM",
+        "lat": -4.7597156024166205,
+        "lng": 105.39143154706493,
+        "postal": 34164
+    }
+}

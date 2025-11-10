@@ -1,0 +1,87 @@
+{
+    "01": {
+        "name": "KAB. BUTON",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. MUNA",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. KONAWE",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. KOLAKA",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. KONAWE SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. BOMBANA",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. WAKATOBI",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. KOLAKA UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "09": {
+        "name": "KAB. BUTON UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "10": {
+        "name": "KAB. KONAWE UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "11": {
+        "name": "KAB. KOLAKA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "12": {
+        "name": "KAB. KONAWE KEPULAUAN",
+        "lat": null,
+        "lng": null
+    },
+    "13": {
+        "name": "KAB. MUNA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "14": {
+        "name": "KAB. BUTON TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "15": {
+        "name": "KAB. BUTON SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA KENDARI",
+        "lat": -3.963822758692259,
+        "lng": 122.51759733450007
+    },
+    "72": {
+        "name": "KOTA BAU BAU",
+        "lat": -5.479035800191226,
+        "lng": 122.57586359932547
+    }
+}

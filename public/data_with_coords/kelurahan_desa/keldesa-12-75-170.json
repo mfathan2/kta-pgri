@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "INDRA KASIH",
+        "lat": 3.6214256814614854,
+        "lng": 98.70370393356515,
+        "postal": 20221
+    },
+    "002": {
+        "name": "SIDOREJO HILIR",
+        "lat": 3.616922771168285,
+        "lng": 98.70088298323257,
+        "postal": 20222
+    },
+    "003": {
+        "name": "SIDOREJO",
+        "lat": 2.3741619900727757,
+        "lng": 97.97487353210914,
+        "postal": 24793
+    },
+    "004": {
+        "name": "BANTAN TIMUR",
+        "lat": 3.5901481337535692,
+        "lng": 98.7071702656057,
+        "postal": 20224
+    },
+    "005": {
+        "name": "BANDAR SELAMAT",
+        "lat": 3.114300317623941,
+        "lng": 99.1612162673894,
+        "postal": 21155
+    },
+    "006": {
+        "name": "B A N T A N",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "T E M B U N G",
+        "lat": null,
+        "lng": null
+    }
+}

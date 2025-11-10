@@ -1,0 +1,79 @@
+{
+    "001": {
+        "name": "WOLOWIRO",
+        "lat": -8.778564921366716,
+        "lng": 121.99813225517525,
+        "postal": 86153
+    },
+    "002": {
+        "name": "MAULOO",
+        "lat": -8.758239925999955,
+        "lng": 122.0227117157584,
+        "postal": 86153
+    },
+    "003": {
+        "name": "MBENGU",
+        "lat": -8.783115708837938,
+        "lng": 122.03064566796098,
+        "postal": 86153
+    },
+    "004": {
+        "name": "PAGA",
+        "lat": -8.771125212297052,
+        "lng": 122.04155730044208,
+        "postal": 86153
+    },
+    "008": {
+        "name": "LENANDARETA",
+        "lat": -8.74483707572816,
+        "lng": 122.01568188767867,
+        "postal": 86153
+    },
+    "015": {
+        "name": "MASEBEWA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "WOLOREGA",
+        "lat": -8.701870865130847,
+        "lng": 122.03784701485868,
+        "postal": 86153
+    },
+    "017": {
+        "name": "WOLOWONA",
+        "lat": -8.754431880211595,
+        "lng": 122.02911879140225,
+        "postal": 86153
+    },
+    "018": {
+        "name": "LOWOLABO",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "AEBUBU",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "REGAPU'U",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "REJO",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "BEGU",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "KOTANDELU",
+        "lat": null,
+        "lng": null
+    }
+}

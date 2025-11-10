@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "ALUE IE ITAM",
+        "lat": 4.906030894650429,
+        "lng": 97.6120139035339,
+        "postal": 24457
+    },
+    "002": {
+        "name": "SEUNEUBOK BAYU",
+        "lat": 4.804988489295017,
+        "lng": 97.5616855159905,
+        "postal": 24457
+    },
+    "003": {
+        "name": "BLANG NISAM",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BANDAR BARO",
+        "lat": 4.965105760458694,
+        "lng": 97.60210437540609,
+        "postal": 24457
+    },
+    "005": {
+        "name": "ALUE PATONG",
+        "lat": 4.965804346912518,
+        "lng": 97.57745938822822,
+        "postal": 24457
+    },
+    "006": {
+        "name": "SEUNEUBOK CINA",
+        "lat": 4.892849138899375,
+        "lng": 97.61828371532218,
+        "postal": 24457
+    },
+    "007": {
+        "name": "PELITA SAGUP JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PERK JULOK RAYEUK UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PERK JULOK RAYEUK SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "JAMBO BALEE",
+        "lat": 4.919081515609802,
+        "lng": 97.55476219691168,
+        "postal": 24457
+    },
+    "011": {
+        "name": "ALUE IE MIRAH",
+        "lat": 4.986289536025217,
+        "lng": 97.52984235410074,
+        "postal": 24463
+    },
+    "012": {
+        "name": "JAMBO LUBOK",
+        "lat": 4.929603756666119,
+        "lng": 97.56858002812433,
+        "postal": 24457
+    },
+    "013": {
+        "name": "SUKA MAKMUR",
+        "lat": 3.3930206211136817,
+        "lng": 97.90436666972732,
+        "postal": 24678
+    }
+}

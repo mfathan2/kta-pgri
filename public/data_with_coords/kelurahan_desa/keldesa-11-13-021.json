@@ -1,0 +1,72 @@
+{
+    "001": {
+        "name": "MARPUNGE",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "RAMUNG MUSARA",
+        "lat": 3.8239717360777497,
+        "lng": 97.42119121370492,
+        "postal": 24658
+    },
+    "003": {
+        "name": "MELOAK SEPAKAT",
+        "lat": 3.8308941094973736,
+        "lng": 97.60398951210769,
+        "postal": 24658
+    },
+    "004": {
+        "name": "GUMPANG PEKAN",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PINTU GAYO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "JERET ONOM",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KUTE LENGAT SEPAKAT",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PUNGKE JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SINGAH MULE",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MELOAK AIH ILANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "UNING PUNE",
+        "lat": 3.805563853520042,
+        "lng": 97.45398490289833,
+        "postal": 24658
+    },
+    "012": {
+        "name": "PUTRI BETUNG",
+        "lat": 3.761176785660967,
+        "lng": 97.5192214915551,
+        "postal": 24658
+    },
+    "013": {
+        "name": "GUMPANG LEMPUH",
+        "lat": 3.8024270864382155,
+        "lng": 97.49611580759107,
+        "postal": 24658
+    }
+}

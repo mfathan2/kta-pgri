@@ -1,0 +1,40 @@
+{
+    "001": {
+        "name": "SUNGAI PADUAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "ALUR BANDUNG",
+        "lat": -1.0412919877271078,
+        "lng": 109.78551022428051,
+        "postal": 78856
+    },
+    "003": {
+        "name": "TELUK BATANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MAS BANGUN",
+        "lat": -0.9400578998096865,
+        "lng": 109.75250158504439,
+        "postal": 78856
+    },
+    "005": {
+        "name": "BANYU ABANG",
+        "lat": -0.9277754186920159,
+        "lng": 109.80736984309372,
+        "postal": 78856
+    },
+    "006": {
+        "name": "TELUK BATANG UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TELUK BATANG SELATAN",
+        "lat": null,
+        "lng": null
+    }
+}

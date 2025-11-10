@@ -1,0 +1,190 @@
+{
+    "001": {
+        "name": "PANGKAL DOLOK LAMA",
+        "lat": 1.2862932063918275,
+        "lng": 99.47590740288769,
+        "postal": 22762
+    },
+    "002": {
+        "name": "PANGKAL DOLOK JULU",
+        "lat": 1.2768001593669818,
+        "lng": 99.45234532980444,
+        "postal": 22762
+    },
+    "003": {
+        "name": "BATANG ONANG BARU",
+        "lat": 1.2857485,
+        "lng": 99.430101,
+        "postal": 22762
+    },
+    "004": {
+        "name": "BONAN DOLOK",
+        "lat": 1.0214760823764533,
+        "lng": 99.48852608355804,
+        "postal": 22976
+    },
+    "005": {
+        "name": "BATANG ONANG LAMA",
+        "lat": 1.309703626462116,
+        "lng": 99.44257379467597,
+        "postal": 22762
+    },
+    "006": {
+        "name": "PINTU PADANG",
+        "lat": 1.375133032479089,
+        "lng": 99.22821260222754,
+        "postal": 22732
+    },
+    "007": {
+        "name": "GALANGGANG",
+        "lat": 1.3166897571591365,
+        "lng": 99.46361685350762,
+        "postal": 22762
+    },
+    "008": {
+        "name": "HUTA LAMBUNG",
+        "lat": 1.325515729164225,
+        "lng": 99.46820657352251,
+        "postal": 22762
+    },
+    "009": {
+        "name": "GUNUNG TUA BATANG ONANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SIMANAPANG",
+        "lat": 1.3252193115195285,
+        "lng": 99.47353964818188,
+        "postal": 22762
+    },
+    "011": {
+        "name": "SIMANINGGIR PSM",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BATU MAMAK",
+        "lat": 3.0351296918679695,
+        "lng": 98.29996815287747,
+        "postal": 22163
+    },
+    "013": {
+        "name": "PADANG GARUGUR",
+        "lat": 1.4796240070461004,
+        "lng": 99.54715824296716,
+        "postal": 22754
+    },
+    "014": {
+        "name": "GUNUNG TUA TUMBU JATI",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "BATU PULUT",
+        "lat": 1.3271511073548863,
+        "lng": 99.4631857807259,
+        "postal": 22762
+    },
+    "016": {
+        "name": "GUNUNG TUA JULU",
+        "lat": 0.8852978069183342,
+        "lng": 99.57166440549419,
+        "postal": 22918
+    },
+    "017": {
+        "name": "PASAR MATANGGOR",
+        "lat": 1.329805009705475,
+        "lng": 99.45902803924038,
+        "postal": 22762
+    },
+    "018": {
+        "name": "PADANG MATINGGI",
+        "lat": 2.1132349519198605,
+        "lng": 99.8299975978963,
+        "postal": 21411
+    },
+    "019": {
+        "name": "SAYUR MATINGGI",
+        "lat": 1.1207179092386435,
+        "lng": 99.38046571509474,
+        "postal": 22774
+    },
+    "020": {
+        "name": "JANJI MAULI",
+        "lat": 1.5230877265065972,
+        "lng": 99.30574906097385,
+        "postal": 22739
+    },
+    "021": {
+        "name": "SIMARDONA",
+        "lat": 1.334650623918017,
+        "lng": 99.41161062092193,
+        "postal": 22762
+    },
+    "022": {
+        "name": "SAYUR MATINGGI JULU",
+        "lat": 1.3389008983730657,
+        "lng": 99.43491476173811,
+        "postal": 22762
+    },
+    "023": {
+        "name": "PURBA TUA",
+        "lat": 2.0498277412061086,
+        "lng": 98.44009882999703,
+        "postal": 22567
+    },
+    "024": {
+        "name": "PARAU SORAT",
+        "lat": 1.5720031351470223,
+        "lng": 99.30747217055045,
+        "postal": 22739
+    },
+    "025": {
+        "name": "PASIR AMPULO HOPONG",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "TAMOSU",
+        "lat": 1.3649174285547054,
+        "lng": 99.43656039538463,
+        "postal": 22762
+    },
+    "027": {
+        "name": "PAGARAN BATU",
+        "lat": 1.3527498051786204,
+        "lng": 99.43840620526348,
+        "postal": 22762
+    },
+    "028": {
+        "name": "SIMANGAMBAT DOLOK",
+        "lat": 1.360656308877792,
+        "lng": 99.41036919377743,
+        "postal": 22762
+    },
+    "029": {
+        "name": "PADANG BUJUR BARU",
+        "lat": 1.397862981819096,
+        "lng": 99.44372096496197,
+        "postal": 22762
+    },
+    "030": {
+        "name": "JANJI MANAHAN",
+        "lat": 1.392352761416559,
+        "lng": 99.43731520194488,
+        "postal": 22762
+    },
+    "031": {
+        "name": "BATU NANGGAR",
+        "lat": 1.3825912141772625,
+        "lng": 99.39767257909942,
+        "postal": 22762
+    },
+    "032": {
+        "name": "MORANG",
+        "lat": 1.3993477861322043,
+        "lng": 99.3964489977511,
+        "postal": 22762
+    }
+}

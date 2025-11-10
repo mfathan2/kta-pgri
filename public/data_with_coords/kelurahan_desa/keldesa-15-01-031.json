@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "KOTO PATAH",
+        "lat": -2.1531030206796404,
+        "lng": 101.4377429144063,
+        "postal": 37173
+    },
+    "002": {
+        "name": "SEMERAP",
+        "lat": -2.1356388313004393,
+        "lng": 101.44995057989512,
+        "postal": 37173
+    },
+    "003": {
+        "name": "KOTO BARU SEMERAP",
+        "lat": -2.14555031839684,
+        "lng": 101.42941613131133,
+        "postal": 37173
+    },
+    "004": {
+        "name": "PONDOK SIGUANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TANJUNG PAUH HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PUNAI MERINDU",
+        "lat": -2.1113698939727445,
+        "lng": 101.43294157090472,
+        "postal": 37173
+    },
+    "007": {
+        "name": "TANJUNG PAUH MUDIK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PANCURAN TIGA",
+        "lat": -2.1087786750380477,
+        "lng": 101.42269992630484,
+        "postal": 37173
+    },
+    "009": {
+        "name": "PASAR SEMERAP",
+        "lat": -2.1464916902835895,
+        "lng": 101.43151455640009,
+        "postal": 37173
+    },
+    "010": {
+        "name": "PERMAI BARU",
+        "lat": -2.1204077508136785,
+        "lng": 101.42917458965685,
+        "postal": 37173
+    },
+    "011": {
+        "name": "KOTO TENGAH",
+        "lat": -2.030690420685266,
+        "lng": 101.56907561123083,
+        "postal": 37172
+    },
+    "012": {
+        "name": "SERUMPUN PAUH",
+        "lat": -2.1254416231373146,
+        "lng": 101.43251213191768,
+        "postal": 37173
+    },
+    "013": {
+        "name": "SUMUR JAUH",
+        "lat": -2.1172559927299512,
+        "lng": 101.42539893236011,
+        "postal": 37173
+    },
+    "014": {
+        "name": "BUKIT PULAI",
+        "lat": null,
+        "lng": null
+    }
+}

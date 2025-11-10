@@ -1,0 +1,49 @@
+{
+    "001": {
+        "name": "SALAHAJI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SERANG JAYA",
+        "lat": 4.228983614685531,
+        "lng": 98.13243196107263,
+        "postal": 20859
+    },
+    "003": {
+        "name": "PEMATANG TENGAH",
+        "lat": 3.9022234032857637,
+        "lng": 98.40630087078577,
+        "postal": 20853
+    },
+    "004": {
+        "name": "PERKEBUNAN PERAPEN",
+        "lat": 4.259561690781658,
+        "lng": 98.15865485573563,
+        "postal": 20858
+    },
+    "005": {
+        "name": "LIMAU MUNGKUR",
+        "lat": 4.245913218539733,
+        "lng": 98.17686422717466,
+        "postal": 20858
+    },
+    "006": {
+        "name": "PERKEBUNAN DAMAR CONDONG",
+        "lat": 4.2710901511633175,
+        "lng": 98.18752099318374,
+        "postal": 20858
+    },
+    "007": {
+        "name": "DAMAR CONDONG",
+        "lat": 4.288823076552033,
+        "lng": 98.19742501685448,
+        "postal": 20858
+    },
+    "008": {
+        "name": "SERANG JAYA HILIR",
+        "lat": 4.275445130898923,
+        "lng": 98.23695818316862,
+        "postal": 20859
+    }
+}

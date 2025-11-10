@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "SUKATANI",
+        "lat": -5.659223156256204,
+        "lng": 105.60875262491882,
+        "postal": 35551
+    },
+    "002": {
+        "name": "SUKAKERSA",
+        "lat": -6.804628010021018,
+        "lng": 106.70499207446622,
+        "postal": 43355
+    },
+    "003": {
+        "name": "BOJONGLONGOK",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BOJONGASIH",
+        "lat": -6.812016862241786,
+        "lng": 106.72078613387752,
+        "postal": 43355
+    },
+    "005": {
+        "name": "LEBAKSARI",
+        "lat": -6.798228117995951,
+        "lng": 106.72195661383978,
+        "postal": 43355
+    },
+    "006": {
+        "name": "PARAKANSALAK",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "GUNUNGSARI",
+        "lat": -5.40788745388603,
+        "lng": 105.25869323018993,
+        "postal": 35111
+    },
+    "002": {
+        "name": "DUKUH PAKIS",
+        "lat": -7.297991512012523,
+        "lng": 112.70733271706926,
+        "postal": 60225
+    },
+    "003": {
+        "name": "PRADAHKALI KENDAL",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "DUKUH KUPANG",
+        "lat": -7.2801417380896964,
+        "lng": 112.70897607624363,
+        "postal": 60225
+    }
+}

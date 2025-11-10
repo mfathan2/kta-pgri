@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "L A R A S",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BAH GUNUNG",
+        "lat": 3.0716275206825867,
+        "lng": 99.20494523465089,
+        "postal": 21184
+    },
+    "003": {
+        "name": "BANDAR TONGAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "DOLOK PARMONANGAN",
+        "lat": 2.7697922013585385,
+        "lng": 99.02667110073216,
+        "postal": 21173
+    },
+    "005": {
+        "name": "NAGA JAYA I",
+        "lat": 3.115439587104566,
+        "lng": 99.17647261384181,
+        "postal": 21184
+    },
+    "006": {
+        "name": "NAGA JAYA II",
+        "lat": 3.1473084682031387,
+        "lng": 99.19139580670867,
+        "postal": 21184
+    },
+    "007": {
+        "name": "TANJUNG HATARAN",
+        "lat": 3.1798286214039604,
+        "lng": 99.2149723013398,
+        "postal": 21184
+    },
+    "008": {
+        "name": "BANDAR BETSY I",
+        "lat": 3.2034876509475345,
+        "lng": 99.24164556078782,
+        "postal": 21184
+    },
+    "009": {
+        "name": "BANDAR BETSY II",
+        "lat": 3.1817831564900176,
+        "lng": 99.25241259518207,
+        "postal": 21184
+    },
+    "010": {
+        "name": "NAGA SOPA",
+        "lat": null,
+        "lng": null
+    }
+}

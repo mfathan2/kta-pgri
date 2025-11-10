@@ -1,0 +1,95 @@
+{
+    "001": {
+        "name": "SUNGAI GUNTUNG TENGAH",
+        "lat": -0.17099128650371104,
+        "lng": 102.4823784957219,
+        "postal": 29319
+    },
+    "002": {
+        "name": "SUNGAI GUNTUNG HILIR",
+        "lat": -0.150544,
+        "lng": 102.5071526,
+        "postal": 29319
+    },
+    "003": {
+        "name": "KUANTAN BABU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KAMPUNG DAGANG",
+        "lat": -0.3867386198447815,
+        "lng": 102.52484887153454,
+        "postal": 29313
+    },
+    "005": {
+        "name": "KAMPUNG PULAU",
+        "lat": -0.1973168369031775,
+        "lng": 102.53936501017212,
+        "postal": 29314
+    },
+    "006": {
+        "name": "KAMPUNG BESAR KOTA",
+        "lat": -0.3714617409332883,
+        "lng": 102.5396335821112,
+        "postal": 29312
+    },
+    "007": {
+        "name": "PASAR KOTA",
+        "lat": -0.37157983116662446,
+        "lng": 102.5466698788334,
+        "postal": 29311
+    },
+    "008": {
+        "name": "SEKIP HULU",
+        "lat": -0.3906332659301893,
+        "lng": 102.53562901851173,
+        "postal": 29319
+    },
+    "009": {
+        "name": "SEKIP HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KAMPUNG BESAR SEBERANG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "RANTAU MAPESAI",
+        "lat": -0.34769165286020015,
+        "lng": 102.5741902879877,
+        "postal": 29319
+    },
+    "012": {
+        "name": "PASIR KEMILU",
+        "lat": -0.37651972597772987,
+        "lng": 102.56178057046671,
+        "postal": 29316
+    },
+    "013": {
+        "name": "SUNGAI BERINGIN",
+        "lat": -0.2257906912643322,
+        "lng": 100.58920189199408,
+        "postal": 26251
+    },
+    "014": {
+        "name": "PULAU GAJAH",
+        "lat": -0.3909173117441416,
+        "lng": 102.59344571844191,
+        "postal": 29313
+    },
+    "015": {
+        "name": "SUNGAI RAYA",
+        "lat": 2.79642245362655,
+        "lng": 98.31204431415668,
+        "postal": 22254
+    },
+    "016": {
+        "name": "RAWA BANGUN",
+        "lat": -0.43013763273908423,
+        "lng": 102.5867283723044,
+        "postal": 29319
+    }
+}

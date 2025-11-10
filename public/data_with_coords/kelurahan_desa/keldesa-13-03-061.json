@@ -1,0 +1,31 @@
+{
+    "001": {
+        "name": "RANGKIANG LULUIH",
+        "lat": -0.9496203062737633,
+        "lng": 100.87766755525006,
+        "postal": 27374
+    },
+    "002": {
+        "name": "BATU BAJANJANG",
+        "lat": -0.9449957767721735,
+        "lng": 100.70961238167227,
+        "postal": 27384
+    },
+    "003": {
+        "name": "SIMANAU",
+        "lat": -0.9189708785961108,
+        "lng": 100.86202267998081,
+        "postal": 27374
+    },
+    "004": {
+        "name": "TANJUANG BALIK SUMISO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "GARABAK DATA",
+        "lat": -1.103175233856544,
+        "lng": 101.13165519712908,
+        "postal": 27374
+    }
+}

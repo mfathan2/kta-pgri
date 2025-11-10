@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "PONDOK KEUMUNING",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SEULALAH",
+        "lat": 4.4669481040064145,
+        "lng": 97.95282865692998,
+        "postal": 24416
+    },
+    "003": {
+        "name": "PONDOK PABRIK",
+        "lat": 4.460060130610927,
+        "lng": 97.96061958985777,
+        "postal": 24416
+    },
+    "004": {
+        "name": "SIDODADI",
+        "lat": 2.4285186229444915,
+        "lng": 98.0022996288334,
+        "postal": 24794
+    },
+    "005": {
+        "name": "SIDOREJO",
+        "lat": 2.3741619900727757,
+        "lng": 97.97487353210914,
+        "postal": 24793
+    },
+    "006": {
+        "name": "GAMPONG BARO",
+        "lat": 2.926276828809764,
+        "lng": 97.49332683634422,
+        "postal": 23773
+    },
+    "007": {
+        "name": "MEURANDEH",
+        "lat": 3.616908839812729,
+        "lng": 96.94324940301452,
+        "postal": 23762
+    },
+    "008": {
+        "name": "ASAM PEUTEK",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BAROH LANGSA LAMA",
+        "lat": 4.462244752169746,
+        "lng": 97.99496267386469,
+        "postal": 24416
+    },
+    "010": {
+        "name": "SEULALAH BARU",
+        "lat": 4.466327840542906,
+        "lng": 97.95791857388579,
+        "postal": 24416
+    },
+    "011": {
+        "name": "SUKA JADI KEBUN IRENG",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MEURANDEH TENGAH",
+        "lat": 4.449296060693927,
+        "lng": 97.97470939848989,
+        "postal": 24416
+    },
+    "013": {
+        "name": "MEURANDEH DAYAH",
+        "lat": 4.456171419807278,
+        "lng": 97.97355956540969,
+        "postal": 24416
+    },
+    "014": {
+        "name": "MEURANDEH ACEH",
+        "lat": 4.456571481838281,
+        "lng": 97.9820766995883,
+        "postal": 24416
+    },
+    "015": {
+        "name": "BATE PUTEH",
+        "lat": null,
+        "lng": null
+    }
+}

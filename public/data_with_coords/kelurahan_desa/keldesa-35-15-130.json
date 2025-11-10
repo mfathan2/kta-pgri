@@ -1,0 +1,93 @@
+{
+    "001": {
+        "name": "KWANGSAN",
+        "lat": -7.696621598832467,
+        "lng": 110.97312380118373,
+        "postal": 57783
+    },
+    "002": {
+        "name": "PEPE",
+        "lat": -7.703192713177374,
+        "lng": 109.84289425490331,
+        "postal": 54263
+    },
+    "003": {
+        "name": "BUNCITAN",
+        "lat": -7.401507987426041,
+        "lng": 112.78275486018264,
+        "postal": 61253
+    },
+    "004": {
+        "name": "KALANGANYAR",
+        "lat": -7.455027923129795,
+        "lng": 112.83155386968589,
+        "postal": 61253
+    },
+    "005": {
+        "name": "TAMBAK CEMANDI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "GISIK CEMANDI",
+        "lat": -7.387712692292403,
+        "lng": 112.80230216344343,
+        "postal": 61253
+    },
+    "007": {
+        "name": "CEMANDI",
+        "lat": -7.3931168869604065,
+        "lng": 112.7908182730792,
+        "postal": 61253
+    },
+    "008": {
+        "name": "PULUNGAN",
+        "lat": -7.389130044224954,
+        "lng": 112.77411067355006,
+        "postal": 61253
+    },
+    "009": {
+        "name": "BETRO",
+        "lat": -7.39005075925878,
+        "lng": 112.75852524521186,
+        "postal": 61253
+    },
+    "010": {
+        "name": "SEDATI AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SEDATI GEDE",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PABEAN",
+        "lat": -7.74745155383304,
+        "lng": 113.23874009455493,
+        "postal": 67271
+    },
+    "013": {
+        "name": "SEMAMPIR",
+        "lat": -7.403226522417986,
+        "lng": 109.67114434482788,
+        "postal": 53418
+    },
+    "014": {
+        "name": "PRANTI",
+        "lat": -6.380238546179747,
+        "lng": 108.07647068869828,
+        "postal": 45254
+    },
+    "015": {
+        "name": "SEGORO TAMBAK",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "BANJAR KEMUNING",
+        "lat": null,
+        "lng": null
+    }
+}

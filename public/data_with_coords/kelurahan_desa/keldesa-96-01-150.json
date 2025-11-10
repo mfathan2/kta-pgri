@@ -1,0 +1,58 @@
+{
+    "001": {
+        "name": "JILA",
+        "lat": -4.3340569,
+        "lng": 137.4857631,
+        "postal": 99961
+    },
+    "002": {
+        "name": "DILOA",
+        "lat": -4.2850907984374516,
+        "lng": 137.63623299283523,
+        "postal": 99961
+    },
+    "003": {
+        "name": "NOEMUN",
+        "lat": -4.2398977444527866,
+        "lng": 137.62328263295709,
+        "postal": 99961
+    },
+    "004": {
+        "name": "PASIR PUTIH",
+        "lat": 4.829190438665548,
+        "lng": 97.90390565013949,
+        "postal": 24453
+    },
+    "005": {
+        "name": "PILIKOGOM",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BUNARAUGIN",
+        "lat": -4.3340569,
+        "lng": 137.4857631,
+        "postal": 99961
+    },
+    "007": {
+        "name": "UMPLIGA",
+        "lat": -4.3340569,
+        "lng": 137.4857631,
+        "postal": 99961
+    },
+    "008": {
+        "name": "DIOLA II",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "AMUAOGOM",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "JENGKOAN",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "CATUR HARJO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TRIHARJO",
+        "lat": -5.455085942362074,
+        "lng": 105.4142242239918,
+        "postal": 35357
+    },
+    "003": {
+        "name": "TRIDADI",
+        "lat": -7.6806563920096105,
+        "lng": 110.10230474489381,
+        "postal": 54181
+    },
+    "004": {
+        "name": "PANDOWO HARJO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TRI MULYO",
+        "lat": -1.1749555384467614,
+        "lng": 104.01735013389366,
+        "postal": 36772
+    }
+}

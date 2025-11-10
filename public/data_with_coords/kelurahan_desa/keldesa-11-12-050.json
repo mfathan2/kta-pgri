@@ -1,0 +1,123 @@
+{
+    "001": {
+        "name": "LAMA TUHA",
+        "lat": 3.7522027568882206,
+        "lng": 96.7463113095886,
+        "postal": 23766
+    },
+    "002": {
+        "name": "KEUDEE BARO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "IE MAMEH",
+        "lat": 3.762938280415434,
+        "lng": 96.7887452851693,
+        "postal": 23766
+    },
+    "004": {
+        "name": "ALUE PISANG",
+        "lat": 3.79923331718209,
+        "lng": 96.80318871219717,
+        "postal": 23766
+    },
+    "005": {
+        "name": "KRUENG BATEE",
+        "lat": 3.1076701841154333,
+        "lng": 97.31761809081539,
+        "postal": 23771
+    },
+    "006": {
+        "name": "LHOK GAJAH",
+        "lat": 5.184836755448911,
+        "lng": 96.9093719575796,
+        "postal": 24377
+    },
+    "007": {
+        "name": "MUKA BLANG",
+        "lat": 3.7870085700000486,
+        "lng": 96.77903313451476,
+        "postal": 23766
+    },
+    "008": {
+        "name": "PADANG SIKABU",
+        "lat": 4.340036187538511,
+        "lng": 96.18368586119784,
+        "postal": 23681
+    },
+    "009": {
+        "name": "LHUNG GELUMPANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "ALUE PADEE",
+        "lat": 3.7988118678974874,
+        "lng": 96.77685157874367,
+        "postal": 23766
+    },
+    "011": {
+        "name": "BLANG PANYANG",
+        "lat": 3.822235988556048,
+        "lng": 96.79405881197604,
+        "postal": 23766
+    },
+    "012": {
+        "name": "KAMPUNG TENGAH",
+        "lat": 3.821825616792638,
+        "lng": 96.78622034278024,
+        "postal": 23766
+    },
+    "013": {
+        "name": "BLANG MAKMUR",
+        "lat": 3.8013425694630105,
+        "lng": 96.75534243756802,
+        "postal": 23766
+    },
+    "014": {
+        "name": "KUALA TERUBU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PASAR KUTA BAHAGIA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PANTO CUT",
+        "lat": 3.841114599521836,
+        "lng": 96.79653855474348,
+        "postal": 23766
+    },
+    "017": {
+        "name": "KOTA BAHAGIA",
+        "lat": 3.9007088743939766,
+        "lng": 96.81814862697628,
+        "postal": 23766
+    },
+    "018": {
+        "name": "GELANGGANG GAJAH",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "KRUENG PANTO",
+        "lat": 3.8165955223182304,
+        "lng": 96.76720406370463,
+        "postal": 23766
+    },
+    "020": {
+        "name": "DRIEN BEURUMBANG",
+        "lat": 3.8021489114426648,
+        "lng": 96.79340179245906,
+        "postal": 23766
+    },
+    "021": {
+        "name": "RUMOH PANYANG",
+        "lat": 3.784325995571474,
+        "lng": 96.78985594192216,
+        "postal": 23766
+    }
+}

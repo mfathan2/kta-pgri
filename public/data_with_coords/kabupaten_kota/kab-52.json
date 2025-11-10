@@ -1,0 +1,52 @@
+{
+    "01": {
+        "name": "KAB. LOMBOK BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. LOMBOK TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. LOMBOK TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. SUMBAWA",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. DOMPU",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. BIMA",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. SUMBAWA BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. LOMBOK UTARA",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA MATARAM",
+        "lat": -8.58125243201444,
+        "lng": 116.07585643684787
+    },
+    "72": {
+        "name": "KOTA BIMA",
+        "lat": -8.470859269573317,
+        "lng": 118.71815420510167
+    }
+}

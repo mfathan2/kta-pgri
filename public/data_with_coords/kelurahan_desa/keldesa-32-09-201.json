@@ -1,0 +1,52 @@
+{
+    "001": {
+        "name": "KALIANYAR",
+        "lat": -6.636719365237454,
+        "lng": 108.43536844523757,
+        "postal": 45163
+    },
+    "002": {
+        "name": "PANGURAGAN KULON",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PANGURAGAN WETAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PANGURAGAN LOR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PANGURAGAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "GUJEG",
+        "lat": -6.635842208060824,
+        "lng": 108.47012258400882,
+        "postal": 45163
+    },
+    "007": {
+        "name": "LEMAHTAMBA",
+        "lat": -6.623852820681773,
+        "lng": 108.48200173674248,
+        "postal": 45163
+    },
+    "008": {
+        "name": "KARANGANYAR",
+        "lat": -7.193902633862698,
+        "lng": 106.65561136375186,
+        "postal": 43170
+    },
+    "009": {
+        "name": "KROYA",
+        "lat": -6.599600602499955,
+        "lng": 108.47645020387147,
+        "postal": 45163
+    }
+}

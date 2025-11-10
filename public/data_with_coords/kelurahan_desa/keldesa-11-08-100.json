@@ -1,0 +1,202 @@
+{
+    "001": {
+        "name": "LUTHU LAMWEU",
+        "lat": 5.412325808747574,
+        "lng": 95.362552811552,
+        "postal": 23361
+    },
+    "002": {
+        "name": "BAET MASJID",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BAET LAMPHUOT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BAET MEESAGO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PANTEE RAWA",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "SIBREH KEUMUDEE",
+        "lat": 5.4609336470432135,
+        "lng": 95.3913579546044,
+        "postal": 23361
+    },
+    "022": {
+        "name": "DILIP LAMTEUNGOH",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "DILIP BUKTI",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "REUHAT TUHA",
+        "lat": 5.464140013309065,
+        "lng": 95.38793506852367,
+        "postal": 23361
+    },
+    "025": {
+        "name": "SEUMEUREUNG",
+        "lat": 5.465965523750055,
+        "lng": 95.37868639382043,
+        "postal": 23361
+    },
+    "026": {
+        "name": "LUTHU DAYAH KRUENG",
+        "lat": 5.416445286926304,
+        "lng": 95.35933058028027,
+        "postal": 23361
+    },
+    "027": {
+        "name": "LAMTANJONG",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "LAMBIRAH",
+        "lat": 5.4182078840690115,
+        "lng": 95.3523942040863,
+        "postal": 23361
+    },
+    "029": {
+        "name": "KAYEE ADANG",
+        "lat": 5.374397963720976,
+        "lng": 95.5600374300776,
+        "postal": 23951
+    },
+    "031": {
+        "name": "TAMPOK BLANG",
+        "lat": 5.4668655567132305,
+        "lng": 95.37320260849621,
+        "postal": 23361
+    },
+    "049": {
+        "name": "LAMGEU BARO",
+        "lat": 5.478467392470197,
+        "lng": 95.36423937319407,
+        "postal": 23361
+    },
+    "050": {
+        "name": "LAMGEU TUHA",
+        "lat": 5.481915923112195,
+        "lng": 95.36668821827108,
+        "postal": 23361
+    },
+    "051": {
+        "name": "LAMLHEU",
+        "lat": null,
+        "lng": null
+    },
+    "052": {
+        "name": "LAMTEH DAYAH",
+        "lat": 5.47125073968187,
+        "lng": 95.36570220300909,
+        "postal": 23361
+    },
+    "053": {
+        "name": "TAMPOK JEURAT RAYA",
+        "lat": 5.47156377170005,
+        "lng": 95.37299399570004,
+        "postal": 23361
+    },
+    "054": {
+        "name": "LAMPANAH INEU",
+        "lat": 5.47418872680268,
+        "lng": 95.3752681698553,
+        "postal": 23361
+    },
+    "055": {
+        "name": "KLING MANYANG",
+        "lat": null,
+        "lng": null
+    },
+    "056": {
+        "name": "LAMPISANG",
+        "lat": 5.476473591526833,
+        "lng": 95.38276434130363,
+        "postal": 23361
+    },
+    "057": {
+        "name": "LAMBARO SIBREH",
+        "lat": 5.469854899095288,
+        "lng": 95.38357261282546,
+        "postal": 23361
+    },
+    "058": {
+        "name": "WEUSITEH",
+        "lat": 5.469845816552681,
+        "lng": 95.38984793847371,
+        "postal": 23361
+    },
+    "059": {
+        "name": "ANEUK GALONG TITI",
+        "lat": 5.473194758220045,
+        "lng": 95.39201323980006,
+        "postal": 23361
+    },
+    "060": {
+        "name": "ANEUK GALONG BARO",
+        "lat": 5.480590522880733,
+        "lng": 95.39299384582957,
+        "postal": 23361
+    },
+    "061": {
+        "name": "MEUNASAH BAKTHU",
+        "lat": 5.479652852708381,
+        "lng": 95.38396289320838,
+        "postal": 23361
+    },
+    "062": {
+        "name": "BLANG CUT",
+        "lat": 5.4850012673200474,
+        "lng": 95.38567083112008,
+        "postal": 23361
+    },
+    "063": {
+        "name": "MEUNASAH TUHA",
+        "lat": 5.483272751325348,
+        "lng": 95.38724599653017,
+        "postal": 23361
+    },
+    "064": {
+        "name": "ANEUK BATEE",
+        "lat": 5.485097366128624,
+        "lng": 95.38063521972866,
+        "postal": 23361
+    },
+    "065": {
+        "name": "NIRON",
+        "lat": 5.490573731509852,
+        "lng": 95.38340916266668,
+        "postal": 23361
+    },
+    "066": {
+        "name": "BUKLOH",
+        "lat": 5.491115216869613,
+        "lng": 95.37875629621747,
+        "postal": 23361
+    },
+    "067": {
+        "name": "LAMBARIH JURONG RAYA",
+        "lat": 5.487123175898442,
+        "lng": 95.37275450444396,
+        "postal": 23361
+    },
+    "068": {
+        "name": "LAMBARIH BAKMEE",
+        "lat": null,
+        "lng": null
+    }
+}

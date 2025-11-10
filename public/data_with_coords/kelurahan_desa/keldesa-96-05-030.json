@@ -1,0 +1,98 @@
+{
+    "001": {
+        "name": "TIDAGO\/DUPIA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TIMIDA",
+        "lat": -3.946839850550973,
+        "lng": 136.4748633975715,
+        "postal": 98713
+    },
+    "003": {
+        "name": "KOPO",
+        "lat": -6.668970158318135,
+        "lng": 106.91158272562777,
+        "postal": 16750
+    },
+    "004": {
+        "name": "WOUYEBUTU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "UMBUTU \/ UYUBUTU \/ UWIBUTU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MADI",
+        "lat": -3.991732942571381,
+        "lng": 136.5719119295239,
+        "postal": 98714
+    },
+    "007": {
+        "name": "IPAKIJE",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PUDOTADI",
+        "lat": -3.9331587168181366,
+        "lng": 136.39808097570014,
+        "postal": 98714
+    },
+    "009": {
+        "name": "EKEITADI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "ENAROTALI",
+        "lat": -3.9380490099578975,
+        "lng": 136.385866092173,
+        "postal": 98714
+    },
+    "011": {
+        "name": "UGIBUTU",
+        "lat": -3.9249713752431994,
+        "lng": 136.38128672719827,
+        "postal": 98714
+    },
+    "012": {
+        "name": "KOGETOKU",
+        "lat": -3.94204,
+        "lng": 136.525088,
+        "postal": 98713
+    },
+    "013": {
+        "name": "AWABUTU",
+        "lat": -3.983992024330462,
+        "lng": 136.42243072599163,
+        "postal": 98713
+    },
+    "014": {
+        "name": "AMOUGI BUTU",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PAPATO",
+        "lat": -3.9579876053199543,
+        "lng": 136.50772356853543,
+        "postal": 98711
+    },
+    "016": {
+        "name": "AIKAI",
+        "lat": -3.96203513470487,
+        "lng": 136.39085913998363,
+        "postal": 98711
+    },
+    "017": {
+        "name": "IYAITAKA",
+        "lat": -3.9872755059817666,
+        "lng": 136.40379975600007,
+        "postal": 98714
+    }
+}

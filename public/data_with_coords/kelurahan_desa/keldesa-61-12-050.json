@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "SEPUK LAUT",
+        "lat": -0.2500018707789092,
+        "lng": 109.10732551360769,
+        "postal": 78380
+    },
+    "002": {
+        "name": "PUNGGUR BESAR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PUNGGUR KECIL",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KALIMAS",
+        "lat": -7.063163515862705,
+        "lng": 109.3145703234756,
+        "postal": 52353
+    },
+    "005": {
+        "name": "TANJUNG SALEH",
+        "lat": -0.1270725925327991,
+        "lng": 109.15724978103606,
+        "postal": 78380
+    },
+    "006": {
+        "name": "SUNGAI BELIDAK",
+        "lat": -0.07817177430550733,
+        "lng": 109.19198817460841,
+        "postal": 78380
+    },
+    "007": {
+        "name": "SUNGAI KAKAP",
+        "lat": -0.05880936651311031,
+        "lng": 109.18152226897703,
+        "postal": 78380
+    },
+    "008": {
+        "name": "SUNGAI ITIK",
+        "lat": -1.038894615652534,
+        "lng": 104.3512004057856,
+        "postal": 36773
+    },
+    "009": {
+        "name": "PAL SEMBILAN",
+        "lat": -0.05773302663698922,
+        "lng": 109.29258314935576,
+        "postal": 78380
+    },
+    "010": {
+        "name": "SUNGAI RENGAS",
+        "lat": -2.4877005234560947,
+        "lng": 101.24307357544745,
+        "postal": 38757
+    },
+    "011": {
+        "name": "JERUJU BESAR",
+        "lat": -0.010987533334378359,
+        "lng": 109.1789723103214,
+        "postal": 78380
+    },
+    "012": {
+        "name": "SUNGAI KUPAH",
+        "lat": 0.023508762015065937,
+        "lng": 109.19425382863581,
+        "postal": 78380
+    },
+    "013": {
+        "name": "PUNGGUR KAPUAS",
+        "lat": -0.13480741727043266,
+        "lng": 109.18833766308974,
+        "postal": 78380
+    },
+    "014": {
+        "name": "PARIT KELADI",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "RENGAS KAPUAS",
+        "lat": null,
+        "lng": null
+    }
+}

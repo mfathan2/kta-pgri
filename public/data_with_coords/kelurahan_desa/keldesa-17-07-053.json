@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "KETENONG SATU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KETENONG DUA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KETENONG JAYA",
+        "lat": -2.98344754898408,
+        "lng": 102.13199995183842,
+        "postal": 39269
+    },
+    "004": {
+        "name": "TAMBANG SAWEAK",
+        "lat": -3.0426100461817738,
+        "lng": 102.19574316836372,
+        "postal": 39269
+    },
+    "005": {
+        "name": "AIR KOPRAS",
+        "lat": -3.069812064062918,
+        "lng": 102.20880274650386,
+        "postal": 39269
+    },
+    "006": {
+        "name": "BIOA PUTIAK",
+        "lat": -3.057409253581152,
+        "lng": 102.18771450341606,
+        "postal": 39269
+    },
+    "007": {
+        "name": "SEBELET",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SUNGAI LISAI",
+        "lat": -2.7807572902386823,
+        "lng": 102.02628608129449,
+        "postal": 39269
+    }
+}

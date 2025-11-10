@@ -1,0 +1,90 @@
+{
+    "008": {
+        "name": "KOLAKA",
+        "lat": -8.174134098114049,
+        "lng": 122.96502706247655,
+        "postal": 86251
+    },
+    "009": {
+        "name": "LEWOBUNGA",
+        "lat": -8.138899933080243,
+        "lng": 122.95656821303402,
+        "postal": 86251
+    },
+    "010": {
+        "name": "SINAMALAKA",
+        "lat": -8.183858852990635,
+        "lng": 122.93135805373913,
+        "postal": 86251
+    },
+    "011": {
+        "name": "RATU LODONG",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SINA HADIGALA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BANDONA",
+        "lat": -8.169138236422846,
+        "lng": 122.84847020456088,
+        "postal": 86251
+    },
+    "014": {
+        "name": "BAHINGA",
+        "lat": -8.173569293013175,
+        "lng": 122.8229539019841,
+        "postal": 86251
+    },
+    "015": {
+        "name": "WAIBAO",
+        "lat": -8.197714645700676,
+        "lng": 122.77989112080289,
+        "postal": 86251
+    },
+    "016": {
+        "name": "NUSANIPA",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "LAMATUTU",
+        "lat": -8.124543683496343,
+        "lng": 122.80413753148446,
+        "postal": 86251
+    },
+    "018": {
+        "name": "LATON LIWO",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "PATISIRAWALANG",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "GEKENG DERAN",
+        "lat": null,
+        "lng": null
+    },
+    "021": {
+        "name": "ARAN SINA",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "LAMANABI",
+        "lat": -8.115071323716403,
+        "lng": 122.90525847257803,
+        "postal": 86251
+    },
+    "023": {
+        "name": "LATON LIWO II",
+        "lat": null,
+        "lng": null
+    }
+}

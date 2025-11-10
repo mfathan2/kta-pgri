@@ -1,0 +1,73 @@
+{
+    "001": {
+        "name": "KETAPANG DUA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MATANG RAYEUK (SMK)",
+        "lat": 4.917295700059748,
+        "lng": 97.81815422369658,
+        "postal": 24456
+    },
+    "003": {
+        "name": "MENUNASAH JEUMPA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LHOK ASAHAN",
+        "lat": 4.90980278094982,
+        "lng": 97.79379971092698,
+        "postal": 24456
+    },
+    "005": {
+        "name": "TUALANG DALAM",
+        "lat": 4.9126090816196095,
+        "lng": 97.78320097025552,
+        "postal": 24456
+    },
+    "006": {
+        "name": "SEUNEUBOK KUYUN",
+        "lat": 4.882673604554915,
+        "lng": 97.78545186450734,
+        "postal": 24456
+    },
+    "007": {
+        "name": "ULEE GLE",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SEUNEUBOK BARAT",
+        "lat": 4.920693611361157,
+        "lng": 97.80226640669453,
+        "postal": 24456
+    },
+    "009": {
+        "name": "SEUNEUBOK TEUNGOH (SMK)",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SEUNEUBOK TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MATANG BUNGONG",
+        "lat": 4.929370078285765,
+        "lng": 97.80792063584295,
+        "postal": 24456
+    },
+    "012": {
+        "name": "MATANG RAYEUK (PR)",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SEUNEUBOK DALAM (SMK)",
+        "lat": null,
+        "lng": null
+    }
+}

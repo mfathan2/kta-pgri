@@ -1,0 +1,34 @@
+{
+    "001": {
+        "name": "GURIYAD",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SENTOSA",
+        "lat": 5.280666670428622,
+        "lng": 95.9851502506984,
+        "postal": 24173
+    },
+    "003": {
+        "name": "BENEIK",
+        "lat": -2.5863388320707985,
+        "lng": 140.0734633521663,
+        "postal": 99356
+    },
+    "004": {
+        "name": "GARUSA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SAWESUMA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "NANDALZI",
+        "lat": null,
+        "lng": null
+    }
+}

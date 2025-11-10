@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "KOBE",
+        "lat": 0.41321758258220836,
+        "lng": 127.88296539156809,
+        "postal": 97853
+    },
+    "002": {
+        "name": "SAWAI ITEPO",
+        "lat": 0.45685539398215674,
+        "lng": 127.85349382531216,
+        "postal": 97853
+    },
+    "003": {
+        "name": "LELILEF WAIBULAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "LELILEF SAWAI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WOEKOP",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "WOEJERANA",
+        "lat": 0.5551041101769886,
+        "lng": 127.88964535003431,
+        "postal": 97853
+    },
+    "007": {
+        "name": "KULO JAYA",
+        "lat": 0.5693857099664572,
+        "lng": 127.88562867526966,
+        "postal": 97853
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "010": {
+        "name": "DONGGALA",
+        "lat": -3.9165737172394732,
+        "lng": 121.31724879873059,
+        "postal": 93553
+    },
+    "011": {
+        "name": "ULU LAPAO-PAO",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "LAPAO-PAO",
+        "lat": -3.882014443223256,
+        "lng": 121.3367315872913,
+        "postal": 93553
+    },
+    "013": {
+        "name": "TOLOWE PONRE WARU",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "LANGGOMALI",
+        "lat": -3.72400372844117,
+        "lng": 121.3667712767365,
+        "postal": 93553
+    },
+    "015": {
+        "name": "ULU WOLO",
+        "lat": -3.7237411661278053,
+        "lng": 121.33617519126193,
+        "postal": 93553
+    },
+    "016": {
+        "name": "WOLO",
+        "lat": -7.057248817752663,
+        "lng": 110.82824585701907,
+        "postal": 58161
+    },
+    "017": {
+        "name": "LALONAHA",
+        "lat": -3.8100437531327622,
+        "lng": 121.26080051934385,
+        "postal": 93553
+    },
+    "018": {
+        "name": "L A N A",
+        "lat": null,
+        "lng": null
+    },
+    "024": {
+        "name": "MUARA LAPAO PAO",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "LALONGGOPI",
+        "lat": -3.7284872277731274,
+        "lng": 121.31021241150263,
+        "postal": 93553
+    },
+    "027": {
+        "name": "SAMAENRE",
+        "lat": -5.156172584518352,
+        "lng": 120.17438643598082,
+        "postal": 92652
+    },
+    "028": {
+        "name": "IWOIMAPURO",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "ULU RINA",
+        "lat": -3.8945592601249555,
+        "lng": 121.34860159456255,
+        "postal": 93553
+    }
+}

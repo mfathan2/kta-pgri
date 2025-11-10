@@ -1,0 +1,68 @@
+{
+    "001": {
+        "name": "UMAN AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SRI WIJAYA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SENDANG AGUNG MATARAM",
+        "lat": -4.739605601683012,
+        "lng": 105.42962917078147,
+        "postal": 34169
+    },
+    "004": {
+        "name": "JATI DATAR MATARAM",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TERBANGGI MULYA",
+        "lat": -4.704437994974023,
+        "lng": 105.32920761714735,
+        "postal": 34169
+    },
+    "006": {
+        "name": "TERBANGGI ILIR",
+        "lat": -4.564573707013221,
+        "lng": 105.35320689427706,
+        "postal": 34169
+    },
+    "007": {
+        "name": "MATARAM UDIK",
+        "lat": -4.5427564374105565,
+        "lng": 105.54183071032911,
+        "postal": 34169
+    },
+    "008": {
+        "name": "MATARAM JAYA",
+        "lat": -3.771507811930592,
+        "lng": 105.10112882256932,
+        "postal": 30683
+    },
+    "009": {
+        "name": "UPT WAY TERUSAN SP 1",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "UPT WAY TERUSAN SP. 2",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "UPT WAY TERUSAN SP.3",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SUMBER REJEKI",
+        "lat": -2.54495125991187,
+        "lng": 104.09399346209858,
+        "postal": 30750
+    }
+}

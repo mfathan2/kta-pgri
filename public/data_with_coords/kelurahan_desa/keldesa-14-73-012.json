@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "BANGSAL ACEH",
+        "lat": 1.6805660965390266,
+        "lng": 101.3559859506949,
+        "postal": 28826
+    },
+    "002": {
+        "name": "LUBUK GAUNG",
+        "lat": 1.1237967019183277,
+        "lng": 101.99876836607676,
+        "postal": 28771
+    },
+    "003": {
+        "name": "BASILAM BARU",
+        "lat": 1.2949135,
+        "lng": 99.3308469,
+        "postal": 22773
+    },
+    "004": {
+        "name": "BATU TERITIP",
+        "lat": 2.0872650902035437,
+        "lng": 101.22494282123685,
+        "postal": 28826
+    },
+    "005": {
+        "name": "TANJUNG PENYEMBAL",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SUNGAI GENIOT",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,77 @@
+{
+    "001": {
+        "name": "KUALA SEBATU",
+        "lat": -0.3371854708062671,
+        "lng": 103.02871981282848,
+        "postal": 29252
+    },
+    "002": {
+        "name": "SUNGAI RAYA",
+        "lat": 2.79642245362655,
+        "lng": 98.31204431415668,
+        "postal": 22254
+    },
+    "003": {
+        "name": "SUNGAI JUNJANGAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SUNGAI LUAR",
+        "lat": -4.40691694382348,
+        "lng": 105.32772773100007,
+        "postal": 34616
+    },
+    "005": {
+        "name": "SUNGAI DUSUN",
+        "lat": -1.13119115155878,
+        "lng": 104.06887864397065,
+        "postal": 36772
+    },
+    "006": {
+        "name": "SUNGAI PIRING",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TANJUNG SIANTAR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SUNGAI RAWA",
+        "lat": 0.8359423869324965,
+        "lng": 102.31721099311942,
+        "postal": 28662
+    },
+    "009": {
+        "name": "SIALANG JAYA",
+        "lat": -0.24459490653841426,
+        "lng": 103.32834568907704,
+        "postal": 29252
+    },
+    "010": {
+        "name": "GEMILANG JAYA",
+        "lat": -0.2285768090648838,
+        "lng": 103.29305381083124,
+        "postal": 29252
+    },
+    "011": {
+        "name": "TASIK RAYA",
+        "lat": -0.1972395673332825,
+        "lng": 103.22243327308341,
+        "postal": 29252
+    },
+    "012": {
+        "name": "PASIR EMAS",
+        "lat": -0.30464240327572595,
+        "lng": 103.01343120088913,
+        "postal": 29252
+    },
+    "013": {
+        "name": "SIMPANG JAYA",
+        "lat": 5.104550072998545,
+        "lng": 96.66883633475676,
+        "postal": 24250
+    }
+}

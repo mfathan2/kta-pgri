@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "PUSAKAMULYA",
+        "lat": -6.692684521375458,
+        "lng": 107.58708551167967,
+        "postal": 41175
+    },
+    "002": {
+        "name": "PARAKAN GAROKGEK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "CIRACAS",
+        "lat": -6.327921312356904,
+        "lng": 106.87852882107738,
+        "postal": 13740
+    },
+    "004": {
+        "name": "KIARAPEDES",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "CIBEBER",
+        "lat": -7.686608423306688,
+        "lng": 108.18108395539375,
+        "postal": 46195
+    },
+    "006": {
+        "name": "SUMBERSARI",
+        "lat": -7.004164565257767,
+        "lng": 107.70351691423797,
+        "postal": 40381
+    },
+    "007": {
+        "name": "MEKARJAYA",
+        "lat": -6.531897226018379,
+        "lng": 106.66022614716587,
+        "postal": 16350
+    },
+    "008": {
+        "name": "MARGALUYU",
+        "lat": -6.867322615725971,
+        "lng": 106.99199822865569,
+        "postal": 43192
+    },
+    "009": {
+        "name": "GARDU",
+        "lat": -3.492025767707599,
+        "lng": 102.2000738728382,
+        "postal": 38611
+    },
+    "010": {
+        "name": "TARINGGUL LANDEUH",
+        "lat": null,
+        "lng": null
+    }
+}

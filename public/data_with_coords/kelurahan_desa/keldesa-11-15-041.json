@@ -1,0 +1,110 @@
+{
+    "001": {
+        "name": "LUENG BARO",
+        "lat": 4.517022081468298,
+        "lng": 96.00890859768252,
+        "postal": 23685
+    },
+    "002": {
+        "name": "ALUE KAMBUEK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KUTA PADANG",
+        "lat": 2.5826974941026353,
+        "lng": 97.69160083808777,
+        "postal": 23774
+    },
+    "004": {
+        "name": "SUAK BILI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MACAH",
+        "lat": 4.155522027097059,
+        "lng": 96.28134425420899,
+        "postal": 23674
+    },
+    "006": {
+        "name": "SEUMAMBEK",
+        "lat": 4.1847733576688775,
+        "lng": 96.2798713873702,
+        "postal": 23674
+    },
+    "007": {
+        "name": "COT KUTA",
+        "lat": 5.219450890818228,
+        "lng": 96.72040230330306,
+        "postal": 24260
+    },
+    "008": {
+        "name": "KABU BLANG SAPEK",
+        "lat": 4.187291554011037,
+        "lng": 96.29900164882426,
+        "postal": 23674
+    },
+    "009": {
+        "name": "COT PERADI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BLANG SAPEK",
+        "lat": 4.180571526156572,
+        "lng": 96.3253256385392,
+        "postal": 23674
+    },
+    "011": {
+        "name": "LHOK BEUTONG",
+        "lat": 4.197805805965565,
+        "lng": 96.31595052937938,
+        "postal": 23674
+    },
+    "012": {
+        "name": "KAMPONG TEUNGOH",
+        "lat": 2.9277079476945813,
+        "lng": 97.6142436016334,
+        "postal": 23775
+    },
+    "013": {
+        "name": "LHOK RAMEUN",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BLANG MULIENG",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "KRAK TAMPAI",
+        "lat": 4.219858929250046,
+        "lng": 96.32694966205362,
+        "postal": 23674
+    },
+    "016": {
+        "name": "MEUREUBO",
+        "lat": 4.144339436976792,
+        "lng": 96.15621424120161,
+        "postal": 23615
+    },
+    "017": {
+        "name": "KUTA BARO BM",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "ALUE PEUSAJA",
+        "lat": 4.2187838283358685,
+        "lng": 96.3558190034553,
+        "postal": 23674
+    },
+    "019": {
+        "name": "ALUE GAJAH",
+        "lat": 4.8574147114111605,
+        "lng": 95.53456969637791,
+        "postal": 23656
+    }
+}

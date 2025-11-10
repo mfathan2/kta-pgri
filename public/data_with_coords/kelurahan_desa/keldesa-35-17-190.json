@@ -1,0 +1,90 @@
+{
+    "001": {
+        "name": "MARMOYO",
+        "lat": -7.4020350001935,
+        "lng": 112.15283694607318,
+        "postal": 61455
+    },
+    "002": {
+        "name": "TANJUNG WADUNG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "MANGUNAN",
+        "lat": -6.631752890588194,
+        "lng": 110.65859370443322,
+        "postal": 59422
+    },
+    "004": {
+        "name": "KEDUNG JATI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KABUH",
+        "lat": -7.397976349513974,
+        "lng": 112.21324154134902,
+        "postal": 61455
+    },
+    "006": {
+        "name": "KARANG PAKIS",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BANJAR DOWO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SUMBERRINGIN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SUMBER GONDANG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "KAUMAN",
+        "lat": -7.480118466520536,
+        "lng": 109.8752351146804,
+        "postal": 56364
+    },
+    "011": {
+        "name": "MUNUNG KEREP",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "GENENGAN JASEM",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MANDURO",
+        "lat": -7.3694845268539675,
+        "lng": 112.23748748232273,
+        "postal": 61455
+    },
+    "014": {
+        "name": "SUKODADI",
+        "lat": -4.255076100377727,
+        "lng": 104.54497311282228,
+        "postal": 32360
+    },
+    "015": {
+        "name": "PENGAMPON",
+        "lat": -7.373786223341297,
+        "lng": 112.19967939624274,
+        "postal": 61455
+    },
+    "016": {
+        "name": "SUMBERAJI",
+        "lat": -7.360116312826506,
+        "lng": 112.17585420560985,
+        "postal": 61455
+    }
+}

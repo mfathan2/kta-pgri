@@ -1,0 +1,63 @@
+{
+    "001": {
+        "name": "BANDAR KEDUNG MULYO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MOJOKAMBANG",
+        "lat": -7.606649781346616,
+        "lng": 112.13368130674671,
+        "postal": 61462
+    },
+    "003": {
+        "name": "BARONG SAWAHAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KAYEN",
+        "lat": -7.2081176337665696,
+        "lng": 110.77115898775781,
+        "postal": 57391
+    },
+    "005": {
+        "name": "GONDANG MANIS",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PUCANG SIMO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BRODOT",
+        "lat": -7.548966538817594,
+        "lng": 112.13034958712366,
+        "postal": 61462
+    },
+    "008": {
+        "name": "BRANGKAL",
+        "lat": -7.778243294123377,
+        "lng": 110.60820593678844,
+        "postal": 57461
+    },
+    "009": {
+        "name": "BANJAR SARI",
+        "lat": -3.6788493013593264,
+        "lng": 103.70629637907817,
+        "postal": 31473
+    },
+    "010": {
+        "name": "TINGGAR",
+        "lat": -6.987047574051231,
+        "lng": 108.4380038675898,
+        "postal": 45561
+    },
+    "011": {
+        "name": "KARANG DAGANGAN",
+        "lat": null,
+        "lng": null
+    }
+}

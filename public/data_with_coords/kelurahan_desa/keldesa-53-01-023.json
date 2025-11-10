@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "WETANA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "GAURA",
+        "lat": -9.72650203088363,
+        "lng": 119.26398339447668,
+        "postal": 87270
+    },
+    "003": {
+        "name": "PATIALA DETE",
+        "lat": -9.71483150902343,
+        "lng": 119.30432284925423,
+        "postal": 87270
+    },
+    "004": {
+        "name": "HARONA KALA",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "SRIWIJAYA",
+        "lat": 4.279354991619517,
+        "lng": 98.05928064781422,
+        "postal": 24475
+    },
+    "002": {
+        "name": "BUKIT BESAR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BATU INTAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SEMABUNG BARU",
+        "lat": -2.137565519423616,
+        "lng": 106.12422592909549,
+        "postal": 33146
+    },
+    "005": {
+        "name": "PASAR PADI",
+        "lat": -2.129425072244706,
+        "lng": 106.11793116673428,
+        "postal": 33142
+    }
+}

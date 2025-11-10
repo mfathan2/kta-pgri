@@ -1,0 +1,72 @@
+{
+    "001": {
+        "name": "PERKEBUNAN PULAHAN",
+        "lat": 2.810741312905455,
+        "lng": 99.56694852504056,
+        "postal": 21272
+    },
+    "002": {
+        "name": "PERKEBUNAN AIR BATU III\/IX",
+        "lat": 2.8380007607514304,
+        "lng": 99.60121142928182,
+        "postal": 21272
+    },
+    "003": {
+        "name": "SUNGAI ALIM ULU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "AIR TELUK HESSA",
+        "lat": 2.8544657289823485,
+        "lng": 99.65652217571686,
+        "postal": 21272
+    },
+    "005": {
+        "name": "PERKEBUNAN AIR BATU I\/II",
+        "lat": 2.8594625248788326,
+        "lng": 99.63373142575766,
+        "postal": 21272
+    },
+    "006": {
+        "name": "PINANGGIRIPAN",
+        "lat": 2.892538952821472,
+        "lng": 99.61533461946432,
+        "postal": 21272
+    },
+    "007": {
+        "name": "DANAU SIJABUT",
+        "lat": 2.896103798574123,
+        "lng": 99.66205396137045,
+        "postal": 21272
+    },
+    "008": {
+        "name": "HESSA PERLOMPONGAN",
+        "lat": 2.8954833322364117,
+        "lng": 99.6887064663319,
+        "postal": 21272
+    },
+    "009": {
+        "name": "AIR GENTING",
+        "lat": 2.9152492882381447,
+        "lng": 99.6930919128572,
+        "postal": 21272
+    },
+    "010": {
+        "name": "HESSA AIR GENTING",
+        "lat": 2.9266353907091363,
+        "lng": 99.6905506224728,
+        "postal": 21272
+    },
+    "011": {
+        "name": "SIJABUT TERATAI",
+        "lat": 2.890766048541717,
+        "lng": 99.63348923220846,
+        "postal": 21272
+    },
+    "012": {
+        "name": "PULAU PALE",
+        "lat": null,
+        "lng": null
+    }
+}

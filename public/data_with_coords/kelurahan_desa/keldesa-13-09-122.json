@@ -1,0 +1,24 @@
+{
+    "001": {
+        "name": "LUBUAK GADANG",
+        "lat": 0.5636205777739943,
+        "lng": 100.16738529125877,
+        "postal": 26353
+    },
+    "002": {
+        "name": "PINTU PADANG",
+        "lat": 1.375133032479089,
+        "lng": 99.22821260222754,
+        "postal": 22732
+    },
+    "003": {
+        "name": "MUARO TAIS",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NAGARI MUARO TAIS KOTO GADANG",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "YELOBA",
+        "lat": -7.0208227404298285,
+        "lng": 139.40577513892785,
+        "postal": 99851
+    },
+    "002": {
+        "name": "KONEBI",
+        "lat": -6.993672891470994,
+        "lng": 139.43707327692528,
+        "postal": 99851
+    },
+    "003": {
+        "name": "SIBI",
+        "lat": -6.848139139074641,
+        "lng": 139.5030115304096,
+        "postal": 99851
+    },
+    "004": {
+        "name": "TAGAIMON SIWO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TAGAIMON KORAME",
+        "lat": null,
+        "lng": null
+    }
+}

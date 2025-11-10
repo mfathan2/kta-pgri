@@ -1,0 +1,140 @@
+{
+    "004": {
+        "name": "BULAN",
+        "lat": -7.63440260610036,
+        "lng": 110.72440096499083,
+        "postal": 57473
+    },
+    "005": {
+        "name": "PONG LAO",
+        "lat": -8.615255022631796,
+        "lng": 120.37818919079119,
+        "postal": 86523
+    },
+    "006": {
+        "name": "CUMBI",
+        "lat": -8.620236201822873,
+        "lng": 120.4082122522396,
+        "postal": 86523
+    },
+    "007": {
+        "name": "POCO LIKANG",
+        "lat": -8.603760068361254,
+        "lng": 120.42055990829147,
+        "postal": 86523
+    },
+    "008": {
+        "name": "PONG MURUNG",
+        "lat": -8.598033417266995,
+        "lng": 120.40324641261937,
+        "postal": 86523
+    },
+    "009": {
+        "name": "PONG LEKO",
+        "lat": -8.602436819230261,
+        "lng": 120.35429360570008,
+        "postal": 86523
+    },
+    "011": {
+        "name": "BELANG TURI",
+        "lat": -8.587718099403226,
+        "lng": 120.34716966770311,
+        "postal": 86523
+    },
+    "012": {
+        "name": "GOLOWOROK",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MELER",
+        "lat": -8.581472986216063,
+        "lng": 120.3696737907585,
+        "postal": 86523
+    },
+    "014": {
+        "name": "WAE BELANG",
+        "lat": -8.590718344834972,
+        "lng": 120.37595973468353,
+        "postal": 86523
+    },
+    "015": {
+        "name": "RAI",
+        "lat": -8.588317737482202,
+        "lng": 120.39063128039064,
+        "postal": 86523
+    },
+    "016": {
+        "name": "BENTENG KUWU",
+        "lat": -8.587542556666262,
+        "lng": 120.41656196347122,
+        "postal": 86523
+    },
+    "017": {
+        "name": "KAKOR",
+        "lat": -8.573356052734885,
+        "lng": 120.42497924608038,
+        "postal": 86523
+    },
+    "018": {
+        "name": "BEO RAHONG",
+        "lat": -8.572303886249957,
+        "lng": 120.39401879666192,
+        "postal": 86523
+    },
+    "029": {
+        "name": "BANGKA LAO",
+        "lat": -8.614308842285222,
+        "lng": 120.39114642669912,
+        "postal": 86523
+    },
+    "030": {
+        "name": "COMPANG DALO",
+        "lat": -8.599368126938511,
+        "lng": 120.3840546572988,
+        "postal": 86523
+    },
+    "031": {
+        "name": "COMPANG NAMUT",
+        "lat": -8.607933310123954,
+        "lng": 120.41349027940008,
+        "postal": 86523
+    },
+    "032": {
+        "name": "PONG LALE",
+        "lat": -8.58653519238576,
+        "lng": 120.36221533127288,
+        "postal": 86523
+    },
+    "033": {
+        "name": "BEA KAKOR",
+        "lat": -8.566098675397768,
+        "lng": 120.41476075758872,
+        "postal": 86523
+    },
+    "034": {
+        "name": "DESA PERSIAPAN BUNG",
+        "lat": null,
+        "lng": null
+    },
+    "035": {
+        "name": "DESA PERSIAPAN BANGKA WELA",
+        "lat": null,
+        "lng": null
+    },
+    "036": {
+        "name": "DESA PERSIAPAN PONG NDUNG",
+        "lat": null,
+        "lng": null
+    },
+    "037": {
+        "name": "DESA PERSIAPAN BENTENG WAKE",
+        "lat": null,
+        "lng": null
+    },
+    "038": {
+        "name": "DESA PERSIAPAN GOLO CUMANG",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "001": {
+        "name": "SUMBER HARJO",
+        "lat": -4.2344916,
+        "lng": 104.5774265,
+        "postal": 32360
+    },
+    "002": {
+        "name": "WUKIR HARJO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "GAYAM HARJO",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "SAMBI REJO",
+        "lat": 3.665645554814333,
+        "lng": 98.44721455802862,
+        "postal": 20761
+    },
+    "005": {
+        "name": "MADU REJO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BOKO HARJO",
+        "lat": null,
+        "lng": null
+    }
+}

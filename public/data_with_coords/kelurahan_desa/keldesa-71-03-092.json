@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "PANANEKENG",
+        "lat": 3.6411291640009353,
+        "lng": 125.47069103267518,
+        "postal": 95811
+    },
+    "002": {
+        "name": "ANGGES",
+        "lat": 3.6429230037579337,
+        "lng": 125.45654830982353,
+        "postal": 95817
+    },
+    "003": {
+        "name": "MITUNG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BEHA",
+        "lat": 3.6812068076979596,
+        "lng": 125.50546489231255,
+        "postal": 95856
+    },
+    "005": {
+        "name": "AKEMBAWI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BEHA BARU",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,99 @@
+{
+    "001": {
+        "name": "NAGARAJA I",
+        "lat": 3.13612742385371,
+        "lng": 99.07048120131714,
+        "postal": 20993
+    },
+    "002": {
+        "name": "LIMBONG",
+        "lat": 3.138777677600049,
+        "lng": 99.10233621750008,
+        "postal": 20993
+    },
+    "003": {
+        "name": "PANGLONG",
+        "lat": 3.1596796277361614,
+        "lng": 99.06529417313897,
+        "postal": 20993
+    },
+    "004": {
+        "name": "GUNUNG PARA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "DOLOK MERAWAN",
+        "lat": 3.16626812292934,
+        "lng": 99.12791088052535,
+        "postal": 20993
+    },
+    "006": {
+        "name": "PARITOKAN",
+        "lat": 3.177158531776909,
+        "lng": 99.13444609238019,
+        "postal": 20993
+    },
+    "007": {
+        "name": "KALEMBAK",
+        "lat": 3.194973089648696,
+        "lng": 99.11729230987844,
+        "postal": 20993
+    },
+    "008": {
+        "name": "BANDARAWAN",
+        "lat": 3.1850008831527186,
+        "lng": 99.06577388142753,
+        "postal": 20993
+    },
+    "009": {
+        "name": "PABATU VI",
+        "lat": 3.206508572956571,
+        "lng": 99.0976920053044,
+        "postal": 20993
+    },
+    "010": {
+        "name": "PABATU I",
+        "lat": 3.2221141337627572,
+        "lng": 99.10880852748309,
+        "postal": 20993
+    },
+    "011": {
+        "name": "PABATU II",
+        "lat": 3.2131976648084324,
+        "lng": 99.14085363598207,
+        "postal": 20993
+    },
+    "012": {
+        "name": "MAINU TONGAH",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "AFDELING VI DOLOK ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "AFDELING VII DOLOK ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "BAH DAMAR",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PABATU III",
+        "lat": 3.226572680546439,
+        "lng": 99.13724092069073,
+        "postal": 20993
+    },
+    "017": {
+        "name": "KORAJIM",
+        "lat": 3.2282450670833853,
+        "lng": 99.16827418670842,
+        "postal": 20993
+    }
+}

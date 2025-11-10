@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "TAPA",
+        "lat": 0.5767074234457625,
+        "lng": 123.05336138916006,
+        "postal": 96125
+    },
+    "002": {
+        "name": "MOLOSIPAT U",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TANGGIKIKI",
+        "lat": 0.5732000218611598,
+        "lng": 123.06500924618528,
+        "postal": 96126
+    },
+    "004": {
+        "name": "BULOTADA TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BULOTADAA",
+        "lat": null,
+        "lng": null
+    }
+}

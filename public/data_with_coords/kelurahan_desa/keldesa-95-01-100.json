@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "BU EPE",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KWEMZIED",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KANIS KOBAT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "IHALIK",
+        "lat": -7.489320432433941,
+        "lng": 140.02482221320446,
+        "postal": 99636
+    },
+    "005": {
+        "name": "KAPTEL",
+        "lat": -7.422023017688145,
+        "lng": 140.13227286737552,
+        "postal": 99636
+    }
+}

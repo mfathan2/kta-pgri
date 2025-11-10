@@ -1,0 +1,34 @@
+{
+    "001": {
+        "name": "SEKIPJAYA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PAHLAWAN",
+        "lat": 4.4122378817765275,
+        "lng": 98.09566349870198,
+        "postal": 24471
+    },
+    "003": {
+        "name": "DUA-PULUH ILIR DUA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PIPAREJA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TALANGAMAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "ARIO KEMUNING",
+        "lat": -2.9535607642499544,
+        "lng": 104.74059035009095,
+        "postal": 30128
+    }
+}

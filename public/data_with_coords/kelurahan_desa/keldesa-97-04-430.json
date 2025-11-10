@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "PEKALEME",
+        "lat": -3.585411,
+        "lng": 138.5516635,
+        "postal": 99064
+    },
+    "002": {
+        "name": "TALEME",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "GIKO\/OBELOM",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KUNGGE",
+        "lat": -3.585411,
+        "lng": 138.5516635,
+        "postal": 99064
+    },
+    "005": {
+        "name": "KOTORAMBUR",
+        "lat": -3.6597678170799512,
+        "lng": 138.53368446633007,
+        "postal": 99026
+    },
+    "006": {
+        "name": "MINAGAME",
+        "lat": -3.6729005496481,
+        "lng": 138.44913971190746,
+        "postal": 99032
+    },
+    "007": {
+        "name": "KARU",
+        "lat": -3.585411,
+        "lng": 138.5516635,
+        "postal": 99064
+    },
+    "008": {
+        "name": "TABUH",
+        "lat": -3.585411,
+        "lng": 138.5516635,
+        "postal": 99064
+    },
+    "009": {
+        "name": "GWAK DUGUNIK",
+        "lat": -3.585411,
+        "lng": 138.5516635,
+        "postal": 99064
+    },
+    "010": {
+        "name": "MINEGIME",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "AMBIRIK",
+        "lat": -3.585411,
+        "lng": 138.5516635,
+        "postal": 99064
+    }
+}

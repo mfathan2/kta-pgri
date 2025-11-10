@@ -1,0 +1,77 @@
+{
+    "001": {
+        "name": "TANJUNG SERIAN",
+        "lat": -3.611521819428526,
+        "lng": 103.77109011222866,
+        "postal": 31311
+    },
+    "002": {
+        "name": "TALANG DUKUN",
+        "lat": -3.3857979178659354,
+        "lng": 104.79578724439183,
+        "postal": 30662
+    },
+    "003": {
+        "name": "SUNGAI PINANG III",
+        "lat": -3.3699868110293663,
+        "lng": 104.80510892955888,
+        "postal": 30662
+    },
+    "004": {
+        "name": "SUNGAI PINANG",
+        "lat": -1.1499665900078497,
+        "lng": 100.3932816025411,
+        "postal": 25654
+    },
+    "005": {
+        "name": "SUNGAI PINANG II",
+        "lat": -3.35853891795344,
+        "lng": 104.79422296836054,
+        "postal": 30662
+    },
+    "006": {
+        "name": "SERIJABO",
+        "lat": -3.3379764448094744,
+        "lng": 104.78310629192863,
+        "postal": 30662
+    },
+    "007": {
+        "name": "PENYANDINGAN",
+        "lat": -4.2190497355346235,
+        "lng": 104.10641370764053,
+        "postal": 32151
+    },
+    "008": {
+        "name": "PINANG JAYA",
+        "lat": 0.20970878183337682,
+        "lng": 103.35908782950008,
+        "postal": 29257
+    },
+    "009": {
+        "name": "SUNGAI PINANG I",
+        "lat": -3.349878967472176,
+        "lng": 104.7823063197223,
+        "postal": 30662
+    },
+    "010": {
+        "name": "PINANG MAS",
+        "lat": -3.3492052580819203,
+        "lng": 104.80334885175415,
+        "postal": 30662
+    },
+    "011": {
+        "name": "SUNGAI PINANG LAGATI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SUNGAI PINANG NIBUNG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SERIJABO BARU",
+        "lat": null,
+        "lng": null
+    }
+}

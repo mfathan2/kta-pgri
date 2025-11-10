@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "SUNGAI LANSEK",
+        "lat": -0.8651089133739976,
+        "lng": 101.31791649479393,
+        "postal": 27572
+    },
+    "002": {
+        "name": "MUARO TAKUNG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KUNANGAN PARIT RANTANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KAMANG",
+        "lat": -0.8107465288909772,
+        "lng": 101.40523574175647,
+        "postal": 27572
+    },
+    "005": {
+        "name": "AIR AMO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SUNGAI BATUANG",
+        "lat": -0.6852295250482281,
+        "lng": 101.17326926974492,
+        "postal": 27572
+    },
+    "007": {
+        "name": "SIAUR",
+        "lat": -0.8484300532183439,
+        "lng": 101.27015548504606,
+        "postal": 27572
+    },
+    "008": {
+        "name": "LUBUK TARANTANG",
+        "lat": -0.9174255285406497,
+        "lng": 101.27638503961049,
+        "postal": 27572
+    },
+    "009": {
+        "name": "MALORO",
+        "lat": -0.7577404765118565,
+        "lng": 101.29229729766674,
+        "postal": 27572
+    },
+    "010": {
+        "name": "TANJUNG KALIANG",
+        "lat": -0.6562807852043311,
+        "lng": 101.28064568927014,
+        "postal": 27572
+    },
+    "011": {
+        "name": "PADANG TAROK",
+        "lat": -0.6177052105949536,
+        "lng": 101.19388312784504,
+        "postal": 27572
+    }
+}

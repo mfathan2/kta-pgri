@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PGRI - Persatuan Guru Republik Indonesia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        },
+                        secondary: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.3s ease-out',
+                        'slide-down': 'slideDown 0.3s ease-out',
+                        'slide-left': 'slideLeft 0.3s ease-out',
+                        'slide-right': 'slideRight 0.3s ease-out',
+                        'pulse-slow': 'pulse 3s infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                        'bounce-slow': 'bounce 2s infinite',
+                        'shimmer': 'shimmer 2s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideDown: {
+                            '0%': { transform: 'translateY(-20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideLeft: {
+                            '0%': { transform: 'translateX(20px)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' },
+                        },
+                        slideRight: {
+                            '0%': { transform: 'translateX(-20px)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' },
+                        },
+                        float: {
+                            '0%', '100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-1000px 0' },
+                            '100%': { backgroundPosition: '1000px 0' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="h-full bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <!-- Top Bar -->
+    <div class="bg-primary-600 text-white py-2">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center text-sm">
+                <div class="flex items-center space-x-4">
+                    <span><i class="fas fa-phone mr-1"></i> (021) 3908394</span>
+                    <span><i class="fas fa-envelope mr-1"></i> info@pgri.or.id</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="hover:text-primary-200 transition-colors"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-primary-200 transition-colors"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-primary-200 transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-primary-200 transition-colors"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="bg-white dark:bg-gray-800 shadow-lg sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <img src="https://placehold.co/50x50/3b82f6/ffffff?text=PGRI" alt="Logo PGRI" class="h-12 w-12 rounded-lg">
+                    <div class="ml-3">
+                        <h1 class="text-xl font-bold text-gray-900 dark:text-white">PGRI</h1>
+                        <p class="text-xs text-gray-500 dark:text-gray-400">Persatuan Guru Republik Indonesia</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-1">
+                    <a href="#beranda" class="nav-link px-4 py-2 text-sm font-medium text-primary-600 dark:text-primary-400 bg-primary-50 dark:bg-primary-900/20 rounded-lg">
+                        <i class="fas fa-home mr-1"></i>Beranda
+                    </a>
+                    <a href="#cari-anggota" class="nav-link px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg transition-colors">
+                        <i class="fas fa-search mr-1"></i>Cari Anggota
+                    </a>
+                    <a href="#pengurus" class="nav-link px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg transition-colors">
+                        <i class="fas fa-users mr-1"></i>Pengurus
+                    </a>
+                    <a href="#statistik" class="nav-link px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg transition-colors">
+                        <i class="fas fa-chart-bar mr-1"></i>Statistik
+                    </a>
+                    <a href="#unduh" class="nav-link px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg transition-colors">
+                        <i class="fas fa-download mr-1"></i>Unduh
+                    </a>
+                    <a href="#tentang" class="nav-link px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg transition-colors">
+                        <i class="fas fa-info-circle mr-1"></i>Tentang
+                    </a>
+                </nav>
+
+                <!-- Auth Buttons -->
+                <div class="hidden lg:flex items-center space-x-3 ml-4">
+                    <a href="register.html" class="px-4 py-2 text-sm font-medium text-primary-600 dark:text-primary-400 border border-primary-600 dark:border-primary-400 rounded-lg hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-colors">
+                        Daftar
+                    </a>
+                    <a href="login.html" class="px-4 py-2 text-sm font-medium text-white bg-primary-600 dark:bg-primary-500 rounded-lg hover:bg-primary-700 dark:hover:bg-primary-600 transition-colors">
+                        Masuk
+                    </a>
+                    <button id="darkModeToggle" class="p-2 rounded-lg text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="lg:hidden flex items-center space-x-2">
+                    <button id="darkModeToggleMobile" class="p-2 rounded-lg text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                    <button id="mobileMenuButton" class="p-2 rounded-lg text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 transition-colors">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-gray-200 dark:border-gray-700">
+            <div class="px-4 py-3 space-y-1">
+                <a href="#beranda" class="block px-3 py-2 text-base font-medium text-primary-600 dark:text-primary-400 bg-primary-50 dark:bg-primary-900/20 rounded-lg">
+                    <i class="fas fa-home mr-2"></i>Beranda
+                </a>
+                <a href="#cari-anggota" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg">
+                    <i class="fas fa-search mr-2"></i>Cari Anggota
+                </a>
+                <a href="#pengurus" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg">
+                    <i class="fas fa-users mr-2"></i>Pengurus
+                </a>
+                <a href="#statistik" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg">
+                    <i class="fas fa-chart-bar mr-2"></i>Statistik
+                </a>
+                <a href="#unduh" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg">
+                    <i class="fas fa-download mr-2"></i>Unduh
+                </a>
+                <a href="#tentang" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg">
+                    <i class="fas fa-info-circle mr-2"></i>Tentang
+                </a>
+                <div class="border-t border-gray-200 dark:border-gray-700 pt-3 mt-3">
+                    <a href="register.html" class="block px-3 py-2 text-base font-medium text-primary-600 dark:text-primary-400 border border-primary-600 dark:border-primary-400 rounded-lg text-center">
+                        Daftar
+                    </a>
+                    <a href="login.html" class="block px-3 py-2 text-base font-medium text-white bg-primary-600 dark:bg-primary-500 rounded-lg text-center mt-2">
+                        Masuk
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative bg-gradient-to-br from-primary-600 via-primary-700 to-primary-800 text-white overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-10"></div>
+        <div class="absolute top-0 right-0 w-96 h-96 bg-white opacity-5 rounded-full -mr-48 -mt-48"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-white opacity-5 rounded-full -ml-32 -mb-32"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-slide-right">
+                    <h1 class="text-4xl lg:text-5xl font-bold mb-6">
+                        KTA Digital PGRI
+                    </h1>
+                    <p class="text-xl mb-8 text-primary-100">
+                        Aplikasi Kartu Tanda Anggota Persatuan Guru Republik Indonesia untuk registrasi dan pendataan anggota di seluruh Indonesia.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                        <a href="register.html" class="px-8 py-3 bg-white text-primary-600 font-semibold rounded-lg hover:bg-gray-100 transform hover:scale-105 transition-all shadow-lg">
+                            <i class="fas fa-user-plus mr-2"></i>Daftar Sekarang
+                        </a>
+                        <a href="#unduh" class="px-8 py-3 bg-primary-500 text-white font-semibold rounded-lg hover:bg-primary-400 transform hover:scale-105 transition-all border border-primary-400">
+                            <i class="fas fa-download mr-2"></i>Unduh Aplikasi
+                        </a>
+                    </div>
+                </div>
+                <div class="animate-float">
+                    <img src="https://placehold.co/500x400/ffffff/3b82f6?text=KTA+Digital+App" alt="KTA Digital App" class="rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome Message Section -->
+    <section class="py-16 bg-white dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-primary-50 to-secondary-50 dark:from-primary-900/20 dark:to-secondary-900/20 rounded-2xl p-8 lg:p-12">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+                    <div class="lg:col-span-1 animate-slide-up">
+                        <img src="https://placehold.co/300x300/64748b/ffffff?text=Ketua+Umum" alt="Ketua Umum PGRI" class="w-64 h-64 mx-auto rounded-2xl shadow-lg object-cover">
+                    </div>
+                    <div class="lg:col-span-2 animate-slide-up" style="animation-delay: 0.1s">
+                        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Kata Sambutan</h2>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold text-primary-600 dark:text-primary-400 mb-2">Prof. Dr. Unifah Rosyidi, M.Pd.</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-6">Ketua Umum PGRI</p>
+                        </div>
+                        <div class="prose prose-lg text-gray-700 dark:text-gray-300">
+                            <p class="mb-4">
+                                Selamat datang di aplikasi KTA DIGITAL PGRI merupakan Aplikasi Kartu Tanda Anggota Persatuan Guru Republik Indonesia dipergunakan untuk registrasi dan pendataan anggota di seluruh Indonesia.
+                            </p>
+                            <p>
+                                Anggota juga dapat meng-unduh aplikasi versi android pada menu unduh! Mari bersama kita memajukan pendidikan Indonesia melalui PGRI.
+                            </p>
+                        </div>
+                        <div class="mt-8 flex items-center space-x-4">
+                            <a href="#" class="text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium">
+                                <i class="fas fa-envelope mr-2"></i>Hubungi Ketua Umum
+                            </a>
+                            <a href="#" class="text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium">
+                                <i class="fas fa-file-alt mr-2"></i>Baca Sambutan Lengkap
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Fitur Unggulan</h2>
+                <p class="text-lg text-gray-600 dark:text-gray-400">Manfaatkan berbagai fitur untuk kemudahan keanggotaan PGRI</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center animate-slide-up">
+                    <div class="w-16 h-16 bg-primary-100 dark:bg-primary-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-id-card text-primary-600 dark:text-primary-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">KTA Digital</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Kartu anggota digital yang dapat diakses kapan saja</p>
+                </div>
+                <div class="text-center animate-slide-up" style="animation-delay: 0.1s">
+                    <div class="w-16 h-16 bg-success-100 dark:bg-success-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-qrcode text-success-600 dark:text-success-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">QR Code</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Verifikasi keanggotaan dengan scan QR code</p>
+                </div>
+                <div class="text-center animate-slide-up" style="animation-delay: 0.2s">
+                    <div class="w-16 h-16 bg-amber-100 dark:bg-amber-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-mobile-alt text-amber-600 dark:text-amber-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Mobile App</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Aplikasi mobile untuk akses mudah di perangkat Anda</p>
+                </div>
+                <div class="text-center animate-slide-up" style="animation-delay: 0.3s">
+                    <div class="w-16 h-16 bg-purple-100 dark:bg-purple-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-database text-purple-600 dark:text-purple-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Data Terintegrasi</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Sistem database terpusat untuk seluruh Indonesia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistik" class="py-16 bg-white dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Statistik Keanggotaan</h2>
+                <p class="text-lg text-gray-600 dark:text-gray-400">Jangkauan PGRI di seluruh Indonesia</p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-primary-600 dark:text-primary-400 mb-2 counter" data-target="2500000">0</div>
+                    <p class="text-gray-600 dark:text-gray-400">Total Anggota</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-success-600 dark:text-success-400 mb-2 counter" data-target="34">0</div>
+                    <p class="text-gray-600 dark:text-gray-400">Provinsi</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-amber-600 dark:text-amber-400 mb-2 counter" data-target="514">0</div>
+                    <p class="text-gray-600 dark:text-gray-400">Kabupaten/Kota</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-purple-600 dark:text-purple-400 mb-2 counter" data-target="7000">0</div>
+                    <p class="text-gray-600 dark:text-gray-400">Kecamatan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="unduh" class="py-16 bg-gradient-to-br from-primary-50 to-secondary-50 dark:from-primary-900/20 dark:to-secondary-900/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Unduh Aplikasi</h2>
+                <p class="text-lg text-gray-600 dark:text-gray-400">Dapatkan aplikasi KTA Digital PGRI untuk perangkat Anda</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow">
+                    <div class="w-24 h-24 bg-black rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-apple text-white text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">iOS App Store</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">Tersedia untuk iPhone dan iPad</p>
+                    <button class="px-6 py-3 bg-black text-white rounded-lg hover:bg-gray-800 transition-colors">
+                        <i class="fab fa-apple mr-2"></i>Download for iOS
+                    </button>
+                </div>
+                <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow">
+                    <div class="w-24 h-24 bg-green-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-google-play text-white text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Google Play Store</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">Tersedia untuk Android</p>
+                    <button class="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors">
+                        <i class="fab fa-google-play mr-2"></i>Download for Android
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/40x40/ffffff/3b82f6?text=PGRI" alt="Logo PGRI" class="h-10 w-10 rounded-lg">
+                        <h3 class="ml-3 text-lg font-bold">PGRI</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm">Persatuan Guru Republik Indonesia</p>
+                    <div class="flex space-x-3 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Tentang PGRI</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sejarah</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Visi & Misi</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Struktur Organisasi</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Layanan</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Pendaftaran Anggota</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Verifikasi Anggota</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Download KTA</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Bantuan</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Kontak</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Jl. Tanah Abang Raya No. 23, Jakarta Pusat</li>
+                        <li><i class="fas fa-phone mr-2"></i>(021) 3908394</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@pgri.or.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2023 Persatuan Guru Indonesia (PGRI). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="hidden fixed bottom-8 right-8 bg-primary-600 text-white p-3 rounded-full shadow-lg hover:bg-primary-700 transition-all z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Dark mode toggle
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle('dark');
+            localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
+        }
+
+        document.getElementById('darkModeToggle').addEventListener('click', toggleDarkMode);
+        document.getElementById('darkModeToggleMobile').addEventListener('click', toggleDarkMode);
+
+        // Check for saved dark mode preference
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.documentElement.classList.add('dark');
+        }
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobileMenuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuButton.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Active navigation highlighting
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary-600', 'dark:text-primary-400', 'bg-primary-50', 'dark:bg-primary-900/20');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('text-primary-600', 'dark:text-primary-400', 'bg-primary-50', 'dark:bg-primary-900/20');
+                }
+            });
+        });
+
+        // Counter animation
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const countUp = (counter) => {
+            const target = +counter.getAttribute('data-target');
+            const count = +counter.innerText;
+            const increment = target / speed;
+
+            if (count < target) {
+                counter.innerText = Math.ceil(count + increment);
+                setTimeout(() => countUp(counter), 10);
+            } else {
+                counter.innerText = target.toLocaleString('id-ID');
+            }
+        };
+
+        // Intersection Observer for counter animation
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    countUp(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        counters.forEach(counter => {
+            observer.observe(counter);
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Add loading animation for images
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('load', function() {
+                this.classList.add('animate-fade-in');
+            });
+        });
+    </script>
+</body>
+</html>

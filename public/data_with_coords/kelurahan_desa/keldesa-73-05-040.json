@@ -1,0 +1,104 @@
+{
+    "003": {
+        "name": "PANRANNUANGKU",
+        "lat": -5.3910359677836,
+        "lng": 119.47275294663712,
+        "postal": 92221
+    },
+    "004": {
+        "name": "MANNONGKOKI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MALEWANG",
+        "lat": -5.362752149275099,
+        "lng": 119.45259079680089,
+        "postal": 92221
+    },
+    "006": {
+        "name": "PALLEKO",
+        "lat": -5.364845826287397,
+        "lng": 119.46611613805277,
+        "postal": 92221
+    },
+    "007": {
+        "name": "MATTOMPODALLE",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PARANG LUARA",
+        "lat": -5.346257497868805,
+        "lng": 119.49257916135521,
+        "postal": 92221
+    },
+    "009": {
+        "name": "PA RAPPUNGANTA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MASSAMATURU",
+        "lat": -5.361504634220731,
+        "lng": 119.5033562824936,
+        "postal": 92221
+    },
+    "011": {
+        "name": "TIMBUSENG",
+        "lat": -5.3788792460055275,
+        "lng": 119.52821588515602,
+        "postal": 92221
+    },
+    "012": {
+        "name": "KO MARA",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BARUGAYA",
+        "lat": -5.343465312599147,
+        "lng": 119.57028219085481,
+        "postal": 92221
+    },
+    "014": {
+        "name": "TOWATA",
+        "lat": -5.3170604292899775,
+        "lng": 119.56256130735177,
+        "postal": 92221
+    },
+    "015": {
+        "name": "KAMPUNG BERU",
+        "lat": -5.344662107670143,
+        "lng": 119.52460336363647,
+        "postal": 92221
+    },
+    "016": {
+        "name": "LASSANG",
+        "lat": -5.319231098898133,
+        "lng": 119.50431382097098,
+        "postal": 92221
+    },
+    "017": {
+        "name": "PARANGBADO",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "LASSANG BARAT",
+        "lat": -5.3193498016127885,
+        "lng": 119.47240814708006,
+        "postal": 92221
+    },
+    "019": {
+        "name": "BALANGTANAYA",
+        "lat": -5.3855658187168585,
+        "lng": 119.48956020396878,
+        "postal": 92221
+    },
+    "020": {
+        "name": "KALE KO MARA",
+        "lat": null,
+        "lng": null
+    }
+}

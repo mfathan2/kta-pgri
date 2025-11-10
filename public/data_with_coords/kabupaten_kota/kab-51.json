@@ -1,0 +1,47 @@
+{
+    "01": {
+        "name": "KAB. JEMBRANA",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. TABANAN",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. BADUNG",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. GIANYAR",
+        "lat": null,
+        "lng": null
+    },
+    "05": {
+        "name": "KAB. KLUNGKUNG",
+        "lat": null,
+        "lng": null
+    },
+    "06": {
+        "name": "KAB. BANGLI",
+        "lat": null,
+        "lng": null
+    },
+    "07": {
+        "name": "KAB. KARANGASEM",
+        "lat": null,
+        "lng": null
+    },
+    "08": {
+        "name": "KAB. BULELENG",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA DENPASAR",
+        "lat": -8.73431187955274,
+        "lng": 115.23518174959723
+    }
+}

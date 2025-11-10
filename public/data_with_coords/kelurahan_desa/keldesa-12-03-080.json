@@ -1,0 +1,97 @@
+{
+    "001": {
+        "name": "KELURAHAN PARDOMUAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SIHUIK KUIK",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "AEK NATAS",
+        "lat": 1.3375759333280457,
+        "lng": 99.21237965408008,
+        "postal": 22732
+    },
+    "004": {
+        "name": "GUNUNG BARINGIN",
+        "lat": 1.2873497320148632,
+        "lng": 99.2161764164223,
+        "postal": 22732
+    },
+    "005": {
+        "name": "DOLOK GODANG",
+        "lat": 1.3532714547029472,
+        "lng": 99.23640217540579,
+        "postal": 22732
+    },
+    "006": {
+        "name": "KELURAHAN SIMARPINGGAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "KELURAHAN TAPIAN NAULI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TANDIHAT",
+        "lat": 1.3819741286543679,
+        "lng": 99.18488587577784,
+        "postal": 22732
+    },
+    "009": {
+        "name": "SIHOPUR",
+        "lat": 1.3888304485116738,
+        "lng": 99.20700475010473,
+        "postal": 22732
+    },
+    "010": {
+        "name": "PERK. SIMARPINGGAN",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SIAMPORIK DOLOK",
+        "lat": 1.3867610013933065,
+        "lng": 99.2136419302585,
+        "postal": 22732
+    },
+    "012": {
+        "name": "SIBONG BONG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "SIAMPORIK LOMBANG",
+        "lat": 1.3891661790217864,
+        "lng": 99.2090140983117,
+        "postal": 22732
+    },
+    "014": {
+        "name": "KELURAHAN NAPA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "PINTU PADANG",
+        "lat": 1.375133032479089,
+        "lng": 99.22821260222754,
+        "postal": 22732
+    },
+    "016": {
+        "name": "SINYIOR",
+        "lat": 1.3742282152340901,
+        "lng": 99.23252918546812,
+        "postal": 22732
+    },
+    "017": {
+        "name": "SITUMBAGA",
+        "lat": 1.3722394596522243,
+        "lng": 99.23766638943485,
+        "postal": 22732
+    }
+}

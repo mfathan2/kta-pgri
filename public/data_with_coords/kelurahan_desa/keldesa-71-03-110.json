@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "KENDAHE DUA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KENDAHE SATU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "TALAWID",
+        "lat": 3.7076468974000467,
+        "lng": 125.40697608958469,
+        "postal": 95852
+    },
+    "004": {
+        "name": "TARIANGLAMA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PEMPALARAENG",
+        "lat": 3.7283680497500464,
+        "lng": 125.44056108403336,
+        "postal": 95852
+    },
+    "006": {
+        "name": "MOHONGSAWANG",
+        "lat": 2.3738377371250423,
+        "lng": 125.38135834579172,
+        "postal": 95863
+    },
+    "007": {
+        "name": "LIPAENG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KAWALUSO",
+        "lat": 4.232903604039604,
+        "lng": 125.3239125827121,
+        "postal": 95852
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "CUPAK",
+        "lat": -0.8842980581910508,
+        "lng": 100.6612542076885,
+        "postal": 27365
+    },
+    "002": {
+        "name": "TALANG",
+        "lat": -0.9121089899090442,
+        "lng": 100.64866604193186,
+        "postal": 27365
+    },
+    "003": {
+        "name": "SUNGAI JANIAH",
+        "lat": -0.9399606107888435,
+        "lng": 100.6741987238334,
+        "postal": 27365
+    },
+    "004": {
+        "name": "KOTO GADANG GUGUAK",
+        "lat": -0.9331779613047155,
+        "lng": 100.6349505904954,
+        "postal": 27365
+    },
+    "005": {
+        "name": "KOTO GAEK GUGUAK",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "JAWI-JAWI GUGUAK",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BATANG BARUS",
+        "lat": -0.9957715431725548,
+        "lng": 100.60629496111243,
+        "postal": 27365
+    },
+    "008": {
+        "name": "AIA BATUMBUAK",
+        "lat": null,
+        "lng": null
+    }
+}

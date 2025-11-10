@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "MATTIROBAJI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MACCINIBAJI",
+        "lat": -5.636264186323196,
+        "lng": 119.790723431311,
+        "postal": 92360
+    },
+    "003": {
+        "name": "REWATAYA",
+        "lat": -5.5027777,
+        "lng": 119.2844444,
+        "postal": 92232
+    },
+    "004": {
+        "name": "TOMPO TANA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BALANGDATU",
+        "lat": -5.5027777,
+        "lng": 119.2844444,
+        "postal": 92232
+    },
+    "006": {
+        "name": "MINASA BAJI",
+        "lat": -5.014672944453928,
+        "lng": 119.6286361385083,
+        "postal": 90561
+    }
+}

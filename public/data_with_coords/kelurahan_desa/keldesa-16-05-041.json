@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "MANGUN HARJO",
+        "lat": -3.140933720892359,
+        "lng": 102.95362939251278,
+        "postal": 31668
+    },
+    "002": {
+        "name": "MARDIHARJO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "REJOSARI",
+        "lat": -0.3088285807082845,
+        "lng": 102.31263464941672,
+        "postal": 29353
+    },
+    "004": {
+        "name": "KERTOSARI",
+        "lat": -5.327654511843062,
+        "lng": 105.46273562208607,
+        "postal": 35360
+    },
+    "005": {
+        "name": "BANGUN SARI",
+        "lat": 2.6251173529231218,
+        "lng": 97.904157191995,
+        "postal": 24782
+    },
+    "006": {
+        "name": "PAGARSARI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PURWODADI",
+        "lat": 3.522280400767494,
+        "lng": 97.79412329211634,
+        "postal": 24666
+    },
+    "008": {
+        "name": "PURWA KARYA",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KARYADADI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SADAR KARYA",
+        "lat": -3.1113715198722685,
+        "lng": 103.00996785329359,
+        "postal": 31668
+    },
+    "011": {
+        "name": "TRIKARYA",
+        "lat": -4.199117041570324,
+        "lng": 104.76445655662775,
+        "postal": 32385
+    }
+}

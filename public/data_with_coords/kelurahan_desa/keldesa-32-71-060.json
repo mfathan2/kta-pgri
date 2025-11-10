@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "KEDUNGWARINGIN",
+        "lat": -6.498065988501525,
+        "lng": 106.79362386327762,
+        "postal": 16923
+    },
+    "002": {
+        "name": "KEDUNGJAYA",
+        "lat": -6.702729559923564,
+        "lng": 108.54236017347232,
+        "postal": 45153
+    },
+    "003": {
+        "name": "KEBONPEDES",
+        "lat": -6.936138929246507,
+        "lng": 106.97258435485222,
+        "postal": 43194
+    },
+    "004": {
+        "name": "TANAHSAREAL",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "KEDUNGBADAK",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SUKARESMI",
+        "lat": -6.537330667357826,
+        "lng": 107.0504146858795,
+        "postal": 16831
+    },
+    "007": {
+        "name": "SUKADAMAI",
+        "lat": 3.653060463866913,
+        "lng": 96.98227276924942,
+        "postal": 23762
+    },
+    "008": {
+        "name": "CIBADAK",
+        "lat": -6.585823067146402,
+        "lng": 106.95629903955748,
+        "postal": 16831
+    },
+    "009": {
+        "name": "KAYUMANIS",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MEKARWANGI",
+        "lat": -6.52453379283903,
+        "lng": 107.11069586849193,
+        "postal": 16840
+    },
+    "011": {
+        "name": "KENCANA",
+        "lat": 1.7064709,
+        "lng": 100.5604266,
+        "postal": 28992
+    }
+}

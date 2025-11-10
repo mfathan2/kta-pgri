@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "KUMERSOT",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PINOKALAN",
+        "lat": 1.458402530406982,
+        "lng": 125.10827509507143,
+        "postal": 95531
+    },
+    "004": {
+        "name": "TEWAAN",
+        "lat": 1.4709939573836102,
+        "lng": 125.11105944068494,
+        "postal": 95532
+    },
+    "005": {
+        "name": "DANOWUDU",
+        "lat": 1.4798250263102075,
+        "lng": 125.12427339120501,
+        "postal": 95533
+    },
+    "006": {
+        "name": "DUA SUDARA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "APELA DUA",
+        "lat": 1.4766022410305006,
+        "lng": 125.09479676065521,
+        "postal": 95537
+    },
+    "008": {
+        "name": "APELA SATU",
+        "lat": 1.4924999766223066,
+        "lng": 125.09213227242805,
+        "postal": 95537
+    },
+    "009": {
+        "name": "KARONDORAN",
+        "lat": 1.1625870359672639,
+        "lng": 124.852789846041,
+        "postal": 95696
+    },
+    "010": {
+        "name": "PINASUNGKULAN",
+        "lat": 1.383624207684613,
+        "lng": 124.57477638894302,
+        "postal": 95651
+    },
+    "012": {
+        "name": "BATU PUTIH ATAS",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BATU PUTIH  BAWAH",
+        "lat": null,
+        "lng": null
+    }
+}

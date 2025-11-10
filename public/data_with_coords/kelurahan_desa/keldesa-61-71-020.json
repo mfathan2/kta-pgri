@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "PARIT MAYOR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BANJAR SERASAN",
+        "lat": -0.04620820440780698,
+        "lng": 109.3608052022146,
+        "postal": 78233
+    },
+    "003": {
+        "name": "SAIGON",
+        "lat": -0.037448875919000375,
+        "lng": 109.3731983398619,
+        "postal": 78132
+    },
+    "004": {
+        "name": "TANJUNG HULU",
+        "lat": 0.020010990439073992,
+        "lng": 111.20034150200007,
+        "postal": 78662
+    },
+    "005": {
+        "name": "TANJUNG HILIR",
+        "lat": 3.756863676407129,
+        "lng": 116.69673071175218,
+        "postal": 77457
+    },
+    "006": {
+        "name": "DALAM BUGIS",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TAMBELAN SAMPIT",
+        "lat": null,
+        "lng": null
+    }
+}

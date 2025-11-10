@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "TANJUNG LAJAU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUNGAI BULUH",
+        "lat": 0.3155867532315399,
+        "lng": 102.08875279385089,
+        "postal": 28386
+    },
+    "003": {
+        "name": "SUNGAI BELA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PERIGI RAJA",
+        "lat": -0.2574287975127746,
+        "lng": 103.46940362139321,
+        "postal": 29280
+    },
+    "009": {
+        "name": "SAPAT",
+        "lat": -0.3553122905201683,
+        "lng": 103.37801373196095,
+        "postal": 29280
+    },
+    "010": {
+        "name": "TELUK DALAM",
+        "lat": 2.8107671764993123,
+        "lng": 99.71731082787096,
+        "postal": 21270
+    },
+    "011": {
+        "name": "SUNGAI PIYAI",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "TANJUNG MELAYU",
+        "lat": null,
+        "lng": null
+    }
+}

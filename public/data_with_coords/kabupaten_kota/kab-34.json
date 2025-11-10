@@ -1,0 +1,27 @@
+{
+    "01": {
+        "name": "KAB. KULON PROGO",
+        "lat": null,
+        "lng": null
+    },
+    "02": {
+        "name": "KAB. BANTUL",
+        "lat": null,
+        "lng": null
+    },
+    "03": {
+        "name": "KAB. GUNUNGKIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "04": {
+        "name": "KAB. SLEMAN",
+        "lat": null,
+        "lng": null
+    },
+    "71": {
+        "name": "KOTA YOGYAKARTA",
+        "lat": -7.772956372822442,
+        "lng": 110.35609708255038
+    }
+}

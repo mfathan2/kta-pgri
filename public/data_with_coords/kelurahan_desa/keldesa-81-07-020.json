@@ -1,0 +1,92 @@
+{
+    "021": {
+        "name": "KILTAI",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "KILWARU",
+        "lat": -3.882928573552,
+        "lng": 130.93794618565624,
+        "postal": 97592
+    },
+    "023": {
+        "name": "GESER",
+        "lat": -3.8816903678506183,
+        "lng": 130.89853072487483,
+        "postal": 97592
+    },
+    "024": {
+        "name": "KELLU",
+        "lat": -3.9010368060128537,
+        "lng": 130.92032050119028,
+        "postal": 97592
+    },
+    "025": {
+        "name": "KEFFING",
+        "lat": -3.870411389972555,
+        "lng": 130.85945385089053,
+        "postal": 97592
+    },
+    "026": {
+        "name": "URUNG",
+        "lat": -3.8259618557892896,
+        "lng": 130.77056555819593,
+        "postal": 97592
+    },
+    "040": {
+        "name": "KILFURA",
+        "lat": -3.8908570763017813,
+        "lng": 130.91386047340094,
+        "postal": 97592
+    },
+    "041": {
+        "name": "KWAMOR BESAR WITAU",
+        "lat": null,
+        "lng": null
+    },
+    "042": {
+        "name": "KWAMOR BESAR ENA",
+        "lat": null,
+        "lng": null
+    },
+    "043": {
+        "name": "KWAMOR KECIL MATA WAWA",
+        "lat": null,
+        "lng": null
+    },
+    "044": {
+        "name": "KWAMOR KECIL MATA ATA",
+        "lat": null,
+        "lng": null
+    },
+    "045": {
+        "name": "GULI-GULI",
+        "lat": -3.836351112196316,
+        "lng": 130.79858486108373,
+        "postal": 97592
+    },
+    "046": {
+        "name": "MANGGIS",
+        "lat": 3.359034420500049,
+        "lng": 98.91429564865085,
+        "postal": 20990
+    },
+    "047": {
+        "name": "AINENA",
+        "lat": -3.818739195349546,
+        "lng": 130.741508967244,
+        "postal": 97592
+    },
+    "048": {
+        "name": "MUGUSINIS",
+        "lat": -3.8150580381486696,
+        "lng": 130.72627737382575,
+        "postal": 97592
+    },
+    "049": {
+        "name": "AKAT FADEDO",
+        "lat": null,
+        "lng": null
+    }
+}

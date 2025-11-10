@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "PALUH KEMIRI",
+        "lat": 3.5635995650662737,
+        "lng": 98.85508936662261,
+        "postal": 20513
+    },
+    "002": {
+        "name": "PETAPAHAN",
+        "lat": 3.548069074542301,
+        "lng": 98.85741348154939,
+        "postal": 20514
+    },
+    "003": {
+        "name": "TANJUNG GARBUS SATU",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PAGAR MERBAU TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "CEMARA",
+        "lat": 3.5523153102361595,
+        "lng": 98.88217563372231,
+        "postal": 20517
+    },
+    "006": {
+        "name": "PASAR MELINTANG",
+        "lat": 3.545467825337711,
+        "lng": 98.8950408304936,
+        "postal": 20518
+    },
+    "007": {
+        "name": "PAGAR JATI",
+        "lat": 3.5576344483871454,
+        "lng": 98.89665479229036,
+        "postal": 20518
+    },
+    "008": {
+        "name": "SYAHMAD",
+        "lat": 3.5502401717455023,
+        "lng": 98.87201601620923,
+        "postal": 20515
+    },
+    "009": {
+        "name": "LUBUK PAKAM TIGA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LUBUK PAKAM I\/II",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "LUBUK PAKAM PEKAN",
+        "lat": 3.5584962668687328,
+        "lng": 98.8657277016465,
+        "postal": 20512
+    },
+    "012": {
+        "name": "BAKARAN BATU",
+        "lat": 3.6067215747981685,
+        "lng": 98.79210665584037,
+        "postal": 20372
+    },
+    "013": {
+        "name": "SEKIP",
+        "lat": 3.5683527032963447,
+        "lng": 98.88888265085191,
+        "postal": 20517
+    }
+}

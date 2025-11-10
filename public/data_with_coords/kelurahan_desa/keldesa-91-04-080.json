@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "JAGIRO",
+        "lat": -1.7978229434372037,
+        "lng": 133.12056063082173,
+        "postal": 98155
+    },
+    "002": {
+        "name": "INGGOF",
+        "lat": -1.7464004381171498,
+        "lng": 133.187791805199,
+        "postal": 98155
+    },
+    "003": {
+        "name": "RAWARA",
+        "lat": -1.7422994142368693,
+        "lng": 133.0931779712955,
+        "postal": 98155
+    },
+    "004": {
+        "name": "MEYENDA",
+        "lat": -1.7175337977134726,
+        "lng": 133.0189286084302,
+        "postal": 98155
+    },
+    "008": {
+        "name": "BARMA BARAT",
+        "lat": -1.8504450311454352,
+        "lng": 133.05689712678546,
+        "postal": 98155
+    },
+    "009": {
+        "name": "MESIH",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "MOSUSNA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MERIDEY",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "THIMOFRO",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "YAHTIWA",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "MEYODO",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "IRAHIMA",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "OROCOMNA",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "MOMIYEFEW",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "OTWAJD",
+        "lat": null,
+        "lng": null
+    }
+}

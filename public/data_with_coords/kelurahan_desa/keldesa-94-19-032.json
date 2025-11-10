@@ -1,0 +1,34 @@
+{
+    "001": {
+        "name": "TARAWASIH MARENGGI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MAWESDAY",
+        "lat": -2.383015953090753,
+        "lng": 139.75617749545762,
+        "postal": 99382
+    },
+    "003": {
+        "name": "KAPTIAU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TAMARSARI",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MAWESMUKTI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "GWINJAYA",
+        "lat": -2.347305164014379,
+        "lng": 139.63809406192678,
+        "postal": 99382
+    }
+}

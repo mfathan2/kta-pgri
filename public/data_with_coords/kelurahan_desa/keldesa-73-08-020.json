@@ -1,0 +1,42 @@
+{
+    "005": {
+        "name": "PALLANTIKANG",
+        "lat": -5.540825965752407,
+        "lng": 119.95288019720354,
+        "postal": 92411
+    },
+    "013": {
+        "name": "BAJU BODOA",
+        "lat": -5.001406872442461,
+        "lng": 119.56023293374915,
+        "postal": 90515
+    },
+    "014": {
+        "name": "BAJI PAMAI",
+        "lat": -4.990732351750667,
+        "lng": 119.5532866643345,
+        "postal": 90516
+    },
+    "015": {
+        "name": "BORI KAMASE",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "BORIMASUNGGU",
+        "lat": -5.488997783498301,
+        "lng": 119.7594385642229,
+        "postal": 90244
+    },
+    "020": {
+        "name": "MAJANNANG",
+        "lat": -5.289373822162459,
+        "lng": 119.83804782274397,
+        "postal": 92174
+    },
+    "021": {
+        "name": "MATTIRO TASI",
+        "lat": null,
+        "lng": null
+    }
+}

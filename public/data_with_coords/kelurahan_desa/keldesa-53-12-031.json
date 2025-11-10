@@ -1,0 +1,102 @@
+{
+    "001": {
+        "name": "BAWARANI",
+        "lat": -8.95239323307902,
+        "lng": 121.01518202949775,
+        "postal": 86466
+    },
+    "002": {
+        "name": "WOGOWELA",
+        "lat": -8.917571604861205,
+        "lng": 121.02992864509957,
+        "postal": 86466
+    },
+    "003": {
+        "name": "WATUSIPI",
+        "lat": -8.811555994209044,
+        "lng": 121.622697752691,
+        "postal": 86310
+    },
+    "004": {
+        "name": "BOBA",
+        "lat": -8.923747986535954,
+        "lng": 121.05681518624007,
+        "postal": 86466
+    },
+    "005": {
+        "name": "BOBA I",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "WERE II",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "WERE III",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "KEZEWEA",
+        "lat": -8.897780059194071,
+        "lng": 121.13443555772953,
+        "postal": 86466
+    },
+    "009": {
+        "name": "NIRMALA",
+        "lat": -8.873081692268128,
+        "lng": 121.11537938904551,
+        "postal": 86466
+    },
+    "010": {
+        "name": "TAKATUNGA",
+        "lat": -8.840498031050139,
+        "lng": 121.12458069634046,
+        "postal": 86466
+    },
+    "011": {
+        "name": "SADHA",
+        "lat": -8.858842520411612,
+        "lng": 121.10514996956117,
+        "postal": 86466
+    },
+    "012": {
+        "name": "RADAMASA",
+        "lat": -8.851089713160192,
+        "lng": 121.09404675732343,
+        "postal": 86466
+    },
+    "013": {
+        "name": "TAKATUNGA I",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SADHA I",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "KEZEWEA I",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "BOBAWA",
+        "lat": 1.1580438934103028,
+        "lng": 127.82016938300004,
+        "postal": 97766
+    },
+    "017": {
+        "name": "WERE V",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "WERE VI",
+        "lat": null,
+        "lng": null
+    }
+}

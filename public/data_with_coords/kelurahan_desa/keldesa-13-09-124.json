@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "LANSEK KADOK",
+        "lat": 0.5186045241661925,
+        "lng": 100.0608333169154,
+        "postal": 26356
+    },
+    "002": {
+        "name": "TANJUNG BETUNG",
+        "lat": 0.47754627091978,
+        "lng": 100.05007074607698,
+        "postal": 26356
+    },
+    "003": {
+        "name": "LUBUAK LAYANG",
+        "lat": 0.5615546758325842,
+        "lng": 100.07465638652168,
+        "postal": 26356
+    },
+    "004": {
+        "name": "NAGARI LANSEK KADOK BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NAGARI TANJUNG BETUNG TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "NAGARI TANJUNG BETUNG UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

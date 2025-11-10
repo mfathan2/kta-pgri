@@ -1,0 +1,39 @@
+{
+    "001": {
+        "name": "CUBADAK",
+        "lat": -0.46921172425032315,
+        "lng": 100.5402922008282,
+        "postal": 27216
+    },
+    "002": {
+        "name": "SIMPANG TONANG",
+        "lat": 0.37935787548416333,
+        "lng": 99.93052862551443,
+        "postal": 26311
+    },
+    "003": {
+        "name": "NAGARI CUBADAK BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NAGARI CUBADAK TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "NAGARI CUBADAK TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "NAGARI SIMPANG TONANG SELATAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "NAGARI SIMPANG TONANG UTARA",
+        "lat": null,
+        "lng": null
+    }
+}

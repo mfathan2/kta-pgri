@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "TUMBANG OLONG",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TUMBANG OLONG II",
+        "lat": -0.18697381567409246,
+        "lng": 114.29922820240877,
+        "postal": 73983
+    },
+    "003": {
+        "name": "KALASIN",
+        "lat": 0.18918713955396138,
+        "lng": 114.25448539740502,
+        "postal": 73983
+    },
+    "004": {
+        "name": "TUMBANG TUJANG",
+        "lat": 0.357879846986508,
+        "lng": 114.6082307199053,
+        "postal": 73983
+    },
+    "005": {
+        "name": "TUMBANG TUPUS",
+        "lat": null,
+        "lng": null
+    }
+}

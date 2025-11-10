@@ -1,0 +1,67 @@
+{
+    "001": {
+        "name": "LINGGANG MELAPEH BARU",
+        "lat": -0.14439219598480174,
+        "lng": 115.55060135816677,
+        "postal": 75576
+    },
+    "002": {
+        "name": "LINGGANG BIGUNG BARU",
+        "lat": -0.13166081279995495,
+        "lng": 115.58980393711312,
+        "postal": 75576
+    },
+    "003": {
+        "name": "LINGGANG PURWODADI",
+        "lat": -0.14669079229995532,
+        "lng": 115.60506670780005,
+        "postal": 75576
+    },
+    "004": {
+        "name": "LINGGANG BIGUNG",
+        "lat": -0.14492257888508753,
+        "lng": 115.62617241310815,
+        "postal": 75576
+    },
+    "005": {
+        "name": "LINGGANG BANGUN SARI",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LINGGANG AMER",
+        "lat": -0.15592969676020707,
+        "lng": 115.66567599007263,
+        "postal": 75576
+    },
+    "007": {
+        "name": "LINGGANG MAPAN",
+        "lat": -0.17502008596058316,
+        "lng": 115.6223689482284,
+        "postal": 75576
+    },
+    "008": {
+        "name": "LINGGANG MELAPEH",
+        "lat": -0.16356589352513232,
+        "lng": 115.57711292073387,
+        "postal": 75576
+    },
+    "009": {
+        "name": "LINGGANG TUTUNG",
+        "lat": -0.01621358687884625,
+        "lng": 115.45897954382013,
+        "postal": 75576
+    },
+    "010": {
+        "name": "LINGGANG KEBUT",
+        "lat": -0.11244781129846064,
+        "lng": 115.62924513253735,
+        "postal": 75576
+    },
+    "011": {
+        "name": "LINGGANG MENCELEW",
+        "lat": -0.1039084101309041,
+        "lng": 115.64736757769056,
+        "postal": 75576
+    }
+}

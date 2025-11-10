@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "NGGALAK",
+        "lat": -8.397827664140674,
+        "lng": 120.30537217842785,
+        "postal": 86593
+    },
+    "002": {
+        "name": "LANTE",
+        "lat": -8.422153075836642,
+        "lng": 120.33886027489275,
+        "postal": 86593
+    },
+    "003": {
+        "name": "SAMBI",
+        "lat": -7.4849423407267635,
+        "lng": 110.6926546840309,
+        "postal": 57376
+    },
+    "004": {
+        "name": "LOCE",
+        "lat": -8.384166340304695,
+        "lng": 120.3792793572051,
+        "postal": 86593
+    },
+    "005": {
+        "name": "TORONG KOE",
+        "lat": -8.39374476458345,
+        "lng": 120.41465395421046,
+        "postal": 86593
+    },
+    "006": {
+        "name": "RURA",
+        "lat": -8.317827935590358,
+        "lng": 120.39018815474361,
+        "postal": 86593
+    },
+    "007": {
+        "name": "TOE",
+        "lat": -8.32739867676956,
+        "lng": 120.37629622551151,
+        "postal": 86593
+    },
+    "008": {
+        "name": "WAE KAJONG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "PARA LANDO",
+        "lat": -8.299859373464493,
+        "lng": 120.35032980723763,
+        "postal": 86593
+    },
+    "010": {
+        "name": "LEMARANG",
+        "lat": -8.303423344923033,
+        "lng": 120.32069401850462,
+        "postal": 86593
+    },
+    "011": {
+        "name": "DESA PERSIAPAN BENTENG LOCE",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "DESA PERSIAPAN KAJONG BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "DESA PERSIAPAN KAJONG TIMUR",
+        "lat": null,
+        "lng": null
+    }
+}

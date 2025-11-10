@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "SAMBALI-WALI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TENGGELAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BARU",
+        "lat": 3.3137087969898977,
+        "lng": 97.14634096886805,
+        "postal": 23752
+    },
+    "004": {
+        "name": "MAPILLI BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LUYO",
+        "lat": -3.384828116084983,
+        "lng": 119.14111979193166,
+        "postal": 91358
+    },
+    "006": {
+        "name": "M A M B U",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PUSSUI",
+        "lat": -3.3616678343812465,
+        "lng": 119.09152690053246,
+        "postal": 91358
+    },
+    "008": {
+        "name": "BATUPANGA",
+        "lat": -3.3440195169666205,
+        "lng": 119.12471043043337,
+        "postal": 91358
+    },
+    "009": {
+        "name": "BATUPANGA DAALA",
+        "lat": -3.3115248219072555,
+        "lng": 119.10622721026705,
+        "postal": 91358
+    },
+    "010": {
+        "name": "PUCCADI",
+        "lat": -3.3871377670951897,
+        "lng": 119.15796034183074,
+        "postal": 91358
+    },
+    "011": {
+        "name": "PUSSUI BARAT",
+        "lat": -3.3677342547099522,
+        "lng": 119.06518817174504,
+        "postal": 91358
+    }
+}

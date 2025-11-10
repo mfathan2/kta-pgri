@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "KEBONSARI",
+        "lat": -7.725685831903799,
+        "lng": 109.59462362023085,
+        "postal": 54382
+    },
+    "002": {
+        "name": "GADANG",
+        "lat": 3.315152144472575,
+        "lng": 97.14328283983524,
+        "postal": 23752
+    },
+    "003": {
+        "name": "CIPTOMULYO",
+        "lat": -7.998312439024343,
+        "lng": 112.62909252032534,
+        "postal": 65148
+    },
+    "004": {
+        "name": "SUKUN",
+        "lat": -7.993996704545409,
+        "lng": 112.62071795454553,
+        "postal": 65147
+    },
+    "005": {
+        "name": "BANDUNGREJOSARI",
+        "lat": -8.004238445390707,
+        "lng": 112.61662077908403,
+        "postal": 65148
+    },
+    "006": {
+        "name": "BAKALAN KRAJAN",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "MULYOREJO",
+        "lat": -7.1548039465244,
+        "lng": 111.56117707917576,
+        "postal": 58315
+    },
+    "008": {
+        "name": "BANDULAN",
+        "lat": -7.983458995995737,
+        "lng": 112.60436864712675,
+        "postal": 65146
+    },
+    "009": {
+        "name": "TANJUNGREJO",
+        "lat": -7.730996404827022,
+        "lng": 109.67078056469175,
+        "postal": 54391
+    },
+    "010": {
+        "name": "PISANG CANDI",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KARANG BESUKI",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "001": {
+        "name": "SIMANTIN PANE DAME",
+        "lat": 2.8944820582632076,
+        "lng": 98.88611487858648,
+        "postal": 21161
+    },
+    "002": {
+        "name": "BANGUN RAKYAT",
+        "lat": 2.908854560892904,
+        "lng": 98.89898344058577,
+        "postal": 21161
+    },
+    "003": {
+        "name": "SIMPANG RAYA",
+        "lat": -0.26479471029682733,
+        "lng": 101.39510333017978,
+        "postal": 29560
+    },
+    "004": {
+        "name": "SIBORNA",
+        "lat": 2.8876264300645667,
+        "lng": 98.99482115016134,
+        "postal": 21161
+    },
+    "006": {
+        "name": "JANGGIR LETO",
+        "lat": 2.915703050172464,
+        "lng": 99.00778706516556,
+        "postal": 21161
+    },
+    "007": {
+        "name": "PANE TONGAH",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SIPOLDAS",
+        "lat": 2.9082070936719235,
+        "lng": 98.92209149612506,
+        "postal": 21161
+    },
+    "009": {
+        "name": "SIGODANG",
+        "lat": 2.9306272116093797,
+        "lng": 98.91335275824204,
+        "postal": 21161
+    },
+    "014": {
+        "name": "MEKAR SARI RAYA",
+        "lat": 2.8968432505507717,
+        "lng": 98.94376872007973,
+        "postal": 21161
+    },
+    "015": {
+        "name": "BAH BALON TONGAH",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SIGODANG BARAT",
+        "lat": 2.9260901156911703,
+        "lng": 98.87021013768883,
+        "postal": 21161
+    },
+    "017": {
+        "name": "SIMPANG RAYA DASMA",
+        "lat": 2.9108258577966577,
+        "lng": 98.94479196728823,
+        "postal": 21161
+    },
+    "018": {
+        "name": "BANGUN DAS MARIAH",
+        "lat": 2.915187629042682,
+        "lng": 98.90342183050389,
+        "postal": 21161
+    },
+    "019": {
+        "name": "BANGUN SITOLUH BAH",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "NAULI BARU",
+        "lat": 2.895638497710332,
+        "lng": 99.00825426401872,
+        "postal": 21161
+    },
+    "021": {
+        "name": "BAHLIRAN SIBORNA",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "RAWANG PARDOMUAN NAULI",
+        "lat": 2.9211015268333917,
+        "lng": 98.9939059933334,
+        "postal": 21161
+    }
+}

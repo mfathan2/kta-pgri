@@ -1,0 +1,97 @@
+{
+    "001": {
+        "name": "AIE HAJI",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PUNGGASAN",
+        "lat": -1.8883031842552709,
+        "lng": 100.86610664563834,
+        "postal": 25668
+    },
+    "003": {
+        "name": "PUNGGASAN TIMUR",
+        "lat": -1.7791132200660673,
+        "lng": 101.01626540992565,
+        "postal": 25668
+    },
+    "004": {
+        "name": "PADANG XI PUNGGASAN",
+        "lat": -1.7915933246374522,
+        "lng": 100.94552134094383,
+        "postal": 25668
+    },
+    "005": {
+        "name": "LAGAN MUDIK PUNGGASAN",
+        "lat": -1.8288067834999524,
+        "lng": 100.88361146382503,
+        "postal": 25668
+    },
+    "006": {
+        "name": "LAGAN HILIR PUNGGASAN",
+        "lat": -1.847647853292631,
+        "lng": 100.8648978934147,
+        "postal": 25668
+    },
+    "007": {
+        "name": "PUNGGASAN UTARA",
+        "lat": -1.8744751802969815,
+        "lng": 100.84747465773269,
+        "postal": 25668
+    },
+    "008": {
+        "name": "MUARA GADANG AIR HAJI",
+        "lat": -1.977877090503769,
+        "lng": 100.87470664219855,
+        "postal": 25668
+    },
+    "009": {
+        "name": "AIR HAJI BARAT",
+        "lat": -1.9384141088587759,
+        "lng": 100.87675757741182,
+        "postal": 25668
+    },
+    "010": {
+        "name": "PASAR BUKIT AIR HAJI",
+        "lat": -1.9542563698112747,
+        "lng": 100.90547017675478,
+        "postal": 25668
+    },
+    "011": {
+        "name": "SUNGAI SIRAH AIR HAJI",
+        "lat": -1.9010028742829728,
+        "lng": 100.9959071986164,
+        "postal": 25668
+    },
+    "012": {
+        "name": "RANTAU SIMALENANG AIR HAJI",
+        "lat": -1.8512691621236619,
+        "lng": 101.00938709074228,
+        "postal": 25668
+    },
+    "013": {
+        "name": "AIR HAJI TENGAH",
+        "lat": -1.9225970238870493,
+        "lng": 100.897430947742,
+        "postal": 25668
+    },
+    "014": {
+        "name": "PASAR LAMA MUARA AIR HAJI",
+        "lat": -1.9261394735689192,
+        "lng": 100.86688624876727,
+        "postal": 25668
+    },
+    "015": {
+        "name": "AIR HAJI TENGGARA",
+        "lat": -1.9068803286612437,
+        "lng": 100.90363762861296,
+        "postal": 25668
+    },
+    "016": {
+        "name": "MUARA KANDIS PUNGGASAN",
+        "lat": -1.8912204820666185,
+        "lng": 100.85167665302862,
+        "postal": 25668
+    }
+}

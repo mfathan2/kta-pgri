@@ -1,0 +1,139 @@
+{
+    "001": {
+        "name": "ALUE LEUHOB",
+        "lat": 4.942595191736534,
+        "lng": 97.42821804729056,
+        "postal": 24352
+    },
+    "002": {
+        "name": "BLANG LUAH LM",
+        "lat": 4.301505913509034,
+        "lng": 96.0053963898923,
+        "postal": 23682
+    },
+    "003": {
+        "name": "PASI MALE",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "NAPAI",
+        "lat": 4.3183610859722705,
+        "lng": 96.01300804325007,
+        "postal": 23682
+    },
+    "005": {
+        "name": "BLANG COT MAMEH",
+        "lat": 4.323074366666713,
+        "lng": 96.0228207686667,
+        "postal": 23682
+    },
+    "006": {
+        "name": "KULAM KAJU",
+        "lat": 4.330096857400047,
+        "lng": 96.00586893022862,
+        "postal": 23682
+    },
+    "007": {
+        "name": "LHOK MALE",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "COT RAMBONG",
+        "lat": 4.31764377546159,
+        "lng": 95.99863089480776,
+        "postal": 23682
+    },
+    "009": {
+        "name": "LUEBOK PASI ARA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "ULEE PASI ARA",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "COT LAGAN LM",
+        "lat": 4.331239666783835,
+        "lng": 95.99425582510817,
+        "postal": 23682
+    },
+    "012": {
+        "name": "LUENG BARO",
+        "lat": 4.517022081468298,
+        "lng": 96.00890859768252,
+        "postal": 23685
+    },
+    "013": {
+        "name": "ALUE PERMAN",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "BLANG COT RUBEK",
+        "lat": 4.32873949745075,
+        "lng": 96.0390409705353,
+        "postal": 23682
+    },
+    "015": {
+        "name": "PEULUEKUNG",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "PASI JEUT",
+        "lat": 4.340653199636411,
+        "lng": 96.01445398545461,
+        "postal": 23682
+    },
+    "017": {
+        "name": "MON PASONG",
+        "lat": 4.354472328170906,
+        "lng": 95.99214039546243,
+        "postal": 23682
+    },
+    "018": {
+        "name": "PASI MALI",
+        "lat": 4.346608962321481,
+        "lng": 96.01796763403578,
+        "postal": 23682
+    },
+    "019": {
+        "name": "KARAK",
+        "lat": 4.360628689352993,
+        "lng": 96.01298279505889,
+        "postal": 23682
+    },
+    "020": {
+        "name": "ALUE KEUMUNING",
+        "lat": 4.401106764412548,
+        "lng": 96.00459963642194,
+        "postal": 23682
+    },
+    "021": {
+        "name": "IE SAYANG",
+        "lat": 4.383348416404809,
+        "lng": 96.00641007388583,
+        "postal": 23682
+    },
+    "022": {
+        "name": "ULEE PULO",
+        "lat": 5.24218616700005,
+        "lng": 97.00057006928579,
+        "postal": 24354
+    },
+    "023": {
+        "name": "PASI PANYANG",
+        "lat": 4.368136337019852,
+        "lng": 96.03551976366346,
+        "postal": 23682
+    },
+    "024": {
+        "name": "SIMPANG TEUMAROM",
+        "lat": null,
+        "lng": null
+    }
+}

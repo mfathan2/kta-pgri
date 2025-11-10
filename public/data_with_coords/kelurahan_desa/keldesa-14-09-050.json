@@ -1,0 +1,71 @@
+{
+    "005": {
+        "name": "KARYA MUKTI",
+        "lat": 1.73195801354391,
+        "lng": 100.95947282885972,
+        "postal": 28953
+    },
+    "008": {
+        "name": "RIMBA MELINTANG",
+        "lat": 1.7395220813333812,
+        "lng": 101.00505283720919,
+        "postal": 28953
+    },
+    "009": {
+        "name": "JUMRAH",
+        "lat": 1.790074108959645,
+        "lng": 101.03978264717178,
+        "postal": 28953
+    },
+    "010": {
+        "name": "TELUK PULAU HULU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "TELUK PULAU HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "LENGGADAI HULU",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "MUKTI JAYA",
+        "lat": 2.5562145311945463,
+        "lng": 97.93735433490087,
+        "postal": 24788
+    },
+    "017": {
+        "name": "LENGGADAI HILIR",
+        "lat": 1.8768872867031718,
+        "lng": 100.95708774110162,
+        "postal": 28953
+    },
+    "018": {
+        "name": "PEMATANG BOTAM",
+        "lat": 1.6949884334158916,
+        "lng": 100.96195901972777,
+        "postal": 28953
+    },
+    "019": {
+        "name": "HARAPAN JAYA",
+        "lat": 3.926760880053383,
+        "lng": 98.23513965356679,
+        "postal": 20776
+    },
+    "020": {
+        "name": "SEREMBAN JAYA",
+        "lat": 1.7635432071956998,
+        "lng": 101.02843941127179,
+        "postal": 28953
+    },
+    "021": {
+        "name": "PEMATANG SIKEK",
+        "lat": 1.8364671097714753,
+        "lng": 101.01508721184767,
+        "postal": 28953
+    }
+}

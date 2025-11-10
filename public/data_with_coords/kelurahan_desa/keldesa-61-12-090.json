@@ -1,0 +1,42 @@
+{
+    "001": {
+        "name": "KUALA MANDOR A",
+        "lat": -0.0007876146428986048,
+        "lng": 109.50657113009008,
+        "postal": 78355
+    },
+    "002": {
+        "name": "KUALA MANDOR B",
+        "lat": 0.027486786361653824,
+        "lng": 109.610972041371,
+        "postal": 78355
+    },
+    "003": {
+        "name": "SUNGAI ENAU",
+        "lat": 0.058622472791547274,
+        "lng": 109.47589847614533,
+        "postal": 78355
+    },
+    "004": {
+        "name": "KUBU PADI",
+        "lat": 0.1474383123966507,
+        "lng": 109.3939497625836,
+        "postal": 78355
+    },
+    "005": {
+        "name": "RETOK",
+        "lat": 0.14083983774148415,
+        "lng": 109.4965499900314,
+        "postal": 78355
+    },
+    "006": {
+        "name": "PADI JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "DESA PERSIAPAN SUNGAI ENAU A",
+        "lat": null,
+        "lng": null
+    }
+}

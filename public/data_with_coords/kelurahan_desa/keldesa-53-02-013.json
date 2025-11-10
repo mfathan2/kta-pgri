@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "PRAI BAKUL",
+        "lat": -10.01311975559834,
+        "lng": 120.30352785758232,
+        "postal": 87174
+    },
+    "002": {
+        "name": "LAI LARA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KOMBAPARI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MANDAHU",
+        "lat": -9.820453588200863,
+        "lng": 119.99770441690525,
+        "postal": 87152
+    },
+    "005": {
+        "name": "MATAWAI AMAHU",
+        "lat": -9.805655062470064,
+        "lng": 119.89886223697957,
+        "postal": 87152
+    }
+}

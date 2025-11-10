@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "HTI RANTO NARO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TAMPUR BOOR",
+        "lat": 4.3149057129520365,
+        "lng": 97.6197953015922,
+        "postal": 24464
+    },
+    "003": {
+        "name": "TAMPOR PALOH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MELIDI",
+        "lat": 4.320777872881752,
+        "lng": 97.70850049219128,
+        "postal": 24464
+    },
+    "005": {
+        "name": "BATU SUMBANG",
+        "lat": 4.3406911418507095,
+        "lng": 97.7282135649987,
+        "postal": 24464
+    },
+    "006": {
+        "name": "SIMPANG JERNIH",
+        "lat": 4.325929750409774,
+        "lng": 97.75222624428132,
+        "postal": 24464
+    },
+    "007": {
+        "name": "PANTE KERA",
+        "lat": 4.386715813487894,
+        "lng": 97.75374720978994,
+        "postal": 24464
+    },
+    "008": {
+        "name": "RANTAU PANJANG",
+        "lat": 4.617811518216269,
+        "lng": 97.9370482882771,
+        "postal": 24451
+    }
+}

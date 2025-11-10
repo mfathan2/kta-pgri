@@ -1,0 +1,42 @@
+{
+    "010": {
+        "name": "SALAK",
+        "lat": 2.5490153849893726,
+        "lng": 98.32099273560864
+    },
+    "011": {
+        "name": "SITELLU TALI URANG JEHE",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PAGINDAR",
+        "lat": 2.5284991239811796,
+        "lng": 98.15839939035854
+    },
+    "013": {
+        "name": "SITELLU TALI URANG JULU",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "PERGETTENG-GETTENG SENGKUT",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "KERAJAAN",
+        "lat": 2.681291017123334,
+        "lng": 98.28291889890417
+    },
+    "021": {
+        "name": "TINADA",
+        "lat": 2.6190795105957916,
+        "lng": 98.33698030153195
+    },
+    "022": {
+        "name": "SIEMPAT RUBE",
+        "lat": 2.5611582628837093,
+        "lng": 98.3538341486758
+    }
+}

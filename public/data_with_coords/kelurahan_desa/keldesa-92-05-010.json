@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "DELLA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MALAYAUW",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KIASBON",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KLASEI",
+        "lat": -0.781546,
+        "lng": 132.4126657,
+        "postal": 98362
+    },
+    "005": {
+        "name": "KLABILI",
+        "lat": -0.7815459,
+        "lng": 132.3798349,
+        "postal": 98362
+    }
+}

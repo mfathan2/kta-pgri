@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "PUTAT GEDE",
+        "lat": -7.28679174581962,
+        "lng": 112.70168937177057,
+        "postal": 60189
+    },
+    "002": {
+        "name": "SONO KWIJENAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SIMOMULYO",
+        "lat": -7.260525681971379,
+        "lng": 112.71222694382863,
+        "postal": 60281
+    },
+    "004": {
+        "name": "SUKO MANUNGGAL",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TANJUNGSARI",
+        "lat": 3.5516463080440714,
+        "lng": 98.62853813986555,
+        "postal": 20132
+    },
+    "006": {
+        "name": "SIMOMULYO BARU",
+        "lat": -7.261968668447318,
+        "lng": 112.70435386763162,
+        "postal": 60281
+    }
+}

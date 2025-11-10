@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "PANTAI HARAPANJAYA",
+        "lat": -6.048243530968071,
+        "lng": 107.04759738454685,
+        "postal": 17730
+    },
+    "002": {
+        "name": "PANTAIMEKAR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PANTAI SEDERHANA",
+        "lat": -5.988404887919491,
+        "lng": 107.01698172105537,
+        "postal": 17730
+    },
+    "004": {
+        "name": "PANTAIBAKTI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PANTAIBAHAGIA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "JAYASAKTI",
+        "lat": -6.027523153854527,
+        "lng": 107.07625599349161,
+        "postal": 17730
+    }
+}

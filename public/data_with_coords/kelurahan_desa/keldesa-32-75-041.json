@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "BOJONG MENTENG",
+        "lat": -6.292349245158254,
+        "lng": 106.23875156573212,
+        "postal": 42174
+    },
+    "002": {
+        "name": "BOJONG RAWALUMBU",
+        "lat": -6.283074683411469,
+        "lng": 106.98888484161235,
+        "postal": 17116
+    },
+    "003": {
+        "name": "SEPANJANG JAYA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PENGASINAN",
+        "lat": -6.370008666225445,
+        "lng": 106.6909873046634,
+        "postal": 16340
+    }
+}

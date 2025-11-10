@@ -1,0 +1,82 @@
+{
+    "001": {
+        "name": "BAGAN JAYA",
+        "lat": -0.5513498657339945,
+        "lng": 102.98805480939365,
+        "postal": 29272
+    },
+    "002": {
+        "name": "SUHADA",
+        "lat": -0.5411004660395571,
+        "lng": 102.99901036577232,
+        "postal": 29272
+    },
+    "003": {
+        "name": "SUNGAI RUKAM",
+        "lat": -3.4896137032592063,
+        "lng": 115.82487222177781,
+        "postal": 72270
+    },
+    "004": {
+        "name": "PENGALIHAN",
+        "lat": -0.5151402934999536,
+        "lng": 103.08979683721435,
+        "postal": 29272
+    },
+    "005": {
+        "name": "SUNGAI AMBAT",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PUSARAN",
+        "lat": -0.5282643787940687,
+        "lng": 103.1495995301324,
+        "postal": 29272
+    },
+    "007": {
+        "name": "ENOK",
+        "lat": -0.51449974394419,
+        "lng": 103.1970606034945,
+        "postal": 29272
+    },
+    "008": {
+        "name": "TELUK MEDAN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "RANTAU PANJANG",
+        "lat": 4.617811518216269,
+        "lng": 97.9370482882771,
+        "postal": 24451
+    },
+    "010": {
+        "name": "SIMPANG TIGA",
+        "lat": 3.410667061125976,
+        "lng": 97.10185930757784,
+        "postal": 23753
+    },
+    "011": {
+        "name": "JAYA BHAKTI",
+        "lat": -0.4976308682281413,
+        "lng": 103.0880624453222,
+        "postal": 29272
+    },
+    "012": {
+        "name": "SUNGAI LOKAN",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PANTAI SEBERANG MAKMUR",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SIMPANG TIGA DARATAN",
+        "lat": -0.46125594929263686,
+        "lng": 103.16418609651227,
+        "postal": 29272
+    }
+}

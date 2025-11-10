@@ -1,0 +1,78 @@
+{
+    "001": {
+        "name": "JAHABRA",
+        "lat": -1.534063605078723,
+        "lng": 133.39251771261027,
+        "postal": 98161
+    },
+    "002": {
+        "name": "IBORI",
+        "lat": -1.4440233892525671,
+        "lng": 133.35814922961384,
+        "postal": 98161
+    },
+    "003": {
+        "name": "MENYEMBRU",
+        "lat": -1.4368740729512954,
+        "lng": 133.39214979499255,
+        "postal": 98161
+    },
+    "004": {
+        "name": "MEYORGA",
+        "lat": -1.5273210967763804,
+        "lng": 133.44270916087103,
+        "postal": 98161
+    },
+    "005": {
+        "name": "LAUDOHO",
+        "lat": -1.6342200149037436,
+        "lng": 133.48421804781432,
+        "postal": 98161
+    },
+    "006": {
+        "name": "ENIBA",
+        "lat": -1.8035269678873067,
+        "lng": 133.5942029183302,
+        "postal": 98161
+    },
+    "007": {
+        "name": "MOWTIKA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BISCOOP",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "DHIJA",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "TOMOU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MENDESBA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "MEYAD \/ MEYOIJ",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "IJOM",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "MEMINJEM",
+        "lat": null,
+        "lng": null
+    }
+}

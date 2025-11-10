@@ -1,0 +1,47 @@
+{
+    "001": {
+        "name": "PELAWI UTARA",
+        "lat": 4.007536320790173,
+        "lng": 98.29367621401244,
+        "postal": 20857
+    },
+    "002": {
+        "name": "SECURAI UTARA",
+        "lat": 3.98830950400005,
+        "lng": 98.31094051173588,
+        "postal": 20857
+    },
+    "003": {
+        "name": "SECURAI SELATAN",
+        "lat": 4.049673415021529,
+        "lng": 98.36785907437944,
+        "postal": 20857
+    },
+    "004": {
+        "name": "PELAWI SELATAN",
+        "lat": 4.012463549142904,
+        "lng": 98.3048678944667,
+        "postal": 20857
+    },
+    "005": {
+        "name": "BRANDAN TIMUR BARU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BRANDAN BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BRANDAN TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TELUK MEKU",
+        "lat": 4.06128986928315,
+        "lng": 98.34283427281282,
+        "postal": 20857
+    }
+}

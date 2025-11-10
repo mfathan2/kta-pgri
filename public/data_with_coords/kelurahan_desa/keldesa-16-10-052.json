@@ -1,0 +1,66 @@
+{
+    "001": {
+        "name": "SUKA MERINDU",
+        "lat": -4.066583597499949,
+        "lng": 103.92871567944452,
+        "postal": 32156
+    },
+    "002": {
+        "name": "SARANGLANG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KAMAL",
+        "lat": -3.2113128165367972,
+        "lng": 104.74431640828426,
+        "postal": 30653
+    },
+    "004": {
+        "name": "PULAU NEGARA",
+        "lat": -4.267565726101406,
+        "lng": 104.40639178078268,
+        "postal": 32367
+    },
+    "005": {
+        "name": "SERIBANDING",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TALANG PANGERAN ULU",
+        "lat": -3.1791627162654383,
+        "lng": 104.73197315368144,
+        "postal": 30653
+    },
+    "007": {
+        "name": "ULAK KEMBAHANG I",
+        "lat": -3.1620366515423237,
+        "lng": 104.74966061786448,
+        "postal": 30653
+    },
+    "008": {
+        "name": "ULAK PETANGISAN",
+        "lat": -3.1429257869364595,
+        "lng": 104.73579021118262,
+        "postal": 30653
+    },
+    "009": {
+        "name": "TALANG PANGERAN ILIR",
+        "lat": -3.1865676511396566,
+        "lng": 104.7517287165662,
+        "postal": 30653
+    },
+    "010": {
+        "name": "ULAK KEMBAHANG II",
+        "lat": -3.1592162710399507,
+        "lng": 104.75929743282008,
+        "postal": 30653
+    },
+    "011": {
+        "name": "ARISAN JAYA",
+        "lat": -3.1551719287367948,
+        "lng": 104.71158383896501,
+        "postal": 30653
+    }
+}

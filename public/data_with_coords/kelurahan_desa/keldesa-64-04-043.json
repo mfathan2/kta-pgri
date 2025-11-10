@@ -1,0 +1,31 @@
+{
+    "001": {
+        "name": "SANGKIMA",
+        "lat": 0.39058580085459166,
+        "lng": 117.51448828304851,
+        "postal": 75680
+    },
+    "002": {
+        "name": "SANGATTA SELATAN",
+        "lat": 0.520365833835911,
+        "lng": 117.31614556259376,
+        "postal": 75680
+    },
+    "003": {
+        "name": "SINGA GEWEH",
+        "lat": 0.43476031522020764,
+        "lng": 117.56834755989408,
+        "postal": 75680
+    },
+    "004": {
+        "name": "TELUK SINGKAMA",
+        "lat": 0.33628140092572373,
+        "lng": 117.5146421881421,
+        "postal": 75680
+    },
+    "005": {
+        "name": "DESA PERSIAPAN PINANG RAYA",
+        "lat": null,
+        "lng": null
+    }
+}

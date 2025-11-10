@@ -1,0 +1,77 @@
+{
+    "001": {
+        "name": "PENGGALAMAN",
+        "lat": -3.3445900475258132,
+        "lng": 114.74458473664654,
+        "postal": 70618
+    },
+    "002": {
+        "name": "SUNGAI BATANG",
+        "lat": -0.34337250410521447,
+        "lng": 100.2405438062281,
+        "postal": 26471
+    },
+    "003": {
+        "name": "TELUK SELONG ULU",
+        "lat": -3.3792391143713805,
+        "lng": 114.82201604897148,
+        "postal": 70618
+    },
+    "004": {
+        "name": "TELUK SELONG",
+        "lat": -3.37130911236952,
+        "lng": 114.82782709163044,
+        "postal": 70618
+    },
+    "005": {
+        "name": "TANGKAS",
+        "lat": -4.658291755923035,
+        "lng": 104.4469814918847,
+        "postal": 34765
+    },
+    "006": {
+        "name": "SUNGAI BATANG ILIR",
+        "lat": -3.338148380434731,
+        "lng": 114.81041039916525,
+        "postal": 70618
+    },
+    "007": {
+        "name": "SUNGAI RANGAS ULU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SUNGAI RANGAS HAMBUKU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SUNGAI RANGAS TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUNGAI RANGAS",
+        "lat": -2.632585476388717,
+        "lng": 115.33920927247193,
+        "postal": 71361
+    },
+    "011": {
+        "name": "KELILING BENTENG ULU",
+        "lat": -3.3121731314090437,
+        "lng": 114.77345079036373,
+        "postal": 70618
+    },
+    "012": {
+        "name": "KELILING BENTENG TENGAH",
+        "lat": -3.312278799105833,
+        "lng": 114.75996269428238,
+        "postal": 70618
+    },
+    "013": {
+        "name": "ANTASAN SUTUN",
+        "lat": -3.297161355243198,
+        "lng": 114.76799724967573,
+        "postal": 70618
+    }
+}

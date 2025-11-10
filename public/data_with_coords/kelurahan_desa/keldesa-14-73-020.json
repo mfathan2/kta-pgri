@@ -1,0 +1,25 @@
+{
+    "005": {
+        "name": "PANGKALAN SESAI",
+        "lat": 1.6852164223712853,
+        "lng": 101.42763543631447,
+        "postal": 28824
+    },
+    "006": {
+        "name": "PURNAMA",
+        "lat": 1.7043433490909585,
+        "lng": 101.39388239452342,
+        "postal": 28823
+    },
+    "009": {
+        "name": "SIMPANG TETAP DARUL IHSAN",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BAGAN KELADI",
+        "lat": 1.6835948250243882,
+        "lng": 101.36335775595127,
+        "postal": 28821
+    }
+}

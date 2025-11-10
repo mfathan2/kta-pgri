@@ -1,0 +1,33 @@
+{
+    "001": {
+        "name": "B I N J A I",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "MEDAN TENGGARA",
+        "lat": 3.5607149484088225,
+        "lng": 98.71937402363052,
+        "postal": 20228
+    },
+    "003": {
+        "name": "D E N A I",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TEGAL SARI MANDALA III",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "TEGAL SARI MANDALA II",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TEGAL SARI MANDALA I",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,129 @@
+{
+    "001": {
+        "name": "BUNGA MELUR",
+        "lat": 3.5007742333793592,
+        "lng": 97.83312114979316,
+        "postal": 24660
+    },
+    "002": {
+        "name": "TERUTUNG MBELANG",
+        "lat": 3.5085605514211005,
+        "lng": 97.83156200550886,
+        "postal": 24660
+    },
+    "003": {
+        "name": "TENEMBAK LANG LANG",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PENAMPAAN",
+        "lat": 3.5008821618036134,
+        "lng": 97.8130518267322,
+        "postal": 24660
+    },
+    "005": {
+        "name": "TUALANG LAMA",
+        "lat": 3.4982048086563005,
+        "lng": 97.8138725134063,
+        "postal": 24660
+    },
+    "006": {
+        "name": "LAWE PANGKAT",
+        "lat": 3.5026464155882837,
+        "lng": 97.82283494682358,
+        "postal": 24660
+    },
+    "007": {
+        "name": "GUSUNG BATU",
+        "lat": 3.5051762588246116,
+        "lng": 97.81244995028075,
+        "postal": 24660
+    },
+    "008": {
+        "name": "KAYA PANGUR",
+        "lat": 3.5121023099744044,
+        "lng": 97.81417970550007,
+        "postal": 24660
+    },
+    "009": {
+        "name": "RANTO DIUR",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "LEMBAH ALAS",
+        "lat": 3.515296478758671,
+        "lng": 97.8235072313794,
+        "postal": 24660
+    },
+    "011": {
+        "name": "KAMPUNG SEPAKAT",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SALANG SIGOTOM",
+        "lat": 3.5231287962683453,
+        "lng": 97.81504030321958,
+        "postal": 24660
+    },
+    "013": {
+        "name": "SALANG BARU",
+        "lat": 3.530965801827209,
+        "lng": 97.80822091830875,
+        "postal": 24660
+    },
+    "014": {
+        "name": "SALANG MUARA",
+        "lat": 3.526399279700048,
+        "lng": 97.81169469488894,
+        "postal": 24660
+    },
+    "015": {
+        "name": "MUHAJIRIN",
+        "lat": 3.504758463925984,
+        "lng": 97.81921757333339,
+        "postal": 24660
+    },
+    "016": {
+        "name": "BERINGIN NARU",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "TANOH KHUKAHEN",
+        "lat": 3.517538449103944,
+        "lng": 97.81694353680524,
+        "postal": 24660
+    },
+    "018": {
+        "name": "TADING NIULIHI",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "PESELUK PESIMBE",
+        "lat": 3.5207226561163285,
+        "lng": 97.82431732890703,
+        "postal": 24660
+    },
+    "020": {
+        "name": "KATI JEROH",
+        "lat": 3.5233065002632076,
+        "lng": 97.82189087563164,
+        "postal": 24660
+    },
+    "021": {
+        "name": "KANE LOT",
+        "lat": 3.521320859216714,
+        "lng": 97.81783054645007,
+        "postal": 24660
+    },
+    "022": {
+        "name": "LAWE HAKHUM",
+        "lat": 3.537849337739176,
+        "lng": 97.80679647806527,
+        "postal": 24660
+    }
+}

@@ -1,0 +1,86 @@
+{
+    "007": {
+        "name": "KAMPUNG BARU NAN XX",
+        "lat": -0.9572811258608007,
+        "lng": 100.4174258862194,
+        "postal": 25225
+    },
+    "010": {
+        "name": "PAMPANGAN NAN XX",
+        "lat": -0.983606319442768,
+        "lng": 100.39045127058075,
+        "postal": 25227
+    },
+    "011": {
+        "name": "KOTO BARU NAN XX",
+        "lat": -0.9670863302276442,
+        "lng": 100.38239778321847,
+        "postal": 25227
+    },
+    "012": {
+        "name": "TANJUANG AUR NAN XX",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "GURUN LAWEH NAN XX",
+        "lat": -0.9598664863661501,
+        "lng": 100.38887617647536,
+        "postal": 25221
+    },
+    "014": {
+        "name": "BANUARAN NAN XX",
+        "lat": -0.9678249280125039,
+        "lng": 100.38752642549797,
+        "postal": 25222
+    },
+    "016": {
+        "name": "LUBUK BEGALUNG NAN XX",
+        "lat": -0.9557025003435955,
+        "lng": 100.39703977558077,
+        "postal": 25221
+    },
+    "020": {
+        "name": "CENGKEH NAN XX",
+        "lat": null,
+        "lng": null
+    },
+    "022": {
+        "name": "GATES NAN XX",
+        "lat": -1.0140660800070338,
+        "lng": 100.38861582849881,
+        "postal": 25227
+    },
+    "023": {
+        "name": "PAGAMBIRAN AMPULU NAN XX",
+        "lat": null,
+        "lng": null
+    },
+    "025": {
+        "name": "PARAK LAWEH PULAU AIR NAN XX",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "TANJUNG SABA PITAMEH NAN XX",
+        "lat": null,
+        "lng": null
+    },
+    "027": {
+        "name": "TANAH SIRAH PIAI NAN XX",
+        "lat": -0.9480952547048134,
+        "lng": 100.41065716849434,
+        "postal": 25224
+    },
+    "028": {
+        "name": "KAMPUNG JUA NAN XX",
+        "lat": -0.969032018894856,
+        "lng": 100.42018238359046,
+        "postal": 25225
+    },
+    "029": {
+        "name": "BATUANG TABA NAN XX",
+        "lat": null,
+        "lng": null
+    }
+}

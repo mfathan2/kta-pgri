@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "PAGAR GUNUNG",
+        "lat": 0.5927689270467517,
+        "lng": 99.67618389189299,
+        "postal": 22994
+    },
+    "002": {
+        "name": "COKOH BETUNG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PAGAR ALAM",
+        "lat": -3.947747326533287,
+        "lng": 103.56578928897784,
+        "postal": 31460
+    },
+    "004": {
+        "name": "MANAU SEMBILAN I",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "MANAU SEMBILAN II",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BUNGIN TAMBUN I",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BUNGIN TAMBUN II",
+        "lat": -4.473840486744851,
+        "lng": 103.26186478144905,
+        "postal": 38959
+    },
+    "008": {
+        "name": "BUNGIN TAMBUN III",
+        "lat": -4.443925412853173,
+        "lng": 103.265362863548,
+        "postal": 38959
+    },
+    "009": {
+        "name": "NAGA RANTAI",
+        "lat": -4.482851347846107,
+        "lng": 103.27458880278704,
+        "postal": 38959
+    },
+    "010": {
+        "name": "MARGO MULYO",
+        "lat": 3.0010434999091373,
+        "lng": 99.1727773223637,
+        "postal": 21175
+    },
+    "011": {
+        "name": "JATI MULYO",
+        "lat": 3.5237896066316297,
+        "lng": 98.98860998363163,
+        "postal": 20986
+    }
+}

@@ -1,0 +1,85 @@
+{
+    "001": {
+        "name": "SITU UDIK",
+        "lat": -6.617126026725271,
+        "lng": 106.6521968587404,
+        "postal": 16630
+    },
+    "002": {
+        "name": "SITU ILIR",
+        "lat": -6.603062006688263,
+        "lng": 106.65435987982684,
+        "postal": 16630
+    },
+    "003": {
+        "name": "CIBATOK 2",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "CIARUTEN UDIK",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "CIBATOK 1",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SUKAMAJU",
+        "lat": 3.016928893387501,
+        "lng": 98.4498435455794,
+        "postal": 22170
+    },
+    "007": {
+        "name": "CEMPLANG",
+        "lat": -6.578790431809937,
+        "lng": 106.64928759948225,
+        "postal": 16630
+    },
+    "008": {
+        "name": "GALUGA",
+        "lat": -6.563616680092301,
+        "lng": 106.64276547582664,
+        "postal": 16630
+    },
+    "009": {
+        "name": "DUKUH",
+        "lat": -6.294155471273602,
+        "lng": 106.87580508405387,
+        "postal": 13550
+    },
+    "010": {
+        "name": "CIMANGGU 2",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "CIMANGGU 1",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "GIRIMULYA",
+        "lat": -6.5709172826906475,
+        "lng": 106.6778746010121,
+        "postal": 16630
+    },
+    "013": {
+        "name": "LEUWEUNG KOLOT",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "CIARUTEN ILIR",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "CIJUJUNG",
+        "lat": -6.527508133390709,
+        "lng": 106.83931213179639,
+        "postal": 16711
+    }
+}

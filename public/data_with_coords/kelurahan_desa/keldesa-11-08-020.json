@@ -1,0 +1,164 @@
+{
+    "007": {
+        "name": "MON IKEUN",
+        "lat": 5.420275321227314,
+        "lng": 95.29342011514349,
+        "postal": 23355
+    },
+    "008": {
+        "name": "NAGA UMBANG",
+        "lat": 5.456245770088355,
+        "lng": 95.28389071251563,
+        "postal": 23355
+    },
+    "009": {
+        "name": "LAMBARO KUEH",
+        "lat": 5.476560726619442,
+        "lng": 95.28810958969484,
+        "postal": 23355
+    },
+    "010": {
+        "name": "LAM ATEUK",
+        "lat": 5.486279063675723,
+        "lng": 95.2653752053244,
+        "postal": 23355
+    },
+    "011": {
+        "name": "ANEUK PAYA",
+        "lat": 5.4813806986667135,
+        "lng": 95.25881258500004,
+        "postal": 23355
+    },
+    "012": {
+        "name": "LAMPAYA",
+        "lat": 5.479003352380212,
+        "lng": 95.25123853119837,
+        "postal": 23355
+    },
+    "013": {
+        "name": "LAMKRUET",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "WEURAYA",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "MEUNASAH LAMBARO",
+        "lat": 5.487427150405846,
+        "lng": 95.23359092367397,
+        "postal": 23355
+    },
+    "016": {
+        "name": "MON CUT",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "MEUNASAH MANYANG",
+        "lat": 5.4982625556087426,
+        "lng": 95.25160055700003,
+        "postal": 23355
+    },
+    "018": {
+        "name": "MEUNASAH KARIENG",
+        "lat": 5.501670581629679,
+        "lng": 95.25220596488897,
+        "postal": 23355
+    },
+    "019": {
+        "name": "LAMGABOH",
+        "lat": 5.491406653277825,
+        "lng": 95.25811329269453,
+        "postal": 23355
+    },
+    "020": {
+        "name": "TANJONG",
+        "lat": 5.496138865416719,
+        "lng": 95.26081919866675,
+        "postal": 23355
+    },
+    "021": {
+        "name": "KUEH",
+        "lat": 5.489220891428621,
+        "lng": 95.26434246637149,
+        "postal": 23355
+    },
+    "022": {
+        "name": "NUSA",
+        "lat": 5.4993458244812485,
+        "lng": 95.2799078512482,
+        "postal": 23355
+    },
+    "023": {
+        "name": "SEUBUN KEUTAPANG",
+        "lat": 5.5019946378065026,
+        "lng": 95.26369689638716,
+        "postal": 23355
+    },
+    "024": {
+        "name": "SEUBUN AYON",
+        "lat": 5.50668524393755,
+        "lng": 95.26138112139591,
+        "postal": 23355
+    },
+    "025": {
+        "name": "LAMBARO SEUBUN",
+        "lat": 5.5131223392255375,
+        "lng": 95.2588011675785,
+        "postal": 23355
+    },
+    "026": {
+        "name": "MEUNASAH MESJID LAMLHOM",
+        "lat": 5.503711952853705,
+        "lng": 95.2515827990976,
+        "postal": 23355
+    },
+    "027": {
+        "name": "MEUNASAH BARO",
+        "lat": 5.357242756629513,
+        "lng": 95.61521443506255,
+        "postal": 23951
+    },
+    "028": {
+        "name": "MEUNASAH MESJID LAMPUUK",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "MEUNASAH BALEE",
+        "lat": null,
+        "lng": null
+    },
+    "030": {
+        "name": "LAMGIREK",
+        "lat": null,
+        "lng": null
+    },
+    "031": {
+        "name": "MEUNASAH BEUTONG",
+        "lat": 5.512980293175049,
+        "lng": 95.25058688098754,
+        "postal": 23355
+    },
+    "032": {
+        "name": "LAMCOK",
+        "lat": 5.493048081222266,
+        "lng": 95.26126917011118,
+        "postal": 23355
+    },
+    "033": {
+        "name": "MEUNASAH BLANG",
+        "lat": 4.999977962824949,
+        "lng": 97.72425240424133,
+        "postal": 24455
+    },
+    "034": {
+        "name": "MEUNASAH CUT",
+        "lat": 5.4986835104583776,
+        "lng": 95.2424263602084,
+        "postal": 23355
+    }
+}

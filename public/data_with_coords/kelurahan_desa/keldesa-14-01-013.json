@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "PERHENTIAN SUNGKAI",
+        "lat": -0.9642240256219029,
+        "lng": 101.806103347561,
+        "postal": 29557
+    },
+    "002": {
+        "name": "SUNGAI BESAR",
+        "lat": -1.8983036660596797,
+        "lng": 110.23097724255776,
+        "postal": 78822
+    },
+    "003": {
+        "name": "SUNGAI BESAR HILIR",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "IBUL",
+        "lat": -0.8770666495651703,
+        "lng": 101.72459571800006,
+        "postal": 29557
+    },
+    "005": {
+        "name": "KAMPUNG BARU IBUL",
+        "lat": -0.842033619598543,
+        "lng": 101.72387797017616,
+        "postal": 29557
+    },
+    "006": {
+        "name": "PANGKALAN",
+        "lat": 4.2628817389091385,
+        "lng": 98.04978345476715,
+        "postal": 24477
+    },
+    "007": {
+        "name": "MUARO TOBEK",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MUARO TIU MAKMUR",
+        "lat": -0.7531299553471738,
+        "lng": 101.72300570300004,
+        "postal": 29557
+    },
+    "009": {
+        "name": "MUARA PETAI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SETIANG",
+        "lat": -0.6879176187447809,
+        "lng": 101.77404330475169,
+        "postal": 29557
+    }
+}

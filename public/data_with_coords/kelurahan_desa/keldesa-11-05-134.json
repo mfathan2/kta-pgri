@@ -1,0 +1,95 @@
+{
+    "001": {
+        "name": "SEUNEUBOK ACEH BARO",
+        "lat": 4.91847460005268,
+        "lng": 97.754864656829,
+        "postal": 24468
+    },
+    "002": {
+        "name": "LHOK LEUMAK",
+        "lat": 4.873412356341201,
+        "lng": 97.75971397791476,
+        "postal": 24468
+    },
+    "003": {
+        "name": "SEUNEUBOK TEUNGOH (KD II)",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MEUNASAH ARON",
+        "lat": 5.250499689484124,
+        "lng": 96.95539080724845,
+        "postal": 24355
+    },
+    "005": {
+        "name": "LHOK DALAM",
+        "lat": 4.804217645109243,
+        "lng": 97.89238702537357,
+        "postal": 24453
+    },
+    "006": {
+        "name": "LHOK MEUREU",
+        "lat": 4.903868413231391,
+        "lng": 97.75494125965669,
+        "postal": 24468
+    },
+    "007": {
+        "name": "PT. MEUREUBO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "LHOK PANJOU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "ALUE JANGAT",
+        "lat": 4.932418872451659,
+        "lng": 97.74888685611623,
+        "postal": 24468
+    },
+    "010": {
+        "name": "MEDANG ARA",
+        "lat": 5.043356764942074,
+        "lng": 97.63921288823194,
+        "postal": 24467
+    },
+    "011": {
+        "name": "SEUNEUBOK KULAM",
+        "lat": 4.913541047169541,
+        "lng": 97.76885435646192,
+        "postal": 24468
+    },
+    "012": {
+        "name": "GUNONG PUTOH",
+        "lat": 4.928617435272775,
+        "lng": 97.77388888207278,
+        "postal": 24468
+    },
+    "013": {
+        "name": "SEUNEUBOK LAPANG",
+        "lat": 4.697706010628903,
+        "lng": 97.83586452439592,
+        "postal": 24440
+    },
+    "014": {
+        "name": "KEUDE DUA",
+        "lat": 4.932323851960939,
+        "lng": 97.75779849657548,
+        "postal": 24468
+    },
+    "015": {
+        "name": "BUKET PEULAWI",
+        "lat": 4.930687669094984,
+        "lng": 97.76627025596208,
+        "postal": 24468
+    },
+    "016": {
+        "name": "PULO BLANG",
+        "lat": 4.801285708589334,
+        "lng": 97.8263063092322,
+        "postal": 24441
+    }
+}

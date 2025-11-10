@@ -1,0 +1,95 @@
+{
+    "001": {
+        "name": "BANDAR DOLOK",
+        "lat": 3.5047435652791967,
+        "lng": 98.86371610041351,
+        "postal": 20551
+    },
+    "002": {
+        "name": "TANJUNG GARBUS II",
+        "lat": 3.501152709759173,
+        "lng": 98.87758188259859,
+        "postal": 20551
+    },
+    "003": {
+        "name": "PERBARAKAN",
+        "lat": 3.531989026181207,
+        "lng": 98.85019324061592,
+        "postal": 20551
+    },
+    "004": {
+        "name": "TANJUNG GARBUS KAMPUNG",
+        "lat": 3.5228016780882827,
+        "lng": 98.87030095500988,
+        "postal": 20551
+    },
+    "005": {
+        "name": "TANJUNG MULIA",
+        "lat": 4.362736438323126,
+        "lng": 98.18298968212315,
+        "postal": 24470
+    },
+    "006": {
+        "name": "PURWODADI",
+        "lat": 3.522280400767494,
+        "lng": 97.79412329211634,
+        "postal": 24666
+    },
+    "007": {
+        "name": "SUKAMULIA",
+        "lat": -8.63376915761927,
+        "lng": 116.50664884643187,
+        "postal": 83652
+    },
+    "008": {
+        "name": "SIDODADI BATU DELAPAN",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "JATI REJO",
+        "lat": 4.058137787358533,
+        "lng": 96.27721521730197,
+        "postal": 23660
+    },
+    "010": {
+        "name": "SIDOARJO SATU JATIBARU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "SIDOARJO SATU PASAR MIRING",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "PAGAR MERBAU I",
+        "lat": 3.5039346496154318,
+        "lng": 98.90506125573081,
+        "postal": 20551
+    },
+    "013": {
+        "name": "PAGAR MERBAU II",
+        "lat": 3.5163003869734317,
+        "lng": 98.91847407319007,
+        "postal": 20551
+    },
+    "014": {
+        "name": "SUMBEREJO",
+        "lat": 3.5503420441678775,
+        "lng": 98.92088474686021,
+        "postal": 20551
+    },
+    "015": {
+        "name": "SUKAMANDI HULU",
+        "lat": 3.554078917479776,
+        "lng": 98.9256317391555,
+        "postal": 20551
+    },
+    "016": {
+        "name": "SUKAMANDI HILIR",
+        "lat": 3.5743100666162095,
+        "lng": 98.92135123176776,
+        "postal": 20551
+    }
+}

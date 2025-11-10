@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "SUNGAI GEBAR",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "SUNGAI DUALAP",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BETARA KIRI",
+        "lat": -0.9072137331013029,
+        "lng": 103.50414268187842,
+        "postal": 36556
+    },
+    "004": {
+        "name": "BETARA KANAN",
+        "lat": -0.8722299122972486,
+        "lng": 103.4817467596487,
+        "postal": 36556
+    },
+    "005": {
+        "name": "SUNGAI GEBAR BARAT",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "SUNGAI DUNGUN",
+        "lat": 0.473150972514179,
+        "lng": 108.9145450386703,
+        "postal": 78371
+    },
+    "007": {
+        "name": "TANJUNG PASIR",
+        "lat": 2.8794063474928304,
+        "lng": 99.20102800525369,
+        "postal": 21181
+    },
+    "008": {
+        "name": "DATARAN PINANG",
+        "lat": -0.9385285533491574,
+        "lng": 103.51571563870172,
+        "postal": 36556
+    },
+    "009": {
+        "name": "KUALA INDAH",
+        "lat": 3.337855946403309,
+        "lng": 99.471754700884,
+        "postal": 21257
+    },
+    "010": {
+        "name": "SUAK LABU",
+        "lat": 3.6814896637037533,
+        "lng": 96.91098781205194,
+        "postal": 23768
+    }
+}

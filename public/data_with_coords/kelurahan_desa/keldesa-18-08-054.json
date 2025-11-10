@@ -1,0 +1,48 @@
+{
+    "001": {
+        "name": "BUMI DIPASENA SENTOSA",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BUMI DIPASENA UTAMA",
+        "lat": -4.29275700627268,
+        "lng": 105.80908401360612,
+        "postal": 34590
+    },
+    "003": {
+        "name": "BUMI DIPASENA AGUNG",
+        "lat": -4.2677734064712185,
+        "lng": 105.8108772472529,
+        "postal": 34590
+    },
+    "004": {
+        "name": "BUMI DIPASENA JAYA",
+        "lat": -4.242162486666619,
+        "lng": 105.81220666423818,
+        "postal": 34590
+    },
+    "005": {
+        "name": "BUMI DIPASENA MULYA",
+        "lat": -4.222043243671592,
+        "lng": 105.81277736745534,
+        "postal": 34590
+    },
+    "006": {
+        "name": "BUMI DIPASENA MAKMUR",
+        "lat": -4.19632701803504,
+        "lng": 105.81030522977196,
+        "postal": 34590
+    },
+    "007": {
+        "name": "BUMI DIPASENA SEJAHTERA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "BUMI DIPASENA ABADI",
+        "lat": -4.137395503597777,
+        "lng": 105.77686833744573,
+        "postal": 34590
+    }
+}

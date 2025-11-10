@@ -1,0 +1,73 @@
+{
+    "001": {
+        "name": "BEA PAWE",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "WATUNAY",
+        "lat": -8.853915962062246,
+        "lng": 121.02355958509514,
+        "postal": 86460
+    },
+    "003": {
+        "name": "RAKATEDA I",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "RAKATEDA II",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "DIZI GEDHA",
+        "lat": -8.835883254205672,
+        "lng": 121.00261965017988,
+        "postal": 86460
+    },
+    "006": {
+        "name": "SOBO",
+        "lat": -7.20319316609595,
+        "lng": 110.86206908557551,
+        "postal": 58172
+    },
+    "007": {
+        "name": "SOBO I",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "RAKALABA",
+        "lat": -8.825164384564644,
+        "lng": 121.01666134941556,
+        "postal": 86460
+    },
+    "009": {
+        "name": "MANGULEWA",
+        "lat": -8.77383516509146,
+        "lng": 121.0450353041525,
+        "postal": 86460
+    },
+    "010": {
+        "name": "TUREKISA",
+        "lat": -8.774490756734917,
+        "lng": 121.03189410527114,
+        "postal": 86460
+    },
+    "011": {
+        "name": "SOBO II",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "RAKALABA I",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "BOPOMA",
+        "lat": null,
+        "lng": null
+    }
+}

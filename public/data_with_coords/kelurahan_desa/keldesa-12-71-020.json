@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "KOTA BERINGIN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PASAR BARU",
+        "lat": 1.706825307500049,
+        "lng": 98.84670516284616,
+        "postal": 22616
+    },
+    "003": {
+        "name": "PASAR BELAKANG",
+        "lat": 1.7106311395404221,
+        "lng": 98.76456449765539,
+        "postal": 22523
+    },
+    "004": {
+        "name": "PANCURAN GEROBAK",
+        "lat": 1.7414815853866044,
+        "lng": 98.78489132576482,
+        "postal": 22524
+    }
+}

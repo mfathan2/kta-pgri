@@ -1,0 +1,81 @@
+{
+    "001": {
+        "name": "ADIPURO",
+        "lat": -7.419990624100779,
+        "lng": 110.08624103816695,
+        "postal": 56153
+    },
+    "002": {
+        "name": "LEMAN BENAWI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "DEPOK REJO",
+        "lat": -5.173119358854087,
+        "lng": 105.2721940719105,
+        "postal": 34172
+    },
+    "004": {
+        "name": "TEMPURAN",
+        "lat": -5.126799852253393,
+        "lng": 105.27477453900605,
+        "postal": 34172
+    },
+    "005": {
+        "name": "SIMBAR WARINGIN",
+        "lat": -5.120039422718372,
+        "lng": 105.25411289776858,
+        "postal": 34171
+    },
+    "006": {
+        "name": "TRIMURJO",
+        "lat": -5.133923121929968,
+        "lng": 105.23202921763904,
+        "postal": 34172
+    },
+    "007": {
+        "name": "NOTOHARJO",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "UNTORO",
+        "lat": -5.08868085299731,
+        "lng": 105.2426624336201,
+        "postal": 34172
+    },
+    "009": {
+        "name": "PURWOADI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PURWODADI",
+        "lat": 3.522280400767494,
+        "lng": 97.79412329211634,
+        "postal": 24666
+    },
+    "011": {
+        "name": "PUJODADI",
+        "lat": -5.430115579031246,
+        "lng": 104.93821983678627,
+        "postal": 35681
+    },
+    "012": {
+        "name": "PUJOKERTO",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "PUJO BASUKI",
+        "lat": -5.056047533886526,
+        "lng": 105.25315485151859,
+        "postal": 34172
+    },
+    "014": {
+        "name": "PUJOASRI",
+        "lat": null,
+        "lng": null
+    }
+}

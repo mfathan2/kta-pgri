@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "TANGGUNG KRAMAT",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "REJOAGUNG",
+        "lat": -6.655286089607516,
+        "lng": 111.08046626048,
+        "postal": 59153
+    },
+    "003": {
+        "name": "LOSARI",
+        "lat": -7.567364423478215,
+        "lng": 109.15401067313925,
+        "postal": 53173
+    },
+    "004": {
+        "name": "PLOSO",
+        "lat": -7.8064514408873755,
+        "lng": 111.26374259838748,
+        "postal": 57695
+    },
+    "005": {
+        "name": "JATIGEDONG",
+        "lat": -7.440877489594746,
+        "lng": 112.25199948035697,
+        "postal": 61453
+    },
+    "006": {
+        "name": "DADI TUNGGAL",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "GEDONGOMBO",
+        "lat": -6.915294723567999,
+        "lng": 112.07569521307695,
+        "postal": 62381
+    },
+    "008": {
+        "name": "JATIBANJAR",
+        "lat": -7.423230252575634,
+        "lng": 112.24165608467507,
+        "postal": 61453
+    },
+    "009": {
+        "name": "PAGER TANJUNG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "PANDAN BLOLE",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "KEDUNGDOWO",
+        "lat": -7.644212786263639,
+        "lng": 109.77434791208466,
+        "postal": 54390
+    },
+    "012": {
+        "name": "BAWANGAN",
+        "lat": -7.440217432944404,
+        "lng": 112.21703522359265,
+        "postal": 61453
+    },
+    "013": {
+        "name": "KEBON AGUNG",
+        "lat": 0.5677739829070234,
+        "lng": 117.22010036951603,
+        "postal": 75683
+    }
+}

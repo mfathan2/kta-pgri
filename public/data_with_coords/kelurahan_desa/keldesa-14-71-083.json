@@ -1,0 +1,30 @@
+{
+    "001": {
+        "name": "LIMBUNGAN",
+        "lat": 0.5616462042593063,
+        "lng": 101.46530483829636,
+        "postal": 28261
+    },
+    "002": {
+        "name": "LEMBAH SARI",
+        "lat": 0.5712627416281459,
+        "lng": 101.47265673411984,
+        "postal": 28262
+    },
+    "003": {
+        "name": "TEBING TINGGI OKURA",
+        "lat": 0.6149115027971489,
+        "lng": 101.55290413144556,
+        "postal": 28287
+    },
+    "004": {
+        "name": "SUNGAI AMBANG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "SUNGAI UKAI",
+        "lat": null,
+        "lng": null
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "001": {
+        "name": "MANGGOPOH",
+        "lat": -0.2738247776772793,
+        "lng": 99.93505095880816,
+        "postal": 26451
+    },
+    "002": {
+        "name": "GARAGAHAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KAMPUANG TANGAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "KAMPUNG PINANG",
+        "lat": 0.5840137317083823,
+        "lng": 99.86869357365286,
+        "postal": 22998
+    },
+    "005": {
+        "name": "LUBUK BASUNG",
+        "lat": -0.30095655085864675,
+        "lng": 100.06505205275,
+        "postal": 26451
+    },
+    "006": {
+        "name": "NAGARI PERSIAPAN KANDIH LUBUK BASUNG",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "NAGARI PERSIAPAN SANGKIR LUBUK BASUNG",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NAGARI PERSIAPAN SURABAYO LUBUK BASUNG",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "NAGARI PERSIAPAN SUNGAI JARIANG LUBUK BASUNG",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "NAGARI PERSIAPAN PARIT PANJANG LUBUK BASUNG",
+        "lat": null,
+        "lng": null
+    }
+}

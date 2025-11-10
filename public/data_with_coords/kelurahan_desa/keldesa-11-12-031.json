@@ -1,0 +1,71 @@
+{
+    "001": {
+        "name": "PADANG GEULUMPANG",
+        "lat": 3.7461363979248596,
+        "lng": 96.80715241703764,
+        "postal": 23769
+    },
+    "002": {
+        "name": "ASO NANGGRO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "LADANG NEUBOK",
+        "lat": 3.7560843697183603,
+        "lng": 96.82775416513155,
+        "postal": 23769
+    },
+    "004": {
+        "name": "IKU LHUNG",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "COT MANE",
+        "lat": 5.1361458292610935,
+        "lng": 97.38535642510047,
+        "postal": 24392
+    },
+    "006": {
+        "name": "KUTA JEUMPA",
+        "lat": 3.855481241056774,
+        "lng": 96.92732607863134,
+        "postal": 23769
+    },
+    "007": {
+        "name": "ALUE SUNGAI PINANG",
+        "lat": 3.7840572415258715,
+        "lng": 96.82365592468558,
+        "postal": 23769
+    },
+    "008": {
+        "name": "ALUE RAMBOT",
+        "lat": 3.8706350349407868,
+        "lng": 96.86548130871553,
+        "postal": 23769
+    },
+    "009": {
+        "name": "BARU",
+        "lat": 3.3137087969898977,
+        "lng": 97.14634096886805,
+        "postal": 23752
+    },
+    "010": {
+        "name": "KUTA MAKMUR",
+        "lat": 3.7527086323468226,
+        "lng": 96.79866882210487,
+        "postal": 23769
+    },
+    "011": {
+        "name": "ALUE SELASEH",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "JEUMPA BARAT",
+        "lat": 3.77227875048118,
+        "lng": 96.81147161091516,
+        "postal": 23769
+    }
+}

@@ -1,0 +1,86 @@
+{
+    "001": {
+        "name": "PERLABIAN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "PERKEBUNAN PERLABIAN",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "PEKAN TOLAN",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "PERKEBUNAN TOLAN I\/II",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "AIR MERAH",
+        "lat": 2.0091822040498584,
+        "lng": 100.16474269758238,
+        "postal": 21463
+    },
+    "006": {
+        "name": "PERKEBUNAN BATANG SEPONGGOL",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "PERKEBUNAN TELUK PANJI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TELUK PANJI I",
+        "lat": 1.9821375360909625,
+        "lng": 100.2971731856364,
+        "postal": 21463
+    },
+    "009": {
+        "name": "TELUK PANJI II",
+        "lat": 1.9996356542000513,
+        "lng": 100.29078976126672,
+        "postal": 21463
+    },
+    "010": {
+        "name": "TELUK PANJI III",
+        "lat": 2.013390892461591,
+        "lng": 100.28415655269237,
+        "postal": 21463
+    },
+    "011": {
+        "name": "TELUK PANJI IV",
+        "lat": 2.0287065486667126,
+        "lng": 100.28375703302783,
+        "postal": 21463
+    },
+    "012": {
+        "name": "TELUK PANJI",
+        "lat": 2.04499885654435,
+        "lng": 100.24335115743463,
+        "postal": 21463
+    },
+    "013": {
+        "name": "TANJUNG MEDAN",
+        "lat": 1.0886540861979375,
+        "lng": 99.3557629945066,
+        "postal": 22775
+    },
+    "014": {
+        "name": "TANJUNG SELAMAT",
+        "lat": 3.8467549454263805,
+        "lng": 98.33305664265839,
+        "postal": 20850
+    },
+    "015": {
+        "name": "TANJUNG MULIA",
+        "lat": 4.362736438323126,
+        "lng": 98.18298968212315,
+        "postal": 24470
+    }
+}

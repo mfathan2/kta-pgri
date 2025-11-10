@@ -1,0 +1,75 @@
+{
+    "004": {
+        "name": "SINAR WAYA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BANDUNG BARU",
+        "lat": -3.5571024323579756,
+        "lng": 102.65270022725316,
+        "postal": 39376
+    },
+    "006": {
+        "name": "WARINGINSARI TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "TRITUNGGAL MULYA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "ENGGAL REJO",
+        "lat": -2.55781972519996,
+        "lng": 105.05399697790006,
+        "postal": 30973
+    },
+    "009": {
+        "name": "SUKOHARUM",
+        "lat": -5.22234693598329,
+        "lng": 105.07903880806674,
+        "postal": 35674
+    },
+    "010": {
+        "name": "ADI LUWIH",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "PURWODADI",
+        "lat": 3.522280400767494,
+        "lng": 97.79412329211634,
+        "postal": 24666
+    },
+    "012": {
+        "name": "SRIKATON",
+        "lat": -4.211867240664383,
+        "lng": 104.56260152366451,
+        "postal": 32360
+    },
+    "013": {
+        "name": "TUNGGUL PAWENANG",
+        "lat": -5.220387999455651,
+        "lng": 105.05401229619838,
+        "postal": 35674
+    },
+    "014": {
+        "name": "BANDUNG BARU BARAT",
+        "lat": -5.2726885765661615,
+        "lng": 104.95902068677175,
+        "postal": 35674
+    },
+    "015": {
+        "name": "TOTO KARTO",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "KUTA WARINGIN",
+        "lat": -5.239512403935694,
+        "lng": 105.01070438006833,
+        "postal": 35674
+    }
+}

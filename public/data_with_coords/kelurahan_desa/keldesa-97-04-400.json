@@ -1,0 +1,65 @@
+{
+    "001": {
+        "name": "GEMBILOME",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "YIDO",
+        "lat": -3.7632016467713827,
+        "lng": 138.52089256677152,
+        "postal": 99037
+    },
+    "003": {
+        "name": "OMIMBUR",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MOPI \/ YUNIKI",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WENOME",
+        "lat": -3.5025384,
+        "lng": 138.4482464,
+        "postal": 99037
+    },
+    "006": {
+        "name": "WONABUNGGAME",
+        "lat": -3.4698485,
+        "lng": 138.443269,
+        "postal": 99037
+    },
+    "007": {
+        "name": "TENABAGA",
+        "lat": -3.4637505,
+        "lng": 138.4068084,
+        "postal": 99037
+    },
+    "008": {
+        "name": "YUNERI",
+        "lat": -3.4848494,
+        "lng": 138.405187,
+        "postal": 99037
+    },
+    "009": {
+        "name": "KANGGILO",
+        "lat": -3.7627073952962493,
+        "lng": 138.51771699796305,
+        "postal": 99037
+    },
+    "010": {
+        "name": "YUDIMBA",
+        "lat": -3.4848494,
+        "lng": 138.405187,
+        "postal": 99037
+    },
+    "011": {
+        "name": "UMAR",
+        "lat": -4.28607421712288,
+        "lng": 135.41068706659544,
+        "postal": 99974
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "001": {
+        "name": "HILIZALOOTANO",
+        "lat": 0.6824625430000454,
+        "lng": 97.85333520889291,
+        "postal": 22865
+    },
+    "002": {
+        "name": "BAWOLAHUSA",
+        "lat": 0.678390432378426,
+        "lng": 97.87075826829734,
+        "postal": 22865
+    },
+    "003": {
+        "name": "HILINAWALO MAZINO",
+        "lat": 0.7076113362027487,
+        "lng": 97.85204487614874,
+        "postal": 22865
+    },
+    "004": {
+        "name": "HILIZOROILAWA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LAWINDRA",
+        "lat": 0.7178541787234523,
+        "lng": 97.8563854523192,
+        "postal": 22865
+    },
+    "006": {
+        "name": "BAWOLAHUSA DOLI-DOLI",
+        "lat": 0.6767162487500429,
+        "lng": 97.87860826825006,
+        "postal": 22865
+    },
+    "007": {
+        "name": "HILIZALOOTANO LARONO",
+        "lat": 0.7046961960417172,
+        "lng": 97.84809224247232,
+        "postal": 22865
+    },
+    "008": {
+        "name": "HILIZALOOTANO LAOWO",
+        "lat": 0.7025374261463889,
+        "lng": 97.86719230397567,
+        "postal": 22865
+    },
+    "009": {
+        "name": "LOLOMBOLI",
+        "lat": 0.7081612956000469,
+        "lng": 97.85931729920009,
+        "postal": 22865
+    },
+    "010": {
+        "name": "HILILAZA HILINAWALO MAZINO",
+        "lat": 0.7060989272679044,
+        "lng": 97.8555688393036,
+        "postal": 22865
+    },
+    "011": {
+        "name": "HILIFONDREGE HILIZOROILAWA",
+        "lat": null,
+        "lng": null
+    }
+}

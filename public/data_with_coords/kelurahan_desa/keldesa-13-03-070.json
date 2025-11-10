@@ -1,0 +1,36 @@
+{
+    "001": {
+        "name": "KOTO ANAU",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BATU BANYAK",
+        "lat": -0.943538534377435,
+        "lng": 100.72266093164245,
+        "postal": 27384
+    },
+    "003": {
+        "name": "LIMAU LUNGGO",
+        "lat": -0.9205848647096287,
+        "lng": 100.70338201329038,
+        "postal": 27384
+    },
+    "004": {
+        "name": "KOTO LAWEH",
+        "lat": -0.9312946879258835,
+        "lng": 100.71672873011119,
+        "postal": 27384
+    },
+    "005": {
+        "name": "SALAYO TANANG BUKIK SILEH",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BATU BAJANJANG",
+        "lat": -0.9449957767721735,
+        "lng": 100.70961238167227,
+        "postal": 27384
+    }
+}

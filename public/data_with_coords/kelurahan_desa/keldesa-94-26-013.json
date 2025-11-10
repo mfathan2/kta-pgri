@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "SOWIWA",
+        "lat": -2.3912054320278497,
+        "lng": 136.32522523505367,
+        "postal": 98665
+    },
+    "002": {
+        "name": "RUAMBAK JAYA SP VII",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "BAINO JAYA SP IV",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BOTAWA",
+        "lat": -2.317523772019006,
+        "lng": 136.34323064245726,
+        "postal": 98665
+    },
+    "005": {
+        "name": "AIBOA\/EPAWA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "RASAWA",
+        "lat": -2.4232821273043004,
+        "lng": 136.35968831515666,
+        "postal": 98665
+    },
+    "007": {
+        "name": "MOROWA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "NAU",
+        "lat": -2.2251578163933936,
+        "lng": 136.25642562395979,
+        "postal": 98665
+    }
+}

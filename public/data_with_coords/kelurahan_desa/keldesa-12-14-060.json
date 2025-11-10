@@ -1,0 +1,65 @@
+{
+    "013": {
+        "name": "LAWA LAWA LUO GOMO",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "SIFOROASI GOMO",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "ORAHILI GOMO",
+        "lat": 0.844832986454594,
+        "lng": 97.81235973923643,
+        "postal": 22873
+    },
+    "018": {
+        "name": "LOLOSONI",
+        "lat": 0.8775396663077368,
+        "lng": 97.80713413817315,
+        "postal": 22873
+    },
+    "019": {
+        "name": "HILIANAA GOMO",
+        "lat": 0.8690181487353423,
+        "lng": 97.78581694902948,
+        "postal": 22873
+    },
+    "021": {
+        "name": "DOLI DOLI",
+        "lat": null,
+        "lng": null
+    },
+    "032": {
+        "name": "SUKA MAJU MOHILI",
+        "lat": 0.8584997807447302,
+        "lng": 97.77577337382984,
+        "postal": 22873
+    },
+    "036": {
+        "name": "TANONIKOO",
+        "lat": 0.875568862871842,
+        "lng": 97.77259971405132,
+        "postal": 22873
+    },
+    "037": {
+        "name": "ORAHILI SIBOHOU",
+        "lat": 0.860671357295133,
+        "lng": 97.8148543288361,
+        "postal": 22873
+    },
+    "038": {
+        "name": "UMBU ORAHUA",
+        "lat": 0.9171744,
+        "lng": 97.8132216,
+        "postal": 22873
+    },
+    "039": {
+        "name": "GUNUNG GABUNGAN",
+        "lat": 0.8918890851538952,
+        "lng": 97.7597254304616,
+        "postal": 22873
+    }
+}

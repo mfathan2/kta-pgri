@@ -1,0 +1,76 @@
+{
+    "001": {
+        "name": "ENGGIN",
+        "lat": -4.3996467,
+        "lng": 137.5467788,
+        "postal": 99966
+    },
+    "002": {
+        "name": "SENAWAK",
+        "lat": -4.5382269,
+        "lng": 136.3337272,
+        "postal": 99966
+    },
+    "003": {
+        "name": "GESELAMA",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "BEMOKI",
+        "lat": -4.5380108,
+        "lng": 136.3337238,
+        "postal": 99966
+    },
+    "005": {
+        "name": "TAGALARMA",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "UNOMOGOM",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "WUAREM",
+        "lat": -4.520672,
+        "lng": 136.8368004,
+        "postal": 99966
+    },
+    "008": {
+        "name": "PURUA",
+        "lat": -4.3833333,
+        "lng": 135.5230306,
+        "postal": 99966
+    },
+    "009": {
+        "name": "KELMIT",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "YENGGELO",
+        "lat": -4.280199369776778,
+        "lng": 138.00824153303006,
+        "postal": 99918
+    },
+    "011": {
+        "name": "ALAMA",
+        "lat": -4.538335,
+        "lng": 136.333729,
+        "postal": 99966
+    },
+    "012": {
+        "name": "WANDUD",
+        "lat": -4.3340569,
+        "lng": 137.4857631,
+        "postal": 99961
+    },
+    "013": {
+        "name": "PUSUWE",
+        "lat": -4.3340569,
+        "lng": 137.4857631,
+        "postal": 99961
+    }
+}

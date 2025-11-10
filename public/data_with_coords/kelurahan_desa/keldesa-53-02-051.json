@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "TAMBURI",
+        "lat": -9.963096199605122,
+        "lng": 120.6351893910035,
+        "postal": 87181
+    },
+    "002": {
+        "name": "LAI LANJANG",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "HANGGARORU",
+        "lat": -10.003657808536481,
+        "lng": 120.61517415928132,
+        "postal": 87181
+    },
+    "004": {
+        "name": "KABARU",
+        "lat": -10.0238729223689,
+        "lng": 120.7979433239591,
+        "postal": 87181
+    },
+    "005": {
+        "name": "HEIKATAPU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "TANARAING",
+        "lat": -9.95814161714718,
+        "lng": 120.76578279366616,
+        "postal": 87181
+    },
+    "007": {
+        "name": "RINDI",
+        "lat": -9.94000009408266,
+        "lng": 120.7200592202709,
+        "postal": 87181
+    },
+    "008": {
+        "name": "KAYURI",
+        "lat": -9.914114199658847,
+        "lng": 120.68374460825075,
+        "postal": 87181
+    },
+    "009": {
+        "name": "DESA PERSIAPAN PRAI KARUKU",
+        "lat": null,
+        "lng": null
+    }
+}

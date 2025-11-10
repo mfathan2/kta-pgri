@@ -1,0 +1,136 @@
+{
+    "001": {
+        "name": "PASIR PENJENGAKAN",
+        "lat": 3.4819472328182375,
+        "lng": 97.8226483466819,
+        "postal": 24665
+    },
+    "002": {
+        "name": "KUTAMBARU",
+        "lat": 3.4849252217500464,
+        "lng": 97.83589090595838,
+        "postal": 24665
+    },
+    "003": {
+        "name": "PASIR GALA",
+        "lat": 3.4852027017358984,
+        "lng": 97.81789618994345,
+        "postal": 24665
+    },
+    "004": {
+        "name": "LAWE RUTUNG",
+        "lat": 3.4886446103878046,
+        "lng": 97.81630765363272,
+        "postal": 24665
+    },
+    "005": {
+        "name": "KUTA BANTIL",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LAWE KULOK",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "LAWE SAGU HULU",
+        "lat": 3.4930355334464798,
+        "lng": 97.8323495309822,
+        "postal": 24665
+    },
+    "012": {
+        "name": "TENEMBAK JUHAR",
+        "lat": 3.480189775375049,
+        "lng": 97.85185359318754,
+        "postal": 24665
+    },
+    "013": {
+        "name": "LAWE SAGU HILIR",
+        "lat": 3.4917743732424733,
+        "lng": 97.82478734800004,
+        "postal": 24665
+    },
+    "014": {
+        "name": "KP NANGKA GAB",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "TELAGA MEKAR",
+        "lat": 3.4926314848571938,
+        "lng": 97.81816303942864,
+        "postal": 24665
+    },
+    "018": {
+        "name": "KUTE BULUH BOTONG",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "KUTE MBARU BENCAWAN",
+        "lat": null,
+        "lng": null
+    },
+    "020": {
+        "name": "PULONAS BARU",
+        "lat": 3.493664508229216,
+        "lng": 97.8121505955,
+        "postal": 24665
+    },
+    "021": {
+        "name": "SIMPANG EMPAT",
+        "lat": 3.085637090762546,
+        "lng": 97.32954849956253,
+        "postal": 23771
+    },
+    "022": {
+        "name": "KANDANG BELANG MANDIRI",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "MBACANG RACUN",
+        "lat": 3.496628193578998,
+        "lng": 97.83239171497374,
+        "postal": 24665
+    },
+    "024": {
+        "name": "LAWE KINGE",
+        "lat": 3.485658376857186,
+        "lng": 97.85254518414293,
+        "postal": 24665
+    },
+    "025": {
+        "name": "PERAPAT TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "026": {
+        "name": "BAHAGIA",
+        "lat": 3.47485560792429,
+        "lng": 97.82346196215157,
+        "postal": 24665
+    },
+    "027": {
+        "name": "KUTA GALUH",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "KUTE GENTING",
+        "lat": null,
+        "lng": null
+    },
+    "029": {
+        "name": "LAWE SAGU",
+        "lat": 3.4940457873437936,
+        "lng": 97.82413310521882,
+        "postal": 24665
+    },
+    "030": {
+        "name": "KUTE PANGGUH",
+        "lat": null,
+        "lng": null
+    }
+}

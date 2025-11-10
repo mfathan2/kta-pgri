@@ -1,0 +1,92 @@
+{
+    "001": {
+        "name": "PASE SENTOSA",
+        "lat": 5.005868888053815,
+        "lng": 97.06720415328776,
+        "postal": 24313
+    },
+    "002": {
+        "name": "KILO METER VIII",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "KILO METER VI",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "MEUNASAH DAYAH SPK",
+        "lat": 5.0538970084925845,
+        "lng": 97.11938280697018,
+        "postal": 24313
+    },
+    "005": {
+        "name": "KEBUN BARO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "IE TAREK I",
+        "lat": 5.098018640145129,
+        "lng": 97.10047470862708,
+        "postal": 24313
+    },
+    "007": {
+        "name": "IE TAREK II",
+        "lat": 5.096375686510115,
+        "lng": 97.10251466025504,
+        "postal": 24313
+    },
+    "008": {
+        "name": "SEUNEBOK PUNTI",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KEUDE SIMPANG IV",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "BLANG RALEU",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "MEUNASAH BAROH",
+        "lat": 5.086533543840047,
+        "lng": 97.14003626544806,
+        "postal": 24313
+    },
+    "012": {
+        "name": "MEUNASAH TEUNGOH",
+        "lat": 5.0354101963030775,
+        "lng": 97.6412625338637,
+        "postal": 24467
+    },
+    "013": {
+        "name": "MANCANG",
+        "lat": 5.385659244798661,
+        "lng": 95.93132128158341,
+        "postal": 24151
+    },
+    "014": {
+        "name": "ALUE BADE",
+        "lat": 5.073807350333382,
+        "lng": 97.14994035441674,
+        "postal": 24313
+    },
+    "015": {
+        "name": "PAYA TEUNGOH",
+        "lat": 5.096648993909141,
+        "lng": 97.11723193311828,
+        "postal": 24313
+    },
+    "016": {
+        "name": "PAYA LEUPAH",
+        "lat": 5.102729552908581,
+        "lng": 97.10930231445124,
+        "postal": 24313
+    }
+}

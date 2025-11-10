@@ -1,0 +1,34 @@
+{
+    "006": {
+        "name": "TANJUNG BALAI",
+        "lat": -0.08629184538090076,
+        "lng": 111.23936167633337,
+        "postal": 78662
+    },
+    "007": {
+        "name": "TELUK AIR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SUNGAI LAKAM TIMUR",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LUBUK SEMUT",
+        "lat": 1.0032880831290778,
+        "lng": 103.43435328970172,
+        "postal": 29661
+    },
+    "011": {
+        "name": "TANJUNG BALAI KOTA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "SUNGAI LAKAM BARAT",
+        "lat": null,
+        "lng": null
+    }
+}

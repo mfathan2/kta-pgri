@@ -1,0 +1,46 @@
+{
+    "001": {
+        "name": "KARANG DUREN",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KARANG SEMANDING",
+        "lat": -8.258850444311847,
+        "lng": 113.51682091086185,
+        "postal": 68161
+    },
+    "003": {
+        "name": "TUTUL",
+        "lat": -8.28173538982682,
+        "lng": 113.51033964314033,
+        "postal": 68161
+    },
+    "004": {
+        "name": "BALUNG KULON",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "BALUNG KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BALUNG LOR",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "GUMELAR",
+        "lat": -7.368945786141172,
+        "lng": 108.99027107399148,
+        "postal": 53165
+    },
+    "008": {
+        "name": "CURAHLELE",
+        "lat": -8.238584279617527,
+        "lng": 113.54620219566982,
+        "postal": 68161
+    }
+}

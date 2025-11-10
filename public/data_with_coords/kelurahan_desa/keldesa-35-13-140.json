@@ -1,0 +1,95 @@
+{
+    "001": {
+        "name": "MATEKAN",
+        "lat": -7.790845097516691,
+        "lng": 113.45536845739962,
+        "postal": 67283
+    },
+    "002": {
+        "name": "KRAMPILAN",
+        "lat": -7.791293270804828,
+        "lng": 113.46488915976286,
+        "postal": 67283
+    },
+    "003": {
+        "name": "KLAMPOKAN",
+        "lat": -7.830316732141255,
+        "lng": 113.95239671179357,
+        "postal": 68284
+    },
+    "004": {
+        "name": "JAMBANGAN",
+        "lat": -7.292256438157977,
+        "lng": 110.95062935274711,
+        "postal": 57271
+    },
+    "005": {
+        "name": "KECIK",
+        "lat": -7.38980860556995,
+        "lng": 110.95352884462511,
+        "postal": 57277
+    },
+    "006": {
+        "name": "BAGO",
+        "lat": -7.241002508764715,
+        "lng": 111.09104856125111,
+        "postal": 58182
+    },
+    "007": {
+        "name": "ALAS NYIUR",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SINDET ANYAR",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "SINDET LAMI",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "SUMUR DALAM",
+        "lat": null,
+        "lng": null
+    },
+    "011": {
+        "name": "BESUK KIDUL",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "BESUK AGUNG",
+        "lat": null,
+        "lng": null
+    },
+    "013": {
+        "name": "RANDUJALAK",
+        "lat": -7.771811248597656,
+        "lng": 113.48277061829893,
+        "postal": 67283
+    },
+    "014": {
+        "name": "ALAS TENGAH",
+        "lat": null,
+        "lng": null
+    },
+    "015": {
+        "name": "ALAS KANDANG",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "ALASSUMUR LOR",
+        "lat": null,
+        "lng": null
+    },
+    "017": {
+        "name": "SUMBERAN",
+        "lat": -6.792049801101648,
+        "lng": 111.20415574161024,
+        "postal": 59184
+    }
+}

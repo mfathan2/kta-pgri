@@ -1,0 +1,75 @@
+{
+    "001": {
+        "name": "GATTARENG",
+        "lat": -5.4650512896180645,
+        "lng": 120.08063279931976,
+        "postal": 92561
+    },
+    "002": {
+        "name": "MARIO RIAJA",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WATU",
+        "lat": -8.64690984410511,
+        "lng": 120.47153999341649,
+        "postal": 86511
+    },
+    "004": {
+        "name": "MARIO RITTENGNGA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "GOARIE",
+        "lat": -4.524322047598267,
+        "lng": 119.97331770174436,
+        "postal": 90862
+    },
+    "006": {
+        "name": "BARAE",
+        "lat": -4.4881021491959245,
+        "lng": 120.04591720047254,
+        "postal": 90862
+    },
+    "007": {
+        "name": "MARIO RILAU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TETTIKENGRARAE",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "LABESSI",
+        "lat": -4.433478904258286,
+        "lng": 119.9509929799667,
+        "postal": 90862
+    },
+    "010": {
+        "name": "CONGKO",
+        "lat": -4.563704074874955,
+        "lng": 120.24892233704173,
+        "postal": 92771
+    },
+    "011": {
+        "name": "WATUTOA",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "GATTARENG TOA",
+        "lat": -4.500919770520504,
+        "lng": 119.81305305721929,
+        "postal": 90862
+    },
+    "013": {
+        "name": "SOGA",
+        "lat": -4.477846859242382,
+        "lng": 119.99645666861909,
+        "postal": 90862
+    }
+}

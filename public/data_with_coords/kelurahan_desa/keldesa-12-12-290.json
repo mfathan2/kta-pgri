@@ -1,0 +1,64 @@
+{
+    "001": {
+        "name": "TUMPATAN",
+        "lat": 3.58987494555107,
+        "lng": 98.8545946029593,
+        "postal": 20552
+    },
+    "002": {
+        "name": "EMPLASMEN KUALA NAMU",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "SIDODADI RAMUNIA",
+        "lat": 3.6012048532887797,
+        "lng": 98.89431147901415,
+        "postal": 20552
+    },
+    "004": {
+        "name": "PASAR LIMA KEBUN KELAPA",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "ARAS KABU",
+        "lat": 3.6108354900420854,
+        "lng": 98.84502418688726,
+        "postal": 20552
+    },
+    "006": {
+        "name": "SERDANG",
+        "lat": 4.972828656809565,
+        "lng": 97.27421846376197,
+        "postal": 24384
+    },
+    "007": {
+        "name": "SIDOURIP",
+        "lat": 3.6174369903913535,
+        "lng": 98.84821108442904,
+        "postal": 20552
+    },
+    "008": {
+        "name": "PASAR ENAM KUALA NAMU",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "KARANG ANYAR",
+        "lat": 3.984604765735588,
+        "lng": 96.54967338890084,
+        "postal": 23662
+    },
+    "010": {
+        "name": "BERINGIN",
+        "lat": 3.6440761320000434,
+        "lng": 98.86387255166673,
+        "postal": 20552
+    },
+    "011": {
+        "name": "SIDOARJO DUA RAMUNIA",
+        "lat": null,
+        "lng": null
+    }
+}

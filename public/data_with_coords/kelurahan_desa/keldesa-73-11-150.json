@@ -1,0 +1,53 @@
+{
+    "001": {
+        "name": "SAMAENRE",
+        "lat": -5.156172584518352,
+        "lng": 120.17438643598082,
+        "postal": 92652
+    },
+    "002": {
+        "name": "WALIMPONG",
+        "lat": -4.679143656541859,
+        "lng": 120.06499034763739,
+        "postal": 92763
+    },
+    "003": {
+        "name": "TUNGKE",
+        "lat": -4.647672344056311,
+        "lng": 120.06413774169744,
+        "postal": 92763
+    },
+    "004": {
+        "name": "SELLI",
+        "lat": -4.631718769779564,
+        "lng": 120.02352297116136,
+        "postal": 92763
+    },
+    "005": {
+        "name": "BULU ALLAPPORENGE",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BENGO",
+        "lat": -4.595909067892442,
+        "lng": 120.0469000691017,
+        "postal": 92763
+    },
+    "007": {
+        "name": "MATTARO PULI",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "MATTIRO WALIE",
+        "lat": -4.670214462976422,
+        "lng": 119.3483040116236,
+        "postal": 90670
+    },
+    "009": {
+        "name": "LILIRIAWANG",
+        "lat": null,
+        "lng": null
+    }
+}

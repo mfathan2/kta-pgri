@@ -1,0 +1,41 @@
+{
+    "001": {
+        "name": "NAWIPAWO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "BOGOBAIDA \/ BOGODIDE",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "UWAGI",
+        "lat": -3.757732994548343,
+        "lng": 136.420831287871,
+        "postal": 98737
+    },
+    "004": {
+        "name": "MADOU",
+        "lat": -3.63105251766662,
+        "lng": 136.45884123730872,
+        "postal": 98736
+    },
+    "005": {
+        "name": "IPOUWO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "MUNAIYEPA",
+        "lat": -3.7210554060731265,
+        "lng": 136.38604045265862,
+        "postal": 98737
+    },
+    "007": {
+        "name": "NAMUTADI",
+        "lat": -3.7882912743999526,
+        "lng": 136.44262988775003,
+        "postal": 98737
+    }
+}

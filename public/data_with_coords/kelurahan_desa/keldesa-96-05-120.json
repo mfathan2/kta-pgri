@@ -1,0 +1,29 @@
+{
+    "001": {
+        "name": "JIBUDODE II",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "WANEUWO WADO",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "YOUTADI II",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "YOUTADI",
+        "lat": -3.464552359014445,
+        "lng": 136.28014478565947,
+        "postal": 98737
+    },
+    "005": {
+        "name": "YAMAUWO",
+        "lat": -3.557435809621575,
+        "lng": 136.3988388450271,
+        "postal": 98736
+    }
+}

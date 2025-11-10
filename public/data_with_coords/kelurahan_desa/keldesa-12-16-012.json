@@ -1,0 +1,25 @@
+{
+    "001": {
+        "name": "SIBAGINDAR",
+        "lat": 2.5284991239811796,
+        "lng": 98.15839939035854,
+        "postal": 22270
+    },
+    "002": {
+        "name": "PAGINDAR",
+        "lat": 2.486638283761952,
+        "lng": 98.13428607747632,
+        "postal": 22270
+    },
+    "003": {
+        "name": "LAE MBENTAR",
+        "lat": 2.360699839821185,
+        "lng": 98.19877824960166,
+        "postal": 22270
+    },
+    "004": {
+        "name": "NAPATALUN PERLAMBUKAN",
+        "lat": null,
+        "lng": null
+    }
+}

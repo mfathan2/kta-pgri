@@ -1,0 +1,163 @@
+{
+    "001": {
+        "name": "PERTAMBATAN",
+        "lat": 3.3035658003400474,
+        "lng": 98.98835631512006,
+        "postal": 20991
+    },
+    "002": {
+        "name": "BAH KERAPUH",
+        "lat": 3.271927066849571,
+        "lng": 99.01101361078112,
+        "postal": 20991
+    },
+    "003": {
+        "name": "DOLOK SAGALA",
+        "lat": 3.2813915106279943,
+        "lng": 99.01539577315421,
+        "postal": 20991
+    },
+    "004": {
+        "name": "BUKIT CERMIN HILIR",
+        "lat": 3.282541600342985,
+        "lng": 99.05728772789345,
+        "postal": 20991
+    },
+    "005": {
+        "name": "TANJUNG MARIA",
+        "lat": 3.3039201668378877,
+        "lng": 99.05940156577034,
+        "postal": 20991
+    },
+    "006": {
+        "name": "UJUNG SILAU",
+        "lat": 3.282173638061185,
+        "lng": 99.03309121900658,
+        "postal": 20991
+    },
+    "007": {
+        "name": "KERAPUH",
+        "lat": 3.3185645269884203,
+        "lng": 99.00736310301748,
+        "postal": 20991
+    },
+    "008": {
+        "name": "SARANG TOROP",
+        "lat": 3.320081917834268,
+        "lng": 98.99784706386102,
+        "postal": 20991
+    },
+    "009": {
+        "name": "SARANG GINTING",
+        "lat": null,
+        "lng": null
+    },
+    "010": {
+        "name": "DOLOK MANAMPANG",
+        "lat": 3.342785356266714,
+        "lng": 98.99003485277225,
+        "postal": 20991
+    },
+    "011": {
+        "name": "PEKAN DOLOK MASIHUL",
+        "lat": 3.3384987434167153,
+        "lng": 99.01995420931675,
+        "postal": 20991
+    },
+    "012": {
+        "name": "ARAS PANJANG",
+        "lat": 3.3348976109207777,
+        "lng": 99.04189482226843,
+        "postal": 20991
+    },
+    "013": {
+        "name": "MARTEBING",
+        "lat": 3.323773537085759,
+        "lng": 99.03959935946432,
+        "postal": 20991
+    },
+    "014": {
+        "name": "BANTAN",
+        "lat": 4.222769651876016,
+        "lng": 96.35154657139539,
+        "postal": 23671
+    },
+    "015": {
+        "name": "BATU (12)",
+        "lat": null,
+        "lng": null
+    },
+    "016": {
+        "name": "SILAU MERAWAN",
+        "lat": 3.3587499556250497,
+        "lng": 99.07715433479694,
+        "postal": 20991
+    },
+    "017": {
+        "name": "BATU (13)",
+        "lat": null,
+        "lng": null
+    },
+    "018": {
+        "name": "PEKAN KEMIS",
+        "lat": null,
+        "lng": null
+    },
+    "019": {
+        "name": "PARDOMUAN",
+        "lat": 2.108841426785763,
+        "lng": 98.34322300624294,
+        "postal": 22566
+    },
+    "020": {
+        "name": "DAME",
+        "lat": 3.3422497723820728,
+        "lng": 99.03902946555061,
+        "postal": 20991
+    },
+    "021": {
+        "name": "TEGAL SARI",
+        "lat": 4.326845131521324,
+        "lng": 96.20128026338304,
+        "postal": 23680
+    },
+    "022": {
+        "name": "HEVEA",
+        "lat": null,
+        "lng": null
+    },
+    "023": {
+        "name": "BAJA RONGGI",
+        "lat": 3.3739100272088414,
+        "lng": 98.9906751588682,
+        "postal": 20991
+    },
+    "024": {
+        "name": "DURIAN PULOAN",
+        "lat": 3.3661436969277614,
+        "lng": 98.96694620846993,
+        "postal": 20991
+    },
+    "026": {
+        "name": "KOTA TENGAH",
+        "lat": 3.3745955982313416,
+        "lng": 99.01755580833343,
+        "postal": 20991
+    },
+    "027": {
+        "name": "BLOK SEPULUH",
+        "lat": null,
+        "lng": null
+    },
+    "028": {
+        "name": "HUTA NAULI",
+        "lat": 0.44633907420100505,
+        "lng": 99.37652839838283,
+        "postal": 22984
+    },
+    "029": {
+        "name": "MALA SORI",
+        "lat": null,
+        "lng": null
+    }
+}

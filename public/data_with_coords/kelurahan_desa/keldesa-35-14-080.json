@@ -1,0 +1,88 @@
+{
+    "001": {
+        "name": "KARANG MENGGAH",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "KARANGJATI ANYAR",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "WONOSARI",
+        "lat": 4.724284312925972,
+        "lng": 96.94548514690376,
+        "postal": 24582
+    },
+    "004": {
+        "name": "TAMANSARI",
+        "lat": -6.397743649138017,
+        "lng": 106.62560476310459,
+        "postal": 16350
+    },
+    "005": {
+        "name": "COBAN BLIMBING",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "PAKIJANGAN",
+        "lat": -6.8750119021648155,
+        "lng": 108.9619864636622,
+        "postal": 52253
+    },
+    "007": {
+        "name": "WONOREJO",
+        "lat": 0.5030100604265212,
+        "lng": 101.444905819353,
+        "postal": 28125
+    },
+    "008": {
+        "name": "JATI GUNTING",
+        "lat": -7.714355188657178,
+        "lng": 112.77756180330323,
+        "postal": 67173
+    },
+    "009": {
+        "name": "REBONO",
+        "lat": -7.702455052317484,
+        "lng": 112.76632874659252,
+        "postal": 67173
+    },
+    "010": {
+        "name": "KARANGSONO",
+        "lat": -7.188964393472293,
+        "lng": 110.81683572470007,
+        "postal": 58163
+    },
+    "011": {
+        "name": "KENDANG DUKUH",
+        "lat": null,
+        "lng": null
+    },
+    "012": {
+        "name": "KARANG ASEM",
+        "lat": -2.5874565259069273,
+        "lng": 104.24651274300005,
+        "postal": 30956
+    },
+    "013": {
+        "name": "KLUWUT",
+        "lat": -6.8886808941343345,
+        "lng": 108.91965757003966,
+        "postal": 52253
+    },
+    "014": {
+        "name": "SAMBISIRAH",
+        "lat": -7.703762854915954,
+        "lng": 112.82352460916816,
+        "postal": 67173
+    },
+    "015": {
+        "name": "LEBAKSARI",
+        "lat": -6.798228117995951,
+        "lng": 106.72195661383978,
+        "postal": 43355
+    }
+}

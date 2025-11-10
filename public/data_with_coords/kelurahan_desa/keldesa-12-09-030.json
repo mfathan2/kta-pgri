@@ -1,0 +1,66 @@
+{
+    "001": {
+        "name": "TIGARAS",
+        "lat": 2.7897169867530613,
+        "lng": 98.79860835850612,
+        "postal": 21163
+    },
+    "002": {
+        "name": "PARIK SABUNGAN",
+        "lat": 2.2637644890000503,
+        "lng": 99.01788433890646,
+        "postal": 22474
+    },
+    "003": {
+        "name": "SIBUNTUON",
+        "lat": 2.8508234183226313,
+        "lng": 98.83115600887102,
+        "postal": 21163
+    },
+    "004": {
+        "name": "DOLOK SARIBU",
+        "lat": 2.865804480145883,
+        "lng": 98.79318456362505,
+        "postal": 21163
+    },
+    "007": {
+        "name": "BUTTU BAYU PANEI RAJA",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "TOGU DOMU NAULI",
+        "lat": 2.8180445309016853,
+        "lng": 98.76186983526233,
+        "postal": 21163
+    },
+    "010": {
+        "name": "SILABAH JAYA",
+        "lat": 2.8655337705319623,
+        "lng": 98.84587726125535,
+        "postal": 21163
+    },
+    "011": {
+        "name": "SIRUBE-RUBE GUNUNG PURBA",
+        "lat": 2.8064230647840454,
+        "lng": 98.81729146859207,
+        "postal": 21163
+    },
+    "012": {
+        "name": "NAGORI BAYU",
+        "lat": 2.858050678562549,
+        "lng": 98.82438665231257,
+        "postal": 21163
+    },
+    "013": {
+        "name": "SIHEMUN BARU",
+        "lat": null,
+        "lng": null
+    },
+    "014": {
+        "name": "TANJUNG SARIBU",
+        "lat": 2.846459588838284,
+        "lng": 98.78592616616184,
+        "postal": 21163
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "KAMPUNG TUJUH",
+        "lat": -2.3720450200936973,
+        "lng": 102.51753808268758,
+        "postal": 37381
+    },
+    "002": {
+        "name": "LUBUK RESAM",
+        "lat": -2.3576599351281553,
+        "lng": 102.62507300223935,
+        "postal": 37381
+    },
+    "003": {
+        "name": "TELUK RENDAH",
+        "lat": null,
+        "lng": null
+    },
+    "004": {
+        "name": "TELUK TIGO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "PEMUNCAK",
+        "lat": -2.438705610749949,
+        "lng": 102.58666446550006,
+        "postal": 37381
+    },
+    "006": {
+        "name": "TAMBANG TINGGI",
+        "lat": -2.381440067548705,
+        "lng": 102.41421114326526,
+        "postal": 37381
+    },
+    "007": {
+        "name": "LUBUK RESAM HILIR",
+        "lat": -2.3762062927499557,
+        "lng": 102.65346425600006,
+        "postal": 37381
+    },
+    "008": {
+        "name": "TENDAH",
+        "lat": -2.3895109274443973,
+        "lng": 102.62646179491675,
+        "postal": 37381
+    },
+    "009": {
+        "name": "SEKAMIS",
+        "lat": -2.3265015975479324,
+        "lng": 102.3997909325885,
+        "postal": 37381
+    },
+    "010": {
+        "name": "SUNGAI KERAMAT",
+        "lat": null,
+        "lng": null
+    }
+}

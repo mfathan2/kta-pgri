@@ -1,0 +1,60 @@
+{
+    "001": {
+        "name": "LENEK BARU",
+        "lat": -8.611249,
+        "lng": 116.566752,
+        "postal": 83653
+    },
+    "002": {
+        "name": "KALIJAGA BARU",
+        "lat": -8.585187,
+        "lng": 116.5182196,
+        "postal": 83653
+    },
+    "003": {
+        "name": "SUKAREMA",
+        "lat": -8.585187,
+        "lng": 116.5182196,
+        "postal": 83653
+    },
+    "004": {
+        "name": "LENEK LAUQ",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LENEK PESIRAMAN",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LENEK KALI BAMBANG",
+        "lat": -8.585187,
+        "lng": 116.5182196,
+        "postal": 83653
+    },
+    "007": {
+        "name": "LENEK",
+        "lat": -8.585187,
+        "lng": 116.5182196,
+        "postal": 83653
+    },
+    "008": {
+        "name": "LENEK RAMBAN BIAK",
+        "lat": -8.585187,
+        "lng": 116.5182196,
+        "postal": 83653
+    },
+    "009": {
+        "name": "LENEK DAYA",
+        "lat": -8.585187,
+        "lng": 116.5182196,
+        "postal": 83653
+    },
+    "010": {
+        "name": "LENEK DUREN",
+        "lat": -8.585187,
+        "lng": 116.5182196,
+        "postal": 83653
+    }
+}

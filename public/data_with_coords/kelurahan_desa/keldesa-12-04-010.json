@@ -1,0 +1,60 @@
+{
+    "002": {
+        "name": "PINANG SORI",
+        "lat": null,
+        "lng": null
+    },
+    "003": {
+        "name": "GUNUNG MARIJO",
+        "lat": 1.5310590635475483,
+        "lng": 98.90092097824002,
+        "postal": 22653
+    },
+    "004": {
+        "name": "SIHAPORAS",
+        "lat": 1.5756598718350987,
+        "lng": 98.92689300706198,
+        "postal": 22653
+    },
+    "005": {
+        "name": "SITONONG BANGUN",
+        "lat": 1.5733928291942219,
+        "lng": 98.89254621174767,
+        "postal": 22653
+    },
+    "006": {
+        "name": "TOGA BASIR",
+        "lat": 1.6035931663800742,
+        "lng": 98.92563826985565,
+        "postal": 22653
+    },
+    "007": {
+        "name": "PINANG BARU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "PARJALIHOTAN BARU",
+        "lat": 1.5414152885217884,
+        "lng": 98.88352196587921,
+        "postal": 22653
+    },
+    "009": {
+        "name": "DANAU PANDAN",
+        "lat": 1.493366539401323,
+        "lng": 98.82293388470701,
+        "postal": 22653
+    },
+    "010": {
+        "name": "SORI NAULI",
+        "lat": 1.5566030282324812,
+        "lng": 98.90852656730279,
+        "postal": 22653
+    },
+    "011": {
+        "name": "ALBION PRANCIS",
+        "lat": 1.5938923763892867,
+        "lng": 98.89596633527857,
+        "postal": 22653
+    }
+}

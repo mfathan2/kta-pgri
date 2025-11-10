@@ -1,0 +1,35 @@
+{
+    "001": {
+        "name": "POMAKO",
+        "lat": null,
+        "lng": null
+    },
+    "002": {
+        "name": "TIPUKA",
+        "lat": -4.686138500538415,
+        "lng": 136.84924019538468,
+        "postal": 99962
+    },
+    "003": {
+        "name": "HIRIPAU",
+        "lat": -4.692110813980722,
+        "lng": 136.77867596213468,
+        "postal": 99962
+    },
+    "004": {
+        "name": "KAUGAPU",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "WANIA",
+        "lat": -4.683590294122757,
+        "lng": 136.79857165008787,
+        "postal": 99962
+    },
+    "006": {
+        "name": "MWAPI",
+        "lat": null,
+        "lng": null
+    }
+}

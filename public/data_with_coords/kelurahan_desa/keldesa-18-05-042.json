@@ -1,0 +1,57 @@
+{
+    "001": {
+        "name": "SUKAJAWA",
+        "lat": -5.4052509733124525,
+        "lng": 105.25022723436065,
+        "postal": 35151
+    },
+    "002": {
+        "name": "SIDOKERTO",
+        "lat": -5.132679020217248,
+        "lng": 105.22007277711825,
+        "postal": 34160
+    },
+    "003": {
+        "name": "SUKAJADI",
+        "lat": 3.1195556539000497,
+        "lng": 99.62019842996254,
+        "postal": 21264
+    },
+    "004": {
+        "name": "WATES",
+        "lat": -5.1043979921078835,
+        "lng": 105.18800999187312,
+        "postal": 34160
+    },
+    "005": {
+        "name": "BUMIRATU",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "BUMIRAHARJO",
+        "lat": null,
+        "lng": null
+    },
+    "007": {
+        "name": "BUMIRAHAYU",
+        "lat": null,
+        "lng": null
+    },
+    "008": {
+        "name": "SIDOWARAS",
+        "lat": null,
+        "lng": null
+    },
+    "009": {
+        "name": "BULUSARI",
+        "lat": -7.508771986585484,
+        "lng": 108.83073429809876,
+        "postal": 53254
+    },
+    "010": {
+        "name": "TULUNG KAKAN",
+        "lat": null,
+        "lng": null
+    }
+}

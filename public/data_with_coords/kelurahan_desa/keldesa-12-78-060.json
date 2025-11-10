@@ -1,0 +1,59 @@
+{
+    "001": {
+        "name": "HILIGODU ULU",
+        "lat": 1.3408405586434566,
+        "lng": 97.56378389900007,
+        "postal": 22851
+    },
+    "002": {
+        "name": "HILIMBOWO OLORA",
+        "lat": 1.348098418522773,
+        "lng": 97.56146929202279,
+        "postal": 22851
+    },
+    "003": {
+        "name": "OLORA",
+        "lat": 1.3548671053441335,
+        "lng": 97.57071168788177,
+        "postal": 22851
+    },
+    "004": {
+        "name": "GAWU GAWU BOUSO",
+        "lat": null,
+        "lng": null
+    },
+    "005": {
+        "name": "LOLOANAA \/ LOLOMOYO",
+        "lat": null,
+        "lng": null
+    },
+    "006": {
+        "name": "LASARA SOWU",
+        "lat": 1.3478884418780954,
+        "lng": 97.52787138399194,
+        "postal": 22851
+    },
+    "007": {
+        "name": "HAMBAWA",
+        "lat": 1.3390247632573826,
+        "lng": 97.49725298929128,
+        "postal": 22851
+    },
+    "008": {
+        "name": "TETEHOSI AFIA",
+        "lat": 1.3595974931106578,
+        "lng": 97.52669453386794,
+        "postal": 22851
+    },
+    "009": {
+        "name": "AFIA",
+        "lat": 1.3725713384561866,
+        "lng": 97.19271935649128,
+        "postal": 22853
+    },
+    "010": {
+        "name": "TELUK BELUKAR",
+        "lat": null,
+        "lng": null
+    }
+}
